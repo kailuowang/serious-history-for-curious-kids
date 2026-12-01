@@ -4,10 +4,10 @@ A 42-chapter (~500-page) history of human civilization written for an analytical
 
 ## Chapter Progress
 
-| Chapter | Title | Status | Outputs |
+| Chapter | Title | Status | Downloads |
 | --- | --- | --- | --- |
-| **Ch. 1** | *Mud, Canals, and the First Ledgers* (Sumer, c. 3500–1700 BCE) | Complete & Audited | [Manuscript](manuscript/ch01-mud-canals-and-first-ledgers.md) · [Offline HTML Reader](build/ch01-preview.html) · [Full Print PDF (19 pp.)](build/ch01-full.pdf) · [2-Page Test Read PDF](build/ch01-test-read-p1-2.pdf) · [Podcast Episode (15:38 MP3)](podcasts/ch01-episode.mp3) · [Podcast Script](podcasts/ch01-script.md) |
-| **Ch. 2** | *How to Feed Ten Thousand Stonecutters* (Egypt, c. 3100–2055 BCE) | Complete & Audited (Stages 1–7) | [Manuscript](manuscript/ch02-how-to-feed-ten-thousand-stonecutters.md) · [Offline HTML Reader](build/ch02-preview.html) · [Full Print PDF (18 pp.)](build/ch02-full.pdf) |
+| **Ch. 1** | *Mud, Canals, and the First Ledgers* (Sumer, c. 3500–1700 BCE) | Complete & Audited | [Full Print PDF (19 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch01-full.pdf) · [Podcast Episode (15:38 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch01-episode.mp3) |
+| **Ch. 2** | *How to Feed Ten Thousand Stonecutters* (Egypt, c. 3100–2055 BCE) | Complete & Audited (Stages 1–7) | [Full Print PDF (18 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch02-full.pdf) |
 
 ## Core Principles
 
