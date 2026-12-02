@@ -288,7 +288,7 @@ def render_script_html(ch: PublishedChapter) -> str:
     if ch.mp3_path is not None:
         dur_label = f" ({html.escape(ch.mp3_duration)})" if ch.mp3_duration else ""
         dl_link = (
-            f'<a class="btn-secondary" href="{html.escape(ch.mp3_url)}">'
+            f'<a class="btn-secondary" href="{html.escape(ch.mp3_url)}" download="{ch.ch_id}-episode.mp3">'
             f"Download Episode {ch.number} MP3{dur_label}</a>"
             if ch.mp3_url
             else ""
@@ -374,9 +374,67 @@ def build_chapter_html(
       text-decoration: underline;
     }
     .site-home-link:focus-visible,
+    .toolbar-pdf-btn:focus-visible,
     .chapter-pager a:focus-visible {
       outline: 3px solid var(--primary, #8F531D);
       outline-offset: 2px;
+    }
+    .site-toolbar-actions {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .toolbar-pdf-btn {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 28px;
+      padding: 5px 10px;
+      background: var(--card, #FFFFFF);
+      color: var(--primary, #8F531D);
+      border: 1px solid var(--primary, #8F531D);
+      border-radius: 6px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .toolbar-pdf-btn:hover {
+      background: var(--background, #FAF7F1);
+      text-decoration: underline;
+    }
+    .podcast-bar {
+      margin-top: 14px;
+      padding: 10px 14px;
+      background: var(--background, #FAF7F1);
+      border: 1px solid var(--border, #E2D9C9);
+      border-radius: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--muted-foreground, #61564B);
+    }
+    .podcast-bar strong {
+      color: var(--primary, #8F531D);
+      font-weight: 700;
+    }
+    .podcast-bar audio {
+      height: 34px;
+      flex: 1 1 240px;
+      min-width: 180px;
+      max-width: 100%;
+    }
+    .podcast-bar a {
+      color: var(--primary, #8F531D);
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .podcast-bar a:hover {
+      text-decoration: underline;
     }
     .site-crumb {
       max-inline-size: 820px;
@@ -454,10 +512,12 @@ def build_chapter_html(
       }
     }
     @media (forced-colors: active) {
+      .toolbar-pdf-btn,
       .chapter-pager a {
         border: 1px solid CanvasText;
       }
       .site-home-link:focus-visible,
+      .toolbar-pdf-btn:focus-visible,
       .chapter-pager a:focus-visible {
         outline: 3px solid Highlight;
       }
@@ -486,12 +546,62 @@ def build_chapter_html(
         )
         raw = raw.replace("<body>", crumb, 1)
 
-    # 3. Rewrite relative podcast script .md link to rendered .html transcript
+    # 2b. Add prominent Download PDF button beside Print / Save PDF in top toolbar
+    if ch.pdf_url is not None:
+        pp = f" ({ch.pdf_pages} pp.)" if ch.pdf_pages else ""
+        pdf_toolbar_link = (
+            f'<a class="toolbar-pdf-btn site-nav-only" href="{html.escape(ch.pdf_url)}" '
+            f'download="{ch.ch_id}-full.pdf">Download PDF{pp}</a>'
+        )
+        raw, _ = re.subn(
+            r'(<button class="print-btn"[^>]*>.*?</button>)',
+            f'<span class="site-toolbar-actions">{pdf_toolbar_link}\\1</span>',
+            raw,
+            count=1,
+            flags=re.DOTALL,
+        )
+
+    # 3. Rewrite relative podcast script .md link to rendered .html transcript,
+    #    and ensure every chapter with an episode has a top-of-chapter play widget + MP3 download
     if ch.script_path is not None:
         raw = raw.replace(
             f"../podcasts/{ch.ch_id}-script.md",
             f"../podcasts/{ch.ch_id}-script.html",
         )
+
+    if ch.mp3_path is not None:
+        mp3_dl_link = (
+            f'<a href="{html.escape(ch.mp3_url)}" download="{ch.ch_id}-episode.mp3">Download MP3</a>'
+            if ch.mp3_url
+            else ""
+        )
+        if 'class="podcast-bar' in raw:
+            if mp3_dl_link and (ch.mp3_url not in raw):
+                raw = re.sub(
+                    r'(<div class="podcast-bar[^>]*>.*?)(</div>)',
+                    lambda m: f"{m.group(1)}        {mp3_dl_link}\n      {m.group(2)}",
+                    raw,
+                    count=1,
+                    flags=re.DOTALL,
+                )
+        elif "</header>" in raw:
+            dur = f", {html.escape(ch.mp3_duration)}" if ch.mp3_duration else ""
+            script_a = (
+                f'<a href="../podcasts/{ch.ch_id}-script.html">Read Script</a>'
+                if ch.script_path is not None
+                else ""
+            )
+            podcast_bar_html = (
+                f'      <div class="podcast-bar screen-only site-nav-only">\n'
+                f'        <span><strong>Companion Podcast</strong> &middot; Episode {ch.number} (Amy &amp; Sam{dur})</span>\n'
+                f'        <audio controls preload="metadata" src="../podcasts/{ch.ch_id}-episode.mp3" '
+                f'aria-label="Companion podcast Episode {ch.number}: {html.escape(ch.title)}"></audio>\n'
+                f'        {script_a}\n'
+                f'        {mp3_dl_link}\n'
+                f'      </div>\n'
+                f'    </header>'
+            )
+            raw = raw.replace("</header>", podcast_bar_html, 1)
 
     # 4. Append bottom chapter pager right after </article>
     prev_html = '<div class="pager-slot-prev"></div>'
@@ -518,7 +628,7 @@ def build_chapter_html(
     if ch.pdf_url is not None:
         pp = f" ({ch.pdf_pages} pp.)" if ch.pdf_pages else ""
         pdf_btn = (
-            f'<a class="pager-util" href="{html.escape(ch.pdf_url)}">'
+            f'<a class="pager-util" href="{html.escape(ch.pdf_url)}" download="{ch.ch_id}-full.pdf">'
             f"Download Ch. {ch.number} PDF{pp}</a>"
         )
 
@@ -1300,7 +1410,7 @@ def build_index_html(
         if ch.pdf_url is not None:
             pp = f" ({ch.pdf_pages} pp.)" if ch.pdf_pages else ""
             pdf_link_html = (
-                f'<a class="btn-secondary" href="{html.escape(ch.pdf_url)}">'
+                f'<a class="btn-secondary" href="{html.escape(ch.pdf_url)}" download="{ch.ch_id}-full.pdf">'
                 f"Download Chapter {ch.number} PDF{pp}</a>"
             )
 
@@ -1314,7 +1424,7 @@ def build_index_html(
                 else ""
             )
             mp3_dl = (
-                f'<a href="{html.escape(ch.mp3_url)}">Download Episode {ch.number} MP3{dur_paren}</a>'
+                f'<a href="{html.escape(ch.mp3_url)}" download="{ch.ch_id}-episode.mp3">Download Episode {ch.number} MP3{dur_paren}</a>'
                 if ch.mp3_url is not None
                 else ""
             )
