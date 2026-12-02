@@ -4,7 +4,7 @@ globs: "podcasts/**/*.md"
 description: Enforces chill, conversational, non-corny two-host podcast scripting (Amy lead Historian, Sam curious Inquirer) with unfolding-mystery rigor and strict factual grounding.
 ---
 
-# Podcast Style & Dialogue Rules (*The Mechanics of Civilization*)
+# Podcast Style & Dialogue Rules (*Serious History for Curious Kids*)
 
 Before drafting or revising any file in `podcasts/`, read `syllabus/style-anchor.md`, `.agents/rules/lexicon-style.md`, and `podcasts/show-config.json`.
 

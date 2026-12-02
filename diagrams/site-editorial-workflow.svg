@@ -1,0 +1,236 @@
+<svg id="fig-site-workflow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Eight-stage editorial workflow diagram showing how AI creator agents, independent read-only AI auditors, and human editor gates work together from scholarly source ingestion through prose locking, vector plates, museum photos, book typesetting, and two-part podcast audio QA.">
+  <defs>
+    <linearGradient id="fsw-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F6F0E4"/>
+    </linearGradient>
+    <linearGradient id="fsw-lock" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A64B2A"/>
+      <stop offset="50%" stop-color="#B85D3B"/>
+      <stop offset="100%" stop-color="#A64B2A"/>
+    </linearGradient>
+    <linearGradient id="fsw-footer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#16263B"/>
+      <stop offset="100%" stop-color="#1F3654"/>
+    </linearGradient>
+    <filter id="fsw-shadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#221D18" flood-opacity="0.08"/>
+    </filter>
+    <marker id="fsw-arrow-lapis" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#16263B"/>
+    </marker>
+    <marker id="fsw-arrow-terra" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#B85D3B"/>
+    </marker>
+  </defs>
+
+  <style>
+    #fig-site-workflow .title { font-family: Georgia, "Iowan Old Style", Palatino, serif; font-size: 19px; font-weight: 700; fill: #16263B; }
+    #fig-site-workflow .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11.5px; fill: #5C5349; }
+    #fig-site-workflow .legend-txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 600; fill: #241D18; }
+    #fig-site-workflow .lane-kicker { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; fill: #16263B; }
+    #fig-site-workflow .card-num { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; }
+    #fig-site-workflow .card-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12.5px; font-weight: 700; fill: #16263B; }
+    #fig-site-workflow .card-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; fill: #4E453C; }
+    #fig-site-workflow .pill-green { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 600; fill: #165441; }
+    #fig-site-workflow .pill-ochre { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 600; fill: #6D3B0E; }
+    #fig-site-workflow .pill-lapis { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 600; fill: #16263B; }
+    #fig-site-workflow .lock-txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; letter-spacing: 0.02em; }
+    #fig-site-workflow .plus-txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 13px; font-weight: 700; fill: #16263B; text-anchor: middle; }
+    #fig-site-workflow .footer-txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11.5px; font-weight: 600; fill: #FAF7F0; text-anchor: middle; }
+  </style>
+
+  <!-- Outer Canvas -->
+  <rect x="6" y="6" width="948" height="548" rx="10" fill="url(#fsw-bg)" stroke="#D9CEBC" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="26" y="34" class="title">How Each Chapter Is Built: The 8-Stage Editorial Harness</text>
+  <text x="26" y="53" class="subtitle">AI agents draft, illustrate, and narrate—while independent read-only auditors and a human editor verify every fact, plate, and audio track.</text>
+
+  <!-- Role Legend -->
+  <g transform="translate(26, 64)">
+    <rect x="0" y="0" width="136" height="20" rx="10" fill="#E8F0F8" stroke="#B6CBE0" stroke-width="1"/>
+    <circle cx="13" cy="10" r="4.5" fill="#16263B"/>
+    <text x="24" y="14" class="legend-txt">AI Creator Agent</text>
+
+    <rect x="148" y="0" width="224" height="20" rx="10" fill="#E7F3EE" stroke="#9ACBB9" stroke-width="1"/>
+    <circle cx="161" cy="10" r="4.5" fill="#1E6A52"/>
+    <text x="172" y="14" class="legend-txt">Independent AI Auditor / QA Loop</text>
+
+    <rect x="384" y="0" width="150" height="20" rx="10" fill="#FBF3E4" stroke="#E0B67D" stroke-width="1"/>
+    <circle cx="397" cy="10" r="4.5" fill="#C47A2C"/>
+    <text x="408" y="14" class="legend-txt">Human Editor Gate</text>
+
+    <rect x="546" y="0" width="144" height="20" rx="10" fill="#FAECE6" stroke="#D9A38E" stroke-width="1"/>
+    <circle cx="559" cy="10" r="4.5" fill="#B85D3B"/>
+    <text x="570" y="14" class="legend-txt">Locked Milestone</text>
+  </g>
+
+  <!-- PHASE 1 LANE -->
+  <rect x="20" y="94" width="920" height="154" rx="8" fill="#F2ECE0" stroke="#DDD2BF" stroke-width="1"/>
+  <text x="34" y="112" class="lane-kicker">PHASE 1 · RESEARCH, DRAFTING &amp; FACT-LOCKING (STAGES 1–4)</text>
+
+  <!-- Stage 01 -->
+  <g filter="url(#fsw-shadow)">
+    <rect x="34" y="122" width="206" height="114" rx="7" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="1.2"/>
+    <rect x="34" y="122" width="206" height="4" rx="2" fill="#16263B"/>
+  </g>
+  <rect x="44" y="134" width="24" height="18" rx="4" fill="#16263B"/>
+  <text x="56" y="147" class="card-num">01</text>
+  <text x="75" y="147" class="card-title">Source Ingestion</text>
+  <text x="44" y="168" class="card-body">Scholarly books &amp; papers →</text>
+  <text x="44" y="183" class="card-body">verified Fact Sheet &amp; Chicago</text>
+  <text x="44" y="198" class="card-body">bibliography registry.</text>
+  <rect x="44" y="208" width="186" height="20" rx="4" fill="#E8F0F8"/>
+  <text x="52" y="222" class="pill-lapis">Zero invented numbers</text>
+
+  <!-- Arrow 01 -> 02 -->
+  <line x1="240" y1="179" x2="259" y2="179" stroke="#16263B" stroke-width="2" marker-end="url(#fsw-arrow-lapis)"/>
+
+  <!-- Stage 02 -->
+  <g filter="url(#fsw-shadow)">
+    <rect x="262" y="122" width="206" height="114" rx="7" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="1.2"/>
+    <rect x="262" y="122" width="206" height="4" rx="2" fill="#16263B"/>
+  </g>
+  <rect x="272" y="134" width="24" height="18" rx="4" fill="#16263B"/>
+  <text x="284" y="147" class="card-num">02</text>
+  <text x="303" y="147" class="card-title">Mystery-Chain Draft</text>
+  <text x="272" y="168" class="card-body">4-section blueprint drafted one</text>
+  <text x="272" y="183" class="card-body">section at a time in plain words.</text>
+  <rect x="272" y="191" width="186" height="18" rx="4" fill="#FBF3E4" stroke="#E0B67D" stroke-width="0.8"/>
+  <text x="279" y="204" class="pill-ochre">Human Gate: Blueprint Approval</text>
+  <rect x="272" y="212" width="186" height="18" rx="4" fill="#E7F3EE" stroke="#9ACBB9" stroke-width="0.8"/>
+  <text x="279" y="225" class="pill-green">Per-Section Reviewer Loop ↻</text>
+
+  <!-- Arrow 02 -> 03 -->
+  <line x1="468" y1="179" x2="487" y2="179" stroke="#16263B" stroke-width="2" marker-end="url(#fsw-arrow-lapis)"/>
+
+  <!-- Stage 03 -->
+  <g filter="url(#fsw-shadow)">
+    <rect x="490" y="122" width="206" height="114" rx="7" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="1.2"/>
+    <rect x="490" y="122" width="206" height="4" rx="2" fill="#1E6A52"/>
+  </g>
+  <rect x="500" y="134" width="24" height="18" rx="4" fill="#1E6A52"/>
+  <text x="512" y="147" class="card-num">03</text>
+  <text x="531" y="147" class="card-title">Whole-Chapter Editor</text>
+  <text x="500" y="168" class="card-body">Audits macro logic flow, section</text>
+  <text x="500" y="183" class="card-body">transitions, concept progression,</text>
+  <text x="500" y="198" class="card-body">and 9-year-old clarity.</text>
+  <rect x="500" y="208" width="186" height="20" rx="4" fill="#E7F3EE" stroke="#9ACBB9" stroke-width="0.8"/>
+  <text x="508" y="222" class="pill-green">Independent Dev Editor ↻</text>
+
+  <!-- Arrow 03 -> 04 -->
+  <line x1="696" y1="179" x2="715" y2="179" stroke="#16263B" stroke-width="2" marker-end="url(#fsw-arrow-lapis)"/>
+
+  <!-- Stage 04 -->
+  <g filter="url(#fsw-shadow)">
+    <rect x="718" y="122" width="206" height="114" rx="7" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="1.2"/>
+    <rect x="718" y="122" width="206" height="4" rx="2" fill="#1E6A52"/>
+  </g>
+  <rect x="728" y="134" width="24" height="18" rx="4" fill="#1E6A52"/>
+  <text x="740" y="147" class="card-num">04</text>
+  <text x="759" y="147" class="card-title">Fact &amp; Rigor Audit</text>
+  <text x="728" y="168" class="card-body">5-point check (math, physics,</text>
+  <text x="728" y="183" class="card-body">maps, dates), phrase citations &amp;</text>
+  <text x="728" y="198" class="card-body">Social Institutions ledger.</text>
+  <rect x="728" y="208" width="186" height="20" rx="4" fill="#E7F3EE" stroke="#9ACBB9" stroke-width="0.8"/>
+  <text x="736" y="222" class="pill-green">Independent Rigor Auditor</text>
+
+  <!-- Connector Stage 04 -> Central Prose Locked Banner -->
+  <path d="M 821 236 L 821 277 L 767 277" fill="none" stroke="#B85D3B" stroke-width="2.2" marker-end="url(#fsw-arrow-terra)"/>
+
+  <!-- CENTRAL CHECKPOINT BANNER -->
+  <g filter="url(#fsw-shadow)">
+    <rect x="194" y="260" width="570" height="34" rx="17" fill="url(#fsw-lock)"/>
+  </g>
+  <text x="479" y="281" class="lock-txt">PROSE LOCKED · Verified Manuscript + Fact Sheet + Social Institutions Ledger</text>
+
+  <!-- PHASE 2 LANE -->
+  <rect x="20" y="318" width="920" height="180" rx="8" fill="#F2ECE0" stroke="#DDD2BF" stroke-width="1"/>
+  <text x="593" y="336" text-anchor="middle" class="lane-kicker">PHASE 2 · VISUALS, BOOK &amp; AUDIO (STAGES 5–8)</text>
+
+  <!-- Branching Connectors from Prose Locked -> Stages 05, 06, 08 -->
+  <path d="M 479 294 L 479 307 M 137 307 L 821 307" fill="none" stroke="#B85D3B" stroke-width="2"/>
+  <line x1="137" y1="307" x2="137" y2="342" stroke="#B85D3B" stroke-width="2" marker-end="url(#fsw-arrow-terra)"/>
+  <line x1="365" y1="307" x2="365" y2="342" stroke="#B85D3B" stroke-width="2" marker-end="url(#fsw-arrow-terra)"/>
+  <line x1="821" y1="307" x2="821" y2="342" stroke="#B85D3B" stroke-width="2" marker-end="url(#fsw-arrow-terra)"/>
+
+  <!-- Stage 05 -->
+  <g filter="url(#fsw-shadow)">
+    <rect x="34" y="346" width="206" height="138" rx="7" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="1.2"/>
+    <rect x="34" y="346" width="206" height="4" rx="2" fill="#16263B"/>
+  </g>
+  <rect x="44" y="358" width="24" height="18" rx="4" fill="#16263B"/>
+  <text x="56" y="371" class="card-num">05</text>
+  <text x="75" y="371" class="card-title">Vector Plate Fleet</text>
+  <text x="44" y="392" class="card-body">Parallel SVG illustrators craft</text>
+  <text x="44" y="407" class="card-body">4–6 plates per chapter, including</text>
+  <text x="44" y="422" class="card-body">real-coastline locator maps.</text>
+  <rect x="44" y="432" width="186" height="18" rx="4" fill="#E8F0F8"/>
+  <text x="51" y="445" class="pill-lapis">Render &amp; Inspect Loop (≥2×) ↻</text>
+  <rect x="44" y="454" width="186" height="18" rx="4" fill="#E7F3EE" stroke="#9ACBB9" stroke-width="0.8"/>
+  <text x="51" y="467" class="pill-green">Independent Visual Auditor</text>
+
+  <!-- Parallel Combine '+' Badge between Stage 05 & Stage 06 -->
+  <circle cx="251" cy="415" r="9.5" fill="#FFFFFF" stroke="#16263B" stroke-width="1.5"/>
+  <text x="251" y="419.5" class="plus-txt">+</text>
+
+  <!-- Stage 06 -->
+  <g filter="url(#fsw-shadow)">
+    <rect x="262" y="346" width="206" height="138" rx="7" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="1.2"/>
+    <rect x="262" y="346" width="206" height="4" rx="2" fill="#16263B"/>
+  </g>
+  <rect x="272" y="358" width="24" height="18" rx="4" fill="#16263B"/>
+  <text x="284" y="371" class="card-num">06</text>
+  <text x="303" y="371" class="card-title">Museum Photos</text>
+  <text x="272" y="392" class="card-body">Sources 4–6 open-licensed</text>
+  <text x="272" y="407" class="card-body">photos (CC0 / PD / CC BY)</text>
+  <text x="272" y="422" class="card-body">of real sites &amp; artifacts.</text>
+  <rect x="272" y="432" width="186" height="18" rx="4" fill="#E8F0F8"/>
+  <text x="279" y="445" class="pill-lapis">Visual check on every photo</text>
+  <rect x="272" y="454" width="186" height="18" rx="4" fill="#E8F0F8"/>
+  <text x="279" y="467" class="pill-lapis">Museum accession &amp; credits</text>
+
+  <!-- Arrow (05 + 06) -> 07 -->
+  <line x1="468" y1="415" x2="487" y2="415" stroke="#16263B" stroke-width="2" marker-end="url(#fsw-arrow-lapis)"/>
+
+  <!-- Stage 07 -->
+  <g filter="url(#fsw-shadow)">
+    <rect x="490" y="346" width="206" height="138" rx="7" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="1.2"/>
+    <rect x="490" y="346" width="206" height="4" rx="2" fill="#16263B"/>
+  </g>
+  <rect x="500" y="358" width="24" height="18" rx="4" fill="#16263B"/>
+  <text x="512" y="371" class="card-num">07</text>
+  <text x="531" y="371" class="card-title">Typeset Book &amp; Site</text>
+  <text x="500" y="392" class="card-body">Combines locked prose, inline</text>
+  <text x="500" y="407" class="card-body">plates, photo strips, callouts &amp;</text>
+  <text x="500" y="422" class="card-body">end-of-chapter Notes &amp; Sources.</text>
+  <rect x="500" y="432" width="186" height="18" rx="4" fill="#E8F0F8"/>
+  <text x="507" y="445" class="pill-lapis">Offline HTML + Print PDF</text>
+  <rect x="500" y="454" width="186" height="18" rx="4" fill="#FBF3E4" stroke="#E0B67D" stroke-width="0.8"/>
+  <text x="507" y="467" class="pill-ochre">Human Visual &amp; Print Review</text>
+
+  <!-- Stage 08 -->
+  <g filter="url(#fsw-shadow)">
+    <rect x="718" y="346" width="206" height="138" rx="7" fill="#FFFFFF" stroke="#D9CEBC" stroke-width="1.2"/>
+    <rect x="718" y="346" width="206" height="4" rx="2" fill="#16263B"/>
+  </g>
+  <rect x="728" y="358" width="24" height="18" rx="4" fill="#16263B"/>
+  <text x="740" y="371" class="card-num">08</text>
+  <text x="759" y="371" class="card-title">Two-Part Podcast</text>
+  <text x="728" y="392" class="card-body">Splits into Part 1 &amp; Part 2</text>
+  <text x="728" y="407" class="card-body">(~14 min each): act-by-act draft,</text>
+  <text x="728" y="422" class="card-body">Seam Editor &amp; Gemini TTS.</text>
+  <rect x="728" y="432" width="186" height="18" rx="4" fill="#E7F3EE" stroke="#9ACBB9" stroke-width="0.8"/>
+  <text x="735" y="445" class="pill-green">Two-Listener Audio QA ↻</text>
+  <rect x="728" y="454" width="186" height="18" rx="4" fill="#FBF3E4" stroke="#E0B67D" stroke-width="0.8"/>
+  <text x="735" y="467" class="pill-ochre">Human Gate: Script &amp; Audio</text>
+
+  <!-- Down arrows from Stages 07 & 08 -> Published Together -->
+  <line x1="593" y1="484" x2="593" y2="513" stroke="#16263B" stroke-width="2" marker-end="url(#fsw-arrow-lapis)"/>
+  <line x1="821" y1="484" x2="821" y2="513" stroke="#16263B" stroke-width="2" marker-end="url(#fsw-arrow-lapis)"/>
+
+  <!-- Bottom Published Output Strip -->
+  <rect x="20" y="516" width="920" height="28" rx="6" fill="url(#fsw-footer)"/>
+  <text x="480" y="534" class="footer-txt">Published Together →   Illustrated Web Chapter  ·  Print-Ready US Letter PDF  ·  Two-Part Audio Podcast + Transcript  ·  Phrase-Keyed Citations</text>
+</svg>

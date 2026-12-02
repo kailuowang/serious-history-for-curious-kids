@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the static GitHub Pages book site for The Mechanics of Civilization.
+"""Build the static GitHub Pages book site for Serious History for Curious Kids.
 
 Zero-dependency Python 3 builder (Option C: Museum Exhibition & Story-Atlas):
 - index.html: Deep-lapis museum exhibition cover with real museum photo wall,
@@ -60,14 +60,14 @@ CURATED_BIG_MYSTERIES: dict[str, str] = {
 }
 
 PIPELINE_STAGES: list[tuple[str, str, str]] = [
-    ("01", "Source Ingestion", "Scholarly books, peer-reviewed papers, and primary translations verified into chapter fact sheets."),
-    ("02", "Mystery-Chain Draft", "Scene-by-scene blueprint approved by a human editor before drafting in concrete everyday language."),
-    ("03", "Developmental Editor", "Independent review pass focused purely on narrative arc, transitions, and 9-year-old clarity."),
-    ("04", "Fact & Citation Audit", "Line-by-line hallucination, scope-humility, lexicon, and phrase-keyed citation verification."),
-    ("05", "Vector Plate Fleet", "Parallel illustrator passes with render-and-inspect visual verification on every SVG plate."),
-    ("06", "Museum Photo Curation", "Open-licensed photographs (Met, British Museum, Harvard, NASA, Wikimedia) visually checked and credited."),
-    ("07", "Book Typesetting", "Compiled into print-ready US Letter PDFs and self-contained offline web chapters."),
-    ("08", "Podcast & Audio QA", "Two-host (Amy & Sam) script review, warmth/humor polish, multi-speaker synthesis, and audio QA."),
+    ("01", "Source Ingestion", "Scholarly books, peer-reviewed papers, and primary translations verified into chapter fact sheets and Chicago-style bibliographies—never numbers invented from memory."),
+    ("02", "Blueprint & Section Loops", "A 4-section mystery-chain blueprint approved by a human editor, then drafted one section at a time with an independent reviewer checking every section before the next begins."),
+    ("03", "Whole-Chapter Dev Editor", "An independent developmental book editor audits overall logic flow, cross-section transitions, concept pacing, and 9-year-old clarity across the full chapter."),
+    ("04", "Adversarial Fact & Rigor Audit", "An independent read-only auditor verifies arithmetic, units, geography, scope humility, and phrase-keyed citations—locking the prose and Social Institutions ledger before visuals or audio begin."),
+    ("05", "Vector Plate Fleet", "Parallel illustrator agents craft 4–6 custom SVG plates (including a real-coastline locator map) through render-and-inspect loops, cleared by an independent Visual & Factual Plate Auditor."),
+    ("06", "Museum Photo Curation", "Open-licensed real-world and museum photographs (CC0, Public Domain, CC BY) visually inspected and logged with creator names, museum accession numbers, and license links."),
+    ("07", "Typeset Book & Web Reader", "Compiled into print-ready US Letter PDFs, offline HTML readers, and web chapters with inline plates, museum photo strips, synced Social Institution callouts, and end-of-chapter Notes & Sources."),
+    ("08", "Two-Part Podcast & Audio QA", "Each chapter splits into two ~14-minute Amy & Sam episodes—act-by-act drafting, fresh-eyes holistic & seam editors, human review, Gemini multi-speaker synthesis, and two-listener Audio QA."),
 ]
 
 
@@ -504,14 +504,14 @@ def render_script_html(ch: PublishedChapter, ep: PodcastEpisode) -> str:
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{html.escape(title)} Transcript | The Mechanics of Civilization</title>
+  <title>{html.escape(title)} Transcript | Serious History for Curious Kids</title>
   <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
   <header class="site-topbar">
     <div class="wrap topbar-inner">
-      <a class="brand-mark" href="../index.html">The Mechanics of Civilization</a>
+      <a class="brand-mark" href="../index.html">Serious History for Curious Kids</a>
       <nav aria-label="Primary">
         <ul class="nav-list">
           <li><a href="../index.html">All Chapters</a></li>
@@ -539,7 +539,7 @@ def render_script_html(ch: PublishedChapter, ep: PodcastEpisode) -> str:
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>Companion audio transcript for <em>The Mechanics of Civilization</em>. Theme music: J. S. Bach, BWV 1006a (Emilio Antonucci, CC BY-NC-SA 3.0).</p>
+      <p>Companion audio transcript for <em>Serious History for Curious Kids</em>. Theme music: J. S. Bach, BWV 1006a (Emilio Antonucci, CC BY-NC-SA 3.0).</p>
       <p><a href="{REPO_URL}" target="_blank" rel="noopener">View repository on GitHub</a></p>
     </div>
   </footer>
@@ -733,15 +733,15 @@ def build_chapter_html(
         raw = raw.replace("</head>", nav_style, 1)
 
     # 2. Turn toolbar title into a link back to Table of Contents
-    brand_target = "<strong>The Mechanics of Civilization</strong>"
-    brand_link = '<a class="site-home-link" href="../index.html">&larr; The Mechanics of Civilization</a>'
+    brand_target = "<strong>Serious History for Curious Kids</strong>"
+    brand_link = '<a class="site-home-link" href="../index.html">&larr; Serious History for Curious Kids</a>'
     if brand_target in raw:
         raw = raw.replace(brand_target, brand_link, 1)
     else:
         crumb = (
             '<body>\n'
             '  <nav class="site-crumb site-nav-only" aria-label="Book navigation">'
-            '<a class="site-home-link" href="../index.html">&larr; All Chapters &mdash; The Mechanics of Civilization</a>'
+            '<a class="site-home-link" href="../index.html">&larr; All Chapters &mdash; Serious History for Curious Kids</a>'
             "</nav>"
         )
         raw = raw.replace("<body>", crumb, 1)
@@ -1498,9 +1498,13 @@ def build_site_css() -> str:
     border-radius: 4px;
     padding-block: clamp(1.35rem, 1rem + 1.4vw, 2rem);
     padding-inline: clamp(1.15rem, 0.9rem + 1.6vw, 2.15rem);
-    display: grid;
-    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr);
-    gap: 1.75rem 2.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.45rem;
+  }
+
+  .placard-intro {
+    max-inline-size: 72ch;
   }
 
   .placard h2 {
@@ -1508,26 +1512,75 @@ def build_site_css() -> str:
   }
 
   .placard p {
-    font-size: 0.94rem;
+    font-size: 0.95rem;
     margin-block-end: 0.75rem;
   }
 
   .placard-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem 1.1rem;
+    gap: 0.5rem 1.15rem;
     font-size: 0.86rem;
     font-weight: 600;
-    margin-block-start: 0.35rem;
+    margin-block-start: 0.45rem;
+  }
+
+  .workflow-figure {
+    background: var(--limestone);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: clamp(0.65rem, 0.5rem + 0.6vw, 1rem);
+  }
+
+  .workflow-figure img {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+    border-radius: 4px;
+  }
+
+  .workflow-figure figcaption {
+    margin-block-start: 0.65rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    color: var(--ink-muted);
   }
 
   .placard-list {
-    padding-inline-start: 1.2rem;
+    list-style: none;
+    padding-inline-start: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    gap: 0.8rem 1.15rem;
     font-size: 0.86rem;
     color: var(--ink-muted);
+  }
+
+  .stage-item {
     display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
+    align-items: flex-start;
+    gap: 0.7rem;
+    background: var(--limestone);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding-block: 0.75rem;
+    padding-inline: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .stage-num {
+    flex-shrink: 0;
+    display: inline-grid;
+    place-items: center;
+    min-inline-size: 1.75rem;
+    block-size: 1.5rem;
+    border-radius: 3px;
+    background: var(--lapis);
+    color: #FFFFFF;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin-block-start: 0.1rem;
   }
 
   .placard-list strong {
@@ -1676,6 +1729,9 @@ def build_site_css() -> str:
     .exhibit-card,
     .concept-item,
     .placard,
+    .workflow-figure,
+    .stage-item,
+    .stage-num,
     .era-tab,
     .era-panel-inner,
     .listen-strip,
@@ -1899,7 +1955,8 @@ def build_index_html(
 
     # 8-Stage AI Editorial Harness list
     stages_html = "\n".join(
-        f'        <li><strong>{num}. {html.escape(name)}:</strong> {html.escape(desc)}</li>'
+        f'        <li class="stage-item"><span class="stage-num" aria-hidden="true">{num}</span>'
+        f'<div><strong>{html.escape(name)}:</strong> {html.escape(desc)}</div></li>'
         for num, name, desc in PIPELINE_STAGES
     )
 
@@ -1925,7 +1982,7 @@ def build_index_html(
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Mechanics of Civilization | Serious History for Curious Kids</title>
+  <title>Serious History for Curious Kids | 42-Chapter Illustrated History</title>
   <meta name="description" content="A 42-chapter illustrated history of human civilization written in plain everyday language, with custom vector diagrams, museum photographs, companion podcast episodes, and full scholarly citations.">
   <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -1935,7 +1992,7 @@ def build_index_html(
   <header class="exhibition-hero">
     <div class="hero-top-nav">
       <div class="wrap topbar-inner">
-        <a class="brand-mark" href="index.html" aria-current="page">The Mechanics of Civilization</a>
+        <a class="brand-mark" href="index.html" aria-current="page">Serious History for Curious Kids</a>
         <nav aria-label="Primary">
           <ul class="nav-list">
             <li><a href="#chapters">Chapters</a></li>
@@ -1950,8 +2007,8 @@ def build_index_html(
 
     <div class="wrap hero-split">
       <div>
-        <p class="eyebrow">Serious History for Curious Kids &middot; {len(published)} of {total_outline} Chapters Live</p>
-        <h1 id="main-content" tabindex="-1">The Mechanics of Civilization</h1>
+        <p class="eyebrow">42-Chapter Illustrated History &middot; {len(published)} of {total_outline} Chapters Live</p>
+        <h1 id="main-content" tabindex="-1">Serious History for Curious Kids</h1>
         <p class="hero-hook">How do you water dry desert mud without pumps&mdash;or stack 2.3 million multi-ton limestone blocks with soft copper tools? Open any chapter to follow real physical puzzles, museum artifacts, custom engineering plates, and companion audio episodes.</p>
         <div class="hero-cta-row">
           {first_cta}
@@ -1995,18 +2052,23 @@ def build_index_html(
     </section>
 
     <section id="about-ai" class="placard" aria-labelledby="ai-placard-heading">
-      <div>
+      <div class="placard-intro">
         <p class="exhibit-meta">Transparency &amp; Editorial Craftsmanship</p>
         <h2 id="ai-placard-heading">A Note for Parents &amp; Curious Readers: How AI Helped Build This Book</h2>
         <p><strong>Full disclosure:</strong> The prose, custom vector diagrams, and companion podcast episodes in this book are <strong>written, illustrated, and narrated by AI agents</strong> under the direction of a human editor.</p>
-        <p>Rather than one-shot AI summaries from memory, every chapter passes through an explicit <strong>8-stage authoring and verification harness</strong> designed to prevent invented numbers, sloppy history, and vague explanations. Every date, grain ration, and engineering dimension is traced to real scholarly books and peer-reviewed papers, checked by independent editing and fact-audit passes, and backed by phrase-keyed <strong>Notes &amp; Sources</strong> at the end of every chapter.</p>
+        <p>Rather than one-shot AI summaries from memory, every chapter passes through an explicit <strong>8-stage authoring and verification harness</strong> that separates three roles: <strong>AI creator agents</strong> draft, illustrate, and narrate; <strong>independent read-only AI auditors</strong> check facts, math, diagrams, and audio cold against verified sources; and a <strong>human editor</strong> approves blueprints, reviews finished chapters, and signs off on audio. Every date, ration, and dimension is traced to real scholarly books and peer-reviewed papers and backed by phrase-keyed <strong>Notes &amp; Sources</strong> at the end of every chapter.</p>
         <div class="placard-links">
           <a href="{REPO_URL}/blob/main/AGENTS.md" target="_blank" rel="noopener">Authoring Rules (AGENTS.md)</a>
           <a href="{REPO_URL}/blob/main/bibliography/sources.json" target="_blank" rel="noopener">Master Bibliography</a>
           <a href="{REPO_URL}/tree/main/research" target="_blank" rel="noopener">Fact Sheets &amp; Citations</a>
+          <a href="{REPO_URL}/blob/main/ledger/concepts.json" target="_blank" rel="noopener">Social Institutions Ledger</a>
         </div>
       </div>
-      <ol class="placard-list">
+      <figure class="workflow-figure">
+        <img src="assets/media/editorial-workflow.svg" alt="Eight-stage editorial workflow from scholarly source ingestion through blueprint approval, section review loops, independent developmental and factual audits, prose locking, parallel vector illustration, museum photo curation, book typesetting, and two-part podcast audio quality assurance." width="960" height="560" loading="lazy">
+        <figcaption><strong>How a chapter moves from scholarly sources to finished book &amp; audio:</strong> Prose is verified and locked in Phase 1 (Stages 1–4) before parallel vector plates, museum photography, print typesetting, and two-part podcasts are produced in Phase 2 (Stages 5–8).</figcaption>
+      </figure>
+      <ol class="placard-list" role="list">
 {stages_html}
       </ol>
     </section>
@@ -2014,7 +2076,7 @@ def build_index_html(
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p><strong>The Mechanics of Civilization</strong> &middot; All photographs are sourced under open licenses (Public Domain, CC0, CC BY, or CC BY-SA) with full museum accession records inside each chapter&rsquo;s Notes &amp; Sources section. Companion podcast theme: J. S. Bach, BWV 1006a (Emilio Antonucci, CC BY-NC-SA 3.0).</p>
+      <p><strong>Serious History for Curious Kids</strong> &middot; All photographs are sourced under open licenses (Public Domain, CC0, CC BY, or CC BY-SA) with full museum accession records inside each chapter&rsquo;s Notes &amp; Sources section. Companion podcast theme: J. S. Bach, BWV 1006a (Emilio Antonucci, CC BY-NC-SA 3.0).</p>
       <p class="footer-credits"><strong>Homepage photography:</strong> {credits_line}</p>
       <p><a href="podcasts/feed.xml">Subscribe via Podcast RSS</a> &middot; <a href="{REPO_URL}" target="_blank" rel="noopener">Source Repository on GitHub</a></p>
     </div>
@@ -2076,7 +2138,7 @@ def build_404_html() -> str:
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Page Not Found | The Mechanics of Civilization</title>
+  <title>Page Not Found | Serious History for Curious Kids</title>
   <style>
     :root {{
       color-scheme: light;
@@ -2141,7 +2203,7 @@ def build_404_html() -> str:
   <main>
     <h1>Chapter or page not found</h1>
     <p>That page has not been published yet or the address has moved. Return to the Table of Contents to browse all published chapters.</p>
-    <a href="{SITE_BASE_PATH}">&larr; Back to The Mechanics of Civilization</a>
+    <a href="{SITE_BASE_PATH}">&larr; Back to Serious History for Curious Kids</a>
   </main>
 </body>
 </html>
@@ -2166,6 +2228,11 @@ def build_site(repo: Path, out: Path) -> None:
     photo_credits = load_photo_credits(repo)
     durations = parse_podcast_durations(repo / "podcasts" / "feed.xml")
     published = discover_published_chapters(repo, outline_by_num, concepts_by_ch, durations, photo_credits)
+
+    # Copy editorial workflow diagram to _site/assets/media/
+    workflow_svg = repo / "diagrams" / "site-editorial-workflow.svg"
+    if workflow_svg.exists():
+        shutil.copy2(workflow_svg, media_dir / "editorial-workflow.svg")
 
     # Copy hero mosaic & chapter featured media to _site/assets/media/
     hero_mosaic: list[tuple[str, str, str, int, int, str]] = []

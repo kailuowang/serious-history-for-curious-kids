@@ -376,7 +376,7 @@ def main() -> int:
 
     # Write chapter metadata & master to -16 LUFS MP3
     meta_file = build_ffmetadata(
-        show_title=cfg.get("show_title", "The Mechanics of Civilization"),
+        show_title=cfg.get("show_title", "Serious History for Curious Kids"),
         episode_title=cue.get("episode_title", f"Episode {ch}"),
         chapter_markers=chapter_markers,
         out_path=tmp_dir / "chapters.ffmeta",

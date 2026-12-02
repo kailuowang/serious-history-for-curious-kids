@@ -1,4 +1,4 @@
-# Project: The Mechanics of Civilization
+# Project: Serious History for Curious Kids
 
 ## Mission
 Write a 500-page (~126,000-word, 42-chapter) history of human civilization for an analytically sharp 9-year-old reader.

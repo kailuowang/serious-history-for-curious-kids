@@ -3,13 +3,13 @@
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>The Mechanics of Civilization</title>
+    <title>Serious History for Curious Kids</title>
     <link>https://github.com/kailuowang/serious-history-for-curious-kids</link>
     <atom:link href="https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-us</language>
     <description>Amy &amp; Sam take apart how human civilization actually got built—one survival puzzle at a time.</description>
     <itunes:subtitle>Amy &amp; Sam take apart how human civilization actually got built—one survival puzzle at a time.</itunes:subtitle>
-    <itunes:summary>Companion audio episodes to The Mechanics of Civilization. Hosts Amy and Sam trace how early human societies solved physical survival puzzles—organizing water, taxes, writing, trade, architecture, and courts in plain everyday language.</itunes:summary>
+    <itunes:summary>Companion audio episodes to Serious History for Curious Kids. Hosts Amy and Sam trace how early human societies solved physical survival puzzles—organizing water, taxes, writing, trade, architecture, and courts in plain everyday language.</itunes:summary>
     <itunes:author>Amy &amp; Sam</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
@@ -24,7 +24,7 @@
       <guid isPermaLink="false">mechanics-of-civilization-ch01-p1</guid>
       <pubDate>Tue, 01 Dec 2026 20:51:00 -0500</pubDate>
       <link>https://github.com/kailuowang/serious-history-for-curious-kids/blob/main/podcasts/ch01-p1-script.md</link>
-      <enclosure url="https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch01-p1-episode.mp3" length="13745392" type="audio/mpeg" />
+      <enclosure url="https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch01-p1-episode.mp3" length="13745300" type="audio/mpeg" />
       <itunes:title>Episode 1, Part 1: Taming the Wrong-Season Rivers</itunes:title>
       <itunes:author>Amy &amp; Sam</itunes:author>
       <itunes:episode>1</itunes:episode>
@@ -41,7 +41,7 @@
       <guid isPermaLink="false">mechanics-of-civilization-ch01-p2</guid>
       <pubDate>Tue, 01 Dec 2026 21:26:00 -0500</pubDate>
       <link>https://github.com/kailuowang/serious-history-for-curious-kids/blob/main/podcasts/ch01-p2-script.md</link>
-      <enclosure url="https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch01-p2-episode.mp3" length="14020641" type="audio/mpeg" />
+      <enclosure url="https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch01-p2-episode.mp3" length="14020605" type="audio/mpeg" />
       <itunes:title>Episode 1, Part 2: Clay Memory, Mudbrick Mountains, and the Salt Trap</itunes:title>
       <itunes:author>Amy &amp; Sam</itunes:author>
       <itunes:episode>2</itunes:episode>
@@ -58,7 +58,7 @@
       <guid isPermaLink="false">mechanics-of-civilization-ch02-p1</guid>
       <pubDate>Tue, 01 Dec 2026 22:10:00 -0500</pubDate>
       <link>https://github.com/kailuowang/serious-history-for-curious-kids/blob/main/podcasts/ch02-p1-script.md</link>
-      <enclosure url="https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch02-p1-episode.mp3" length="14687769" type="audio/mpeg" />
+      <enclosure url="https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch02-p1-episode.mp3" length="14687654" type="audio/mpeg" />
       <itunes:title>Episode 2, Part 1: One River, One Crown, and the Giza Food Machine</itunes:title>
       <itunes:author>Amy &amp; Sam</itunes:author>
       <itunes:episode>3</itunes:episode>
@@ -75,7 +75,7 @@
       <guid isPermaLink="false">mechanics-of-civilization-ch02-p2</guid>
       <pubDate>Tue, 01 Dec 2026 22:28:00 -0500</pubDate>
       <link>https://github.com/kailuowang/serious-history-for-curious-kids/blob/main/podcasts/ch02-p2-script.md</link>
-      <enclosure url="https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch02-p2-episode.mp3" length="15232392" type="audio/mpeg" />
+      <enclosure url="https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch02-p2-episode.mp3" length="15232273" type="audio/mpeg" />
       <itunes:title>Episode 2, Part 2: Papyrus Ledgers, Stone Physics, and the Cost of Eternity</itunes:title>
       <itunes:author>Amy &amp; Sam</itunes:author>
       <itunes:episode>4</itunes:episode>

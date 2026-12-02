@@ -1,4 +1,4 @@
-# Master Outline: The Mechanics of Civilization (42 Chapters)
+# Master Outline: Serious History for Curious Kids (42 Chapters)
 
 ## Part I: Surplus, Rules, and Stone (3500 BCE – 1200 BCE)
 1. **Mud, Canals, and the First Ledgers (Sumer):** Irrigation coordination, caloric surplus, grain taxes, and cuneiform accounting.

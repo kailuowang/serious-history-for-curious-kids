@@ -203,7 +203,7 @@ def build_audition_html(
     <header>
       <h1>Amy &amp; Sam — Voice &amp; Music Auditions</h1>
       <p class="subtitle">
-        <em>The Mechanics of Civilization</em> · Rendered with <code>{html.escape(model)}</code>.
+        <em>Serious History for Curious Kids</em> · Rendered with <code>{html.escape(model)}</code>.
         Pick your favorite voice pair &amp; theme, then update <code>podcasts/show-config.json</code>.
       </p>
     </header>

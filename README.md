@@ -1,4 +1,4 @@
-# Serious History for Curious Kids — *The Mechanics of Civilization*
+# Serious History for Curious Kids
 
 A 42-chapter (~500-page) history of human civilization written for an analytically sharp 9-year-old reader: how societies build rules and politics, how economies and money work, and how monumental engineering solves stubborn physical problems—explained in concrete everyday language with zero condescension and zero unexplained jargon.
 
@@ -9,7 +9,7 @@ A 42-chapter (~500-page) history of human civilization written for an analytical
 | Chapter | Title | Status | Downloads |
 | --- | --- | --- | --- |
 | **Ch. 1** | *Mud, Canals, and the First Ledgers* (Sumer, c. 3500–1700 BCE) | Complete & Audited | [Full Print PDF (19 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch01-full.pdf) · [Podcast Pt. 1 (14:19 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch01-p1-episode.mp3) · [Podcast Pt. 2 (14:36 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch01-p2-episode.mp3) |
-| **Ch. 2** | *How to Feed Ten Thousand Stonecutters* (Egypt, c. 3100–2055 BCE) | Complete & Audited | [Full Print PDF (18 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch02-full.pdf) · [Podcast Pt. 1 (15:18 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch02-p1-episode.mp3) · [Podcast Pt. 2 (15:52 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch02-p2-episode.mp3) |
+| **Ch. 2** | *How to Feed Ten Thousand Stonecutters* (Egypt, c. 3100–2055 BCE) | Complete & Audited | [Full Print PDF (20 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch02-full.pdf) · [Podcast Pt. 1 (15:18 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch02-p1-episode.mp3) · [Podcast Pt. 2 (15:52 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch02-p2-episode.mp3) |
 | **Ch. 3** | *Bronze, Tin, and Long-Distance Risk* (Assur & Kanesh, c. 1950–1835 BCE) | Complete & Audited (Stages 1–7) | [Full Print PDF (20 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch03-full.pdf) |
 
 ## Core Principles
