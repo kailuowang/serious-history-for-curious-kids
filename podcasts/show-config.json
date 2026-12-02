@@ -21,7 +21,7 @@
     "preserve_full_intro": true,
     "preserve_full_outro": true,
     "music_volume": 0.8,
-    "use_submystery_chimes": true
+    "use_submystery_chimes": false
   },
   "hosts": {
     "Amy": {

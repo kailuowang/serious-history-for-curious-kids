@@ -20,20 +20,37 @@
     </itunes:category>
 
     <item>
-      <title>Episode 1: Mud, Canals, and the First Ledgers</title>
-      <guid isPermaLink="false">mechanics-of-civilization-ch01</guid>
-      <pubDate>Tue, 24 Nov 2026 21:10:00 -0500</pubDate>
-      <link>https://github.com/kailuowang/serious-history-for-curious-kids/blob/main/podcasts/ch01-script.md</link>
-      <enclosure url="https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch01-episode.mp3" length="15013731" type="audio/mpeg" />
-      <itunes:title>Episode 1: Mud, Canals, and the First Ledgers</itunes:title>
+      <title>Episode 1, Part 1: Taming the Wrong-Season Rivers</title>
+      <guid isPermaLink="false">mechanics-of-civilization-ch01-p1</guid>
+      <pubDate>Tue, 01 Dec 2026 20:51:00 -0500</pubDate>
+      <link>https://github.com/kailuowang/serious-history-for-curious-kids/blob/main/podcasts/ch01-p1-script.md</link>
+      <enclosure url="https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch01-p1-episode.mp3" length="13745392" type="audio/mpeg" />
+      <itunes:title>Episode 1, Part 1: Taming the Wrong-Season Rivers</itunes:title>
       <itunes:author>Amy &amp; Sam</itunes:author>
       <itunes:episode>1</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>15:38</itunes:duration>
+      <itunes:duration>14:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <description>Over five thousand years ago in southern Mesopotamia, cities like Uruk and Ur put tens of thousands of strangers on dry river mud with almost no timber or stone. Amy and Sam unpack how gravity canals turned wrong-season floods into barley surplus, how temple devotion, crisis lugal leaders, dusu work shifts, and še-ba grain rations created early politics and taxes, how proto-cuneiform ledgers (like Kushim's three-year barley record) kept counts straight, how mudbrick ziggurats, wool-for-copper caravans, and sealed clay-envelope contracts held cities together—and why trapped salt slowly pushed farming north. Theme music: J. S. Bach — Suite in E Major, BWV 1006a: Gavotte en Rondeau (solo guitar by Emilio Antonucci, Jamendo #108621, CC BY-NC-SA 3.0).</description>
-      <itunes:summary>Over five thousand years ago in southern Mesopotamia, cities like Uruk and Ur put tens of thousands of strangers on dry river mud with almost no timber or stone. Amy and Sam trace gravity canals, barley surplus, politics, dusu shifts and še-ba rations, Kushim's ledger, mudbrick ziggurats, wool trade, sealed clay-envelope contracts, and the slow salt trap. Theme music: J. S. Bach — Suite in E Major, BWV 1006a: Gavotte en Rondeau (Emilio Antonucci, Jamendo #108621, CC BY-NC-SA 3.0).</itunes:summary>
+      <description>Over five thousand years ago in southern Mesopotamia, farmers faced desert rainfall and wrong-season spring floods from Anatolian snowmelt. Amy and Sam unpack how raised natural riverbanks and gravity canals turned violent floods into irrigated barley surplus with the seeder plow, how an estimated forty thousand strangers in Uruk built early city politics through shared temple trust, city assemblies, and crisis lugal leaders, and how dusu seasonal canal-digging shifts, še-ba barley rations, and thousands of beveled-rim bowls powered early taxes. Theme music: J. S. Bach — Suite in E Major, BWV 1006a: Gavotte en Rondeau (solo guitar by Emilio Antonucci, Jamendo #108621, CC BY-NC-SA 3.0).</description>
+      <itunes:summary>Amy and Sam trace how southern Mesopotamia's wrong-season rivers, gravity canals, seeder plow, and barley surplus fed an estimated forty thousand people in early Uruk—and how temple trust, assemblies, lugal crisis leaders, dusu canal shifts, še-ba rations, and beveled-rim bowls created early city politics and taxes. Theme music: J. S. Bach — Suite in E Major, BWV 1006a: Gavotte en Rondeau (Emilio Antonucci, Jamendo #108621, CC BY-NC-SA 3.0).</itunes:summary>
+    </item>
+
+    <item>
+      <title>Episode 1, Part 2: Clay Memory, Mudbrick Mountains, and the Salt Trap</title>
+      <guid isPermaLink="false">mechanics-of-civilization-ch01-p2</guid>
+      <pubDate>Tue, 01 Dec 2026 21:26:00 -0500</pubDate>
+      <link>https://github.com/kailuowang/serious-history-for-curious-kids/blob/main/podcasts/ch01-p2-script.md</link>
+      <enclosure url="https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch01-p2-episode.mp3" length="14020641" type="audio/mpeg" />
+      <itunes:title>Episode 1, Part 2: Clay Memory, Mudbrick Mountains, and the Salt Trap</itunes:title>
+      <itunes:author>Amy &amp; Sam</itunes:author>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>14:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description>How do you run a city of forty thousand before writing exists? Amy and Sam follow clay tokens, hollow bullae and rolling cylinder seals into proto-cuneiform and Kushim's 37-month barley ledger—then explore how southern Mesopotamian cities built reed-belted mudbrick ziggurats waterproofed in bitumen at Ur, traded woven wool cloth for cedar, copper, and lapis lazuli, invented walnut-shell clay-envelope contracts for early courts in Ur and Babylon, and left a 700-year clay-tablet warning about trapped soil salt pushing farming north. Theme music: J. S. Bach — Suite in E Major, BWV 1006a: Gavotte en Rondeau (solo guitar by Emilio Antonucci, Jamendo #108621, CC BY-NC-SA 3.0).</description>
+      <itunes:summary>Amy and Sam trace clay tokens, hollow bullae, cylinder seals, proto-cuneiform, Kushim's 37-month barley ledger, reed-belted mudbrick ziggurats waterproofed in bitumen, wool-for-cedar/copper/lapis trade, walnut-shell clay-envelope contracts in Ur and Babylon, and the 700-year salt trap recorded in harvest tablets. Theme music: J. S. Bach — Suite in E Major, BWV 1006a: Gavotte en Rondeau (Emilio Antonucci, Jamendo #108621, CC BY-NC-SA 3.0).</itunes:summary>
     </item>
   </channel>
 </rss>

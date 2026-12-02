@@ -3,7 +3,8 @@
 
 Usage:
     python3 .agents/skills/produce-podcast/scripts/check_script.py ch01
-    python3 .agents/skills/produce-podcast/scripts/check_script.py podcasts/ch01-script.md
+    python3 .agents/skills/produce-podcast/scripts/check_script.py ch01-p1
+    python3 .agents/skills/produce-podcast/scripts/check_script.py podcasts/ch01-p1-script.md
 """
 
 from __future__ import annotations
@@ -73,6 +74,7 @@ VALID_VOCAL_TAGS = {
 TURN_RE = re.compile(r"^\*\*(Amy|Sam):\*\*\s*(.+)$")
 ACT_RE = re.compile(r"^##\s+(.+)$")
 TAG_RE = re.compile(r"\[([^\]]+)\]")
+CONCEPTS_META_RE = re.compile(r"^<!--\s*concepts:\s*(.+?)\s*-->$", re.IGNORECASE)
 
 
 def strip_tags(text: str) -> str:
@@ -86,13 +88,14 @@ def resolve_script_path(arg: str) -> tuple[Path, str | None]:
         return p, (m.group(1) if m else None)
     candidate = REPO_ROOT / "podcasts" / f"{arg}-script.md"
     if candidate.exists():
-        return candidate, arg
+        m = re.search(r"(ch\d+)", candidate.name)
+        return candidate, (m.group(1) if m else None)
     raise FileNotFoundError(f"Could not find script at '{arg}' or '{candidate}'")
 
 
 def main() -> int:
     if len(sys.argv) < 2:
-        print("Usage: check_script.py <chXX | path/to/chXX-script.md>")
+        print("Usage: check_script.py <chXX | chXX-p1 | path/to/script.md>")
         return 2
 
     script_path, chapter_id = resolve_script_path(sys.argv[1])
@@ -108,11 +111,18 @@ def main() -> int:
     semicolons: list[tuple[int, str]] = []
     written_tics: list[tuple[int, str, str]] = []
     long_emdash_parens: list[tuple[int, str]] = []
+    declared_concepts: list[str] | None = None
     total_emdashes = 0
 
     for lineno, raw in enumerate(lines, start=1):
         line = raw.strip()
         if not line:
+            continue
+        meta_m = CONCEPTS_META_RE.match(line)
+        if meta_m:
+            declared_concepts = [
+                c.strip() for c in meta_m.group(1).split(",") if c.strip()
+            ]
             continue
         act_m = ACT_RE.match(line)
         if act_m:
@@ -199,6 +209,7 @@ def main() -> int:
     # Concept coverage check
     concepts_path = REPO_ROOT / "ledger" / "concepts.json"
     missing_concepts: list[str] = []
+    unknown_declared: list[str] = []
     if chapter_id and concepts_path.exists():
         ledger = json.loads(concepts_path.read_text(encoding="utf-8"))
         full_text = " ".join(t["text"] for t in turns).lower()
@@ -207,15 +218,31 @@ def main() -> int:
             for c in ledger.get("introduced_concepts", [])
             if c.get("chapter") == chapter_id
         ]
-        for term in ch_concepts:
+        ch_lookup = {c.lower(): c for c in ch_concepts}
+        if declared_concepts is not None:
+            required_concepts = []
+            for term in declared_concepts:
+                if term.lower() in ch_lookup:
+                    required_concepts.append(ch_lookup[term.lower()])
+                else:
+                    unknown_declared.append(term)
+            scope_label = f"{chapter_id} — episode subset"
+        else:
+            required_concepts = ch_concepts
+            scope_label = chapter_id
+
+        for term in required_concepts:
             if not re.search(rf"\b{re.escape(term.lower())}(?:s|es)?\b", full_text):
                 missing_concepts.append(term)
-        print(f"\n--- Chapter Concepts ({chapter_id}) ---")
-        print(f"  Required: {', '.join(ch_concepts) or '(none listed)'}")
+        print(f"\n--- Chapter Concepts ({scope_label}) ---")
+        print(f"  Required: {', '.join(required_concepts) or '(none listed)'}")
+        if unknown_declared:
+            print(f"  UNKNOWN:  {', '.join(unknown_declared)} (not registered under {chapter_id} in ledger/concepts.json)")
+            warnings += len(unknown_declared)
         if missing_concepts:
             print(f"  MISSING:  {', '.join(missing_concepts)}")
             warnings += len(missing_concepts)
-        else:
+        elif not unknown_declared:
             print("  Status:   All concepts present.")
 
     # Rule checks

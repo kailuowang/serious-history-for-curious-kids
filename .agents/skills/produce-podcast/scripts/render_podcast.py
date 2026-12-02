@@ -55,7 +55,7 @@ def parse_script_md(md_path: Path, chapter_id: str, default_pronunciations: dict
             current_act = {
                 "act_index": len(acts),
                 "title": act_title,
-                "play_chime_before": len(acts) > 0,
+                "play_chime_before": False,
                 "scene_context": (
                     f"Cozy podcast studio. Amy and Sam are recording '{act_title}' "
                     "in a relaxed, curious, conversational back-and-forth with crisp timing."
@@ -254,8 +254,8 @@ def main() -> int:
         print("\n[dry-run] Complete. No API calls or ffmpeg commands executed.")
         return 0
 
-    # Build timeline with optional intro/outro music + subtle wooden marimba chimes
-    use_chimes = bool(cfg.get("music", {}).get("use_submystery_chimes", True))
+    # Build timeline with optional intro/outro music and clean natural pauses between acts
+    use_chimes = bool(cfg.get("music", {}).get("use_submystery_chimes", False))
     chime_wav = generate_marimba_chime_wav(tmp_dir / "chime.wav", sample_rate=sample_rate) if use_chimes else None
     gap_before = make_silence_wav(tmp_dir / "gap_before.wav", int(master_cfg.get("chime_gap_before_ms", 350)), sample_rate)
     gap_after = make_silence_wav(tmp_dir / "gap_after.wav", int(master_cfg.get("chime_gap_after_ms", 450)), sample_rate)

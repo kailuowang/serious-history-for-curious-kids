@@ -9,7 +9,8 @@ Zero-dependency Python 3 builder (Option C: Museum Exhibition & Story-Atlas):
 - chapters/chXX.html: All compiled build/chXX-preview.html readers enhanced with
   book home navigation, top-toolbar PDF download, automatic podcast play widget,
   HTML transcript links, and previous/next chapter pagers.
-- podcasts/chXX-episode.mp3, podcasts/chXX-script.html, podcasts/feed.xml
+- podcasts/chXX-p1-episode.mp3, podcasts/chXX-p2-episode.mp3 (or legacy chXX-episode.mp3),
+  podcasts/<episode_id>-script.html, podcasts/feed.xml
 - assets/site.css, assets/media/*, 404.html, and .nojekyll
 """
 
@@ -94,6 +95,17 @@ class MediaInfo:
 
 
 @dataclass
+class PodcastEpisode:
+    episode_id: str
+    part_num: int | None
+    title: str
+    mp3_path: Path | None
+    mp3_url: str | None
+    duration: str | None
+    script_path: Path | None
+
+
+@dataclass
 class PublishedChapter:
     number: int
     ch_id: str
@@ -103,10 +115,7 @@ class PublishedChapter:
     preview_path: Path
     pdf_pages: int | None
     pdf_url: str | None
-    mp3_path: Path | None
-    mp3_url: str | None
-    mp3_duration: str | None
-    script_path: Path | None
+    episodes: list[PodcastEpisode]
     concepts: list[dict[str, str]]
     outline: OutlineChapter | None
     featured_plate: MediaInfo | None = None
@@ -222,10 +231,69 @@ def parse_podcast_durations(feed_path: Path) -> dict[str, str]:
         dur_el = item.find("itunes:duration", ns)
         if enclosure is not None and dur_el is not None and dur_el.text:
             url = enclosure.attrib.get("url", "")
-            m = re.search(r"(ch\d{2})-episode\.mp3", url)
+            m = re.search(r"(ch\d{2}(?:-p\d+)?)-episode\.mp3", url)
             if m:
                 durations[m.group(1)] = dur_el.text.strip()
     return durations
+
+
+def read_script_title(script_path: Path | None, fallback: str) -> str:
+    if script_path is None or not script_path.exists():
+        return fallback
+    for line in script_path.read_text(encoding="utf-8").splitlines():
+        s = line.strip()
+        if s.startswith("# "):
+            return s[2:].strip()
+    return fallback
+
+
+def discover_chapter_episodes(
+    repo: Path,
+    ch_id: str,
+    ch_num: int,
+    ch_title: str,
+    durations: dict[str, str],
+) -> list[PodcastEpisode]:
+    podcasts_dir = repo / "podcasts"
+    part_ids: dict[int, str] = {}
+    for pattern in (f"{ch_id}-p[0-9]*-episode.mp3", f"{ch_id}-p[0-9]*-script.md"):
+        for p in sorted(podcasts_dir.glob(pattern)):
+            m = re.match(rf"({re.escape(ch_id)}-p(\d+))-(?:episode\.mp3|script\.md)$", p.name)
+            if m:
+                part_ids[int(m.group(2))] = m.group(1)
+
+    candidates: list[tuple[int | None, str]] = (
+        [(pnum, part_ids[pnum]) for pnum in sorted(part_ids)]
+        if part_ids
+        else [(None, ch_id)]
+    )
+
+    episodes: list[PodcastEpisode] = []
+    for part_num, ep_id in candidates:
+        mp3_path = podcasts_dir / f"{ep_id}-episode.mp3"
+        script_path = podcasts_dir / f"{ep_id}-script.md"
+        mp3_exists = mp3_path.exists()
+        script_exists = script_path.exists()
+        if not mp3_exists and not script_exists:
+            continue
+        fallback = (
+            f"Episode {ch_num}, Part {part_num}: {ch_title}"
+            if part_num is not None
+            else f"Episode {ch_num}: {ch_title}"
+        )
+        title = read_script_title(script_path if script_exists else None, fallback)
+        episodes.append(
+            PodcastEpisode(
+                episode_id=ep_id,
+                part_num=part_num,
+                title=title,
+                mp3_path=mp3_path if mp3_exists else None,
+                mp3_url=f"{RAW_BASE}/podcasts/{ep_id}-episode.mp3" if mp3_exists else None,
+                duration=durations.get(ep_id),
+                script_path=script_path if script_exists else None,
+            )
+        )
+    return episodes
 
 
 def count_pdf_pages(pdf_path: Path) -> int | None:
@@ -304,11 +372,7 @@ def discover_published_chapters(
         pdf_pages = count_pdf_pages(pdf_path)
         pdf_url = f"{RAW_BASE}/build/{ch_id}-full.pdf" if pdf_path.exists() else None
 
-        mp3_path = repo / "podcasts" / f"{ch_id}-episode.mp3"
-        mp3_exists = mp3_path.exists()
-        script_path = repo / "podcasts" / f"{ch_id}-script.md"
-        script_exists = script_path.exists()
-
+        episodes = discover_chapter_episodes(repo, ch_id, num, clean_title, durations)
         featured_plate, featured_photo = resolve_chapter_media(repo, ch_id, photo_credits)
 
         published.append(
@@ -321,10 +385,7 @@ def discover_published_chapters(
                 preview_path=preview_path,
                 pdf_pages=pdf_pages,
                 pdf_url=pdf_url,
-                mp3_path=mp3_path if mp3_exists else None,
-                mp3_url=f"{RAW_BASE}/podcasts/{ch_id}-episode.mp3" if mp3_exists else None,
-                mp3_duration=durations.get(ch_id),
-                script_path=script_path if script_exists else None,
+                episodes=episodes,
                 concepts=concepts_by_ch.get(ch_id, []),
                 outline=outline,
                 featured_plate=featured_plate,
@@ -352,10 +413,10 @@ def render_inline_md(text: str) -> str:
     return escaped
 
 
-def render_script_html(ch: PublishedChapter) -> str:
-    assert ch.script_path is not None
-    lines = ch.script_path.read_text(encoding="utf-8").splitlines()
-    title = f"Episode {ch.number}: {ch.title}"
+def render_script_html(ch: PublishedChapter, ep: PodcastEpisode) -> str:
+    assert ep.script_path is not None
+    lines = ep.script_path.read_text(encoding="utf-8").splitlines()
+    title = ep.title
     body_parts: list[str] = []
     in_list = False
     speaker_re = re.compile(r"^\*\*([A-Za-z][A-Za-z0-9 &.-]{0,24}):\*\*\s*(.+)$")
@@ -370,6 +431,8 @@ def render_script_html(ch: PublishedChapter) -> str:
         line = raw_line.strip()
         if not line:
             close_list()
+            continue
+        if line.startswith("<!--") and line.endswith("-->"):
             continue
         if line.startswith("# "):
             close_list()
@@ -412,17 +475,22 @@ def render_script_html(ch: PublishedChapter) -> str:
     close_list()
 
     audio_block = ""
-    if ch.mp3_path is not None:
-        dur_label = f" ({html.escape(ch.mp3_duration)})" if ch.mp3_duration else ""
+    if ep.mp3_path is not None:
+        dur_label = f" ({html.escape(ep.duration)})" if ep.duration else ""
+        ep_label = (
+            f"Episode {ch.number}, Part {ep.part_num}"
+            if ep.part_num is not None
+            else f"Episode {ch.number}"
+        )
         dl_link = (
-            f'<a class="btn-stone" href="{html.escape(ch.mp3_url)}" download="{ch.ch_id}-episode.mp3">'
-            f"Download Episode {ch.number} MP3{dur_label}</a>"
-            if ch.mp3_url
+            f'<a class="btn-stone" href="{html.escape(ep.mp3_url)}" download="{ep.episode_id}-episode.mp3">'
+            f"Download {ep_label} MP3{dur_label}</a>"
+            if ep.mp3_url
             else ""
         )
         audio_block = f"""
       <div class="transcript-audio">
-        <audio controls preload="metadata" src="{ch.ch_id}-episode.mp3" aria-label="Companion podcast {html.escape(title)}"></audio>
+        <audio controls preload="metadata" src="{ep.episode_id}-episode.mp3" aria-label="Companion podcast {html.escape(title)}"></audio>
         {dl_link}
       </div>"""
 
@@ -688,47 +756,45 @@ def build_chapter_html(
             flags=re.DOTALL,
         )
 
-    # 3. Rewrite relative podcast script .md link to rendered .html transcript,
-    #    and ensure every chapter with an episode has a top-of-chapter play widget + MP3 download
-    if ch.script_path is not None:
-        raw = raw.replace(
-            f"../podcasts/{ch.ch_id}-script.md",
-            f"../podcasts/{ch.ch_id}-script.html",
-        )
-
-    if ch.mp3_path is not None:
-        mp3_dl_link = (
-            f'<a href="{html.escape(ch.mp3_url)}" download="{ch.ch_id}-episode.mp3">Download MP3</a>'
-            if ch.mp3_url
-            else ""
-        )
-        if 'class="podcast-bar' in raw:
-            if mp3_dl_link and (ch.mp3_url not in raw):
+    # 3. Ensure every chapter with companion podcast episode(s) has top-of-chapter
+    #    play widgets, rendered .html transcript links, and direct MP3 downloads
+    if ch.episodes:
+        bar_blocks: list[str] = []
+        for ep in ch.episodes:
+            if ep.mp3_path is None:
+                continue
+            dur = f", {html.escape(ep.duration)}" if ep.duration else ""
+            script_a = (
+                f'<a href="../podcasts/{ep.episode_id}-script.html">Read Script</a>'
+                if ep.script_path is not None
+                else ""
+            )
+            mp3_dl_link = (
+                f'<a href="{html.escape(ep.mp3_url)}" download="{ep.episode_id}-episode.mp3">Download MP3</a>'
+                if ep.mp3_url
+                else ""
+            )
+            bar_blocks.append(
+                f'      <div class="podcast-bar screen-only site-nav-only">\n'
+                f'        <span><strong>Companion Podcast</strong> &middot; {html.escape(ep.title)} (Amy &amp; Sam{dur})</span>\n'
+                f'        <audio controls preload="metadata" src="../podcasts/{ep.episode_id}-episode.mp3" '
+                f'aria-label="Companion podcast {html.escape(ep.title)}"></audio>\n'
+                f'        {script_a}\n'
+                f'        {mp3_dl_link}\n'
+                f'      </div>'
+            )
+        if bar_blocks:
+            joined_bars = "\n".join(bar_blocks) + "\n    </header>"
+            if 'class="podcast-bar' in raw:
                 raw = re.sub(
-                    r'(<div class="podcast-bar[^>]*>.*?)(</div>)',
-                    lambda m: f"{m.group(1)}        {mp3_dl_link}\n      {m.group(2)}",
+                    r'\s*<div class="podcast-bar[^>]*>.*?</div>(?:\s*<div class="podcast-bar[^>]*>.*?</div>)*\s*</header>',
+                    "\n" + joined_bars,
                     raw,
                     count=1,
                     flags=re.DOTALL,
                 )
-        elif "</header>" in raw:
-            dur = f", {html.escape(ch.mp3_duration)}" if ch.mp3_duration else ""
-            script_a = (
-                f'<a href="../podcasts/{ch.ch_id}-script.html">Read Script</a>'
-                if ch.script_path is not None
-                else ""
-            )
-            podcast_bar_html = (
-                f'      <div class="podcast-bar screen-only site-nav-only">\n'
-                f'        <span><strong>Companion Podcast</strong> &middot; Episode {ch.number} (Amy &amp; Sam{dur})</span>\n'
-                f'        <audio controls preload="metadata" src="../podcasts/{ch.ch_id}-episode.mp3" '
-                f'aria-label="Companion podcast Episode {ch.number}: {html.escape(ch.title)}"></audio>\n'
-                f'        {script_a}\n'
-                f'        {mp3_dl_link}\n'
-                f'      </div>\n'
-                f'    </header>'
-            )
-            raw = raw.replace("</header>", podcast_bar_html, 1)
+            elif "</header>" in raw:
+                raw = raw.replace("</header>", joined_bars, 1)
 
     # 4. Append bottom chapter pager right after </article>
     prev_html = '<div class="pager-slot-prev"></div>'
@@ -1709,28 +1775,38 @@ def build_index_html(
                 f"Download Chapter {ch.number} PDF{pp}</a>"
             )
 
-        podcast_html = ""
-        if ch.mp3_path is not None:
-            dur_paren = f" ({html.escape(ch.mp3_duration)})" if ch.mp3_duration else ""
+        podcast_strips: list[str] = []
+        for ep in ch.episodes:
+            if ep.mp3_path is None:
+                continue
+            dur_paren = f" ({html.escape(ep.duration)})" if ep.duration else ""
+            short_label = (
+                f"Part {ep.part_num}"
+                if ep.part_num is not None
+                else f"Episode {ch.number}"
+            )
             script_link = (
-                f'<a href="podcasts/{ch.ch_id}-script.html">Read Episode {ch.number} Script</a>'
-                if ch.script_path is not None
+                f'<a href="podcasts/{ep.episode_id}-script.html">Read {short_label} Script</a>'
+                if ep.script_path is not None
                 else ""
             )
             mp3_dl = (
-                f'<a href="{html.escape(ch.mp3_url)}" download="{ch.ch_id}-episode.mp3">'
-                f"Download Episode {ch.number} MP3{dur_paren}</a>"
-                if ch.mp3_url is not None
+                f'<a href="{html.escape(ep.mp3_url)}" download="{ep.episode_id}-episode.mp3">'
+                f"Download {short_label} MP3{dur_paren}</a>"
+                if ep.mp3_url is not None
                 else ""
             )
-            podcast_html = f"""          <div class="listen-strip">
-            <strong>Listen With Amy &amp; Sam &middot; Episode {ch.number}{dur_paren}</strong>
-            <audio controls preload="metadata" src="podcasts/{ch.ch_id}-episode.mp3" aria-label="Companion podcast Episode {ch.number}: {html.escape(ch.title)}"></audio>
+            podcast_strips.append(
+                f"""          <div class="listen-strip">
+            <strong>Listen With Amy &amp; Sam &middot; {html.escape(ep.title)}{dur_paren}</strong>
+            <audio controls preload="metadata" src="podcasts/{ep.episode_id}-episode.mp3" aria-label="Companion podcast {html.escape(ep.title)}"></audio>
             <div class="listen-links">
               {script_link}
               {mp3_dl}
             </div>
           </div>"""
+            )
+        podcast_html = "\n".join(podcast_strips)
 
         card_blocks.append(
             f"""      <article class="exhibit-card">
@@ -2137,11 +2213,12 @@ def build_site(repo: Path, out: Path) -> None:
 
     # Podcasts (MP3s, rendered HTML transcripts, RSS feed)
     for ch in published:
-        if ch.mp3_path is not None:
-            shutil.copy2(ch.mp3_path, out / "podcasts" / ch.mp3_path.name)
-        if ch.script_path is not None:
-            script_html = render_script_html(ch)
-            (out / "podcasts" / f"{ch.ch_id}-script.html").write_text(script_html, encoding="utf-8")
+        for ep in ch.episodes:
+            if ep.mp3_path is not None:
+                shutil.copy2(ep.mp3_path, out / "podcasts" / ep.mp3_path.name)
+            if ep.script_path is not None:
+                script_html = render_script_html(ch, ep)
+                (out / "podcasts" / f"{ep.episode_id}-script.html").write_text(script_html, encoding="utf-8")
 
     feed_src = repo / "podcasts" / "feed.xml"
     if feed_src.exists():
@@ -2149,7 +2226,7 @@ def build_site(repo: Path, out: Path) -> None:
 
     print(
         f"Built site in {out}: {len(published)} chapter(s), "
-        f"{sum(1 for c in published if c.mp3_path)} podcast episode(s), "
+        f"{sum(len(c.episodes) for c in published)} podcast episode(s), "
         f"{len(concepts)} social institution(s), "
         f"{len(list(media_dir.iterdir()))} media asset(s)."
     )
