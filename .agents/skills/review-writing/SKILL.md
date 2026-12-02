@@ -1,29 +1,28 @@
 ---
 name: review-writing
-description: Runs right after drafting (Stage 3, before factual/citation audit) using an independent Developmental Book Editor subagent focused purely on narrative arc, structural flow, transitions, pacing, vividness, and readability for a sharp 9-year-old.
+description: Runs as Stage 3 after all 4 per-section draft-review-revise loops finish, using an independent Developmental Book Editor subagent focused on whole-chapter logic flow, coherence, and cross-section transitions before fact-locking.
 ---
 
-# Skill: Review Writing Quality & Structure (`/review-writing`)
+# Skill: Review Writing Quality & Whole-Chapter Coherence (`/review-writing`)
 
-When invoked with a chapter ID (e.g., `/review-writing ch02`) right after `/draft-chapter` and **before** `/audit-chapter`:
+When invoked with a chapter ID (e.g., `/review-writing ch03`) right after `/draft-chapter` (once all 4 sections have each passed their own per-section review-and-revise loop) and **before** `/audit-chapter`:
 
-## Purpose: Separate Storytelling Craft from Fact-Checking
-Do **not** mix copy-editing, citation validation, or JSON linting into this stage. This stage exists for one purpose: making sure the chapter **reads like gripping, crystal-clear narrative nonfiction** (Will Durant's sweep + David Macaulay's physical clarity) rather than a stiff textbook or a checklist of facts stitched together with mechanical transitions.
+## Purpose: Whole-Chapter Logic Flow, Coherence & Transitions
+Do **not** mix citation JSON generation or bibliography linting into this stage. Individual sections have already been reviewed and revised one-by-one during `/draft-chapter`. Stage 3 exists to step back and inspect the **entire assembled chapter as one unified story** (Will Durant's sweep + David Macaulay's physical clarity), catching cross-section seams, repetition, concept-order slips, and macro-arc sag that per-section passes cannot see.
 
-## Workflow (Iterative Editorial Loop — Minimum 1 Full Revision Cycle)
+## Workflow (Whole-Chapter Editorial Loop — Minimum 1 Full Revision Cycle)
 
-1. **Define & Launch Independent `writing-reviewer` Subagent (Read-Only):**
-   - Launch a fresh-eyes, read-only `writing-reviewer` subagent (via `define_subagent` with `enable_write_tools: false`) to read `manuscript/<chapter_id>-*.md` cold alongside `syllabus/style-anchor.md` (and the closing paragraph of the previous chapter, if `<chapter_id>` > `ch01`).
+1. **Define & Launch Independent `writing-reviewer` Subagent (Read-Only, `Model: "pro"`):**
+   - Launch a fresh-eyes, read-only `writing-reviewer` subagent (via `define_subagent` with `EnableWriteTools: false`, invoked explicitly with **`Model: "pro"`**—never inheriting a weaker execution-tier model for the whole-chapter developmental gate) to read the **entire assembled** `manuscript/<chapter_id>-*.md` cold alongside `syllabus/style-anchor.md` and the closing paragraph of the previous chapter (if `<chapter_id>` > `ch01`).
    - Do **not** distract the reviewer with bibliography schemas or citation JSONs. Instruct it to evaluate purely as a **senior children's-nonfiction developmental editor + an analytically sharp 9-year-old reader**:
-     1. **Macro-Arc & Opening Pull:** Does the opening hook immediately immerse the reader in a vivid physical puzzle and set up the whole chapter's journey smoothly—without abruptly hard-cutting or mechanically announcing *"Before X, society had to solve a political mystery"*?
-     2. **Transition Smoothness & Causal Flow:** Does every paragraph earn the next paragraph organically? Flag any jarring topic jump, essay-style signpost transition, dropped thread, premature reveal, or causal teleport.
-     3. **Show vs. Tell & Scene Vividness:** Flag any "fact-dump" or "textbook summary" paragraph that stacks dates, measurements, and names without a human scene, physical contrast, or detective question pulling the reader forward.
-     4. **Section Architecture & Arc Balance:** Do all four sections feel like interlocking acts of **one unified story**? Does each section ending create genuine curiosity that the next section immediately pays off?
-     5. **Voice, Warmth & Respect for a 9-Year-Old:** Does the prose match `syllabus/style-anchor.md`—concrete, crisp, respectful, lively, zero condescension, zero stiffness, zero essay-speak?
+     1. **Whole-Chapter Logic Flow & Macro-Arc:** Do all four sections escalate as interlocking acts of **one unified unfolding mystery** from opening hook to closing hand-off without déjà vu, sag, or dropped threads?
+     2. **Cross-Section Transitions, Spoiler-Free Cliffhangers & Scene Cuts:** Does every section seam (`Prev Ch. → Sec. 1`, `Sec. 1 → 2`, `Sec. 2 → 3`, `Sec. 3 → 4`, `Sec. 4 → Next Ch.`) click seamlessly without jarring topic jumps, mechanical essay signposts, or contradictory claims across sections? Ensure section closers tease tension *without* spoiling later twists, and never wedge a calm epilogue between a dramatic event and its immediate physical payoff.
+     3. **Global Coherence, Concept Progression & Definition Cadence:** Is every newly earned bolded social institution (and every unfamiliar unit or material term) introduced strictly in order *before* later sections rely on it? Flag repetitive `"X-ing Y is **Z**."` flashcard chains (especially when multiple concepts appear in one section) so definition syntax varies naturally like `syllabus/style-anchor.md`.
+     4. **Gazetteer & Cast Density, Quote Immersion & Voice Consistency:** Flag walls of one-off place or person names that belong on maps or in *Notes & Sources*, catch orphan characters introduced once and dropped, keep modern museum-collection mentions out of emotional quote lead-ins (leaving them on artifact plates and in *Notes & Sources*), and verify every quote lead-in matches what the quote actually says. Ensure all four sections stay balanced in energy, rhythm, and voice—concrete, crisp, respectful, lively, zero condescension, zero stiffness, zero essay-speak.
 
-2. **Rework the Prose:**
-   - Apply deep structural and prose rewrites to `manuscript/<chapter_id>-*.md` addressing every major editorial note from the `writing-reviewer` (reordering paragraphs, rebuilding clunky transitions into organic story bridges, unpacking dense fact-dumps into vivid physical scenes, and sharpening narrative momentum)—while staying strictly within verified facts in `research/<chapter_id>-fact-sheet.md`.
+2. **Rework the Whole Chapter for Coherence & Transitions:**
+   - Apply structural, transition, and coherence edits across `manuscript/<chapter_id>-*.md` addressing every substantive note from `writing-reviewer` (smoothing cross-section seams, eliminating cross-section repetition, aligning concept/unit order, and sharpening macro momentum)—while staying strictly within verified facts in `research/<chapter_id>-fact-sheet.md`.
 
 3. **Fresh-Eyes Sign-Off Pass:**
-   - Send the revised manuscript back to a fresh `writing-reviewer` pass (or message the reviewer with the updated file) to confirm the transitions, pacing, and narrative arc now read effortlessly from first sentence to last, with zero remaining structural jolts.
-   - Once the `writing-reviewer` signs off, proceed to **Stage 4 (`/audit-chapter <chapter_id>`)** for rigorous factual grounding, lexicon/rhythm linting, phrase-keyed citations, and `ledger/concepts.json` lock.
+   - Send the revised manuscript back to `writing-reviewer` (via `send_message`) to confirm that whole-chapter logic flow, coherence, and cross-section transitions now read effortlessly from first sentence to last (`SIGN-OFF: APPROVED`).
+   - Once `writing-reviewer` signs off, proceed to **Stage 4 (`/audit-chapter <chapter_id>`)** for rigorous factual grounding, lexicon/rhythm linting, phrase-keyed citations, and `ledger/concepts.json` lock.

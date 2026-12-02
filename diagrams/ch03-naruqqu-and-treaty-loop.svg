@@ -1,0 +1,488 @@
+<svg id="fig03-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Figure 3.5: How Partnerships, Courts, and Treaties Managed Risk — Private rules linking Assur and Kanesh across 650 miles (c. 1950–1835 BCE)">
+  <defs>
+    <!-- Canvas & Editorial Top Spectrum Bar -->
+    <linearGradient id="f034-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="55%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </linearGradient>
+    <linearGradient id="f034-top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B85D3B"/>
+      <stop offset="28%" stop-color="#D9A34A"/>
+      <stop offset="56%" stop-color="#1E6A52"/>
+      <stop offset="82%" stop-color="#2D7DA3"/>
+      <stop offset="100%" stop-color="#A63D2F"/>
+    </linearGradient>
+
+    <!-- Hub Header Gradients -->
+    <linearGradient id="f034-hdr-assur" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7D3B22"/>
+      <stop offset="55%" stop-color="#A64E2E"/>
+      <stop offset="100%" stop-color="#C06441"/>
+    </linearGradient>
+    <linearGradient id="f034-hdr-kanesh" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#144D3B"/>
+      <stop offset="55%" stop-color="#1E6A52"/>
+      <stop offset="100%" stop-color="#298266"/>
+    </linearGradient>
+    <linearGradient id="f034-hdr-trail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EEDFC7"/>
+      <stop offset="50%" stop-color="#F7ECDA"/>
+      <stop offset="100%" stop-color="#EEDFC7"/>
+    </linearGradient>
+
+    <!-- Sub-card Surface Gradients -->
+    <linearGradient id="f034-card-hub" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAF5EC"/>
+    </linearGradient>
+    <linearGradient id="f034-card-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F8FB"/>
+    </linearGradient>
+    <linearGradient id="f034-card-terra" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FCF4F0"/>
+    </linearGradient>
+    <linearGradient id="f034-card-gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="60%" stop-color="#FCF4E3"/>
+      <stop offset="100%" stop-color="#F6E8CA"/>
+    </linearGradient>
+    <linearGradient id="f034-card-green" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F8F5"/>
+    </linearGradient>
+    <linearGradient id="f034-card-crimson" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9F8"/>
+      <stop offset="100%" stop-color="#FBECE9"/>
+    </linearGradient>
+
+    <!-- Mountain Backdrop Gradients -->
+    <linearGradient id="f034-mtn-far" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E2D5C0" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#F6F0E4" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="f034-mtn-near" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D2C1A7" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#F6F0E4" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <!-- Medallion Gradients -->
+    <radialGradient id="f034-med-blue" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#3B93BC"/>
+      <stop offset="100%" stop-color="#1F5C7A"/>
+    </radialGradient>
+    <radialGradient id="f034-med-terra" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#CE724E"/>
+      <stop offset="100%" stop-color="#8C3F23"/>
+    </radialGradient>
+    <radialGradient id="f034-med-gold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E4B35A"/>
+      <stop offset="100%" stop-color="#9A6818"/>
+    </radialGradient>
+    <radialGradient id="f034-med-green" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#2C8C6E"/>
+      <stop offset="100%" stop-color="#154E3C"/>
+    </radialGradient>
+
+    <!-- Shadows -->
+    <filter id="f034-shadow-hub" x="-4%" y="-4%" width="108%" height="110%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="3.5" flood-color="#241D18" flood-opacity="0.09"/>
+    </filter>
+    <filter id="f034-shadow-card" x="-4%" y="-5%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#241D18" flood-opacity="0.08"/>
+    </filter>
+    <filter id="f034-shadow-pill" x="-6%" y="-10%" width="112%" height="128%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#241D18" flood-opacity="0.11"/>
+    </filter>
+
+    <!-- Arrowhead Markers -->
+    <marker id="f034-arrow-green" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7.5" markerHeight="7.5" orient="auto">
+      <path d="M1,1.5 L10.5,6 L1,10.5 L3.2,6 Z" fill="#1E6A52"/>
+    </marker>
+    <marker id="f034-arrow-blue" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7.5" markerHeight="7.5" orient="auto">
+      <path d="M1,1.5 L10.5,6 L1,10.5 L3.2,6 Z" fill="#2D7DA3"/>
+    </marker>
+    <marker id="f034-arrow-crimson" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7.5" markerHeight="7.5" orient="auto">
+      <path d="M1,1.5 L10.5,6 L1,10.5 L3.2,6 Z" fill="#A63D2F"/>
+    </marker>
+    <marker id="f034-arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1,1.5 L9,5 L1,8.5 Z" fill="#8C7B6B"/>
+    </marker>
+  </defs>
+
+  <style>
+    #fig03-4 .f-eyebrow {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      fill: #8C4A2B;
+    }
+    #fig03-4 .f-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 20.5px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig03-4 .f-subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      fill: #5E5248;
+    }
+    #fig03-4 .f-hub-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      fill: #FFFFFF;
+    }
+    #fig03-4 .f-hub-sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 10.5px;
+      fill: #F5ECE0;
+    }
+    #fig03-4 .f-card-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 13px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig03-4 .f-body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      fill: #332A24;
+    }
+    #fig03-4 .f-body-bold {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig03-4 .f-muted {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 10.5px;
+      fill: #5E5248;
+    }
+    #fig03-4 .f-stat-lbl {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    #fig03-4 .f-stat-sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 10.5px;
+      fill: #5E5248;
+    }
+    #fig03-4 .f-flow-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      fill: #FFFFFF;
+    }
+    #fig03-4 .f-accent-bold {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    #fig03-4 .c-green { fill: #155540; }
+    #fig03-4 .c-blue { fill: #1E5D7B; }
+    #fig03-4 .c-gold { fill: #8A5A12; }
+    #fig03-4 .c-crimson { fill: #9A3326; }
+    #fig03-4 .f-italic { font-style: italic; }
+  </style>
+
+  <!-- Canvas Background & Frame -->
+  <rect x="0" y="0" width="960" height="640" fill="url(#f034-bg)"/>
+  <rect x="0" y="0" width="960" height="5" fill="url(#f034-top-bar)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="638.5" fill="none" stroke="#D8CFC2" stroke-width="1.5"/>
+
+  <!-- ==================== HEADER ==================== -->
+  <text x="24" y="25" class="f-eyebrow">SYSTEM LOOP · PRIVATE TRADE INSTITUTIONS</text>
+  <text x="24" y="48" class="f-title">Figure 3.5 · How Partnerships, Courts, and Treaties Managed Risk</text>
+  <text x="24" y="66" class="f-subtitle">Private rules linking Assur and Kanesh across 650 miles (c. 1950–1835 BCE)</text>
+
+  <!-- Top-Right Chronology / Archive Anchor Badge -->
+  <g transform="translate(744, 18)">
+    <rect x="0" y="0" width="194" height="44" rx="8" fill="#FBF3E4" stroke="#D8CFC2" stroke-width="1.2"/>
+    <text x="97" y="18" text-anchor="middle" class="f-body-bold">~4,000 years ago</text>
+    <text x="97" y="34" text-anchor="middle" class="f-muted">&gt;23,000 baked clay records</text>
+  </g>
+  <line x1="24" y1="76" x2="936" y2="76" stroke="#DFD5C5" stroke-width="1"/>
+
+  <!-- ==================== CENTER BRIDGE BACKDROP (TAURUS MOUNTAINS & TRAIL) ==================== -->
+  <g id="f034-center-backdrop">
+    <!-- Subtle mountain silhouettes behind the 650-mile corridor -->
+    <path d="M324,394 L366,320 L402,346 L450,276 L494,328 L540,288 L586,344 L636,304 L636,424 L324,424 Z" fill="url(#f034-mtn-far)"/>
+    <path d="M324,412 L382,354 L428,380 L478,318 L526,364 L574,330 L636,374 L636,430 L324,430 Z" fill="url(#f034-mtn-near)"/>
+    <!-- Subtle mountain ridge highlight strokes -->
+    <path d="M450,276 L464,312 M540,288 L552,320 M478,318 L492,354" stroke="#C5B398" stroke-width="1" stroke-opacity="0.55" fill="none"/>
+    <text x="480" y="376" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-style="italic" fill="#8C7B68" letter-spacing="0.4">Taurus Mountain Passes</text>
+
+    <!-- Center Corridor Header Banner -->
+    <rect x="342" y="88" width="276" height="44" rx="9" fill="url(#f034-hdr-trail)" stroke="#CBBCA5" stroke-width="1.2"/>
+    <text x="480" y="107" text-anchor="middle" class="f-body-bold" letter-spacing="0.5">6-WEEK CARAVAN TRAIL · 650 MILES</text>
+    <text x="480" y="123" text-anchor="middle" class="f-muted">Northern plains, Euphrates &amp; Taurus passes</text>
+  </g>
+
+  <!-- ==================== LEFT HUB: ASSUR (HOME CITY-STATE) ==================== -->
+  <g id="f034-hub-assur" filter="url(#f034-shadow-hub)">
+    <rect x="22" y="88" width="300" height="484" rx="12" fill="url(#f034-card-hub)" stroke="#C8B9A4" stroke-width="1.4"/>
+    <!-- Hub Header -->
+    <path d="M22,100 A12,12 0 0 1 34,88 L310,88 A12,12 0 0 1 322,100 L322,134 L22,134 Z" fill="url(#f034-hdr-assur)"/>
+    <!-- Assur Bluff / River Mini Emblem -->
+    <circle cx="44" cy="111" r="13" fill="#FFFFFF" fill-opacity="0.16" stroke="#F5DFC6" stroke-width="1"/>
+    <path d="M36,116 L40,106 L44,109 L48,104 L52,116 Z" fill="#FBF3E4"/>
+    <path d="M35,118 Q44,121 53,118" fill="none" stroke="#8BD0EC" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="66" y="109" class="f-hub-title">ASSUR · HOME CITY-STATE</text>
+    <text x="66" y="125" class="f-hub-sub">Tigris bluff · Self-governing merchant city</text>
+  </g>
+
+  <!-- Sub-card 1A: City Assembly & City Hall -->
+  <g id="f034-card-assembly" filter="url(#f034-shadow-card)">
+    <rect x="34" y="146" width="276" height="96" rx="9" fill="url(#f034-card-blue)" stroke="#B7D2E0" stroke-width="1.2"/>
+    <rect x="34" y="146" width="5" height="96" rx="2.5" fill="#2D7DA3"/>
+    <!-- Icon Medallion: City Hall & Lot Urn -->
+    <circle cx="62" cy="174" r="18" fill="url(#f034-med-blue)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <path d="M51,182 L73,182 L73,174 L70,174 L70,168 L54,168 L54,174 L51,174 Z" fill="#FBF8F3"/>
+    <rect x="59.5" y="174" width="5" height="8" rx="1" fill="#205C7A"/>
+    <circle cx="62" cy="162.5" r="3.2" fill="#F4C76B" stroke="#8A5A12" stroke-width="0.7"/>
+
+    <text x="89" y="166" class="f-card-title">City Assembly &amp; City Hall</text>
+    <text x="89" y="183" class="f-body">Ruler acts as steward, not god-king</text>
+    <text x="89" y="199" class="f-body">Head chosen yearly by lot (year named</text>
+    <text x="89" y="213" class="f-body">for him); registers partnership deals</text>
+    <text x="89" y="231" class="f-muted">Sets city trade rules &amp; exit duties</text>
+  </g>
+
+  <!-- Sub-card 1B: Women's Courtyard Looms -->
+  <g id="f034-card-looms" filter="url(#f034-shadow-card)">
+    <rect x="34" y="254" width="276" height="92" rx="9" fill="url(#f034-card-terra)" stroke="#DFBEB0" stroke-width="1.2"/>
+    <rect x="34" y="254" width="5" height="92" rx="2.5" fill="#B85D3B"/>
+    <!-- Icon Medallion: Upright Wool Loom -->
+    <circle cx="62" cy="283" r="18" fill="url(#f034-med-terra)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="53" y1="271" x2="53" y2="294" stroke="#FBF3E4" stroke-width="2" stroke-linecap="round"/>
+    <line x1="71" y1="271" x2="71" y2="294" stroke="#FBF3E4" stroke-width="2" stroke-linecap="round"/>
+    <line x1="51" y1="273" x2="73" y2="273" stroke="#FBF3E4" stroke-width="2" stroke-linecap="round"/>
+    <rect x="55.5" y="275" width="13" height="10" fill="#F4C76B"/>
+    <line x1="55.5" y1="278.5" x2="68.5" y2="278.5" stroke="#B85D3B" stroke-width="1.2"/>
+    <line x1="55.5" y1="282" x2="68.5" y2="282" stroke="#8C3F23" stroke-width="1.2"/>
+    <line x1="58" y1="285" x2="58" y2="293" stroke="#FBF3E4" stroke-width="1"/>
+    <line x1="62" y1="285" x2="62" y2="293" stroke="#FBF3E4" stroke-width="1"/>
+    <line x1="66" y1="285" x2="66" y2="293" stroke="#FBF3E4" stroke-width="1"/>
+
+    <text x="89" y="274" class="f-card-title">Women's Courtyard Looms</text>
+    <text x="89" y="291" class="f-body">Lamassī &amp; Tarām-Kūbi weave</text>
+    <text x="89" y="306" class="f-body"><tspan class="f-italic">kutānum</tspan> wool cloth in home workshops</text>
+    <text x="89" y="324" class="f-muted">Run households alone while men trade</text>
+    <text x="89" y="338" class="f-muted">650 miles northwest in Kanesh</text>
+  </g>
+
+  <!-- Sub-card 1C: Partnership ("Money-Sack" / Naruqqu) -->
+  <g id="f034-card-naruqqu" filter="url(#f034-shadow-card)">
+    <rect x="34" y="358" width="276" height="202" rx="9" fill="url(#f034-card-gold)" stroke="#D9B675" stroke-width="1.3"/>
+    <rect x="34" y="358" width="5" height="202" rx="2.5" fill="#D9A34A"/>
+    <!-- Icon Medallion: Leather Money-Sack (Naruqqu) -->
+    <circle cx="62" cy="387" r="18" fill="url(#f034-med-gold)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <path d="M57,377 L67,377 L65,381 C70,384 71,392 67,396 C64,398 60,398 57,396 C53,392 54,384 59,381 Z" fill="#FBF3E4" stroke="#6B472C" stroke-width="1"/>
+    <line x1="58" y1="381" x2="66" y2="381" stroke="#A63D2F" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="62" cy="389.5" r="3.6" fill="none" stroke="#C58B23" stroke-width="1.7"/>
+
+    <text x="89" y="378" class="f-card-title">Partnership ("Money-Sack")</text>
+    <text x="89" y="394" class="f-muted"><tspan class="f-italic">Naruqqu</tspan> · Registered at City Hall</text>
+
+    <!-- Amur-Ishtar Concrete Case Box -->
+    <rect x="46" y="405" width="252" height="58" rx="6" fill="#FFFFFF" stroke="#E0CCA5" stroke-width="1"/>
+    <text x="55" y="421" class="f-body-bold">Amur-Ištar's 12-year fund (Kayseri 313):</text>
+    <text x="55" y="437" class="f-body">30 minas of gold (~33 lb) pooled by</text>
+    <text x="55" y="452" class="f-body">a dozen+ investors (4 minas his own)</text>
+
+    <!-- Two Stat Pills Side-by-Side -->
+    <rect x="46" y="471" width="122" height="52" rx="6" fill="#F4F9F6" stroke="#B6D6C9" stroke-width="1"/>
+    <text x="107" y="488" text-anchor="middle" class="f-stat-lbl c-green">Manager's Share</text>
+    <text x="107" y="503" text-anchor="middle" class="f-body-bold">1/3 profit &amp;</text>
+    <text x="107" y="517" text-anchor="middle" class="f-body-bold">1/3 loss</text>
+
+    <rect x="176" y="471" width="122" height="52" rx="6" fill="#FCF2F0" stroke="#E3BEB8" stroke-width="1"/>
+    <text x="237" y="488" text-anchor="middle" class="f-stat-lbl c-crimson">Early Exit Rule</text>
+    <text x="237" y="503" text-anchor="middle" class="f-body-bold">Forfeits profit</text>
+    <text x="237" y="517" text-anchor="middle" class="f-body-bold">4:1 silver penalty</text>
+
+    <text x="48" y="544" class="f-muted">Splits caravan risk across many households</text>
+  </g>
+
+  <!-- Subtle Internal Assur Flow Connectors -->
+  <line x1="172" y1="242" x2="172" y2="251" stroke="#9C8C7B" stroke-width="1.4" marker-end="url(#f034-arrow-muted)"/>
+  <line x1="172" y1="346" x2="172" y2="355" stroke="#9C8C7B" stroke-width="1.4" marker-end="url(#f034-arrow-muted)"/>
+
+  <!-- ==================== RIGHT HUB: KANESH (ANATOLIAN HUB) ==================== -->
+  <g id="f034-hub-kanesh" filter="url(#f034-shadow-hub)">
+    <rect x="638" y="88" width="300" height="484" rx="12" fill="url(#f034-card-hub)" stroke="#B7CEBF" stroke-width="1.4"/>
+    <!-- Hub Header -->
+    <path d="M638,100 A12,12 0 0 1 650,88 L926,88 A12,12 0 0 1 938,100 L938,134 L638,134 Z" fill="url(#f034-hdr-kanesh)"/>
+    <!-- Kanesh Citadel Mini Emblem -->
+    <circle cx="660" cy="111" r="13" fill="#FFFFFF" fill-opacity="0.16" stroke="#D7EDE4" stroke-width="1"/>
+    <path d="M652,117 L652,108 L655,108 L655,110 L658,110 L658,106 L662,106 L662,110 L665,110 L665,108 L668,108 L668,117 Z" fill="#FBF3E4"/>
+    <text x="682" y="109" class="f-hub-title">KANESH · ANATOLIAN HUB</text>
+    <text x="682" y="125" class="f-hub-sub">Headquarters for ~30–40 trading posts</text>
+  </g>
+
+  <!-- Sub-card 3A: Anatolian Palace (Treaty & Tariff) -->
+  <g id="f034-card-palace" filter="url(#f034-shadow-card)">
+    <rect x="650" y="146" width="276" height="210" rx="9" fill="url(#f034-card-green)" stroke="#B0D2C4" stroke-width="1.3"/>
+    <rect x="650" y="146" width="5" height="210" rx="2.5" fill="#1E6A52"/>
+    <!-- Icon Medallion: Stone Palace Gate -->
+    <circle cx="678" cy="175" r="18" fill="url(#f034-med-green)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <path d="M667,184 L667,168 L670,168 L670,171 L674,171 L674,168 L682,168 L682,171 L686,171 L686,168 L689,168 L689,184 Z" fill="#FBF3E4"/>
+    <path d="M674.5,184 L674.5,176 A3.5,3.5 0 0 1 681.5,176 L681.5,184 Z" fill="#154E3C"/>
+
+    <text x="705" y="169" class="f-card-title">Anatolian Palace</text>
+    <text x="705" y="185" class="f-muted">Sworn Treaty &amp; Border Tariff</text>
+
+    <!-- Box 1: Palace Collects -->
+    <rect x="662" y="198" width="252" height="58" rx="6" fill="#FFFFFF" stroke="#D9C7A6" stroke-width="1"/>
+    <text x="671" y="213" class="f-accent-bold c-gold">Palace collects (Tariffs):</text>
+    <text x="671" y="229" class="f-body">• 5% cloth tariff · ~3% (2/65) tin tariff</text>
+    <text x="671" y="244" class="f-body">• 10% cloth discount right (preemption)</text>
+
+    <!-- Downward exchange arrow -->
+    <line x1="788" y1="256" x2="788" y2="267" stroke="#1E6A52" stroke-width="1.6" marker-end="url(#f034-arrow-green)"/>
+
+    <!-- Box 2: Palace Swears in Return -->
+    <rect x="662" y="270" width="252" height="75" rx="6" fill="#EBF6F1" stroke="#A3CBB9" stroke-width="1"/>
+    <text x="671" y="285" class="f-accent-bold c-green">In return, ruler swears to:</text>
+    <text x="671" y="301" class="f-body">• Guard roads &amp; hunt down bandits</text>
+    <text x="671" y="317" class="f-body">• Repay unrecovered stolen cargo</text>
+    <text x="671" y="333" class="f-body">• Hand over real killers + blood money</text>
+  </g>
+
+  <!-- Vertical Treaty Link between Palace and Karum -->
+  <line x1="788" y1="356" x2="788" y2="369" stroke="#2D7DA3" stroke-width="1.6" marker-end="url(#f034-arrow-blue)"/>
+
+  <!-- Sub-card 3B: Assyrian Karum ("Quay") Court -->
+  <g id="f034-card-karum" filter="url(#f034-shadow-card)">
+    <rect x="650" y="372" width="276" height="188" rx="9" fill="url(#f034-card-blue)" stroke="#B0CEE0" stroke-width="1.3"/>
+    <rect x="650" y="372" width="5" height="188" rx="2.5" fill="#2D7DA3"/>
+    <!-- Icon Medallion: Sealed Clay Envelope -->
+    <circle cx="678" cy="401" r="18" fill="url(#f034-med-blue)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <rect x="669" y="392" width="18" height="18" rx="2.5" fill="#EED7A7" stroke="#6B472C" stroke-width="1"/>
+    <line x1="672" y1="397" x2="684" y2="397" stroke="#6B472C" stroke-width="1.2"/>
+    <line x1="672" y1="401" x2="682" y2="401" stroke="#6B472C" stroke-width="1.2"/>
+    <line x1="672" y1="405" x2="680" y2="405" stroke="#6B472C" stroke-width="1.2"/>
+    <circle cx="684" cy="407" r="3.2" fill="#B85D3B" stroke="#FBF8F3" stroke-width="0.7"/>
+
+    <text x="705" y="395" class="f-card-title">Assyrian <tspan class="f-italic">Kārum</tspan> Court</text>
+    <text x="705" y="411" class="f-muted">"Quay" council, treasury &amp; judges</text>
+
+    <text x="664" y="434" class="f-body">Enforces sealed clay-envelope <tspan class="f-body-bold">credit</tspan></text>
+    <text x="664" y="449" class="f-body">contracts; cracks envelopes in disputes</text>
+
+    <!-- Interest Rate Comparison Mini-Cards -->
+    <rect x="662" y="462" width="122" height="68" rx="6" fill="#FFFFFF" stroke="#A6CBE0" stroke-width="1.1"/>
+    <text x="723" y="479" text-anchor="middle" class="f-stat-lbl c-blue">Assyrian Peers</text>
+    <text x="723" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#2D7DA3">30%/yr</text>
+    <text x="723" y="518" text-anchor="middle" class="f-stat-sub">Fixed standard rate</text>
+
+    <rect x="792" y="462" width="122" height="68" rx="6" fill="#FCF0EE" stroke="#DFB1A9" stroke-width="1.1"/>
+    <text x="853" y="479" text-anchor="middle" class="f-stat-lbl c-crimson">Native Anatolians</text>
+    <text x="853" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#A63D2F">60%/yr</text>
+    <text x="853" y="518" text-anchor="middle" class="f-stat-sub">Debt trap: land/kin</text>
+
+    <text x="664" y="547" class="f-muted">Regulated interest kept goods moving</text>
+  </g>
+
+  <!-- ==================== CENTER FLOW CHANNELS ==================== -->
+
+  <!-- CHANNEL 1: TOP GREEN TREATY HIGHWAY (Assur -> Kanesh) -->
+  <g id="f034-flow-north">
+    <!-- Thick solid green ribbon with soft track backdrop -->
+    <line x1="322" y1="196" x2="618" y2="196" stroke="#D5EAE1" stroke-width="15" stroke-linecap="butt"/>
+    <line x1="322" y1="196" x2="615" y2="196" stroke="#1E6A52" stroke-width="8.5" stroke-linecap="butt"/>
+    <line x1="326" y1="196" x2="610" y2="196" stroke="#8AD6BC" stroke-width="1.6" stroke-dasharray="5,5" stroke-opacity="0.85"/>
+    <!-- Crisp large arrowhead entering Kanesh -->
+    <path d="M608,184 L636,196 L608,208 L615,196 Z" fill="#1E6A52"/>
+
+    <!-- Floating Callout Card -->
+    <g filter="url(#f034-shadow-pill)">
+      <rect x="362" y="150" width="236" height="86" rx="9" fill="#FFFFFF" stroke="#1E6A52" stroke-width="1.6"/>
+      <rect x="362" y="150" width="236" height="26" rx="8" fill="#1E6A52"/>
+      <rect x="362" y="168" width="236" height="8" fill="#1E6A52"/>
+      <!-- Donkey Pack Mini Icon in Header -->
+      <circle cx="380" cy="163" r="9.5" fill="#FFFFFF" fill-opacity="0.22"/>
+      <path d="M374.5,166.5 L374.5,162.5 L382.5,162.5 L384.5,159.5 L386.5,160.5 L384.5,163.5 L384.5,167.5 M376.5,162.5 L376.5,167.5 M381.5,162.5 L381.5,167.5" fill="none" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="376.5" y="159.5" width="5.2" height="3.2" rx="0.8" fill="#F4C76B"/>
+
+      <text x="396" y="167.5" class="f-flow-title">Tin &amp; wool cloth NW →</text>
+      <text x="480" y="195" text-anchor="middle" class="f-accent-bold c-green">Protected under sworn treaty</text>
+      <text x="480" y="211" text-anchor="middle" class="f-body">143-lb balanced donkey packs</text>
+      <text x="480" y="226" text-anchor="middle" class="f-muted">Inspected at palace gate for tariffs</text>
+    </g>
+  </g>
+
+  <!-- CHANNEL 2: MIDDLE BLUE SILVER RETURN HIGHWAY (Kanesh -> Assur) -->
+  <g id="f034-flow-south">
+    <!-- Thick solid blue ribbon pointing LEFT with soft track backdrop -->
+    <line x1="638" y1="306" x2="342" y2="306" stroke="#D5E9F3" stroke-width="15" stroke-linecap="butt"/>
+    <line x1="638" y1="306" x2="345" y2="306" stroke="#2D7DA3" stroke-width="8.5" stroke-linecap="butt"/>
+    <line x1="634" y1="306" x2="350" y2="306" stroke="#9AD2EC" stroke-width="1.6" stroke-dasharray="5,5" stroke-opacity="0.85"/>
+    <!-- Crisp large arrowhead entering Assur -->
+    <path d="M352,294 L324,306 L352,318 L345,306 Z" fill="#2D7DA3"/>
+
+    <!-- Floating Callout Card -->
+    <g filter="url(#f034-shadow-pill)">
+      <rect x="362" y="260" width="236" height="86" rx="9" fill="#FFFFFF" stroke="#2D7DA3" stroke-width="1.6"/>
+      <rect x="362" y="260" width="236" height="26" rx="8" fill="#2D7DA3"/>
+      <rect x="362" y="278" width="236" height="8" fill="#2D7DA3"/>
+      <!-- Silver Rings Mini Icon -->
+      <circle cx="380" cy="273" r="9.5" fill="#FFFFFF" fill-opacity="0.22"/>
+      <circle cx="378" cy="274" r="3.4" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+      <circle cx="382.5" cy="272.5" r="3.4" fill="none" stroke="#E5F2F9" stroke-width="1.4"/>
+
+      <text x="396" y="277.5" class="f-flow-title">← Compact weighed silver SE</text>
+      <text x="480" y="305" text-anchor="middle" class="f-accent-bold c-blue">1/7 the weight of tin for same value</text>
+      <text x="480" y="321" text-anchor="middle" class="f-body">Sealed silver rings &amp; weighed bags</text>
+      <text x="480" y="336" text-anchor="middle" class="f-muted">Repays investors, looms &amp; new tin</text>
+    </g>
+  </g>
+
+  <!-- CHANNEL 3: BOTTOM CRIMSON WARNING BRANCH (Smuggling Bypass Track) -->
+  <g id="f034-flow-smuggle">
+    <!-- Causally accurate crimson dashed bypass: branches off outgoing caravan trail, triggers Anatolian Palace enforcement -->
+    <path d="M350,204 L350,418 Q350,426 358,426 L362,426" fill="none" stroke="#A63D2F" stroke-width="2.8" stroke-dasharray="5,4"/>
+    <path d="M598,426 L608,426 Q616,426 616,418 L616,282 Q616,274 624,274 L642,274" fill="none" stroke="#A63D2F" stroke-width="2.8" stroke-dasharray="5,4" marker-end="url(#f034-arrow-crimson)"/>
+
+    <!-- Smuggling Warning Exhibit Card -->
+    <g filter="url(#f034-shadow-card)">
+      <rect x="362" y="394" width="236" height="166" rx="9" fill="url(#f034-card-crimson)" stroke="#A63D2F" stroke-width="1.6" stroke-dasharray="6,3"/>
+      <!-- Crimson Header -->
+      <rect x="362" y="394" width="236" height="28" rx="8" fill="#A63D2F"/>
+      <rect x="362" y="414" width="236" height="8" fill="#A63D2F"/>
+      <!-- Warning Triangle Icon -->
+      <circle cx="381" cy="408" r="9.5" fill="#FFFFFF" fill-opacity="0.2"/>
+      <path d="M381,402 L387,413 L375,413 Z" fill="none" stroke="#FFFFFF" stroke-width="1.45" stroke-linejoin="round"/>
+      <line x1="381" y1="406" x2="381" y2="409.5" stroke="#FFFFFF" stroke-width="1.45" stroke-linecap="round"/>
+      <circle cx="381" cy="411.4" r="0.8" fill="#FFFFFF"/>
+
+      <text x="397" y="412.5" class="f-flow-title">Smuggling bypass track →</text>
+
+      <text x="480" y="443" text-anchor="middle" class="f-body">Bypass tracks sneak hidden cargo</text>
+      <text x="480" y="458" text-anchor="middle" class="f-body">(<tspan class="f-italic">pazzurtum</tspan>) past palace tax gates</text>
+
+      <!-- Risk Callout Box -->
+      <rect x="374" y="469" width="212" height="56" rx="6" fill="#FFFFFF" stroke="#DFAEA7" stroke-width="1.1"/>
+      <text x="480" y="486" text-anchor="middle" class="f-accent-bold c-crimson">Risk: seized cargo &amp; palace jail</text>
+      <text x="480" y="502" text-anchor="middle" class="f-body">Even prominent trader Pūšu-kēn</text>
+      <text x="480" y="517" text-anchor="middle" class="f-body">was jailed until fines were paid</text>
+
+      <text x="480" y="544" text-anchor="middle" class="f-muted">Endangers treaties for honest traders</text>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM SUMMARY FOOTER ==================== -->
+  <g id="f034-footer">
+    <rect x="22" y="584" width="916" height="42" rx="8" fill="#FBF3E4" stroke="#D8CFC2" stroke-width="1.2"/>
+    <text x="36" y="601" class="f-body"><tspan class="f-body-bold">How the system held:</tspan> Partnerships pooled capital &amp; risk · Treaties bought road police &amp; cargo repayment · <tspan class="f-italic">Kārum</tspan> courts enforced credit.</text>
+    <text x="36" y="617" class="f-muted">Sources: Amur-Ištar partnership (Kayseri 313); Kanesh &amp; Hahhum treaties (Kt 00/k 6 &amp; 10); Kanesh archives (c. 1950–1835 BCE).</text>
+  </g>
+</svg>

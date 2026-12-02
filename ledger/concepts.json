@@ -49,6 +49,36 @@
       "chapter": "ch02",
       "term": "logistics",
       "definition": "Planning and moving food, fuel, tools, and raw materials across long distances so thousands of workers at a site never run short."
+    },
+    {
+      "chapter": "ch03",
+      "term": "market",
+      "definition": "A system where private buyers and sellers set prices based on how scarce or plentiful a good is, rather than a palace handing out fixed rations."
+    },
+    {
+      "chapter": "ch03",
+      "term": "partnership",
+      "definition": "Pooling savings from several investors into one shared business venture so everyone splits both the gains and the risk of losing a shipment."
+    },
+    {
+      "chapter": "ch03",
+      "term": "credit",
+      "definition": "Letting someone take goods or money today in exchange for a sealed or signed promise to repay later, so trade keeps moving even when buyers do not hold silver or cash in hand."
+    },
+    {
+      "chapter": "ch03",
+      "term": "interest",
+      "definition": "An extra fee charged on borrowed money over time to pay lenders for waiting and taking the risk of loss."
+    },
+    {
+      "chapter": "ch03",
+      "term": "tariff",
+      "definition": "A border tax charged by a local ruler on foreign goods entering or crossing their territory, often collected in exchange for road protection and market access."
+    },
+    {
+      "chapter": "ch03",
+      "term": "treaty",
+      "definition": "A formal, sworn agreement between two separate cities or rulers setting shared rules for border trade, road safety, and compensation when crimes occur."
     }
   ]
 }

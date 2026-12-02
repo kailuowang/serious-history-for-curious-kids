@@ -1,0 +1,20 @@
+flowchart LR
+    subgraph Assur["ASSUR · Home City-State (Tigris River)"]
+        direction TB
+        Assembly["City Assembly & City Hall<br/>Head chosen yearly by lot · Ruler acts as steward<br/>Registers contracts & sets city trade rules"]
+        Looms["Women's Courtyard Looms<br/>Lamassi & Taram-Kubi weave kutanum wool cloth<br/>Shipped north while families manage homes"]
+        Naruqqu["Partnership ('Money-Sack' / Naruqqu)<br/>Amur-Ishtar 12-yr fund: 30 minas gold (~33 lb)<br/>Dozen+ investors (4 minas his own)<br/>Manager: 1/3 profit & 1/3 loss · 4:1 early-exit penalty"]
+        Assembly --> Naruqqu
+        Looms --> Naruqqu
+    end
+
+    subgraph Kanesh["KANESH · Anatolian Hub (~30-40 Trading Posts)"]
+        direction TB
+        Palace["Anatolian Palace (Treaty & Tariff)<br/>Collects 5% cloth tariff, ~3% (2/65) tin tariff, 10% discount right<br/>Swears to guard roads, repay unrecovered stolen cargo,<br/>hand over real killers & pay blood money"]
+        Karum["Assyrian Karum ('Quay') Court<br/>Enforces sealed clay-envelope credit contracts<br/>Interest: 30%/yr (Assyrians) vs. 60%/yr debt trap (Anatolians)"]
+        Palace <-->|"Sworn treaty & local peace"| Karum
+    end
+
+    Naruqqu -->|"6-Week Treaty Highway (650 mi): Tin & wool cloth north"| Palace
+    Karum -->|"6-Week Return Trail: Compact weighed silver south"| Naruqqu
+    Naruqqu -.->|"Smuggling bypass track: Risk of seized cargo & palace jail (Pusu-ken)"| Palace

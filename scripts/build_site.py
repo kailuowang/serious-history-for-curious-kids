@@ -41,6 +41,7 @@ HERO_MOSAIC_SPECS: list[tuple[str, str, str, int, int]] = [
 CURATED_CHAPTER_MEDIA: dict[str, tuple[str, str]] = {
     "ch01": ("diagrams/ch01-mesopotamia-map.svg", "photos/ch01-ziggurat-ur.jpg"),
     "ch02": ("diagrams/ch02-pyramid-evolution-and-compression.svg", "photos/ch02-great-pyramid-giza.jpg"),
+    "ch03": ("diagrams/ch03-locator-map.svg", "photos/ch03-silver-debt-envelope.jpg"),
 }
 
 CURATED_BIG_MYSTERIES: dict[str, str] = {
@@ -51,6 +52,10 @@ CURATED_BIG_MYSTERIES: dict[str, str] = {
     "ch02": (
         "How did Egypt organize state bakeries, cattle ranches, Nile barges, soft copper "
         "chisels, and wet sand to build a 481-foot stone mountain?"
+    ),
+    "ch03": (
+        "How did Assur's merchant families pool money-sacks, sealed clay credit, and "
+        "sworn palace treaties to haul tin and wool 650 miles over snowy mountains without coins or an empire?"
     ),
 }
 

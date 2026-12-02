@@ -34,6 +34,63 @@
       ]
     },
     {
+      "id": "barjamovic-2011",
+      "type": "book",
+      "authors": [
+        "Gojko Barjamovic"
+      ],
+      "year": 2011,
+      "title": "A Historical Geography of Anatolia in the Old Assyrian Colony Period",
+      "publisher": "Museum Tusculanum Press",
+      "place": "Copenhagen",
+      "isbn": "978-87-635-3645-5",
+      "notes": "Carsten Niebuhr Institute Publications, Vol. 38.",
+      "chapters_used": [
+        "ch03"
+      ]
+    },
+    {
+      "id": "barjamovic-hertel-larsen-2012",
+      "type": "book",
+      "authors": [
+        "Gojko Barjamovic",
+        "Thomas Klitgård Hertel",
+        "Mogens Trolle Larsen"
+      ],
+      "year": 2012,
+      "title": "Ups and Downs at Kanesh: Chronology, History and Society in the Old Assyrian Period",
+      "publisher": "Nederlands Instituut voor het Nabije Oosten (NINO)",
+      "place": "Leiden",
+      "isbn": "978-90-6258-331-7",
+      "notes": "PIHANS, Vol. 120.",
+      "chapters_used": [
+        "ch03"
+      ]
+    },
+    {
+      "id": "berger-et-al-2019",
+      "type": "article",
+      "authors": [
+        "Daniel Berger",
+        "Jeffrey S. Soles",
+        "Alessandra R. Giumlia-Mair",
+        "Gerhard Brügmann",
+        "Ehud Galili",
+        "Nicole Lockhoff",
+        "Ernst Pernicka"
+      ],
+      "year": 2019,
+      "title": "Isotope systematics and chemical composition of tin ingots from Mochlos (Crete) and other Late Bronze Age sites in the eastern Mediterranean Sea: An ultimate key to tin provenance?",
+      "container_title": "PLOS ONE",
+      "volume": "14",
+      "issue": "6",
+      "pages": "e0218326",
+      "doi": "10.1371/journal.pone.0218326",
+      "chapters_used": [
+        "ch03"
+      ]
+    },
+    {
       "id": "butzer-1976",
       "type": "book",
       "authors": [
@@ -46,6 +103,38 @@
       "isbn": "978-0-226-08635-4",
       "chapters_used": [
         "ch02"
+      ]
+    },
+    {
+      "id": "dercksen-1996",
+      "type": "book",
+      "authors": [
+        "Jan Gerrit Dercksen"
+      ],
+      "year": 1996,
+      "title": "The Old Assyrian Copper Trade in Anatolia",
+      "publisher": "Nederlands Historisch-Archaeologisch Instituut te Istanbul",
+      "place": "Istanbul and Leiden",
+      "isbn": "978-90-6258-076-7",
+      "notes": "PIHANS, Vol. 75.",
+      "chapters_used": [
+        "ch03"
+      ]
+    },
+    {
+      "id": "dercksen-2004",
+      "type": "book",
+      "authors": [
+        "Jan Gerrit Dercksen"
+      ],
+      "year": 2004,
+      "title": "Old Assyrian Institutions",
+      "publisher": "Nederlands Instituut voor het Nabije Oosten (NINO)",
+      "place": "Leiden",
+      "isbn": "90-6258-099-8",
+      "notes": "MOS Studies, Vol. 4.",
+      "chapters_used": [
+        "ch03"
       ]
     },
     {
@@ -86,6 +175,27 @@
       "isbn": "978-0-374-15735-7",
       "chapters_used": [
         "ch01"
+      ]
+    },
+    {
+      "id": "gunbatti-2004",
+      "type": "chapter",
+      "authors": [
+        "Cahit Günbattı"
+      ],
+      "editors": [
+        "Jan Gerrit Dercksen"
+      ],
+      "year": 2004,
+      "title": "Two Treaty Texts Found at Kültepe",
+      "container_title": "Assyria and Beyond: Studies Presented to Mogens Trolle Larsen",
+      "publisher": "Nederlands Instituut voor het Nabije Oosten (NINO)",
+      "place": "Leiden",
+      "pages": "249-268",
+      "isbn": "978-90-6258-311-9",
+      "notes": "PIHANS, Vol. 100. Primary edition of Kültepe treaties Kt 00/k 6 (Kanesh) and Kt 00/k 10 (Hahhum).",
+      "chapters_used": [
+        "ch03"
       ]
     },
     {
@@ -171,6 +281,54 @@
       ]
     },
     {
+      "id": "larsen-1976",
+      "type": "book",
+      "authors": [
+        "Mogens Trolle Larsen"
+      ],
+      "year": 1976,
+      "title": "The Old Assyrian City-State and Its Colonies",
+      "publisher": "Akademisk Forlag",
+      "place": "Copenhagen",
+      "isbn": "978-87-500-1640-3",
+      "notes": "Mesopotamia: Copenhagen Studies in Assyriology, Vol. 4.",
+      "chapters_used": [
+        "ch03"
+      ]
+    },
+    {
+      "id": "larsen-2015",
+      "type": "book",
+      "authors": [
+        "Mogens Trolle Larsen"
+      ],
+      "year": 2015,
+      "title": "Ancient Kanesh: A Merchant Colony in Bronze Age Anatolia",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "978-1-107-11956-7",
+      "chapters_used": [
+        "ch03"
+      ]
+    },
+    {
+      "id": "lechtman-1996",
+      "type": "article",
+      "authors": [
+        "Heather Lechtman"
+      ],
+      "year": 1996,
+      "title": "Arsenic Bronze: Dirty Copper or Chosen Alloy? A View from the Americas",
+      "container_title": "Journal of Field Archaeology",
+      "volume": "23",
+      "issue": "4",
+      "pages": "477-514",
+      "doi": "10.1179/009346996791973774",
+      "chapters_used": [
+        "ch03"
+      ]
+    },
+    {
       "id": "lehner-1997",
       "type": "book",
       "authors": [
@@ -226,6 +384,22 @@
       ]
     },
     {
+      "id": "michel-2020",
+      "type": "book",
+      "authors": [
+        "Cécile Michel"
+      ],
+      "year": 2020,
+      "title": "Women of Assur and Kanesh: Texts from the Archives of Assyrian Merchants",
+      "publisher": "SBL Press",
+      "place": "Atlanta",
+      "isbn": "978-1-62837-282-3",
+      "notes": "Writings from the Ancient World, Vol. 42.",
+      "chapters_used": [
+        "ch03"
+      ]
+    },
+    {
       "id": "nissen-1970",
       "type": "article",
       "authors": [
@@ -262,6 +436,23 @@
       ]
     },
     {
+      "id": "parzinger-boroffka-2003",
+      "type": "book",
+      "authors": [
+        "Hermann Parzinger",
+        "Nicolae Boroffka"
+      ],
+      "year": 2003,
+      "title": "Das Zinn der Bronzezeit in Mittelasien I: Die Gewinnung auf Zinn und Kupfer in den Tälern von Karnab und Mušiston",
+      "publisher": "Philipp von Zabern",
+      "place": "Mainz am Rhein",
+      "isbn": "3-8053-3269-6",
+      "notes": "Archäologie in Iran und Turan, Band 5.",
+      "chapters_used": [
+        "ch03"
+      ]
+    },
+    {
       "id": "podany-2014",
       "type": "book",
       "authors": [
@@ -288,7 +479,8 @@
       "place": "New York",
       "isbn": "978-0-19-005904-0",
       "chapters_used": [
-        "ch01"
+        "ch01",
+        "ch03"
       ]
     },
     {
@@ -305,6 +497,32 @@
       "doi": "10.1086/JCS25608631",
       "chapters_used": [
         "ch01"
+      ]
+    },
+    {
+      "id": "powell-et-al-2022",
+      "type": "article",
+      "authors": [
+        "Wayne Powell",
+        "Michael D. Frachetti",
+        "Cemal Pulak",
+        "H. Arthur Bankoff",
+        "Gojko Barjamovic",
+        "Michael Johnson",
+        "Ryan Mathur",
+        "Vincent C. Pigott",
+        "Michael Holton Price",
+        "K. Aslıhan Yener"
+      ],
+      "year": 2022,
+      "title": "Tin from Uluburun shipwreck shows small-scale commodity exchange fueled continental tin supply across Late Bronze Age Eurasia",
+      "container_title": "Science Advances",
+      "volume": "8",
+      "issue": "48",
+      "pages": "eabq3766",
+      "doi": "10.1126/sciadv.abq3766",
+      "chapters_used": [
+        "ch03"
       ]
     },
     {
@@ -349,6 +567,22 @@
       "pages": "307-322",
       "chapters_used": [
         "ch02"
+      ]
+    },
+    {
+      "id": "roberts-thornton-2014",
+      "type": "book",
+      "editors": [
+        "Benjamin W. Roberts",
+        "Christopher P. Thornton"
+      ],
+      "year": 2014,
+      "title": "Archaeometallurgy in Global Perspective: Methods and Syntheses",
+      "publisher": "Springer",
+      "place": "New York",
+      "isbn": "978-1-4614-9016-6",
+      "chapters_used": [
+        "ch03"
       ]
     },
     {
@@ -464,7 +698,44 @@
       "place": "Chichester",
       "isbn": "978-1-118-71816-2",
       "chapters_used": [
-        "ch01"
+        "ch01",
+        "ch03"
+      ]
+    },
+    {
+      "id": "veenhof-1972",
+      "type": "book",
+      "authors": [
+        "Klaas R. Veenhof"
+      ],
+      "year": 1972,
+      "title": "Aspects of Old Assyrian Trade and Its Terminology",
+      "publisher": "E.J. Brill",
+      "place": "Leiden",
+      "isbn": "978-90-04-03450-1",
+      "notes": "Studia et Documenta ad Iura Orientis Antiqui Pertinentia, Vol. 10.",
+      "chapters_used": [
+        "ch03"
+      ]
+    },
+    {
+      "id": "veenhof-eidem-2008",
+      "type": "book",
+      "authors": [
+        "Klaas R. Veenhof",
+        "Jesper Eidem"
+      ],
+      "editors": [
+        "Markus Wäfler"
+      ],
+      "year": 2008,
+      "title": "Mesopotamia: The Old Assyrian Period",
+      "publisher": "Academic Press Fribourg and Vandenhoeck & Ruprecht",
+      "place": "Fribourg and Göttingen",
+      "isbn": "978-3-7278-1623-9",
+      "notes": "Orbis Biblicus et Orientalis 160/5 (Annäherungen 5).",
+      "chapters_used": [
+        "ch03"
       ]
     },
     {
@@ -524,6 +795,22 @@
       "place": "London and Philadelphia",
       "chapters_used": [
         "ch01"
+      ]
+    },
+    {
+      "id": "yener-2000",
+      "type": "book",
+      "authors": [
+        "K. Aslıhan Yener"
+      ],
+      "year": 2000,
+      "title": "The Domestication of Metals: The Rise of Complex Metal Industries in Anatolia",
+      "publisher": "Brill",
+      "place": "Leiden and Boston",
+      "isbn": "978-90-04-11864-5",
+      "notes": "Culture and History of the Ancient Near East, Vol. 4.",
+      "chapters_used": [
+        "ch03"
       ]
     }
   ]

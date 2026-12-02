@@ -1,0 +1,809 @@
+<svg id="fig03-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 610" width="960" height="610" role="img" aria-label="Figure 3.6: Sealed Clay Letters, Weighed Silver, and the Fire of 1835 BCE — Three tactile museum exhibits showing a cracked cylinder-sealed clay envelope with private Kanesh letters, a pre-coinage balance scale with stone weights and silver weight ladder, and a cross-section of a burning Kanesh merchant house baking over 23,000 clay tablets.">
+  <defs>
+    <!-- Archival paper & card surfaces -->
+    <linearGradient id="f035-bgGrad" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0%" stop-color="#FCF9F4"/>
+      <stop offset="55%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F2EAE0"/>
+    </linearGradient>
+    <linearGradient id="f035-cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FCF9F3"/>
+    </linearGradient>
+    <linearGradient id="f035-stageGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF5EC"/>
+      <stop offset="100%" stop-color="#F2E9D9"/>
+    </linearGradient>
+    <radialGradient id="f035-badgeTerra" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#CE724D"/>
+      <stop offset="65%" stop-color="#B85D3B"/>
+      <stop offset="100%" stop-color="#8A4125"/>
+    </radialGradient>
+    <radialGradient id="f035-badgeGreen" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#2B8568"/>
+      <stop offset="65%" stop-color="#1E6A52"/>
+      <stop offset="100%" stop-color="#134A38"/>
+    </radialGradient>
+    <radialGradient id="f035-badgeCrimson" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#C25142"/>
+      <stop offset="65%" stop-color="#A63D2F"/>
+      <stop offset="100%" stop-color="#78281D"/>
+    </radialGradient>
+    <radialGradient id="f035-groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2E1E12" stop-opacity="0.28"/>
+      <stop offset="62%" stop-color="#2E1E12" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#2E1E12" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft SVG drop shadows -->
+    <filter id="f035-cardShadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#3A281A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="f035-objShadow" x="-12%" y="-12%" width="128%" height="132%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3.2" flood-color="#24180F" flood-opacity="0.22"/>
+    </filter>
+    <filter id="f035-smallShadow" x="-20%" y="-20%" width="145%" height="150%">
+      <feDropShadow dx="1" dy="2" stdDeviation="1.5" flood-color="#24180F" flood-opacity="0.25"/>
+    </filter>
+
+    <!-- Clay mineral & chaff stipple texture -->
+    <pattern id="f035-clayGrain" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="0.65" fill="#5A391E" fill-opacity="0.18"/>
+      <circle cx="10.5" cy="2.5" r="0.5" fill="#FFF3DE" fill-opacity="0.28"/>
+      <circle cx="14" cy="8.5" r="0.75" fill="#4D2F17" fill-opacity="0.15"/>
+      <circle cx="6" cy="11.5" r="0.55" fill="#FFF1D6" fill-opacity="0.22"/>
+      <circle cx="12" cy="14" r="0.5" fill="#5A391E" fill-opacity="0.16"/>
+      <path d="M 7.5,5.5 L 10,6.6" stroke="#6B4423" stroke-width="0.55" stroke-opacity="0.17"/>
+      <path d="M 1.5,13.5 L 3.8,12.7" stroke="#F8E7C8" stroke-width="0.5" stroke-opacity="0.22"/>
+    </pattern>
+
+    <!-- Ash stipple pattern -->
+    <pattern id="f035-ashGrain" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="3" r="0.8" fill="#59504B" fill-opacity="0.45"/>
+      <circle cx="8" cy="2" r="0.6" fill="#141110" fill-opacity="0.6"/>
+      <circle cx="12" cy="7" r="0.9" fill="#6E635C" fill-opacity="0.35"/>
+      <circle cx="5" cy="10" r="0.7" fill="#181412" fill-opacity="0.55"/>
+      <circle cx="10.5" cy="12" r="0.65" fill="#D96B2B" fill-opacity="0.35"/>
+    </pattern>
+
+    <!-- Exhibit A: Clay Envelope & Tablet Gradients -->
+    <linearGradient id="f035-envOuter" x1="0.08" y1="0.05" x2="0.92" y2="0.95">
+      <stop offset="0%" stop-color="#E8CFA9"/>
+      <stop offset="35%" stop-color="#D3AF7E"/>
+      <stop offset="75%" stop-color="#B48855"/>
+      <stop offset="100%" stop-color="#8B6238"/>
+    </linearGradient>
+    <linearGradient id="f035-envSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A7044"/>
+      <stop offset="100%" stop-color="#6F4C2A"/>
+    </linearGradient>
+    <linearGradient id="f035-envBreak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5E7CE"/>
+      <stop offset="55%" stop-color="#DCBE93"/>
+      <stop offset="100%" stop-color="#AE8658"/>
+    </linearGradient>
+    <radialGradient id="f035-envCavity" cx="38%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#2A1A0E"/>
+      <stop offset="55%" stop-color="#4A301B"/>
+      <stop offset="100%" stop-color="#765132"/>
+    </radialGradient>
+    <linearGradient id="f035-sealBand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B88B57"/>
+      <stop offset="18%" stop-color="#DFC092"/>
+      <stop offset="82%" stop-color="#CFA976"/>
+      <stop offset="100%" stop-color="#996F40"/>
+    </linearGradient>
+    <linearGradient id="f035-tabletFace" x1="0.1" y1="0.05" x2="0.9" y2="0.95">
+      <stop offset="0%" stop-color="#F5E1BE"/>
+      <stop offset="42%" stop-color="#E2C191"/>
+      <stop offset="84%" stop-color="#C69D69"/>
+      <stop offset="100%" stop-color="#A87E4C"/>
+    </linearGradient>
+    <linearGradient id="f035-tabletEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B58B58"/>
+      <stop offset="100%" stop-color="#7B5730"/>
+    </linearGradient>
+    <linearGradient id="f035-slideShadow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3A2210" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#3A2210" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#3A2210" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Exhibit B: Balance Scale, Silver & Stone Weights -->
+    <linearGradient id="f035-woodPost" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5A34"/>
+      <stop offset="32%" stop-color="#6E4323"/>
+      <stop offset="72%" stop-color="#4E2E16"/>
+      <stop offset="100%" stop-color="#3A200E"/>
+    </linearGradient>
+    <linearGradient id="f035-bronzeBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2CA78"/>
+      <stop offset="38%" stop-color="#D9A34A"/>
+      <stop offset="78%" stop-color="#A47224"/>
+      <stop offset="100%" stop-color="#7A5114"/>
+    </linearGradient>
+    <linearGradient id="f035-bronzePan" x1="0.08" y1="0" x2="0.92" y2="1">
+      <stop offset="0%" stop-color="#E8BD68"/>
+      <stop offset="38%" stop-color="#C68E35"/>
+      <stop offset="78%" stop-color="#94651D"/>
+      <stop offset="100%" stop-color="#6B4611"/>
+    </linearGradient>
+    <linearGradient id="f035-panInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#754D15"/>
+      <stop offset="100%" stop-color="#B07D2B"/>
+    </linearGradient>
+    <linearGradient id="f035-silverMetal" x1="0.1" y1="0.1" x2="0.9" y2="0.9">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="30%" stop-color="#DDE4EA"/>
+      <stop offset="62%" stop-color="#9AA6B2"/>
+      <stop offset="88%" stop-color="#636F7A"/>
+      <stop offset="100%" stop-color="#B7C2CC"/>
+    </linearGradient>
+    <radialGradient id="f035-stoneWeight" cx="32%" cy="26%" r="72%">
+      <stop offset="0%" stop-color="#707880"/>
+      <stop offset="35%" stop-color="#444A52"/>
+      <stop offset="78%" stop-color="#25292E"/>
+      <stop offset="100%" stop-color="#14171A"/>
+    </radialGradient>
+
+    <!-- Exhibit C: Burning Kanesh House Cross-Section -->
+    <clipPath id="f035-kilnClip">
+      <rect x="652" y="142" width="272" height="202" rx="6"/>
+    </clipPath>
+    <linearGradient id="f035-fireSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#28201D"/>
+      <stop offset="48%" stop-color="#593023"/>
+      <stop offset="100%" stop-color="#A64428"/>
+    </linearGradient>
+    <radialGradient id="f035-kilnGlow" cx="50%" cy="28%" r="74%">
+      <stop offset="0%" stop-color="#F7BA4B" stop-opacity="0.95"/>
+      <stop offset="38%" stop-color="#D9682B" stop-opacity="0.88"/>
+      <stop offset="75%" stop-color="#7A3220" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#3E1E16" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="f035-mudWall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B87E52"/>
+      <stop offset="55%" stop-color="#C99265"/>
+      <stop offset="100%" stop-color="#8C5934"/>
+    </linearGradient>
+    <linearGradient id="f035-roofMud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B0825C"/>
+      <stop offset="100%" stop-color="#754D32"/>
+    </linearGradient>
+    <linearGradient id="f035-beamTimber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B3D1F"/>
+      <stop offset="55%" stop-color="#3E2010"/>
+      <stop offset="100%" stop-color="#1D110A"/>
+    </linearGradient>
+    <linearGradient id="f035-flameOuter" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#A63D2F"/>
+      <stop offset="55%" stop-color="#D95E26"/>
+      <stop offset="100%" stop-color="#F09A34"/>
+    </linearGradient>
+    <linearGradient id="f035-flameInner" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#F0952B"/>
+      <stop offset="60%" stop-color="#F9CA52"/>
+      <stop offset="100%" stop-color="#FFF2B8"/>
+    </linearGradient>
+    <linearGradient id="f035-ashLayer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#362F2C"/>
+      <stop offset="55%" stop-color="#221D1B"/>
+      <stop offset="100%" stop-color="#171312"/>
+    </linearGradient>
+    <linearGradient id="f035-earthCut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#78604B"/>
+      <stop offset="100%" stop-color="#524031"/>
+    </linearGradient>
+    <linearGradient id="f035-bakedClay" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E89A58"/>
+      <stop offset="55%" stop-color="#C96B3A"/>
+      <stop offset="100%" stop-color="#8E4322"/>
+    </linearGradient>
+    <linearGradient id="f035-sootFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1B1411" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#1B1411" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="f035-sootFadeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1B1411" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1B1411" stop-opacity="0"/>
+    </linearGradient>
+
+    <style>
+      #fig03-5 .bg { fill: url(#f035-bgGrad); }
+      #fig03-5 .plate-outer { fill: none; stroke: #D8CFC2; stroke-width: 1.5; }
+      #fig03-5 .plate-inner { fill: none; stroke: #E8E0D4; stroke-width: 0.9; }
+      #fig03-5 .title { font-family: Georgia, "Times New Roman", serif; font-size: 17.5px; font-weight: bold; fill: #241D18; }
+      #fig03-5 .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; fill: #5E5248; }
+      #fig03-5 .plate-tag { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.3px; fill: #8A4125; }
+      #fig03-5 .card { fill: url(#f035-cardGrad); stroke: #D8CFC2; stroke-width: 1.1; }
+      #fig03-5 .stage { fill: url(#f035-stageGrad); stroke: #E6DDD0; stroke-width: 0.9; }
+      #fig03-5 .badge-txt { font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: bold; fill: #FFFDF8; }
+      #fig03-5 .ctitle { font-family: Georgia, "Times New Roman", serif; font-size: 13.5px; font-weight: bold; fill: #241D18; }
+      #fig03-5 .cmeta { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10.5px; font-weight: 600; fill: #8A4125; }
+      #fig03-5 .cmeta-green { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10.5px; font-weight: 600; fill: #1E6A52; }
+      #fig03-5 .cmeta-crimson { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10.5px; font-weight: 600; fill: #A63D2F; }
+      #fig03-5 .body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10.8px; fill: #3B312A; }
+      #fig03-5 .body-bold { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10.8px; font-weight: 700; fill: #241D18; }
+      #fig03-5 .annot { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10.5px; font-weight: 600; fill: #4F4237; }
+      #fig03-5 .quote-box { fill: #FBF3E4; stroke: #E2D2B8; stroke-width: 1; }
+      #fig03-5 .quote-txt { font-family: Georgia, "Times New Roman", serif; font-size: 10.8px; font-style: italic; font-weight: bold; fill: #241D18; }
+      #fig03-5 .quote-src { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10.5px; fill: #5E5248; }
+      #fig03-5 .ladder-box { fill: #FBF3E4; stroke: #E2D2B8; stroke-width: 1; }
+      #fig03-5 .ladder-unit { font-family: Georgia, "Times New Roman", serif; font-size: 11.2px; font-weight: bold; fill: #241D18; }
+      #fig03-5 .ladder-val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10.5px; font-weight: 600; fill: #1E6A52; }
+      #fig03-5 .mult-pill { fill: #E3EFE9; stroke: #B7D4C7; stroke-width: 0.9; }
+      #fig03-5 .mult-txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10.5px; font-weight: 700; fill: #1E6A52; }
+      #fig03-5 .stat-num { font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: bold; fill: #A63D2F; }
+      #fig03-5 .leader { fill: none; stroke: #6E5D4E; stroke-width: 1.05; }
+      #fig03-5 .leader-dot { fill: #6E5D4E; }
+      #fig03-5 .step-circle { fill: #A63D2F; stroke: #FFFDF8; stroke-width: 1.1; }
+      #fig03-5 .step-num { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10.5px; font-weight: 700; fill: #FFFDF8; }
+      #fig03-5 .footer { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 10.5px; fill: #5E5248; }
+    </style>
+  </defs>
+
+  <!-- ==================== ARCHIVAL MUSEUM PLATE BASE ==================== -->
+  <rect class="bg" x="0" y="0" width="960" height="610" rx="8"/>
+  <rect class="plate-outer" x="8" y="8" width="944" height="594" rx="5"/>
+  <rect class="plate-inner" x="12" y="12" width="936" height="586" rx="3"/>
+
+  <!-- Header -->
+  <text class="title" x="26" y="38">Figure 3.6 · Sealed Clay Letters, Weighed Silver, and the Fire of 1835 BCE</text>
+  <rect x="716" y="20" width="218" height="22" rx="4" fill="#FBF3E4" stroke="#D8CFC2" stroke-width="1"/>
+  <text class="plate-tag" x="825" y="34.5" text-anchor="middle">FIELD PLATE · c. 1950–1835 BCE</text>
+  <text class="subtitle" x="26" y="58">Three artifacts that show how Assur's traders kept counts—and why their voices survive</text>
+  <line x1="26" y1="69" x2="934" y2="69" stroke="#D8CFC2" stroke-width="1.2"/>
+
+  <!-- ========================================================================= -->
+  <!-- EXHIBIT A: CRACKED CLAY ENVELOPE & PRIVATE LETTER                        -->
+  <!-- ========================================================================= -->
+  <g filter="url(#f035-cardShadow)">
+    <rect class="card" x="24" y="81" width="296" height="492" rx="7"/>
+  </g>
+  <circle cx="46" cy="105" r="11.5" fill="url(#f035-badgeTerra)" stroke="#70321B" stroke-width="0.8"/>
+  <text class="badge-txt" x="46" y="109" text-anchor="middle">A</text>
+  <text class="ctitle" x="65" y="104">Cracked Clay Envelope &amp; Letter</text>
+  <text class="cmeta" x="65" y="119">Tamper-evident mail · Kanesh archives</text>
+  <line x1="36" y1="130" x2="308" y2="130" stroke="#EBE3D7" stroke-width="1"/>
+
+  <!-- Exhibit A Illustration Stage -->
+  <rect class="stage" x="36" y="142" width="272" height="202" rx="6"/>
+
+  <!-- Tactile 3D Cracked Clay Envelope & Sliding Cuneiform Tablet -->
+  <g transform="translate(38, 146)">
+    <!-- Soft grounded specimen shadow -->
+    <ellipse cx="132" cy="158" rx="108" ry="18" fill="url(#f035-groundShadow)"/>
+
+    <!-- OUTER CRACKED CLAY ENVELOPE (left-back, tilted slightly) -->
+    <g transform="translate(16, 34) rotate(-6)" filter="url(#f035-objShadow)">
+      <!-- Bottom 3D thickness edge of envelope -->
+      <path d="M 6,96 C 6,104 14,108 26,108 L 118,108 C 122,102 126,95 128,89 L 114,94 L 14,94 Z" fill="url(#f035-envSide)" stroke="#52361D" stroke-width="1"/>
+      <!-- Dark hollow interior cavity visible on broken right end -->
+      <path d="M 104,10 L 128,16 L 136,54 L 126,95 L 100,98 L 94,54 Z" fill="url(#f035-envCavity)" stroke="#3D2411" stroke-width="1"/>
+      <!-- Main outer clay envelope face with jagged broken right edge -->
+      <path d="M 14,6 C 6,8 2,18 2,34 L 2,80 C 2,92 8,98 20,98 L 104,98 L 111,83 L 103,69 L 114,56 L 106,40 L 116,24 L 108,8 Z" fill="url(#f035-envOuter)" stroke="#5A3A1E" stroke-width="1.2"/>
+      <!-- Clay grain stipple overlay -->
+      <path d="M 14,6 C 6,8 2,18 2,34 L 2,80 C 2,92 8,98 20,98 L 104,98 L 111,83 L 103,69 L 114,56 L 106,40 L 116,24 L 108,8 Z" fill="url(#f035-clayGrain)"/>
+      <!-- Pale fractured cross-section rim along broken right edge -->
+      <path d="M 108,8 L 116,24 L 106,40 L 114,56 L 103,69 L 111,83 L 104,98 L 112,96 L 118,82 L 111,68 L 121,55 L 113,39 L 122,23 L 114,9 Z" fill="url(#f035-envBreak)" stroke="#6B4725" stroke-width="0.9"/>
+
+      <!-- Rolled Cylinder-Seal Impression Band across envelope -->
+      <path d="M 4,34 L 109,34 L 106,40 L 114,56 L 110,60 L 4,60 Z" fill="url(#f035-sealBand)" stroke="#7A532B" stroke-width="0.75"/>
+      <!-- Embossed relief frieze inside seal band -->
+      <g fill="#734C27" stroke="#F4E3C5" stroke-width="0.4" opacity="0.88">
+        <!-- Standing figure 1 -->
+        <circle cx="17" cy="41" r="2.2"/>
+        <path d="M 14,57 L 15.5,44 L 18.5,44 L 20,57 Z"/>
+        <line x1="18.5" y1="46" x2="23" y2="44" stroke="#734C27" stroke-width="1.1"/>
+        <!-- Crescent moon -->
+        <path d="M 28,39 A 3.2,3.2 0 1,0 32,42 A 2.4,2.4 0 1,1 28,39 Z"/>
+        <!-- Standing figure 2 -->
+        <circle cx="38" cy="41" r="2.2"/>
+        <path d="M 35,57 L 36.5,44 L 39.5,44 L 41,57 Z"/>
+        <!-- Seated figure on stool -->
+        <circle cx="56" cy="41.5" r="2.2"/>
+        <path d="M 52,57 L 53.5,45 L 58,45 L 60,52 L 62,57 L 58,57 L 57,53 L 52,53 Z"/>
+        <rect x="51" y="51" width="6" height="6" fill="none" stroke="#734C27" stroke-width="1"/>
+        <!-- Seal cuneiform column dividers -->
+        <line x1="70" y1="36.5" x2="70" y2="57.5" stroke="#6E4724" stroke-width="0.8"/>
+        <line x1="82" y1="36.5" x2="82" y2="57.5" stroke="#6E4724" stroke-width="0.8"/>
+        <line x1="94" y1="36.5" x2="94" y2="57.5" stroke="#6E4724" stroke-width="0.8"/>
+        <!-- Tiny seal wedges -->
+        <path d="M 73,40 L 79,40 M 75,40 L 75,45 M 73,48 L 79,48 M 74,52 L 78,54" stroke="#633F1E" stroke-width="0.9"/>
+        <path d="M 85,41 L 91,41 M 88,39 L 88,46 M 85,50 L 90,50 M 86,54 L 91,54" stroke="#633F1E" stroke-width="0.9"/>
+        <path d="M 97,40 L 103,40 M 99,45 L 104,45 M 98,51 L 103,51" stroke="#633F1E" stroke-width="0.9"/>
+      </g>
+      <!-- Address lines above & below seal band on envelope -->
+      <g stroke="#5C3A1C" stroke-width="0.95" stroke-linecap="round" opacity="0.72">
+        <line x1="14" y1="18" x2="94" y2="18"/>
+        <line x1="14" y1="26" x2="86" y2="26"/>
+        <line x1="14" y1="73" x2="90" y2="73"/>
+        <line x1="14" y1="82" x2="82" y2="82"/>
+      </g>
+      <!-- Hairline fracture cracks radiating left from break -->
+      <path d="M 106,40 L 95,43 L 88,39" fill="none" stroke="#4D2F16" stroke-width="0.9"/>
+      <path d="M 103,69 L 92,72 L 85,78" fill="none" stroke="#4D2F16" stroke-width="0.85"/>
+    </g>
+
+    <!-- INNER CUNEIFORM TABLET (sliding out to the right-front) -->
+    <g transform="translate(118, 46) rotate(3)" filter="url(#f035-objShadow)">
+      <!-- 3D bottom & right pillow thickness -->
+      <path d="M 8,86 C 8,92 14,96 24,96 L 106,96 C 115,96 121,90 121,82 L 121,18 C 121,11 116,6 110,6 L 114,14 L 114,84 C 114,89 109,91 102,91 L 18,91 Z" fill="url(#f035-tabletEdge)" stroke="#5A3A1E" stroke-width="1"/>
+      <!-- Main rounded pillow face -->
+      <rect x="4" y="2" width="112" height="88" rx="11" fill="url(#f035-tabletFace)" stroke="#6B4726" stroke-width="1.2"/>
+      <rect x="4" y="2" width="112" height="88" rx="11" fill="url(#f035-clayGrain)"/>
+      <!-- Cast shadow from broken envelope jacket onto left edge of emerging tablet -->
+      <path d="M 4,13 C 4,6 9,2 16,2 L 22,2 L 22,90 L 16,90 C 9,90 4,85 4,79 Z" fill="url(#f035-slideShadow)"/>
+      <!-- Subtle top-left bevel highlight -->
+      <path d="M 15,6 L 105,6" stroke="#FFF4DC" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/>
+
+      <!-- Crisp horizontal ruling lines + wedge-shaped cuneiform impressions -->
+      <g stroke="#B8905E" stroke-width="0.6" opacity="0.65">
+        <line x1="13" y1="21" x2="107" y2="21"/>
+        <line x1="13" y1="33" x2="107" y2="33"/>
+        <line x1="13" y1="45" x2="107" y2="45"/>
+        <line x1="13" y1="57" x2="107" y2="57"/>
+        <line x1="13" y1="69" x2="107" y2="69"/>
+        <line x1="13" y1="80" x2="107" y2="80"/>
+      </g>
+      <!-- Authentic triangular wedge strokes -->
+      <g fill="#4E3118" stroke="#4E3118" stroke-width="0.7" stroke-linecap="round">
+        <!-- Row 1 -->
+        <polygon points="15,12 19,14 15,16"/> <line x1="17" y1="14" x2="25" y2="14"/>
+        <polygon points="28,11 31,11 29.5,15"/> <line x1="29.5" y1="13" x2="29.5" y2="18"/>
+        <polygon points="35,12 39,14 35,16"/> <line x1="37" y1="14" x2="46" y2="14"/>
+        <polygon points="50,11 53,11 51.5,15"/> <polygon points="55,11 58,11 56.5,15"/>
+        <polygon points="62,12 66,14 62,16"/> <line x1="64" y1="14" x2="74" y2="14"/>
+        <polygon points="78,12 81,15 77,16"/> <polygon points="84,11 87,11 85.5,16"/>
+        <polygon points="91,12 95,14 91,16"/> <line x1="93" y1="14" x2="103" y2="14"/>
+        <!-- Row 2 -->
+        <polygon points="15,24 18,24 16.5,29"/> <polygon points="21,24 25,26 21,28"/> <line x1="23" y1="26" x2="32" y2="26"/>
+        <polygon points="36,24 39,27 35,28"/> <polygon points="43,24 47,26 43,28"/> <line x1="45" y1="26" x2="54" y2="26"/>
+        <polygon points="58,23 61,23 59.5,29"/> <polygon points="64,24 68,26 64,28"/>
+        <polygon points="72,24 76,26 72,28"/> <line x1="74" y1="26" x2="84" y2="26"/>
+        <polygon points="88,23 91,23 89.5,29"/> <polygon points="94,24 98,26 94,28"/> <line x1="96" y1="26" x2="104" y2="26"/>
+        <!-- Row 3 -->
+        <polygon points="15,36 19,38 15,40"/> <line x1="17" y1="38" x2="27" y2="38"/>
+        <polygon points="31,35 34,35 32.5,41"/> <polygon points="37,35 40,35 38.5,41"/>
+        <polygon points="44,36 48,38 44,40"/> <line x1="46" y1="38" x2="57" y2="38"/>
+        <polygon points="61,36 64,39 60,40"/> <polygon points="68,36 72,38 68,40"/> <line x1="70" y1="38" x2="80" y2="38"/>
+        <polygon points="84,35 87,35 85.5,41"/> <polygon points="91,36 95,38 91,40"/> <line x1="93" y1="38" x2="102" y2="38"/>
+        <!-- Row 4 -->
+        <polygon points="15,48 18,51 14,52"/> <polygon points="22,48 26,50 22,52"/> <line x1="24" y1="50" x2="34" y2="50"/>
+        <polygon points="38,47 41,47 39.5,53"/> <polygon points="45,48 49,50 45,52"/> <line x1="47" y1="50" x2="56" y2="50"/>
+        <polygon points="60,48 64,50 60,52"/> <line x1="62" y1="50" x2="71" y2="50"/>
+        <polygon points="75,47 78,47 76.5,53"/> <polygon points="81,47 84,47 82.5,53"/>
+        <polygon points="88,48 92,50 88,52"/> <line x1="90" y1="50" x2="101" y2="50"/>
+        <!-- Row 5 -->
+        <polygon points="15,60 19,62 15,64"/> <line x1="17" y1="62" x2="26" y2="62"/>
+        <polygon points="30,60 33,63 29,64"/> <polygon points="37,59 40,59 38.5,65"/>
+        <polygon points="44,60 48,62 44,64"/> <line x1="46" y1="62" x2="57" y2="62"/>
+        <polygon points="62,60 66,62 62,64"/> <polygon points="70,59 73,59 71.5,65"/>
+        <polygon points="77,60 81,62 77,64"/> <line x1="79" y1="62" x2="90" y2="62"/>
+        <polygon points="94,60 97,63 93,64"/>
+        <!-- Row 6 -->
+        <polygon points="15,72 18,72 16.5,77"/> <polygon points="22,72 26,74 22,76"/> <line x1="24" y1="74" x2="34" y2="74"/>
+        <polygon points="39,72 43,74 39,76"/> <line x1="41" y1="74" x2="51" y2="74"/>
+        <polygon points="56,72 59,75 55,76"/> <polygon points="64,72 68,74 64,76"/> <line x1="66" y1="74" x2="77" y2="74"/>
+        <polygon points="82,71 85,71 83.5,77"/>
+      </g>
+    </g>
+
+    <!-- Broken clay envelope shards on the ground -->
+    <g filter="url(#f035-smallShadow)">
+      <polygon points="104,154 119,149 124,158 111,163" fill="url(#f035-envBreak)" stroke="#6B4725" stroke-width="0.9"/>
+      <polygon points="84,159 95,155 98,163 87,165" fill="url(#f035-envOuter)" stroke="#6B4725" stroke-width="0.8"/>
+      <polygon points="131,161 141,158 144,164 134,166" fill="url(#f035-envBreak)" stroke="#6B4725" stroke-width="0.8"/>
+    </g>
+
+    <!-- Clean Leader Callouts inside Exhibit A stage -->
+    <path class="leader" d="M 62,22 L 62,58"/>
+    <circle class="leader-dot" cx="62" cy="58" r="2.3"/>
+    <text class="annot" x="10" y="18">Rolled cylinder seal</text>
+
+    <path class="leader" d="M 162,22 L 134,22 L 126,44"/>
+    <circle class="leader-dot" cx="126" cy="44" r="2.3"/>
+    <text class="annot" x="166" y="25">Cracked jacket</text>
+
+    <path class="leader" d="M 192,169 L 192,144"/>
+    <circle class="leader-dot" cx="192" cy="144" r="2.3"/>
+    <text class="annot" x="148" y="184">Inner clay letter</text>
+  </g>
+
+  <!-- Exhibit A Mechanism & Two Voices -->
+  <text class="body" x="38" y="362">No one could alter a number without</text>
+  <text class="body" x="38" y="377">smashing the outer clay jacket and its seal.</text>
+
+  <!-- Voice 1: Taram-Kubi -->
+  <rect class="quote-box" x="36" y="391" width="272" height="78" rx="5"/>
+  <rect x="36" y="391" width="4" height="78" rx="2" fill="#B85D3B"/>
+  <text class="quote-src" x="48" y="407"><tspan font-weight="700" fill="#241D18">Tarām-Kūbi</tspan> to husband Innaya (famine)</text>
+  <text class="quote-txt" x="48" y="425">“not thought to leave even</text>
+  <text class="quote-txt" x="48" y="440">a liter of barley”</text>
+  <text class="quote-src" x="48" y="458">Clay letter CCT 3, 4 · British Museum</text>
+
+  <!-- Voice 2: Imdi-ilum's sisters -->
+  <rect class="quote-box" x="36" y="479" width="272" height="82" rx="5"/>
+  <rect x="36" y="479" width="4" height="82" rx="2" fill="#B85D3B"/>
+  <text class="quote-src" x="48" y="495"><tspan font-weight="700" fill="#241D18">Imdī-ilum's sisters</tspan> warning from Assur</text>
+  <text class="quote-txt" x="48" y="513">“you love money so much that</text>
+  <text class="quote-txt" x="48" y="528">you despise your own life”</text>
+  <text class="quote-src" x="48" y="547">Clay letter AO 7054 · Musée du Louvre</text>
+
+
+  <!-- ========================================================================= -->
+  <!-- EXHIBIT B: PRE-COINAGE BALANCE SCALE & STONE WEIGHTS                      -->
+  <!-- ========================================================================= -->
+  <g filter="url(#f035-cardShadow)">
+    <rect class="card" x="332" y="81" width="296" height="492" rx="7"/>
+  </g>
+  <circle cx="354" cy="105" r="11.5" fill="url(#f035-badgeGreen)" stroke="#104030" stroke-width="0.8"/>
+  <text class="badge-txt" x="354" y="109" text-anchor="middle">B</text>
+  <text class="ctitle" x="373" y="104">Balance Scale &amp; Stone Weights</text>
+  <text class="cmeta-green" x="373" y="119">Pre-coinage silver · weighed on every deal</text>
+  <line x1="344" y1="130" x2="616" y2="130" stroke="#EBE3D7" stroke-width="1"/>
+
+  <!-- Exhibit B Illustration Stage -->
+  <rect class="stage" x="344" y="142" width="272" height="202" rx="6"/>
+
+  <!-- Tactile Two-Pan Balance Scale with Silver & Stone Weights -->
+  <g transform="translate(344, 142)">
+    <!-- Soft grounded shadow beneath pedestal and hanging pans -->
+    <ellipse cx="136" cy="175" rx="88" ry="11" fill="url(#f035-groundShadow)"/>
+
+    <!-- Pedestal Base & Upright Wooden Stand -->
+    <g filter="url(#f035-objShadow)">
+      <!-- Stepped carved wood plinth -->
+      <path d="M 96,174 L 176,174 L 170,164 L 102,164 Z" fill="url(#f035-woodPost)" stroke="#2A170A" stroke-width="1"/>
+      <rect x="114" y="156" width="44" height="8" rx="2" fill="url(#f035-woodPost)" stroke="#2A170A" stroke-width="0.9"/>
+      <!-- Turned central column -->
+      <path d="M 130,156 L 132,48 L 140,48 L 142,156 Z" fill="url(#f035-woodPost)" stroke="#2A170A" stroke-width="1"/>
+      <!-- Subtle wood grain highlights -->
+      <line x1="134" y1="62" x2="133.5" y2="152" stroke="#A6744B" stroke-width="0.65" opacity="0.45"/>
+      <!-- Decorative bronze collar rings -->
+      <rect x="129.5" y="138" width="13" height="4.5" rx="1.5" fill="url(#f035-bronzeBeam)" stroke="#6B4611" stroke-width="0.7"/>
+      <rect x="130.5" y="54" width="11" height="4" rx="1.5" fill="url(#f035-bronzeBeam)" stroke="#6B4611" stroke-width="0.7"/>
+      <!-- Top bronze fulcrum fork & pointer housing -->
+      <path d="M 129,48 C 127,36 128,28 136,24 C 144,28 145,36 143,48 Z" fill="url(#f035-bronzeBeam)" stroke="#63400E" stroke-width="1"/>
+      <path d="M 133,44 L 133,31 C 133,28 139,28 139,31 L 139,44 Z" fill="#FAF5EC" stroke="#63400E" stroke-width="0.8"/>
+      <!-- Finial suspension ring at top of housing -->
+      <circle cx="136" cy="21" r="2.8" fill="none" stroke="#8C5F1C" stroke-width="1.3"/>
+    </g>
+
+    <!-- Horizontal Bronze Balance Beam & Center Pointer Tongue -->
+    <g filter="url(#f035-smallShadow)">
+      <!-- Central upward pointer needle (perfectly vertical = balanced) -->
+      <polygon points="134.5,45 137.5,45 136,28" fill="#A63D2F" stroke="#5E1F16" stroke-width="0.6"/>
+      <!-- Tapered bronze beam -->
+      <path d="M 46,47 L 136,43 L 226,47 L 226,51 L 136,52 L 46,51 Z" fill="url(#f035-bronzeBeam)" stroke="#63400E" stroke-width="1"/>
+      <!-- Center pivot pin -->
+      <circle cx="136" cy="48" r="4.2" fill="url(#f035-bronzeBeam)" stroke="#5A390B" stroke-width="1"/>
+      <circle cx="135" cy="47" r="1.4" fill="#FFF3C8"/>
+      <!-- End suspension rings -->
+      <circle cx="48" cy="51.5" r="3.8" fill="none" stroke="#855A18" stroke-width="1.6"/>
+      <circle cx="224" cy="51.5" r="3.8" fill="none" stroke="#855A18" stroke-width="1.6"/>
+    </g>
+
+    <!-- LEFT PAN: Braided cords + Silver Rings & Hacksilver Scraps -->
+    <g>
+      <!-- Suspension cords -->
+      <line x1="48" y1="55" x2="18" y2="128" stroke="#6E5336" stroke-width="1.15"/>
+      <line x1="48" y1="55" x2="48" y2="132" stroke="#8C6D4B" stroke-width="0.95" stroke-dasharray="2.5,1.5"/>
+      <line x1="48" y1="55" x2="78" y2="128" stroke="#6E5336" stroke-width="1.15"/>
+      <!-- Back interior of concave bronze pan -->
+      <ellipse cx="48" cy="128" rx="31" ry="6.5" fill="url(#f035-panInner)" stroke="#5E3C0C" stroke-width="1"/>
+      <!-- Coiled Silver Rings & Cut Silver Scraps piled in pan -->
+      <g filter="url(#f035-smallShadow)">
+        <!-- Cut silver ingot scraps -->
+        <polygon points="32,126 42,120 51,123 47,129 34,129" fill="url(#f035-silverMetal)" stroke="#4A545E" stroke-width="0.8"/>
+        <polygon points="50,127 61,121 67,125 62,130 51,130" fill="url(#f035-silverMetal)" stroke="#4A545E" stroke-width="0.8"/>
+        <!-- Coiled silver rings -->
+        <ellipse cx="38" cy="122" rx="9" ry="5" fill="none" stroke="url(#f035-silverMetal)" stroke-width="3.2"/>
+        <ellipse cx="38" cy="122" rx="9" ry="5" fill="none" stroke="#4D5761" stroke-width="0.6"/>
+        <ellipse cx="53" cy="120" rx="9.5" ry="5.2" fill="none" stroke="url(#f035-silverMetal)" stroke-width="3.4"/>
+        <ellipse cx="53" cy="120" rx="9.5" ry="5.2" fill="none" stroke="#4D5761" stroke-width="0.6"/>
+        <ellipse cx="45" cy="115" rx="8.5" ry="4.6" fill="none" stroke="url(#f035-silverMetal)" stroke-width="3.2"/>
+        <ellipse cx="45" cy="115" rx="8.5" ry="4.6" fill="none" stroke="#4D5761" stroke-width="0.6"/>
+        <!-- Cut silver scrap piece -->
+        <polygon points="60,117 65,115 67,120 62,121" fill="#F2F6FA" stroke="#535D66" stroke-width="0.7"/>
+      </g>
+      <!-- Front curved bowl of bronze pan -->
+      <path d="M 17,128 C 22,143 74,143 79,128 C 66,133 30,133 17,128 Z" fill="url(#f035-bronzePan)" stroke="#5E3C0C" stroke-width="1"/>
+      <path d="M 24,132 C 36,136 60,136 72,132" fill="none" stroke="#F7D98B" stroke-width="0.9" opacity="0.65"/>
+    </g>
+
+    <!-- RIGHT PAN: Braided cords + Dark Stone Weights (Duck & Barrel Weights) -->
+    <g>
+      <!-- Suspension cords -->
+      <line x1="224" y1="55" x2="194" y2="128" stroke="#6E5336" stroke-width="1.15"/>
+      <line x1="224" y1="55" x2="224" y2="132" stroke="#8C6D4B" stroke-width="0.95" stroke-dasharray="2.5,1.5"/>
+      <line x1="224" y1="55" x2="254" y2="128" stroke="#6E5336" stroke-width="1.15"/>
+      <!-- Back interior of concave bronze pan -->
+      <ellipse cx="224" cy="128" rx="31" ry="6.5" fill="url(#f035-panInner)" stroke="#5E3C0C" stroke-width="1"/>
+      <!-- Polished Dark Hematite / Basalt Stone Weights -->
+      <g filter="url(#f035-smallShadow)">
+        <!-- Classic Mesopotamian sleeping-duck stone weight -->
+        <path d="M 205,127 C 204,115 212,107 224,107 C 234,107 241,114 242,127 Z" fill="url(#f035-stoneWeight)" stroke="#111417" stroke-width="0.9"/>
+        <!-- Tucked duck head/neck carved on top-left -->
+        <path d="M 213,113 C 216,109 224,109 229,112 C 224,115 216,116 213,113 Z" fill="#5B636B" stroke="#181C20" stroke-width="0.7"/>
+        <path d="M 212,118 C 218,113 229,113 235,117" fill="none" stroke="#9AA3AC" stroke-width="0.8" opacity="0.5"/>
+        <!-- Smaller barrel-shaped stone weights beside it -->
+        <ellipse cx="243" cy="123" rx="6.5" ry="4.5" fill="url(#f035-stoneWeight)" stroke="#111417" stroke-width="0.8"/>
+        <ellipse cx="204" cy="124" rx="5.2" ry="3.8" fill="url(#f035-stoneWeight)" stroke="#111417" stroke-width="0.8"/>
+      </g>
+      <!-- Front curved bowl of bronze pan -->
+      <path d="M 193,128 C 198,143 250,143 255,128 C 242,133 206,133 193,128 Z" fill="url(#f035-bronzePan)" stroke="#5E3C0C" stroke-width="1"/>
+      <path d="M 200,132 C 212,136 236,136 248,132" fill="none" stroke="#F7D98B" stroke-width="0.9" opacity="0.65"/>
+    </g>
+
+    <!-- Clean Callouts inside Exhibit B stage -->
+    <text class="annot" x="136" y="14" text-anchor="middle">Centered pointer = equal weight</text>
+    <text class="annot" x="50" y="158" text-anchor="middle">Silver rings</text>
+    <text class="annot" x="50" y="171" text-anchor="middle">&amp; cut scraps</text>
+    <text class="annot" x="224" y="158" text-anchor="middle">Dark stone</text>
+    <text class="annot" x="224" y="171" text-anchor="middle">weights</text>
+    <rect x="78" y="180" width="116" height="17" rx="8.5" fill="#EDE4D4" stroke="#D5C7B2" stroke-width="0.8"/>
+    <text class="annot" x="136" y="192" text-anchor="middle">No coins existed yet</text>
+  </g>
+
+  <!-- Exhibit B Mechanism & Weight Ladder -->
+  <text class="body" x="346" y="362">Before coins, traders weighed silver scraps</text>
+  <text class="body" x="346" y="377">against standard stone weights on every deal.</text>
+
+  <!-- 3-Tier Visual Silver Weight Ladder -->
+  <rect class="ladder-box" x="344" y="391" width="272" height="170" rx="5"/>
+  <text class="body-bold" x="356" y="409">Assur–Kanesh Weight Ladder (Base-60)</text>
+  <line x1="356" y1="416" x2="604" y2="416" stroke="#E2D2B8" stroke-width="1"/>
+
+  <!-- Tier 1: Shekel -->
+  <g transform="translate(356, 424)">
+    <ellipse cx="16" cy="17" rx="6.5" ry="4.5" fill="url(#f035-stoneWeight)" stroke="#14171A" stroke-width="0.7"/>
+    <text class="ladder-unit" x="38" y="14">1 shekel</text>
+    <text class="ladder-val" x="38" y="29">≈ 8.3 g  (&lt; 1/3 oz)</text>
+    <rect class="mult-pill" x="194" y="8" width="54" height="19" rx="9.5"/>
+    <text class="mult-txt" x="221" y="21" text-anchor="middle">1×</text>
+  </g>
+  <line x1="356" y1="464" x2="604" y2="464" stroke="#EAE0CE" stroke-width="0.9"/>
+
+  <!-- Tier 2: Mina -->
+  <g transform="translate(356, 471)">
+    <path d="M 6,24 C 6,15 11,10 17,10 C 23,10 27,15 27,24 Z" fill="url(#f035-stoneWeight)" stroke="#14171A" stroke-width="0.8"/>
+    <text class="ladder-unit" x="38" y="14">1 mina = 60 shekels</text>
+    <text class="ladder-val" x="38" y="29">≈ 500 g  (~1.1 lb)</text>
+    <rect class="mult-pill" x="194" y="8" width="54" height="19" rx="9.5"/>
+    <text class="mult-txt" x="221" y="21" text-anchor="middle">60×</text>
+  </g>
+  <line x1="356" y1="511" x2="604" y2="511" stroke="#EAE0CE" stroke-width="0.9"/>
+
+  <!-- Tier 3: Talent -->
+  <g transform="translate(356, 518)">
+    <path d="M 2,29 C 2,14 9,7 17,7 C 25,7 32,14 32,29 Z" fill="url(#f035-stoneWeight)" stroke="#14171A" stroke-width="0.9"/>
+    <path d="M 9,15 C 14,11 20,11 25,15" fill="none" stroke="#8C96A0" stroke-width="0.8" opacity="0.55"/>
+    <text class="ladder-unit" x="38" y="14">1 talent = 60 minas</text>
+    <text class="ladder-val" x="38" y="29">≈ 30 kg  (~66 lb)</text>
+    <rect class="mult-pill" x="194" y="8" width="54" height="19" rx="9.5"/>
+    <text class="mult-txt" x="221" y="21" text-anchor="middle">3,600×</text>
+  </g>
+
+
+  <!-- ========================================================================= -->
+  <!-- EXHIBIT C: THE ACCIDENTAL KILN (c. 1835 BCE FIRE CROSS-SECTION)           -->
+  <!-- ========================================================================= -->
+  <g filter="url(#f035-cardShadow)">
+    <rect class="card" x="640" y="81" width="296" height="492" rx="7"/>
+  </g>
+  <circle cx="662" cy="105" r="11.5" fill="url(#f035-badgeCrimson)" stroke="#611E15" stroke-width="0.8"/>
+  <text class="badge-txt" x="662" y="109" text-anchor="middle">C</text>
+  <text class="ctitle" x="681" y="104">The Accidental Kiln</text>
+  <text class="cmeta-crimson" x="681" y="119">Kanesh house fire · c. 1835 BCE</text>
+  <line x1="652" y1="130" x2="924" y2="130" stroke="#EBE3D7" stroke-width="1"/>
+
+  <!-- Exhibit C Architectural Cross-Section Viewport -->
+  <g clip-path="url(#f035-kilnClip)">
+    <!-- Smoky Fire Sky Backdrop -->
+    <rect x="652" y="142" width="272" height="202" fill="url(#f035-fireSky)"/>
+
+    <!-- Rising Organic Smoke Plumes -->
+    <g fill="#211B19" opacity="0.58">
+      <circle cx="728" cy="158" r="22"/>
+      <circle cx="758" cy="148" r="28"/>
+      <circle cx="792" cy="154" r="30"/>
+      <circle cx="826" cy="146" r="26"/>
+      <circle cx="854" cy="160" r="20"/>
+    </g>
+
+    <!-- Interior Chamber Radiant Kiln Glow -->
+    <rect x="686" y="196" width="204" height="126" fill="url(#f035-kilnGlow)"/>
+
+    <!-- Subtle Radiating Heat Waves descending onto archive -->
+    <g fill="none" stroke="#FFE196" stroke-width="1.1" stroke-linecap="round" opacity="0.38">
+      <path d="M 730,224 Q 735,231 730,238 Q 725,245 730,252"/>
+      <path d="M 792,238 Q 797,246 792,254 Q 787,262 792,270"/>
+      <path d="M 848,224 Q 853,231 848,238 Q 843,245 848,252"/>
+    </g>
+
+    <!-- Left Cut Mudbrick Wall -->
+    <rect x="652" y="180" width="34" height="142" fill="url(#f035-mudWall)" stroke="#4A2E1A" stroke-width="1"/>
+    <!-- Soot staining on inner left wall face -->
+    <rect x="676" y="180" width="10" height="72" fill="url(#f035-sootFade)"/>
+    <!-- Mudbrick courses on left wall -->
+    <g stroke="#6E4427" stroke-width="0.7" opacity="0.65">
+      <line x1="652" y1="194" x2="686" y2="194"/>
+      <line x1="652" y1="208" x2="686" y2="208"/>
+      <line x1="652" y1="222" x2="686" y2="222"/>
+      <line x1="652" y1="236" x2="686" y2="236"/>
+      <line x1="652" y1="250" x2="686" y2="250"/>
+      <line x1="652" y1="264" x2="686" y2="264"/>
+      <line x1="652" y1="278" x2="686" y2="278"/>
+      <line x1="652" y1="292" x2="686" y2="292"/>
+      <line x1="652" y1="306" x2="686" y2="306"/>
+      <line x1="669" y1="180" x2="669" y2="194"/>
+      <line x1="661" y1="194" x2="661" y2="208"/>
+      <line x1="676" y1="194" x2="676" y2="208"/>
+      <line x1="668" y1="208" x2="668" y2="222"/>
+      <line x1="662" y1="222" x2="662" y2="236"/>
+      <line x1="675" y1="236" x2="675" y2="250"/>
+      <line x1="664" y1="250" x2="664" y2="264"/>
+      <line x1="673" y1="264" x2="673" y2="278"/>
+      <line x1="663" y1="278" x2="663" y2="292"/>
+      <line x1="674" y1="292" x2="674" y2="306"/>
+    </g>
+
+    <!-- Right Cut Mudbrick Wall -->
+    <rect x="890" y="180" width="34" height="142" fill="url(#f035-mudWall)" stroke="#4A2E1A" stroke-width="1"/>
+    <!-- Soot staining on inner right wall face -->
+    <rect x="890" y="180" width="10" height="72" fill="url(#f035-sootFadeR)"/>
+    <!-- Mudbrick courses on right wall -->
+    <g stroke="#6E4427" stroke-width="0.7" opacity="0.65">
+      <line x1="890" y1="194" x2="924" y2="194"/>
+      <line x1="890" y1="208" x2="924" y2="208"/>
+      <line x1="890" y1="222" x2="924" y2="222"/>
+      <line x1="890" y1="236" x2="924" y2="236"/>
+      <line x1="890" y1="250" x2="924" y2="250"/>
+      <line x1="890" y1="264" x2="924" y2="264"/>
+      <line x1="890" y1="278" x2="924" y2="278"/>
+      <line x1="890" y1="292" x2="924" y2="292"/>
+      <line x1="890" y1="306" x2="924" y2="306"/>
+      <line x1="907" y1="180" x2="907" y2="194"/>
+      <line x1="899" y1="194" x2="899" y2="208"/>
+      <line x1="914" y1="208" x2="914" y2="222"/>
+      <line x1="902" y1="222" x2="902" y2="236"/>
+      <line x1="912" y1="236" x2="912" y2="250"/>
+      <line x1="900" y1="250" x2="900" y2="264"/>
+      <line x1="911" y1="264" x2="911" y2="278"/>
+      <line x1="901" y1="278" x2="901" y2="292"/>
+      <line x1="912" y1="292" x2="912" y2="306"/>
+    </g>
+
+    <!-- Interior Archive Shelf & Clay Storage Jars with Clay Tablets -->
+    <rect x="694" y="246" width="66" height="58" fill="#4A2717" stroke="#2B150B" stroke-width="1"/>
+    <line x1="694" y1="265" x2="760" y2="265" stroke="#2B150B" stroke-width="2.2"/>
+    <line x1="694" y1="284" x2="760" y2="284" stroke="#2B150B" stroke-width="2.2"/>
+    <!-- Stacked clay tablets on shelves baking orange-terracotta -->
+    <g fill="url(#f035-bakedClay)" stroke="#5E2A12" stroke-width="0.65">
+      <rect x="699" y="251" width="9" height="12" rx="1.5"/>
+      <rect x="710" y="250" width="9" height="13" rx="1.5"/>
+      <rect x="721" y="252" width="9" height="11" rx="1.5"/>
+      <rect x="733" y="250" width="9" height="13" rx="1.5"/>
+      <rect x="745" y="252" width="9" height="11" rx="1.5"/>
+      <rect x="699" y="270" width="10" height="12" rx="1.5"/>
+      <rect x="711" y="269" width="9" height="13" rx="1.5"/>
+      <rect x="722" y="270" width="10" height="12" rx="1.5"/>
+      <rect x="735" y="271" width="9" height="11" rx="1.5"/>
+      <rect x="746" y="269" width="9" height="13" rx="1.5"/>
+      <rect x="700" y="289" width="9" height="12" rx="1.5"/>
+      <rect x="711" y="288" width="9" height="13" rx="1.5"/>
+      <rect x="723" y="290" width="9" height="11" rx="1.5"/>
+      <rect x="736" y="289" width="10" height="12" rx="1.5"/>
+    </g>
+
+    <!-- Terracotta Archive Jar & Spilled Tablets (right side of room) -->
+    <path d="M 838,266 C 832,276 832,296 840,305 L 872,305 C 880,296 880,276 874,266 Z" fill="#9E5632" stroke="#4D2614" stroke-width="1"/>
+    <ellipse cx="856" cy="266" rx="14" ry="4" fill="#5E2F18" stroke="#4D2614" stroke-width="0.8"/>
+    <g fill="url(#f035-bakedClay)" stroke="#5E2A12" stroke-width="0.7">
+      <rect x="846" y="258" width="9" height="11" rx="1.5" transform="rotate(-12 850 264)"/>
+      <rect x="857" y="257" width="9" height="11" rx="1.5" transform="rotate(9 861 263)"/>
+      <rect x="774" y="295" width="14" height="9" rx="1.5" transform="rotate(-8 781 299)"/>
+      <rect x="791" y="297" width="14" height="9" rx="1.5" transform="rotate(6 798 301)"/>
+      <rect x="808" y="294" width="14" height="9" rx="1.5" transform="rotate(-4 815 298)"/>
+    </g>
+
+    <!-- Packed-Mud Roof Slab Layers cracking above timber beams -->
+    <path d="M 652,172 L 690,172 L 774,200 L 768,208 L 686,181 L 652,181 Z" fill="url(#f035-roofMud)" stroke="#4A2E1A" stroke-width="0.9"/>
+    <path d="M 924,172 L 886,172 L 802,200 L 808,208 L 890,181 L 924,181 Z" fill="url(#f035-roofMud)" stroke="#4A2E1A" stroke-width="0.9"/>
+    <!-- Falling roof mud chunks -->
+    <polygon points="776,228 786,225 789,233 779,235" fill="#7D5436" stroke="#3B2313" stroke-width="0.7"/>
+    <polygon points="802,235 811,231 814,238 804,240" fill="#6E472C" stroke="#3B2313" stroke-width="0.7"/>
+
+    <!-- Collapsing Flaming Wooden Roof Beams -->
+    <path d="M 678,180 L 796,216 L 790,231 L 674,193 Z" fill="url(#f035-beamTimber)" stroke="#170D07" stroke-width="1"/>
+    <path d="M 898,180 L 784,218 L 790,232 L 902,193 Z" fill="url(#f035-beamTimber)" stroke="#170D07" stroke-width="1"/>
+    <!-- Glowing ember cracks on snapped beams -->
+    <path d="M 762,212 L 784,220 M 802,218 L 824,210" stroke="#F7A73B" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Layered Organic Flames rising from collapsing beams -->
+    <g>
+      <path d="M 702,192 C 696,176 709,169 711,155 C 718,164 720,171 726,164 C 728,176 730,186 724,197 Z" fill="url(#f035-flameOuter)"/>
+      <path d="M 744,205 C 736,184 751,168 758,149 C 766,163 771,173 776,164 C 782,180 784,196 774,211 Z" fill="url(#f035-flameOuter)"/>
+      <path d="M 786,213 C 781,188 798,164 807,145 C 815,162 820,171 825,163 C 831,181 831,197 818,213 Z" fill="url(#f035-flameOuter)"/>
+      <path d="M 838,199 C 835,180 849,168 856,154 C 864,167 873,181 865,197 Z" fill="url(#f035-flameOuter)"/>
+      <!-- Inner hot yellow-white flame cores -->
+      <path d="M 753,205 C 749,192 758,180 762,167 C 768,179 773,193 767,207 Z" fill="url(#f035-flameInner)"/>
+      <path d="M 796,211 C 793,195 803,180 809,165 C 815,179 821,195 813,211 Z" fill="url(#f035-flameInner)"/>
+      <path d="M 709,192 C 708,182 713,175 715,167 C 719,175 722,184 717,194 Z" fill="url(#f035-flameInner)"/>
+      <!-- Floating fire sparks -->
+      <circle cx="734" cy="161" r="1.6" fill="#FFE082"/>
+      <circle cx="784" cy="155" r="1.4" fill="#FFD166"/>
+      <circle cx="834" cy="159" r="1.7" fill="#FFE082"/>
+      <circle cx="868" cy="151" r="1.3" fill="#F7A73B"/>
+      <circle cx="776" cy="147" r="1.1" fill="#FFF2B8"/>
+    </g>
+
+    <!-- Black Ash & Rubble Sealing Layer across Floor -->
+    <path d="M 686,304 C 712,299 742,306 772,302 C 802,298 836,306 890,301 L 890,322 L 686,322 Z" fill="url(#f035-ashLayer)"/>
+    <path d="M 686,304 C 712,299 742,306 772,302 C 802,298 836,306 890,301 L 890,322 L 686,322 Z" fill="url(#f035-ashGrain)"/>
+    <!-- Partially buried baked tablets visible inside black ash layer -->
+    <g fill="url(#f035-bakedClay)" stroke="#4A210E" stroke-width="0.65">
+      <rect x="716" y="308" width="13" height="7" rx="1.5" transform="rotate(-5 722 311)"/>
+      <rect x="760" y="309" width="14" height="7" rx="1.5" transform="rotate(7 767 312)"/>
+      <rect x="818" y="308" width="13" height="7" rx="1.5" transform="rotate(-6 824 311)"/>
+    </g>
+
+    <!-- Earth / Foundation Sub-Floor -->
+    <rect x="652" y="322" width="272" height="22" fill="url(#f035-earthCut)"/>
+    <line x1="652" y1="322" x2="924" y2="322" stroke="#36281D" stroke-width="1.2"/>
+    <!-- Foundation stones -->
+    <g fill="#8B7560" stroke="#4D3D2F" stroke-width="0.7" opacity="0.75">
+      <ellipse cx="672" cy="333" rx="11" ry="5"/>
+      <ellipse cx="705" cy="334" rx="13" ry="5"/>
+      <ellipse cx="744" cy="332" rx="12" ry="4.5"/>
+      <ellipse cx="788" cy="334" rx="14" ry="5"/>
+      <ellipse cx="832" cy="333" rx="12" ry="4.5"/>
+      <ellipse cx="874" cy="334" rx="13" ry="5"/>
+      <ellipse cx="908" cy="332" rx="10" ry="4.5"/>
+    </g>
+
+    <!-- Numbered Step Badges inside Cutaway -->
+    <circle class="step-circle" cx="732" cy="206" r="9.5"/>
+    <text class="step-num" x="732" y="210" text-anchor="middle">1</text>
+
+    <circle class="step-circle" cx="770" cy="264" r="9.5"/>
+    <text class="step-num" x="770" y="268" text-anchor="middle">2</text>
+
+    <circle class="step-circle" cx="858" cy="312" r="9.5"/>
+    <text class="step-num" x="858" y="316" text-anchor="middle">3</text>
+  </g>
+  <!-- Crisp border around cutaway viewport -->
+  <rect x="652" y="142" width="272" height="202" rx="6" fill="none" stroke="#CBBFA9" stroke-width="1.1"/>
+
+  <!-- Exhibit C Step-by-Step Key & Preservation Impact -->
+  <g transform="translate(652, 355)">
+    <circle cx="8" cy="7" r="7.5" fill="#A63D2F"/>
+    <text class="step-num" x="8" y="10.5" text-anchor="middle">1</text>
+    <text class="body" x="21" y="10.5"><tspan font-weight="700" fill="#241D18">Roof collapses:</tspan> Fire engulfs timber beams.</text>
+
+    <circle cx="8" cy="28" r="7.5" fill="#A63D2F"/>
+    <text class="step-num" x="8" y="31.5" text-anchor="middle">2</text>
+    <text class="body" x="21" y="31.5"><tspan font-weight="700" fill="#241D18">Clay bakes hard:</tspan> Heat fires sun-dried files.</text>
+
+    <circle cx="8" cy="49" r="7.5" fill="#A63D2F"/>
+    <text class="step-num" x="8" y="52.5" text-anchor="middle">3</text>
+    <text class="body" x="21" y="52.5"><tspan font-weight="700" fill="#241D18">Ash seals floor:</tspan> Buried intact 4,000 years.</text>
+  </g>
+
+  <!-- Big Archive Survival Callout Box -->
+  <rect class="quote-box" x="652" y="424" width="272" height="137" rx="5"/>
+  <rect x="652" y="424" width="4" height="137" rx="2" fill="#A63D2F"/>
+  <text class="stat-num" x="665" y="451">23,000+</text>
+  <text class="body-bold" x="754" y="445">baked clay letters,</text>
+  <text class="body-bold" x="754" y="459">loans, and contracts</text>
+  <line x1="665" y1="471" x2="912" y2="471" stroke="#E2D2B8" stroke-width="1"/>
+  <text class="body" x="665" y="489">Sun-dried clay normally dissolves in rain.</text>
+  <text class="body" x="665" y="505">When local war burned Kanesh's lower</text>
+  <text class="body" x="665" y="521">town around 1835 BCE, collapsing houses</text>
+  <text class="body" x="665" y="537">turned private archives into kilns—saving</text>
+  <text class="body" x="665" y="553">everyday voices for archaeologists today.</text>
+
+  <!-- Footer Note -->
+  <text class="footer" x="26" y="592">Sources: Kanesh (Kültepe, central Turkey) merchant archives, c. 1950–1835 BCE; Michel (2020); Larsen (2015); Veenhof (1972); Dercksen (2004).</text>
+</svg>

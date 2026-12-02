@@ -7,11 +7,15 @@ description: Runs as Stage 4 (right after /review-writing) to audit and lock a c
 
 When invoked with a chapter ID (e.g., `/audit-chapter ch01`) right after `/review-writing` (once narrative structure, flow, and writing quality have already been signed off by the independent `writing-reviewer`):
 
-1. **Pass 1 — Fact & Hallucination Check (Prose + Diagrams if present):**
-   - Extract and verify every number, date, dimension, ration, place name, artifact, named scholar, and causal claim in `manuscript/<chapter_id>-*.md` (and any `diagrams/<chapter_id>-*.svg` if already created) against `research/<chapter_id>-fact-sheet.md`.
-   - Flag and remove or rewrite any unsupported extrapolation (including invented hypothetical numbers, math/unit conversion slips, unverified geographical adjectives, or undocumented outcomes).
-   - **Anti-Grand-Claim / Scope-Humility Check:** Flag any unsupported universalizing framework claim (e.g., *"the basic operating kit of early civilization"*, *"the five building blocks of civilization"*, *"every society everywhere ran on..."*) and rewrite it as grounded examples from the chapter's specific time and place.
-   - Verify scholarly interpretations and estimates remain transparently framed (e.g., "scholars think," "estimated").
+1. **Pass 1 — Mandatory Independent Adversarial Rigor Audit (`rigor-editor`, `Model: "pro"`):**
+   - **Never self-audit prose alone.** Define and launch a fresh, independent read-only `rigor-editor` subagent (`EnableWriteTools: false`, invoked explicitly with **`Model: "pro"`**) to read `manuscript/<chapter_id>-*.md` cold alongside `research/<chapter_id>-fact-sheet.md`, `ledger/concepts.json`, `.agents/rules/lexicon-style.md`, and the previous chapter (if `<chapter_id>` > `ch01`).
+   - Instruct `rigor-editor` to execute a hostile line-by-line **5-Point Adversarial Bug Checklist** (and verify any `diagrams/<chapter_id>-*.svg` if already present):
+     1. **Arithmetic & Unit Reconciliation:** Recompute every sum, ratio, percentage, weight/distance conversion, and part-vs-whole figure (e.g., whether a stake is *part of* or *added to* a total, or whether sub-loads sum to a stated total).
+     2. **Physics, Geography & Compass Checks:** Verify every physical/scientific statement (rejecting invalid non-absolute temperature ratios or invented physical effects), compass directions (`N` vs. `NW`), and terrain descriptions across sections.
+     3. **Anachronisms & Unsupported Color:** Reject anachronistic titles/terms (e.g., `pharaoh` before the New Kingdom, `cash` in coinless economies, later empire names applied early) and any detail, number, or mechanism not directly grounded in `research/<chapter_id>-fact-sheet.md`.
+     4. **Cross-Section & Cross-Chapter Contradictions:** Catch mismatched counts (e.g., `"three traps"` vs. `"a second problem"`), conflicting facts between sections, or caricatures that contradict earlier chapters.
+     5. **Strict Concept-Earning Order, Chronological Caveats & Scope Humility:** Verify every bolded concept is earned *immediately* after its exact mechanism (zero premature bolding, zero unrelated mechanisms wedged in between, zero terminology collisions with already-earned concepts), verify chronological caveats for primary artifacts (e.g., slightly later revival-layer tablets), keep scholarly estimates transparently framed, and rewrite any unsupported universalizing grand claims into grounded local examples.
+   - Resolve every verified bug reported by `rigor-editor` in `manuscript/<chapter_id>-*.md` (and send back for a quick follow-up sign-off if major factual rewrites were required) **before** running Passes 2–4 or starting Stage 5 illustration.
 
 2. **Pass 2 — Lexicon, Tone, Active Voice & Rhythm Linter:**
    - Scan every paragraph (plus any photo captions or diagram labels if present) against `.agents/rules/lexicon-style.md` and `AGENTS.md`:

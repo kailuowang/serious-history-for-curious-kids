@@ -1,0 +1,491 @@
+<svg id="fig03-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 584" width="960" height="584" role="img" aria-label="Figure 3.4: Packing a Black Donkey and the Math of Price — Pack-donkey load cutaway and Assur versus Kanesh silver price spreads, c. 1950 to 1835 BCE">
+  <defs>
+    <!-- ==================== ARROW MARKERS ==================== -->
+    <marker id="f033-arrow-ink" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0.6 1.5 L 8.8 5 L 0.6 8.5 L 2.3 5 Z" fill="#241D18"/>
+    </marker>
+    <marker id="f033-arrow-terra" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0.6 1.5 L 8.8 5 L 0.6 8.5 L 2.3 5 Z" fill="#B85D3B"/>
+    </marker>
+
+    <!-- ==================== SHADOW FILTERS ==================== -->
+    <filter id="f033-card-shadow" x="-4%" y="-4%" width="108%" height="110%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#3B2E24" flood-opacity="0.10"/>
+    </filter>
+    <filter id="f033-soft-shadow" x="-10%" y="-10%" width="124%" height="126%">
+      <feDropShadow dx="0" dy="1.6" stdDeviation="2.0" flood-color="#241D18" flood-opacity="0.16"/>
+    </filter>
+
+    <!-- ==================== PAGE & SCENE GRADIENTS ==================== -->
+    <linearGradient id="f033-paper-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCF9F3"/>
+      <stop offset="100%" stop-color="#F6EFE3"/>
+    </linearGradient>
+    <linearGradient id="f033-sky-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3ECDE"/>
+      <stop offset="65%" stop-color="#FBF7EE"/>
+      <stop offset="100%" stop-color="#EFE5D2"/>
+    </linearGradient>
+    <linearGradient id="f033-mtn-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DDD2BF"/>
+      <stop offset="100%" stop-color="#ECE3D3"/>
+    </linearGradient>
+    <linearGradient id="f033-mtn-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBBCA5"/>
+      <stop offset="100%" stop-color="#DFD3BF"/>
+    </linearGradient>
+    <linearGradient id="f033-trail-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9C8AD"/>
+      <stop offset="55%" stop-color="#C7B293"/>
+      <stop offset="100%" stop-color="#B59E7D"/>
+    </linearGradient>
+
+    <!-- ==================== DONKEY & MATERIAL GRADIENTS ==================== -->
+    <linearGradient id="f033-donkey-coat" x1="0.1" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#4A433E"/>
+      <stop offset="40%" stop-color="#2D2724"/>
+      <stop offset="100%" stop-color="#181513"/>
+    </linearGradient>
+    <linearGradient id="f033-donkey-leg-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#221D1A"/>
+      <stop offset="100%" stop-color="#110F0D"/>
+    </linearGradient>
+    <linearGradient id="f033-donkey-muzzle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CEC3B6"/>
+      <stop offset="65%" stop-color="#9E9184"/>
+      <stop offset="100%" stop-color="#5B524B"/>
+    </linearGradient>
+    <linearGradient id="f033-leather-pack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A86F47"/>
+      <stop offset="50%" stop-color="#875330"/>
+      <stop offset="100%" stop-color="#63391E"/>
+    </linearGradient>
+    <linearGradient id="f033-cloth-fold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E9CCA0"/>
+      <stop offset="55%" stop-color="#D0AA73"/>
+      <stop offset="100%" stop-color="#B0874E"/>
+    </linearGradient>
+    <linearGradient id="f033-cloth-red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CC7251"/>
+      <stop offset="100%" stop-color="#9A482A"/>
+    </linearGradient>
+    <linearGradient id="f033-tin-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E1E7EC"/>
+      <stop offset="45%" stop-color="#A7B2BB"/>
+      <stop offset="100%" stop-color="#69747E"/>
+    </linearGradient>
+    <linearGradient id="f033-wood-saddle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C89760"/>
+      <stop offset="100%" stop-color="#85582C"/>
+    </linearGradient>
+
+    <!-- ==================== CHART BAR GRADIENTS ==================== -->
+    <linearGradient id="f033-bar-assur" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2D7DA3"/>
+      <stop offset="100%" stop-color="#3E92BA"/>
+    </linearGradient>
+    <linearGradient id="f033-bar-kanesh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E6A52"/>
+      <stop offset="100%" stop-color="#298468"/>
+    </linearGradient>
+    <pattern id="f033-hatch-assur" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#D5E8F1"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#2D7DA3" stroke-width="2" opacity="0.55"/>
+    </pattern>
+    <pattern id="f033-hatch-kanesh" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#D2E8E0"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1E6A52" stroke-width="2" opacity="0.55"/>
+    </pattern>
+
+    <!-- ==================== CLIP PATHS ==================== -->
+    <clipPath id="f033-scene-clip">
+      <rect x="36" y="102" width="462" height="278" rx="6"/>
+    </clipPath>
+
+    <!-- ==================== SCOPED STYLES ==================== -->
+    <style>
+      #fig03-3 .page-bg { fill: url(#f033-paper-bg); }
+      #fig03-3 .panel-card { fill: #FFFFFF; stroke: #D8CFC2; stroke-width: 1.3; }
+      #fig03-3 .sub-card { fill: #FBF8F3; stroke: #DDD3C5; stroke-width: 1; }
+      #fig03-3 .callout-card { fill: #FBF3E4; stroke: #D9A34A; stroke-width: 1.2; }
+      #fig03-3 .title { font-family: "Liberation Serif", Georgia, "Times New Roman", serif; font-size: 19.5px; font-weight: bold; fill: #241D18; letter-spacing: -0.15px; }
+      #fig03-3 .subtitle { font-family: "Liberation Sans", "DejaVu Sans", -apple-system, sans-serif; font-size: 11.8px; fill: #5E5248; }
+      #fig03-3 .ptitle { font-family: "Liberation Serif", Georgia, "Times New Roman", serif; font-size: 14.2px; font-weight: bold; fill: #241D18; }
+      #fig03-3 .badge-letter { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 11.8px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; }
+      #fig03-3 .lbl { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 11.1px; font-weight: 700; fill: #241D18; }
+      #fig03-3 .lbl-sm { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.5px; fill: #5E5248; }
+      #fig03-3 .lbl-sm-bold { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.5px; font-weight: 700; fill: #241D18; }
+      #fig03-3 .lbl-blue { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.8px; font-weight: 700; fill: #236687; }
+      #fig03-3 .lbl-green { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.8px; font-weight: 700; fill: #185A45; }
+      #fig03-3 .lbl-crimson { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.8px; font-weight: 700; fill: #A63D2F; }
+      #fig03-3 .lbl-gold { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.6px; font-weight: 700; fill: #7E510E; }
+      #fig03-3 .lbl-white { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.6px; font-weight: 700; fill: #FFFFFF; }
+      #fig03-3 .axis-lbl { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.5px; fill: #5E5248; text-anchor: middle; }
+      #fig03-3 .chart-hdr { font-family: "Liberation Serif", Georgia, "Times New Roman", serif; font-size: 12.6px; font-weight: bold; fill: #241D18; }
+      #fig03-3 .leader { fill: none; stroke: #3E332B; stroke-width: 1.15; stroke-dasharray: 2.6 2; }
+      #fig03-3 .gridline { stroke: #E5DDD0; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <!-- ==================== PAGE CANVAS & HEADER ==================== -->
+  <rect class="page-bg" x="0" y="0" width="960" height="584" rx="10"/>
+  <rect x="0.75" y="0.75" width="958.5" height="582.5" rx="9.5" fill="none" stroke="#D8CFC2" stroke-width="1.5"/>
+  <rect x="22" y="14" width="4.5" height="38" rx="2" fill="#B85D3B"/>
+  <text class="title" x="36" y="31">Figure 3.4 · Packing a Black Donkey and the Math of Price</text>
+  <text class="subtitle" x="36" y="48">Why private families marched 650 miles from Assur to Kanesh (c. 1950–1835 BCE)</text>
+
+  <!-- ====================================================================== -->
+  <!-- PANEL A: PACK-DONKEY LOAD CUTAWAY & FRONT BALANCE INSET                -->
+  <!-- ====================================================================== -->
+  <rect class="panel-card" x="22" y="64" width="490" height="442" rx="8" filter="url(#f033-card-shadow)"/>
+  <circle cx="42" cy="83" r="10.5" fill="#B85D3B"/>
+  <text class="badge-letter" x="42" y="87">A</text>
+  <text class="ptitle" x="60" y="88">Standard Tin-Carrying Pack Donkey</text>
+
+  <!-- SCENE BACKDROP -->
+  <g clip-path="url(#f033-scene-clip)">
+    <rect x="36" y="102" width="462" height="278" fill="url(#f033-sky-bg)"/>
+    <!-- Far Taurus mountain range -->
+    <path d="M 36 254 L 95 208 L 152 226 L 222 186 L 290 216 L 368 180 L 440 208 L 498 192 L 498 380 L 36 380 Z" fill="url(#f033-mtn-far)"/>
+    <!-- Mid ridge -->
+    <path d="M 36 290 L 118 252 L 195 270 L 285 240 L 372 262 L 498 234 L 498 380 L 36 380 Z" fill="url(#f033-mtn-mid)"/>
+    <!-- Rocky mountain trail sloping gently upward left to right -->
+    <path d="M 36 344 Q 170 338 310 326 T 498 312 L 498 380 L 36 380 Z" fill="url(#f033-trail-bg)"/>
+    <path d="M 36 344 Q 170 338 310 326 T 498 312" fill="none" stroke="#9F8766" stroke-width="1.3"/>
+    <!-- Trail rocks and pebbles -->
+    <ellipse cx="70" cy="362" rx="13" ry="4.5" fill="#A69072"/>
+    <ellipse cx="68" cy="360.5" rx="10" ry="3.2" fill="#BDAA8E"/>
+    <ellipse cx="148" cy="368" rx="9" ry="3" fill="#9E8768"/>
+    <ellipse cx="264" cy="360" rx="15" ry="5" fill="#A18A6B"/>
+    <ellipse cx="262" cy="358.5" rx="11" ry="3.4" fill="#BAA688"/>
+    <ellipse cx="348" cy="354" rx="8" ry="2.8" fill="#9C8465"/>
+    <!-- Sparse highland scrub tufts -->
+    <path d="M 54 340 Q 51 332 48 329 M 54 340 Q 55 330 58 327 M 54 340 Q 60 334 64 332" stroke="#7A8261" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+
+    <!-- GROUNDED SHADOW UNDER DONKEY -->
+    <ellipse cx="176" cy="360" rx="80" ry="9" fill="#544432" opacity="0.28"/>
+
+    <!-- ==================== STURDY BLACK PACK DONKEY ==================== -->
+    <g id="f033-donkey-group" transform="translate(-22, 23) scale(0.965)">
+      <!-- Tail -->
+      <path d="M 122 254 Q 108 268 106 293 Q 105 302 100 307" fill="none" stroke="#241F1C" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 101 302 Q 95 312 102 318 Q 108 313 106 303 Z" fill="#171412"/>
+
+      <!-- Far Hind Leg (jointed hock & fetlock) -->
+      <path d="M 140 278 L 143 306 L 152 332 L 154 339 L 161 339 L 160 330 L 153 305 L 154 276 Z" fill="url(#f033-donkey-leg-far)"/>
+      <path d="M 153 337 L 163 337 L 164 344 L 153 344 Z" fill="#0F0D0C"/>
+
+      <!-- Far Foreleg (jointed knee & fetlock) -->
+      <path d="M 225 278 L 222 308 L 218 331 L 216 339 L 223 339 L 226 330 L 231 307 L 237 278 Z" fill="url(#f033-donkey-leg-far)"/>
+      <path d="M 215 337 L 225 337 L 226 344 L 215 344 Z" fill="#0F0D0C"/>
+
+      <!-- Main Torso, Rump, Chest & Neck -->
+      <path d="M 122 252
+               C 120 232, 134 221, 158 220
+               L 216 220
+               C 228 218, 240 202, 250 185
+               C 256 175, 266 172, 275 176
+               C 281 180, 282 190, 277 200
+               C 268 216, 260 232, 256 248
+               C 254 264, 248 278, 236 284
+               C 214 292, 168 292, 142 285
+               C 128 281, 122 268, 122 252 Z"
+            fill="url(#f033-donkey-coat)" stroke="#14110F" stroke-width="1.2"/>
+
+      <!-- Subtle coat muscle highlight on haunch & shoulder -->
+      <path d="M 128 248 Q 134 234 146 232" fill="none" stroke="#5A524B" stroke-width="2" opacity="0.45" stroke-linecap="round"/>
+      <path d="M 235 236 Q 246 248 244 266" fill="none" stroke="#5A524B" stroke-width="2" opacity="0.42" stroke-linecap="round"/>
+      <!-- Subtle pale belly highlight -->
+      <path d="M 154 282 Q 192 289 228 281" fill="none" stroke="#756B62" stroke-width="2.4" opacity="0.55"/>
+
+      <!-- Near Hind Leg (jointed hock & fetlock) -->
+      <path d="M 127 268 L 128 304 L 122 332 L 121 341 L 129 341 L 131 332 L 139 306 L 144 274 Z" fill="url(#f033-donkey-coat)" stroke="#14110F" stroke-width="1"/>
+      <path d="M 120 340 L 131 340 L 131 347 L 119 347 Z" fill="#110E0D"/>
+
+      <!-- Near Foreleg (striding forward, jointed) -->
+      <path d="M 236 270 L 243 304 L 250 331 L 252 339 L 260 339 L 258 330 L 253 302 L 250 268 Z" fill="url(#f033-donkey-coat)" stroke="#14110F" stroke-width="1"/>
+      <path d="M 251 338 L 262 338 L 263 345 L 251 345 Z" fill="#110E0D"/>
+
+      <!-- Upright short mane -->
+      <path d="M 224 216 Q 232 204 238 194 Q 245 182 254 174 L 257 179 Q 248 188 242 199 Q 235 209 229 218 Z" fill="#171412"/>
+
+      <!-- Ears (distinctive long donkey ears) -->
+      <path d="M 263 175 C 259 156, 263 144, 269 144 C 273 145, 273 158, 271 174 Z" fill="#231E1B" stroke="#14110F" stroke-width="1"/>
+      <path d="M 255 177 C 248 156, 251 142, 258 142 C 264 143, 265 159, 264 176 Z" fill="#2F2925" stroke="#14110F" stroke-width="1"/>
+      <path d="M 257 170 C 254 157, 256 148, 259 148 C 261 149, 261 159, 260 170 Z" fill="#A99C8E" opacity="0.65"/>
+
+      <!-- Head & Pale Muzzle -->
+      <path d="M 255 176
+               C 264 170, 276 173, 286 184
+               L 304 203
+               C 308 208, 306 216, 300 218
+               L 285 220
+               C 278 219, 272 214, 266 208
+               C 258 202, 253 190, 255 176 Z"
+            fill="url(#f033-donkey-coat)" stroke="#14110F" stroke-width="1.1"/>
+      <path d="M 290 189 L 304 203 C 308 208, 306 216, 300 218 L 288 219 C 284 212, 285 198, 290 189 Z" fill="url(#f033-donkey-muzzle)"/>
+      <ellipse cx="299" cy="206" rx="2.1" ry="1.4" fill="#241D18" transform="rotate(24 299 206)"/>
+      <path d="M 294 215 Q 300 215 304 213" fill="none" stroke="#3D342E" stroke-width="1"/>
+      <ellipse cx="277" cy="189" rx="3.1" ry="2.4" fill="#110E0D"/>
+      <circle cx="278" cy="188.2" r="0.85" fill="#FBF8F3"/>
+
+      <!-- Halter & Lead Rope -->
+      <path d="M 263 176 L 269 208 M 287 187 L 284 218 M 269 204 L 285 213" fill="none" stroke="#9B663A" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 284 218 Q 294 242 308 250 Q 320 255 330 252" fill="none" stroke="#9A7E5A" stroke-width="1.8" stroke-dasharray="3 1.2" stroke-linecap="round"/>
+
+      <!-- ==================== SADDLE BLANKET & HARNESS ==================== -->
+      <path d="M 140 220 L 222 220 L 226 258 L 136 258 Z" fill="#B85D3B" stroke="#7A361C" stroke-width="1"/>
+      <line x1="138" y1="250" x2="225" y2="250" stroke="#F5E5C8" stroke-width="2.2"/>
+      <line x1="138" y1="254" x2="225" y2="254" stroke="#241D18" stroke-width="1"/>
+      <!-- Wooden saddle pommel & cantle -->
+      <path d="M 145 220 Q 149 208 156 218" fill="url(#f033-wood-saddle)" stroke="#5A3918" stroke-width="1"/>
+      <path d="M 208 220 Q 214 208 220 218" fill="url(#f033-wood-saddle)" stroke="#5A3918" stroke-width="1"/>
+      <!-- Breast strap, cinch straps, crupper strap -->
+      <path d="M 218 242 Q 244 252 256 250" fill="none" stroke="#6B4223" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M 176 266 L 176 289" fill="none" stroke="#5A3519" stroke-width="3.4"/>
+      <path d="M 196 266 L 196 289" fill="none" stroke="#5A3519" stroke-width="3.4"/>
+      <path d="M 142 238 Q 124 244 121 252" fill="none" stroke="#6B4223" stroke-width="2.6" stroke-linecap="round"/>
+
+      <!-- ==================== TOP PACK (TEXTILES + HAND-TIN) ==================== -->
+      <rect x="148" y="198" width="66" height="19" rx="5" fill="url(#f033-cloth-fold)" stroke="#846334" stroke-width="1.1"/>
+      <line x1="150" y1="205" x2="212" y2="205" stroke="#9B7540" stroke-width="1"/>
+      <line x1="150" y1="211" x2="212" y2="211" stroke="#9B7540" stroke-width="1"/>
+      <rect x="154" y="187" width="44" height="12" rx="4" fill="url(#f033-cloth-red)" stroke="#6F311A" stroke-width="1"/>
+      <!-- Loose hand-tin pouch tucked on top right -->
+      <path d="M 194 184 C 198 176, 212 176, 216 184 L 218 198 L 192 198 Z" fill="#D4C2A6" stroke="#7A6549" stroke-width="1"/>
+      <polygon points="199,185 205,181 209,186 203,189" fill="url(#f033-tin-metal)" stroke="#49535C" stroke-width="0.7"/>
+      <polygon points="206,184 213,182 215,188 208,189" fill="url(#f033-tin-metal)" stroke="#49535C" stroke-width="0.7"/>
+      <!-- Rope lashing over top pack -->
+      <path d="M 164 187 L 164 218 M 196 187 L 196 218" stroke="#D9C39E" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- ==================== NEAR SEALED SIDE PACK (WITH CUTAWAY) ==================== -->
+      <g filter="url(#f033-soft-shadow)">
+        <rect x="144" y="216" width="76" height="54" rx="8" fill="url(#f033-leather-pack)" stroke="#4A2A14" stroke-width="1.3"/>
+        <!-- Subtle stitched border -->
+        <rect x="147.5" y="219.5" width="69" height="47" rx="5.5" fill="none" stroke="#C59168" stroke-width="0.7" stroke-dasharray="2.5 2" opacity="0.6"/>
+        <!-- Cutaway window revealing stacked tin ingots -->
+        <rect x="156" y="226" width="52" height="32" rx="3" fill="#2A2420" stroke="#D9C39E" stroke-width="1.2"/>
+        <rect x="160" y="230" width="21" height="8" rx="1.5" fill="url(#f033-tin-metal)" stroke="#4A545D" stroke-width="0.7"/>
+        <rect x="183" y="230" width="21" height="8" rx="1.5" fill="url(#f033-tin-metal)" stroke="#4A545D" stroke-width="0.7"/>
+        <rect x="160" y="239.5" width="21" height="8" rx="1.5" fill="url(#f033-tin-metal)" stroke="#4A545D" stroke-width="0.7"/>
+        <rect x="183" y="239.5" width="21" height="8" rx="1.5" fill="url(#f033-tin-metal)" stroke="#4A545D" stroke-width="0.7"/>
+        <rect x="160" y="249" width="21" height="7" rx="1.5" fill="url(#f033-tin-metal)" stroke="#4A545D" stroke-width="0.7"/>
+        <rect x="183" y="249" width="21" height="7" rx="1.5" fill="url(#f033-tin-metal)" stroke="#4A545D" stroke-width="0.7"/>
+        <!-- Rope bindings across side pack -->
+        <line x1="152" y1="216" x2="152" y2="270" stroke="#DFC9A4" stroke-width="2.1"/>
+        <line x1="212" y1="216" x2="212" y2="270" stroke="#DFC9A4" stroke-width="2.1"/>
+        <!-- Hanging clay seal bulla -->
+        <line x1="212" y1="242" x2="223" y2="249" stroke="#DFC9A4" stroke-width="1.2"/>
+        <circle cx="225" cy="252" r="5" fill="#C9734E" stroke="#6E331A" stroke-width="1"/>
+        <circle cx="225" cy="252" r="2.2" fill="none" stroke="#F4DFC4" stroke-width="0.7"/>
+      </g>
+    </g>
+
+    <!-- ==================== CALLOUT LABELS INSIDE SCENE ==================== -->
+    <!-- Top Pack Callout (Top-Left, wide enough with generous padding, zero ear collision) -->
+    <rect x="44" y="106" width="244" height="51" rx="5" fill="#FFFFFF" fill-opacity="0.94" stroke="#D8CFC2" stroke-width="1"/>
+    <text class="lbl" x="52" y="120">Top Pack: Textiles + "Hand-Tin"</text>
+    <text class="lbl-sm" x="52" y="134">Folded wool cloths + 10–12 minas (~5–6 kg)</text>
+    <text class="lbl-sm" x="52" y="148">loose tin weighed out for road tolls &amp; fodder</text>
+    <path class="leader" d="M 162 157 L 176 196" marker-end="url(#f033-arrow-ink)"/>
+
+    <!-- Sealed Side Pack Callout (Lower-Right open trail space, leaves hind legs 100% clear) -->
+    <rect x="296" y="286" width="194" height="56" rx="5" fill="#FFFFFF" fill-opacity="0.94" stroke="#D8CFC2" stroke-width="1"/>
+    <text class="lbl" x="305" y="301">Sealed Side Pack (cutaway)</text>
+    <text class="lbl-sm-bold" x="305" y="316">65 minas (~71 lb / 32.5 kg)</text>
+    <text class="lbl-sm" x="305" y="331">tin per flank · clay-sealed knot</text>
+    <path d="M 296 310 L 266 310 L 194 278" fill="none" stroke="#FBF7EE" stroke-width="3.2" opacity="0.72" stroke-linecap="round"/>
+    <path class="leader" d="M 296 310 L 266 310 L 194 278" marker-end="url(#f033-arrow-ink)"/>
+
+    <!-- ==================== FRONT BALANCE INSET (TOP-RIGHT OF SCENE) ==================== -->
+    <g id="f033-front-inset" filter="url(#f033-soft-shadow)">
+      <rect x="314" y="108" width="176" height="162" rx="6" fill="#FFFFFF" stroke="#CBBFA9" stroke-width="1.2"/>
+      <rect x="314" y="108" width="176" height="22" rx="6" fill="#F4ECDE"/>
+      <rect x="314" y="122" width="176" height="8" fill="#F4ECDE"/>
+      <text class="lbl-sm-bold" x="402" y="123" text-anchor="middle">Front Balance View</text>
+
+      <!-- Top pack label above dashed line (zero overlap) -->
+      <text class="lbl-sm" x="402" y="146" text-anchor="middle">10–12 minas top pack</text>
+
+      <!-- Center vertical balance axis starting cleanly below label -->
+      <line x1="402" y1="152" x2="402" y2="246" stroke="#CBBFA9" stroke-width="1" stroke-dasharray="3 2"/>
+
+      <!-- Front cross-section of donkey torso & legs -->
+      <ellipse cx="402" cy="197" rx="18" ry="20" fill="#2D2724"/>
+      <rect x="388" y="211" width="7" height="27" rx="2.5" fill="#241F1C"/>
+      <rect x="409" y="211" width="7" height="27" rx="2.5" fill="#241F1C"/>
+      <!-- Donkey head facing front -->
+      <ellipse cx="402" cy="193" rx="8.5" ry="11" fill="#3B3430" stroke="#181513" stroke-width="0.9"/>
+      <ellipse cx="402" cy="200" rx="5.5" ry="4" fill="#B5A89B"/>
+      <path d="M 395 185 L 391 170 L 398 182 Z" fill="#2D2724"/>
+      <path d="M 409 185 L 413 170 L 406 182 Z" fill="#2D2724"/>
+
+      <!-- Wooden saddle arch across back -->
+      <path d="M 381 185 Q 402 171 423 185" fill="none" stroke="#9C6B3B" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Top pack centered -->
+      <rect x="385" y="159" width="34" height="12" rx="3" fill="url(#f033-cloth-fold)" stroke="#846334" stroke-width="0.9"/>
+
+      <!-- Left & Right symmetric side packs -->
+      <rect x="355" y="177" width="26" height="34" rx="4" fill="url(#f033-leather-pack)" stroke="#4A2A14" stroke-width="1"/>
+      <rect x="423" y="177" width="26" height="34" rx="4" fill="url(#f033-leather-pack)" stroke="#4A2A14" stroke-width="1"/>
+      <rect x="360" y="185" width="16" height="5" rx="1" fill="url(#f033-tin-metal)"/>
+      <rect x="360" y="192" width="16" height="5" rx="1" fill="url(#f033-tin-metal)"/>
+      <rect x="360" y="199" width="16" height="5" rx="1" fill="url(#f033-tin-metal)"/>
+      <rect x="428" y="185" width="16" height="5" rx="1" fill="url(#f033-tin-metal)"/>
+      <rect x="428" y="192" width="16" height="5" rx="1" fill="url(#f033-tin-metal)"/>
+      <rect x="428" y="199" width="16" height="5" rx="1" fill="url(#f033-tin-metal)"/>
+
+      <!-- Equal gravity arrows -->
+      <line x1="368" y1="214" x2="368" y2="230" stroke="#B85D3B" stroke-width="1.6" marker-end="url(#f033-arrow-terra)"/>
+      <line x1="436" y1="214" x2="436" y2="230" stroke="#B85D3B" stroke-width="1.6" marker-end="url(#f033-arrow-terra)"/>
+
+      <!-- Symmetric weight labels -->
+      <text class="lbl-sm-bold" x="364" y="245" text-anchor="middle">65 minas</text>
+      <text class="lbl-sm-bold" x="440" y="245" text-anchor="middle">65 minas</text>
+      <text class="lbl-sm" x="402" y="261" text-anchor="middle">Sides: 130 minas (~143 lb / 65 kg)</text>
+    </g>
+
+    <!-- Trail direction note -->
+    <text class="lbl-sm-bold" x="488" y="371" text-anchor="end">Taurus Mountain Trail → Kanesh</text>
+  </g>
+  <!-- Scene border -->
+  <rect x="36" y="102" width="462" height="278" rx="6" fill="none" stroke="#D8CFC2" stroke-width="1.1"/>
+
+  <!-- TWO BOTTOM MINI-CARDS INSIDE PANEL A -->
+  <!-- Mini-card 1: Alternative Textile Load -->
+  <rect class="sub-card" x="36" y="390" width="212" height="104" rx="6"/>
+  <rect x="36" y="390" width="4" height="104" rx="2" fill="#D9A34A"/>
+  <g transform="translate(49, 401)">
+    <rect x="0" y="12" width="22" height="6" rx="1.5" fill="#B85D3B" stroke="#7A361C" stroke-width="0.7"/>
+    <rect x="1" y="6" width="20" height="6" rx="1.5" fill="#D9A34A" stroke="#8C6018" stroke-width="0.7"/>
+    <rect x="2" y="0" width="18" height="6" rx="1.5" fill="#E9D5B2" stroke="#9A7E56" stroke-width="0.7"/>
+  </g>
+  <text class="lbl" x="78" y="410">Alternative Textile Load</text>
+  <text class="lbl-sm-bold" x="49" y="434">25–35 folded wool cloths</text>
+  <text class="lbl-sm" x="49" y="449">(~143–165 lb / 65–75 kg total)</text>
+  <text class="lbl-sm" x="49" y="466">Bulkier than tin, packed evenly</text>
+  <text class="lbl-sm" x="49" y="480">on both flanks of a pack donkey.</text>
+
+  <!-- Mini-card 2: Return-Trip Silver Math -->
+  <rect class="sub-card" x="258" y="390" width="240" height="104" rx="6"/>
+  <rect x="258" y="390" width="4" height="104" rx="2" fill="#2D7DA3"/>
+  <g transform="translate(271, 400)">
+    <path d="M 4 7 C 1 11, 1 18, 10 18 C 19 18, 19 11, 16 7 L 13 4 L 15 1 L 5 1 L 7 4 Z" fill="#C4CDD4" stroke="#4D5A64" stroke-width="0.9"/>
+    <line x1="6.5" y1="6.5" x2="13.5" y2="6.5" stroke="#8A6132" stroke-width="1.3"/>
+  </g>
+  <text class="lbl" x="297" y="410">Return-Trip Silver Math</text>
+  <text class="lbl-sm" x="271" y="432">Silver weighed <tspan font-weight="700" fill="#241D18">~1/7 as much</tspan> as tin</text>
+  <text class="lbl-sm" x="271" y="447">for the same value. Merchants often</text>
+  <text class="lbl-sm" x="271" y="462">sold spare donkeys in Kanesh and</text>
+  <text class="lbl-sm" x="271" y="477">sent compact silver packs home.</text>
+
+  <!-- ====================================================================== -->
+  <!-- PANEL B: ECONOMIST-STYLE PAIRED BAR CHART (ASSUR VS. KANESH PRICES)    -->
+  <!-- ====================================================================== -->
+  <rect class="panel-card" x="524" y="64" width="414" height="442" rx="8" filter="url(#f033-card-shadow)"/>
+  <circle cx="544" cy="83" r="10.5" fill="#1E6A52"/>
+  <text class="badge-letter" x="544" y="87">B</text>
+  <text class="ptitle" x="562" y="88">Assur vs. Kanesh Prices in Silver</text>
+
+  <!-- LEGEND BAR -->
+  <rect x="538" y="102" width="386" height="28" rx="5" fill="#FBF8F3" stroke="#E5DDD0" stroke-width="1"/>
+  <rect x="550" y="111" width="13" height="10" rx="2" fill="url(#f033-bar-assur)"/>
+  <text class="lbl-sm-bold" x="568" y="120">Buy in Assur</text>
+  <rect x="658" y="111" width="13" height="10" rx="2" fill="url(#f033-bar-kanesh)"/>
+  <text class="lbl-sm-bold" x="676" y="120">Sell in Kanesh</text>
+  <rect x="774" y="111" width="13" height="10" rx="2" fill="url(#f033-hatch-kanesh)" stroke="#1E6A52" stroke-width="0.9"/>
+  <text class="lbl-sm" x="792" y="120">Price range</text>
+
+  <!-- ==================== SUB-CHART 1: TIN VALUE ==================== -->
+  <rect class="sub-card" x="538" y="138" width="386" height="142" rx="6"/>
+  <text class="chart-hdr" x="550" y="156">Tin Value</text>
+  <text class="lbl-sm" x="550" y="170">per 14–15 shekels of tin</text>
+
+  <!-- Gross value pill badge -->
+  <rect x="766" y="145" width="148" height="21" rx="10.5" fill="#FBF3E4" stroke="#D9A34A" stroke-width="1"/>
+  <text class="lbl-gold" x="840" y="159" text-anchor="middle">~2× gross silver value</text>
+
+  <!-- Vertical gridlines (x=618 is 0, scale = 110px per shekel → 1=728, 2=838, 2.5=893) -->
+  <line class="gridline" x1="618" y1="180" x2="618" y2="252"/>
+  <line class="gridline" x1="728" y1="180" x2="728" y2="252"/>
+  <line class="gridline" x1="838" y1="180" x2="838" y2="252"/>
+  <line class="gridline" x1="893" y1="180" x2="893" y2="252"/>
+  <line x1="618" y1="180" x2="618" y2="252" stroke="#8C7E6E" stroke-width="1.2"/>
+
+  <!-- Bar 1: Assur Tin (~1 shekel) -->
+  <text class="lbl-blue" x="611" y="200" text-anchor="end">Assur</text>
+  <rect x="618" y="186" width="110" height="22" rx="3" fill="url(#f033-bar-assur)"/>
+  <text class="lbl-white" x="626" y="201">~1 shekel</text>
+  <text class="lbl-sm" x="735" y="201">14–15:1 tin-to-silver</text>
+
+  <!-- Bar 2: Kanesh Tin (~2 shekels) -->
+  <text class="lbl-green" x="611" y="236" text-anchor="end">Kanesh</text>
+  <rect x="618" y="221" width="220" height="22" rx="3" fill="url(#f033-bar-kanesh)"/>
+  <text class="lbl-white" x="626" y="236">~2 shekels</text>
+  <text class="lbl-sm" x="844" y="236">~7:1 ratio</text>
+
+  <!-- X-axis ticks -->
+  <text class="axis-lbl" x="618" y="268">0</text>
+  <text class="axis-lbl" x="728" y="268">1</text>
+  <text class="axis-lbl" x="838" y="268">2</text>
+  <text class="axis-lbl" x="893" y="268">2.5</text>
+
+  <!-- ==================== SUB-CHART 2: FINE WOOL CLOTH ==================== -->
+  <rect class="sub-card" x="538" y="288" width="386" height="148" rx="6"/>
+  <text class="chart-hdr" x="550" y="306">Fine Wool Cloth</text>
+  <text class="lbl-sm" x="550" y="320">kutānum, woven by Assur women</text>
+
+  <!-- Gross value pill badge -->
+  <rect x="752" y="295" width="162" height="21" rx="10.5" fill="#FBF3E4" stroke="#D9A34A" stroke-width="1"/>
+  <text class="lbl-gold" x="833" y="309" text-anchor="middle">~2.5–3× gross silver value</text>
+
+  <!-- Vertical gridlines (x=618 is 0, scale = 18.6px per shekel → 5=711, 10=804, 15=897) -->
+  <line class="gridline" x1="618" y1="330" x2="618" y2="400"/>
+  <line class="gridline" x1="711" y1="330" x2="711" y2="400"/>
+  <line class="gridline" x1="804" y1="330" x2="804" y2="400"/>
+  <line class="gridline" x1="897" y1="330" x2="897" y2="400"/>
+  <line x1="618" y1="330" x2="618" y2="400" stroke="#8C7E6E" stroke-width="1.2"/>
+
+  <!-- Bar 1: Assur Cloth (3.5 to 5.5 shekels) -->
+  <text class="lbl-blue" x="611" y="350" text-anchor="end">Assur</text>
+  <rect x="618" y="336" width="65" height="22" rx="3" fill="url(#f033-bar-assur)"/>
+  <rect x="683" y="336" width="37" height="22" rx="2" fill="url(#f033-hatch-assur)" stroke="#2D7DA3" stroke-width="1"/>
+  <text class="lbl-sm-bold" x="727" y="351">3.5–5.5 shekels</text>
+
+  <!-- Bar 2: Kanesh Cloth (10 to 15 shekels) -->
+  <text class="lbl-green" x="611" y="384" text-anchor="end">Kanesh</text>
+  <rect x="618" y="370" width="186" height="22" rx="3" fill="url(#f033-bar-kanesh)"/>
+  <rect x="804" y="370" width="93" height="22" rx="2" fill="url(#f033-hatch-kanesh)" stroke="#1E6A52" stroke-width="1"/>
+  <text class="lbl-white" x="626" y="385">10–15 shekels</text>
+
+  <!-- X-axis ticks & unit label -->
+  <text class="axis-lbl" x="618" y="414">0</text>
+  <text class="axis-lbl" x="711" y="414">5</text>
+  <text class="axis-lbl" x="804" y="414">10</text>
+  <text class="axis-lbl" x="897" y="414">15</text>
+  <text class="lbl-sm" x="758" y="429" text-anchor="middle">Price in weighed silver (shekels)</text>
+
+  <!-- ==================== WEIGHED SILVER REFERENCE STRIP ==================== -->
+  <rect class="sub-card" x="538" y="444" width="386" height="50" rx="6"/>
+  <g transform="translate(550, 453)">
+    <line x1="14" y1="2" x2="14" y2="28" stroke="#5E5248" stroke-width="1.6"/>
+    <line x1="7" y1="28" x2="21" y2="28" stroke="#5E5248" stroke-width="2" stroke-linecap="round"/>
+    <line x1="3" y1="7" x2="25" y2="7" stroke="#241D18" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M 3 7 L 0 17 L 6 17 Z" fill="none" stroke="#8C7A65" stroke-width="1"/>
+    <path d="M 0 17 Q 3 21 6 17 Z" fill="#D9A34A"/>
+    <path d="M 25 7 L 22 17 L 28 17 Z" fill="none" stroke="#8C7A65" stroke-width="1"/>
+    <path d="M 22 17 Q 25 21 28 17 Z" fill="#B5BFC7"/>
+  </g>
+  <text class="lbl-sm-bold" x="588" y="463">No Coins Yet — All Prices in Weighed Silver</text>
+  <text class="lbl-sm" x="588" y="479">1 shekel ≈ 8.3–8.4 g  ·  1 mina = 60 shekels (≈ 500 g)</text>
+
+  <!-- ====================================================================== -->
+  <!-- BOTTOM REALITY-CHECK CALLOUT BAR                                       -->
+  <!-- ====================================================================== -->
+  <rect class="callout-card" x="22" y="518" width="916" height="52" rx="7" filter="url(#f033-card-shadow)"/>
+  <rect x="22" y="518" width="5.5" height="52" rx="2.5" fill="#A63D2F"/>
+  <text class="lbl-crimson" x="38" y="538">REALITY CHECK:</text>
+  <text class="lbl-sm-bold" x="135" y="538">Gross gain shrank fast once palace tariffs, road tolls, donkey costs, fodder, driver wages, and bad debts were paid.</text>
+  <text class="lbl-sm" x="38" y="557">Peak caravan volume (c. 1950–1835 BCE): <tspan font-weight="700" fill="#241D18">~80–100 tons of tin</tspan> and <tspan font-weight="700" fill="#241D18">~100,000 woolen cloths</tspan> hauled across the mountains into Anatolia.</text>
+</svg>
