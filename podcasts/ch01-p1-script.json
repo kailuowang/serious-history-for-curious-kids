@@ -18,7 +18,42 @@
     "bitumen": "bih-TOO-men",
     "Nissen": "NISS-en",
     "proto-cuneiform": "PROH-toh kyoo-NEE-uh-form",
-    "lapis lazuli": "LAP-iss LAZ-yoo-lee"
+    "lapis lazuli": "LAP-iss LAZ-yoo-lee",
+    "Khufu's": "KOO-fooz",
+    "Khufu": "KOO-foo",
+    "Khafre": "KAHF-ray",
+    "Menkaure's": "men-KOW-rayz",
+    "Menkaure": "men-KOW-ray",
+    "Sneferu's": "SNEH-fuh-rooz",
+    "Sneferu": "SNEH-fuh-roo",
+    "Djoser's": "JOH-serz",
+    "Djoser": "JOH-ser",
+    "Imhotep": "im-HOH-tep",
+    "Saqqara": "suh-KAH-ruh",
+    "Dahshur": "dah-SHOOR",
+    "Hierakonpolis": "Hee-eh-rah-KON-poh-lis",
+    "Ma'at": "Mah-aht",
+    "Akhet-Khufu": "AH-ket KOO-foo",
+    "Akhet": "AH-ket",
+    "Peret": "PEH-ret",
+    "Shemu": "SHEH-moo",
+    "Heit el-Ghurab": "HYT el goo-RAHB",
+    "bedja": "BEH-juh",
+    "Kom el-Hisn": "Kohm el-Hissin",
+    "Idu": "EE-doo",
+    "Wadi al-Jarf": "WAH-dee al JARF",
+    "Ankhhaf": "ahnk-HAHF",
+    "Tura": "TOO-ruh",
+    "Aswan": "ahs-WAHN",
+    "Merer's": "MEH-rerz",
+    "Merer": "MEH-rer",
+    "mastabas": "MAH-stuh-buhz",
+    "mastaba": "MAH-stuh-buh",
+    "dolerite": "DOH-luh-ryt",
+    "Djehutihotep's": "jeh-HOO-tee-HOH-teps",
+    "Djehutihotep": "jeh-HOO-tee-HOH-tep",
+    "nomarchs": "NOH-marks",
+    "nomarch": "NOH-mark"
   },
   "acts": [
     {
@@ -29,7 +64,7 @@
       "turns": [
         {
           "speaker": "Amy",
-          "text": "Hello, and welcome to The Mechanics of Civilization. I'm Amy."
+          "text": "Hello, and welcome to Serious History for Curious Kids. I'm Amy."
         },
         {
           "speaker": "Sam",

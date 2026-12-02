@@ -3,7 +3,7 @@
 
 ## Act 0: Cold Open — The White Mountain on Bare Sand
 
-**Amy:** Hello, and welcome back to The Mechanics of Civilization. I'm Amy.
+**Amy:** Hello, and welcome back to Serious History for Curious Kids. I'm Amy.
 
 **Sam:** [warmly] And I'm Sam. Last time we left southern Mesopotamia with a question about Egypt's Nile. Today we're standing on the desert edge west of that river, roughly forty-five hundred years ago.
 
@@ -143,6 +143,6 @@
 
 **Amy:** Exactly. In Part Two, we'll see how Egypt organized those crowds into rival work teams, skipped Mesopotamia's heavy clay tablets to use rollable papyrus river logs, and cracked the stone physics of cutting, dragging, and stacking two point three million blocks with soft copper tools.
 
-**Sam:** I'm ready to see how soft copper even scratches granite. Thanks for listening to The Mechanics of Civilization.
+**Sam:** I'm ready to see how soft copper even scratches granite. Thanks for listening to Serious History for Curious Kids.
 
 **Amy:** [warmly] See you in Part Two.

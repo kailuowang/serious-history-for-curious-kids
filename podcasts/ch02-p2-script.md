@@ -3,7 +3,7 @@
 
 ## Act 0: Cold Open — Twenty Thousand Builders on One Rocky Hill
 
-**Amy:** Hello, and welcome back to The Mechanics of Civilization. I'm Amy.
+**Amy:** Hello, and welcome back to Serious History for Curious Kids. I'm Amy.
 
 **Sam:** [warmly] And I'm Sam. Last time we saw how Egypt united six hundred miles of the Nile under one crown. During the summer flood, state bakeries and beef shipped south from the Delta fed roughly twenty thousand builders at Giza without coins.
 
@@ -169,6 +169,6 @@
 
 **Amy:** Two thousand miles of mountains and deserts. Next time, we follow the Bronze Age caravans, and see how merchants wrote private contracts to survive the risk.
 
-**Sam:** Thanks for listening to The Mechanics of Civilization.
+**Sam:** Thanks for listening to Serious History for Curious Kids.
 
 **Amy:** [warmly] See you on the caravan trail.

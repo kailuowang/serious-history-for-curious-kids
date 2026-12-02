@@ -3,7 +3,7 @@
 
 ## Act 0: Cold Open — Memory Made of Clay
 
-**Amy:** [warmly] Welcome back to The Mechanics of Civilization. I'm Amy.
+**Amy:** [warmly] Welcome back to Serious History for Curious Kids. I'm Amy.
 
 **Sam:** And I'm Sam.
 
@@ -151,6 +151,6 @@
 
 **Amy:** Not at all. Next time, we head west to Egypt's Nile—a desert river that watered fields for thousands of years without salting them up, and helped one kingdom feed enough workers to build towering stone pyramids.
 
-**Sam:** I definitely want to see how the Nile pulled that off. Thanks for listening to The Mechanics of Civilization.
+**Sam:** I definitely want to see how the Nile pulled that off. Thanks for listening to Serious History for Curious Kids.
 
 **Amy:** [warmly] See you on the Nile.

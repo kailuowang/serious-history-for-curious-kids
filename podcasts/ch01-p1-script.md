@@ -3,7 +3,7 @@
 
 ## Act 0: Cold Open — Forty Thousand Strangers on Dry Mud
 
-**Amy:** Hello, and welcome to The Mechanics of Civilization. I'm Amy.
+**Amy:** Hello, and welcome to Serious History for Curious Kids. I'm Amy.
 
 **Sam:** [warmly] And I'm Sam. On this show, we pop the hood on history and look at the gears underneath—not memorizing dates or royal legends, just how ordinary people solved stubborn survival problems.
 
