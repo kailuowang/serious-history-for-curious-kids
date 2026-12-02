@@ -6,6 +6,12 @@
 !README.md
 !AGENTS.md
 
+# GitHub Actions workflows & site build scripts
+!.github/
+!.github/**
+!scripts/
+!scripts/**
+
 # Authoring rules & skills
 !.agents/
 !.agents/**

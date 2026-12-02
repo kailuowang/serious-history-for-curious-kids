@@ -2,6 +2,8 @@
 
 A 42-chapter (~500-page) history of human civilization written for an analytically sharp 9-year-old reader: how societies build rules and politics, how economies and money work, and how monumental engineering solves stubborn physical problems—explained in concrete everyday language with zero condescension and zero unexplained jargon.
 
+**Read Online (GitHub Pages):** [kailuowang.github.io/serious-history-for-curious-kids](https://kailuowang.github.io/serious-history-for-curious-kids/)
+
 ## Chapter Progress
 
 | Chapter | Title | Status | Downloads |
@@ -27,6 +29,7 @@ A 42-chapter (~500-page) history of human civilization written for an analytical
 - [`photos/`](photos/) — Open-licensed (CC0 / Public Domain / CC-BY) real-world and museum photographs with full attribution logs in `photos/chXX-credits.json`.
 - [`build/`](build/) — Standalone offline HTML chapter readers and print-ready US Letter PDFs.
 - [`podcasts/`](podcasts/) — Companion two-host (**Amy & Sam**) podcast configuration, scripts, mastered episodes, private RSS feed ([`feed.xml`](podcasts/feed.xml)), and music credits ([`credits.json`](podcasts/credits.json)).
+- [`scripts/build_site.py`](scripts/build_site.py) & [`.github/workflows/pages.yml`](.github/workflows/pages.yml) — Static book website generator and GitHub Pages deployment workflow.
 
 ## Photo & Media Attribution
 
