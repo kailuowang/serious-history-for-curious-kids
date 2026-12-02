@@ -37,4 +37,5 @@ Keep `AGENTS.md`, `.agents/rules/`, and `.agents/skills/` self-contained so both
 - `diagrams/chXX-*.svg` (and `.mmd`) — Publication-grade regional maps, cutaways, artifact plates, data charts, and system loops.
 - `photos/chXX-*.jpg` (and `chXX-credits.json`) — Visually verified open-licensed real-world & museum photographs with full attribution metadata.
 - `build/` — Compiled Typst/Chrome PDFs and standalone offline HTML chapter previews for iPad or print co-reading.
-- `podcasts/` — Companion two-host (**Amy & Sam**) podcast scripts (`chXX-script.md`/`.json`), show config (`show-config.json`), theme music assets, and mastered episodes (`chXX-episode.mp3`).
+- `podcasts/` — Companion two-host (**Amy & Sam**) podcast configuration, scripts (`chXX-script.md`/`.json`), show config (`show-config.json`), theme music assets, and mastered episodes (`chXX-episode.mp3`).
+- `scripts/build_site.py` & `.github/workflows/pages.yml` — Static GitHub Pages HTML book generator and deployment workflow; pushing to `main` automatically rebuilds and deploys https://kailuowang.github.io/serious-history-for-curious-kids/ from `build/`, `podcasts/`, `diagrams/`, `photos/`, `ledger/concepts.json`, and `syllabus/master-outline.md`.
