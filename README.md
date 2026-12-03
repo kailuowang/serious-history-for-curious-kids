@@ -10,7 +10,7 @@ A 42-chapter (~500-page) history of human civilization written for an analytical
 | --- | --- | --- | --- |
 | **Ch. 1** | *Mud, Canals, and the First Ledgers* (Sumer, c. 3500–1700 BCE) | Complete & Audited | [Full Print PDF (19 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch01-full.pdf) · [Podcast Pt. 1 (14:20 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch01-p1-episode.mp3) · [Podcast Pt. 2 (14:37 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch01-p2-episode.mp3) |
 | **Ch. 2** | *How to Feed Ten Thousand Stonecutters* (Egypt, c. 3100–2055 BCE) | Complete & Audited | [Full Print PDF (20 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch02-full.pdf) · [Podcast Pt. 1 (15:16 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch02-p1-episode.mp3) · [Podcast Pt. 2 (15:43 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch02-p2-episode.mp3) |
-| **Ch. 3** | *Bronze, Tin, and Long-Distance Risk* (Assur & Kanesh, c. 1950–1835 BCE) | Complete & Audited (Stages 1–7) | [Full Print PDF (20 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch03-full.pdf) |
+| **Ch. 3** | *Bronze, Tin, and Long-Distance Risk* (Assur & Kanesh, c. 1950–1835 BCE) | Complete & Audited (Stages 1–7) | [Full Print PDF (21 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch03-full.pdf) |
 
 ## Core Principles
 
