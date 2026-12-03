@@ -418,6 +418,31 @@ def render_inline_md(text: str) -> str:
     return escaped
 
 
+def render_audio_player(src: str, episode_title: str) -> str:
+    safe_src = html.escape(src, quote=True)
+    safe_title = html.escape(episode_title, quote=True)
+    return (
+        f'<div class="audio-controls" data-audio-player>'
+        f'<audio controls preload="metadata" src="{safe_src}" '
+        f'aria-label="Companion podcast {safe_title}" data-episode-title="{safe_title}"></audio>'
+        f'<div class="skip-group">'
+        f'<button type="button" class="audio-skip-btn" data-skip="-15" aria-label="Back 15s, {safe_title}">'
+        f'<svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'
+        f'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>'
+        f'</svg>'
+        f'<span>Back 15s</span>'
+        f'</button>'
+        f'<button type="button" class="audio-skip-btn" data-skip="15" aria-label="Forward 15s, {safe_title}">'
+        f'<span>Forward 15s</span>'
+        f'<svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'
+        f'<path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/>'
+        f'</svg>'
+        f'</button>'
+        f'</div>'
+        f'</div>'
+    )
+
+
 def render_script_html(ch: PublishedChapter, ep: PodcastEpisode) -> str:
     assert ep.script_path is not None
     lines = ep.script_path.read_text(encoding="utf-8").splitlines()
@@ -495,9 +520,15 @@ def render_script_html(ch: PublishedChapter, ep: PodcastEpisode) -> str:
         )
         audio_block = f"""
       <div class="transcript-audio">
-        <audio controls preload="metadata" src="{ep.episode_id}-episode.mp3" aria-label="Companion podcast {html.escape(title)}"></audio>
+        {render_audio_player(f"{ep.episode_id}-episode.mp3", title)}
         {dl_link}
       </div>"""
+
+    audio_script = (
+        '\n  <script src="../assets/audio-controls.js" defer></script>'
+        if ep.mp3_path is not None
+        else ""
+    )
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -542,7 +573,7 @@ def render_script_html(ch: PublishedChapter, ep: PodcastEpisode) -> str:
       <p>Companion audio transcript for <em>Serious History for Curious Kids</em>. Theme music: J. S. Bach, BWV 1006a (Emilio Antonucci, CC BY-NC-SA 3.0).</p>
       <p><a href="{REPO_URL}" target="_blank" rel="noopener">View repository on GitHub</a></p>
     </div>
-  </footer>
+  </footer>{audio_script}
 </body>
 </html>
 """
@@ -575,6 +606,7 @@ def build_chapter_html(
     }
     .site-home-link:focus-visible,
     .toolbar-pdf-btn:focus-visible,
+    .podcast-bar .audio-skip-btn:focus-visible,
     .chapter-pager a:focus-visible {
       outline: 3px solid var(--primary, #8F531D);
       outline-offset: 2px;
@@ -617,15 +649,65 @@ def build_chapter_html(
       font-size: 13px;
       color: var(--muted-foreground, #61564B);
     }
+    .podcast-bar > span {
+      flex: 1 1 100%;
+    }
     .podcast-bar strong {
       color: var(--primary, #8F531D);
       font-weight: 700;
     }
-    .podcast-bar audio {
+    .podcast-bar .audio-controls {
+      flex: 1 1 22rem;
+      min-inline-size: 0;
+      max-inline-size: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 10px;
+    }
+    .podcast-bar .audio-controls audio {
       height: 34px;
-      flex: 1 1 240px;
-      min-width: 180px;
+      flex: 1 1 220px;
+      min-width: min(100%, 180px);
       max-width: 100%;
+    }
+    .podcast-bar .skip-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .podcast-bar .audio-skip-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      min-block-size: 34px;
+      min-inline-size: 34px;
+      padding: 4px 10px;
+      background: var(--card, #FFFFFF);
+      color: var(--primary, #8F531D);
+      border: 1px solid var(--primary, #8F531D);
+      border-radius: 999px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.2;
+      white-space: nowrap;
+      cursor: pointer;
+      font-variant-numeric: tabular-nums;
+    }
+    .podcast-bar .audio-skip-btn svg {
+      flex: none;
+      pointer-events: none;
+    }
+    .podcast-bar .audio-skip-btn:hover {
+      background: var(--background, #FAF7F1);
+    }
+    .podcast-bar .audio-skip-btn:active {
+      background: var(--border, #E2D9C9);
     }
     .podcast-bar a {
       color: var(--primary, #8F531D);
@@ -711,13 +793,20 @@ def build_chapter_html(
         justify-content: stretch;
       }
     }
+    @media (pointer: coarse) {
+      .podcast-bar .audio-skip-btn {
+        min-block-size: 44px;
+      }
+    }
     @media (forced-colors: active) {
       .toolbar-pdf-btn,
+      .podcast-bar .audio-skip-btn,
       .chapter-pager a {
         border: 1px solid CanvasText;
       }
       .site-home-link:focus-visible,
       .toolbar-pdf-btn:focus-visible,
+      .podcast-bar .audio-skip-btn:focus-visible,
       .chapter-pager a:focus-visible {
         outline: 3px solid Highlight;
       }
@@ -782,8 +871,7 @@ def build_chapter_html(
             bar_blocks.append(
                 f'      <div class="podcast-bar screen-only site-nav-only">\n'
                 f'        <span><strong>Companion Podcast</strong> &middot; {html.escape(ep.title)} (Amy &amp; Sam{dur})</span>\n'
-                f'        <audio controls preload="metadata" src="../podcasts/{ep.episode_id}-episode.mp3" '
-                f'aria-label="Companion podcast {html.escape(ep.title)}"></audio>\n'
+                f'        {render_audio_player(f"../podcasts/{ep.episode_id}-episode.mp3", ep.title)}\n'
                 f'        {script_a}\n'
                 f'        {mp3_dl_link}\n'
                 f'      </div>'
@@ -800,6 +888,9 @@ def build_chapter_html(
                 )
             elif "</header>" in raw:
                 raw = raw.replace("</header>", joined_bars, 1)
+            if "</body>" in raw:
+                head_part, tail_part = raw.rsplit("</body>", 1)
+                raw = f'{head_part}  <script src="../assets/audio-controls.js" defer></script>\n</body>{tail_part}'
 
     # 4. Append bottom chapter pager right after </article>
     prev_html = '<div class="pager-slot-prev"></div>'
@@ -844,6 +935,103 @@ def build_chapter_html(
         raw = raw.replace("</article>", pager_html, 1)
 
     return raw
+
+
+def build_audio_controls_js() -> str:
+    return """(() => {
+  const pendingSkips = new WeakMap();
+  const audios = Array.from(document.querySelectorAll('audio'));
+  let activeAudio = null;
+
+  function clampTime(audio, target) {
+    const maxTime = Number.isFinite(audio.duration) ? audio.duration : Infinity;
+    return Math.max(0, Math.min(maxTime, target));
+  }
+
+  function seekAudio(audio, delta) {
+    if (!Number.isFinite(delta) || delta === 0) return;
+    if (audio.readyState >= 1) {
+      audio.currentTime = clampTime(audio, (audio.currentTime || 0) + delta);
+      return;
+    }
+    if (!pendingSkips.has(audio)) {
+      audio.addEventListener(
+        'loadedmetadata',
+        () => {
+          const totalDelta = pendingSkips.get(audio) || 0;
+          pendingSkips.delete(audio);
+          audio.currentTime = clampTime(audio, (audio.currentTime || 0) + totalDelta);
+        },
+        { once: true }
+      );
+      audio.addEventListener(
+        'error',
+        () => {
+          pendingSkips.delete(audio);
+        },
+        { once: true }
+      );
+      audio.load();
+    }
+    pendingSkips.set(audio, (pendingSkips.get(audio) || 0) + delta);
+  }
+
+  function setMediaHandler(action, handler) {
+    if (!('mediaSession' in navigator)) return;
+    try {
+      navigator.mediaSession.setActionHandler(action, handler);
+    } catch (_) {
+      // Action unsupported in this browser
+    }
+  }
+
+  function updateMediaSession(audio) {
+    if (!('mediaSession' in navigator)) return;
+    const title = audio.dataset.episodeTitle || audio.getAttribute('aria-label') || document.title;
+    if (typeof MediaMetadata === 'function') {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title,
+        artist: 'Amy & Sam',
+        album: 'Serious History for Curious Kids',
+      });
+    }
+    setMediaHandler('seekbackward', (details) => {
+      const offset = details && typeof details.seekOffset === 'number' ? details.seekOffset : 15;
+      if (activeAudio) seekAudio(activeAudio, -offset);
+    });
+    setMediaHandler('seekforward', (details) => {
+      const offset = details && typeof details.seekOffset === 'number' ? details.seekOffset : 15;
+      if (activeAudio) seekAudio(activeAudio, offset);
+    });
+    setMediaHandler('seekto', (details) => {
+      if (!activeAudio || !details || typeof details.seekTime !== 'number') return;
+      activeAudio.currentTime = clampTime(activeAudio, details.seekTime);
+    });
+  }
+
+  audios.forEach((audio) => {
+    audio.addEventListener('play', () => {
+      activeAudio = audio;
+      audios.forEach((other) => {
+        if (other !== audio && !other.paused) {
+          other.pause();
+        }
+      });
+      updateMediaSession(audio);
+    });
+  });
+
+  document.addEventListener('click', (event) => {
+    const button = event.target instanceof Element ? event.target.closest('button[data-skip]') : null;
+    if (!button) return;
+    const wrapper = button.closest('[data-audio-player]');
+    const audio = wrapper ? wrapper.querySelector('audio') : null;
+    if (!audio) return;
+    const delta = Number(button.dataset.skip);
+    seekAudio(audio, delta);
+  });
+})();
+"""
 
 
 def build_site_css() -> str:
@@ -1304,12 +1492,70 @@ def build_site_css() -> str:
   .listen-strip strong {
     color: var(--lapis);
     font-size: 0.86rem;
+    flex: 1 1 100%;
   }
 
-  .listen-strip audio {
-    flex: 1 1 15rem;
+  .audio-controls {
+    flex: 1 1 22rem;
     min-inline-size: 0;
     max-inline-size: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.65rem;
+  }
+
+  .audio-controls audio {
+    flex: 1 1 15rem;
+    min-inline-size: min(100%, 14rem);
+    max-inline-size: 100%;
+  }
+
+  .skip-group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    flex-shrink: 0;
+  }
+
+  .audio-skip-btn {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.32rem;
+    min-block-size: 2.25rem;
+    min-inline-size: 2.25rem;
+    padding-block: 0.35rem;
+    padding-inline: 0.7rem;
+    background: var(--paper);
+    color: var(--lapis);
+    border: 1px solid #8A7D6B;
+    border-radius: 999px;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .audio-skip-btn svg {
+    flex: none;
+    pointer-events: none;
+  }
+
+  .audio-skip-btn:hover {
+    background: var(--sand);
+    border-color: var(--lapis);
+    color: var(--lapis-deep);
+  }
+
+  .audio-skip-btn:active {
+    background: var(--badge-warm-bg);
+    border-color: var(--ochre-dark);
   }
 
   .listen-links {
@@ -1623,9 +1869,13 @@ def build_site_css() -> str:
     margin-block-start: 0.25rem;
   }
 
+  .transcript-audio .audio-controls {
+    max-inline-size: 46rem;
+  }
+
   .transcript-audio audio {
     flex: 1 1 16rem;
-    min-inline-size: 0;
+    min-inline-size: min(100%, 14rem);
     max-inline-size: 32rem;
   }
 
@@ -1720,7 +1970,8 @@ def build_site_css() -> str:
     .btn-ochre,
     .btn-ghost,
     .btn-lapis,
-    .btn-stone {
+    .btn-stone,
+    .audio-skip-btn {
       min-block-size: 2.75rem;
     }
   }
@@ -1740,6 +1991,7 @@ def build_site_css() -> str:
     .btn-ghost,
     .btn-lapis,
     .btn-stone,
+    .audio-skip-btn,
     .era-badge,
     .concept-tags li {
       border: 1px solid CanvasText;
@@ -1860,7 +2112,7 @@ def build_index_html(
             podcast_strips.append(
                 f"""          <div class="listen-strip">
             <strong>Listen With Amy &amp; Sam &middot; {html.escape(ep.title)}{dur_paren}</strong>
-            <audio controls preload="metadata" src="podcasts/{ep.episode_id}-episode.mp3" aria-label="Companion podcast {html.escape(ep.title)}"></audio>
+            {render_audio_player(f"podcasts/{ep.episode_id}-episode.mp3", ep.title)}
             <div class="listen-links">
               {script_link}
               {mp3_dl}
@@ -2127,6 +2379,7 @@ def build_index_html(
       }});
     }})();
   </script>
+  <script src="assets/audio-controls.js" defer></script>
 </body>
 </html>
 """
@@ -2266,8 +2519,9 @@ def build_site(repo: Path, out: Path) -> None:
     # .nojekyll
     (out / ".nojekyll").write_text("", encoding="utf-8")
 
-    # Shared stylesheet
+    # Shared stylesheet & audio controls script
     (out / "assets" / "site.css").write_text(build_site_css(), encoding="utf-8")
+    (out / "assets" / "audio-controls.js").write_text(build_audio_controls_js(), encoding="utf-8")
 
     # Index & 404
     (out / "index.html").write_text(
