@@ -7,15 +7,15 @@
 
 **Sam:** [warmly] And I'm Sam. Last time we left southern Mesopotamia with a question about Egypt's Nile. Today we're standing on the desert edge west of that river, roughly forty-five hundred years ago.
 
-**Amy:** Picture a white stone mountain climbing straight into the sky at Giza. This is the Great Pyramid, built as the tomb of King Khufu. It rose four hundred and eighty-one feet high in a single reign of roughly twenty to twenty-seven years.
+**Amy:** Picture a white stone mountain rising into the sky at Giza: King Khufu's Great Pyramid. It climbed four hundred and eighty-one feet high in a single reign of roughly twenty to twenty-seven years.
 
 **Sam:** How many stone blocks does it take to stack something that tall?
 
-**Amy:** Archaeologists estimate about two point three million limestone blocks. Each block averaged around two and a half tons, roughly the weight of a full-size pickup truck. [short pause] Deep inside, builders even roofed the burial chamber with red granite beams weighing twenty-five to eighty tons apiece. They floated those beams downriver from more than five hundred miles away, with no iron tools and no heavy wheeled carts.
+**Amy:** Archaeologists estimate two point three million limestone blocks, averaging two and a half tons each, roughly a full-size pickup truck. [short pause] Deep inside, builders roofed the burial chamber with red granite beams weighing twenty-five to eighty tons apiece, floated downriver from over five hundred miles away with no iron tools and no heavy wheeled carts.
 
-**Sam:** Back in southern Mesopotamia, if a king tried floating giant granite barges five hundred miles downriver, he would have hit a whole string of rival walled cities. Why didn't Egypt split up the same way?
+**Sam:** Back in southern Mesopotamia, every walled city-state guarded its own stretch of river. Merchants could pay to trade cloth across borders, but if a king tried taxing cattle or floating granite barges five hundred miles past rival docks, he'd hit heavy tolls or spark a war. Why didn't Egypt split up the same way?
 
-**Amy:** That's the first half of our puzzle today. Why did Egypt unite along a single river, and once it did, how did it feed roughly twenty thousand builders standing on bare desert sand? Let's start with the river itself.
+**Amy:** That's our puzzle today. Why did Egypt unite along one river, and how did it feed roughly twenty thousand builders on bare desert sand? Let's start with the river itself.
 
 ## Act 1: The Two-Way River Highway and One Crown
 
@@ -67,11 +67,11 @@
 
 **Sam:** You still need a food surplus. How did Egypt spare so many hands?
 
-**Amy:** Here the Nile gave Egypt a second gift. Remember how Mesopotamia's spring snowmelt smashed ripe barley before harvest? Along the Nile, seasonal East African summer rains made the river rise gently in late summer instead. Egyptians split the year into three four-month seasons, starting with Akhet, from roughly July to October, when floodwater soaked valley basins and dropped dark volcanic silt.
+**Amy:** Here the Nile gave Egypt a second gift. Remember how Mesopotamia's spring snowmelt smashed ripe barley? Along the Nile, East African summer rains made the river rise gently in late summer instead. Because Egyptian farmers finished harvesting by June, the fields stood empty and ready when floods arrived in July. Egyptians split the year into three four-month seasons, starting with Akhet, from July to October, when floodwater dropped dark volcanic silt.
 
 **Sam:** And once the floodwater goes down?
 
-**Amy:** Then came Peret, from November to February, when farmers sowed emmer wheat and barley straight into moist mud. Next came Shemu, from March to June, for the harvest before peak summer heat.
+**Amy:** Peret ran from November to February, when farmers sowed emmer wheat and barley into moist mud. Then came Shemu, from March to June, for the harvest before peak summer heat.
 
 **Sam:** Last episode we saw flood irrigation slowly poison Sumer's soil with salt. Why didn't the Nile do the same thing?
 
@@ -115,11 +115,11 @@
 
 **Sam:** What were the Delta villages eating compared to Giza?
 
-**Amy:** Herders up at Kom el-Hisn raised cattle, sheep, and goats for the crown, while eating mostly pigs and older animals themselves. [soft laugh] Giza's kitchens got the VIP menu: prime young male cattle, mostly one to two years old, along with sheep and goats shipped south from the Delta.
+**Amy:** At Kom el-Hisn, village trash heaps were strangely missing prime young male cattle bones, leaving mostly pigs and older female cows kept for breeding and milk. [soft laugh] Down south, Giza's kitchen trash held the missing half of the puzzle: huge piles of prime young male cattle, mostly one to two years old, plus sheep and goats shipped from the Delta.
 
 **Sam:** How much meat are we talking about every day?
 
-**Amy:** Redding estimates that feeding roughly ten thousand workers at Menkaure's pyramid site took about eleven cattle and thirty to thirty-seven sheep or goats every single day. That's roughly four thousand pounds of fresh meat daily, alongside emmer bread, beer, and Nile fish. Picture running a stadium-sized barbecue kitchen every single day for a whole small town standing on desert sand.
+**Amy:** Redding estimates feeding roughly ten thousand workers at Menkaure's pyramid took about eleven cattle and thirty to thirty-seven sheep or goats daily. That's roughly four thousand pounds of fresh meat every day, plus emmer bread, beer, and Nile fish. Picture running a stadium-sized barbecue kitchen every day for a small town on desert sand.
 
 **Sam:** Starved, whipped slaves definitely don't eat prime beef every day. Still, do we know how rough all that stone hauling was on their bodies?
 

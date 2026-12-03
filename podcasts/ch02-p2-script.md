@@ -25,11 +25,11 @@
 
 **Sam:** [soft laugh] Drunkards of Menkaure sounds like a Friday night bowling team, not pyramid builders. Did everyone just haul rock all day?
 
-**Amy:** Not at all. Rotating village crews hauled stone during the summer flood, while permanent specialists ran technical jobs year-round: surveyors, quarrymen, coppersmiths, boatmen, bakers, brewers, and scribes. Picture putting on a huge school play. Nobody builds the stage, paints the backdrops, sews the costumes, and runs the spotlight all by themselves.
+**Amy:** Not at all. Rotating village crews hauled stone during the summer flood, while permanent specialists worked year-round: surveyors, quarrymen, coppersmiths, boatmen, bakers, brewers, and scribes. Picture a huge school play. Nobody builds the stage, paints backdrops, sews costumes, and runs the spotlight alone.
 
 **Sam:** Every crew gets great at one job, and nobody wastes time switching tools.
 
-**Amy:** Exactly. Historians call that division of labor, splitting one big project into specialized crews so every team works faster and more accurately. Archaeologists also note that pulling haulers, cattle, grain, copper, and stone from every district actively knitted scattered river towns into one working kingdom.
+**Amy:** Exactly. Historians call that division of labor, splitting one big project into specialized crews so every team works faster and more accurately. Pulling crews and supplies from every district also knitted Egypt together. Young haulers from distant villages slept in the same barracks, ate from the same bakeries, answered to the same royal scribes, and went home tied to one shared capital.
 
 **Sam:** Building the pyramid actually helped glue the country together.
 
@@ -69,19 +69,19 @@
 
 **Sam:** That Step Pyramid proved you could stack limestone high. What happened when they tried smooth sloping sides?
 
-**Amy:** Seventy years later, around twenty-six hundred BCE, Khufu's father Sneferu tried at Dahshur, south of Giza. Crews built on soft desert clay and gravel at a steep fifty-four-degree slope. By a hundred and fifty-four feet up, settling soil cracked the inner walls. Engineers changed plans mid-build, bending the top to a shallower forty-three degrees to finish at three hundred and forty-four feet. That's the Bent Pyramid.
+**Amy:** Seventy years later, around twenty-six hundred BCE, Khufu's father Sneferu tried at Dahshur, south of Giza. Building on soft desert clay and gravel at a steep fifty-four-degree slope, settling soil cracked the inner walls by a hundred and fifty-four feet up. Engineers bent the top to forty-three degrees to finish at three hundred and forty-four feet. That's the Bent Pyramid.
 
 **Sam:** [soft laugh] Like stacking a tall tower of heavy books on a squishy mattress instead of a hardwood floor.
 
-**Amy:** Exactly. A few scholars wonder if the bend also held symbolic meaning, though soft ground and cracking walls remain the leading engineering explanation. Nearby, Sneferu's crews built the Red Pyramid cleanly at forty-three degrees from the ground up, Egypt's first true smooth-sided pyramid.
+**Amy:** Exactly. A few scholars wonder if the bend held symbolic meaning, though soft ground and cracking walls remain the leading explanation. Nearby, Sneferu built the Red Pyramid at forty-three degrees from the ground up, Egypt's first true smooth-sided pyramid.
 
-**Sam:** And Khufu's builders remembered his father's warning at Giza.
+**Sam:** And Khufu's builders remembered his father's warning.
 
-**Amy:** They sure did. They anchored the Great Pyramid straight onto solid limestone bedrock, even carving a rocky hill into steps inside the core to save stone. That floor let them climb at fifty-one point eight degrees to four hundred and eighty-one feet.
+**Amy:** They sure did. They anchored the Great Pyramid onto solid limestone bedrock, carving a rocky hill into steps inside the core to save stone. That floor let them climb at fifty-one point eight degrees to four hundred and eighty-one feet.
 
 **Sam:** If a base that wide tilts even slightly, the four walls miss at the top. How accurate were their surveyors?
 
-**Amy:** Remarkably accurate. Sides of the seven-hundred-and-fifty-six-foot base match within two point three inches on average. The outer bedrock is flat within one inch, aligned to true north within one-fifteenth of a degree. Scholars still debate whether crews leveled the rock with flooded trenches or sighting posts and plumb lines, and whether they found north using northern stars or sun shadows.
+**Amy:** Remarkably accurate. Sides of the seven-hundred-and-fifty-six-foot base match within two point three inches on average. The outer bedrock is flat within one inch, aligned to true north within one-fifteenth of a degree, barely a hand's width off across a whole soccer field. Scholars still debate whether crews leveled rock with flooded trenches or sighting posts and weighted strings called plumb lines, and whether they found north using stars or sun shadows.
 
 **Sam:** Now the solid, dead-flat stone floor is ready.
 
@@ -143,31 +143,35 @@
 
 **Sam:** Hold on. Building pyramids was supposed to hold Egypt together. How did that end up tearing the kingdom apart?
 
-**Amy:** Remember why Egyptians built pyramids. People believed a dead king's spirit kept protecting Ma'at, meaning cosmic balance, and the Nile forever. That meant a pyramid was never a one-time bill. Priests had to bring daily bread, beer, and meat offerings and keep the tomb repaired generation after generation.
+**Amy:** Remember why Egyptians built pyramids. People believed a dead king's spirit protected Ma'at, meaning cosmic balance, and the Nile forever. A pyramid was never a one-time bill. Priests brought daily bread, beer, and meat offerings and kept tombs repaired generation after generation.
 
 **Sam:** How did kings pay for forever?
 
-**Amy:** They set aside fertile farming estates for each tomb and temple, declaring them free from central taxes. [soft laugh] Picture running a neighborhood lemonade stand and handing out free lifetime passes every month until almost nobody left is paying for lemons. Over generations, king after king died, locking more Nile farmland permanently off Memphis's tax lists.
+**Amy:** They set aside fertile estates for each tomb and temple, declaring them free from central taxes. [soft laugh] Picture running a lemonade stand and handing out free lifetime passes every month until almost nobody left pays for lemons. Generation after generation, dead kings locked more Nile farmland permanently off Memphis's tax lists.
 
-**Sam:** The central treasury grew thinner and thinner. Who stepped into that gap?
+**Sam:** Wait. If the living king made the rules, why didn't a later king just cancel his great-grandfather's tax break?
 
-**Amy:** Distant district governors, called nomarchs. Early on, nomarchs served at the king's command and built tombs beside the royal pyramid. Over generations, they turned temporary posts into family inheritances and carved grand tombs in their own home districts.
+**Amy:** Because cutting off a dead king's sacred Ma'at offerings would shatter the exact religious legitimacy keeping the living king obeyed, and warn everyone his own tomb could be abandoned next.
 
-**Sam:** Still, couldn't a thinner treasury just limp along? What finally pushed it over the edge?
+**Sam:** So Memphis's treasury just grew thinner. Who stepped into that gap?
 
-**Amy:** [short pause] The river faltered. Around twenty-two hundred to twenty-one fifty BCE, weakened East African monsoon rains cut the Nile flood sharply. Modern scientists drilled deep tubes of layered mud from the Nile Delta and found a sharp drop in dark volcanic silt right at the end of Egypt's early pyramid age.
+**Amy:** District governors, called nomarchs. Early on, they served at the king's command and built tombs beside the royal pyramid. Over generations, they turned temporary posts into family inheritances and carved grand tombs in their own home districts.
+
+**Sam:** Couldn't a thinner treasury just limp along? What finally pushed it over the edge?
+
+**Amy:** [short pause] The river faltered. Around twenty-two hundred to twenty-one fifty BCE, weakened monsoon rains cut the Nile flood sharply. Scientists drilled deep mud cores from the Nile Delta and found a sharp drop in dark volcanic silt right at the end of Egypt's early pyramid age.
 
 **Sam:** And with Memphis short on tax grain, the capital couldn't ship rescue food along the river.
 
-**Amy:** Exactly. Local governors hoarded grain at home. For roughly a century, from about twenty-one eighty-one to twenty-fifty-five BCE, Egypt split into competing regional powers before later kings reunited it. Ordinary towns didn't vanish. Wealth and power simply shifted into local hands.
+**Amy:** Exactly. Local governors hoarded grain at home. For roughly a century, around twenty-one eighty-one to twenty-fifty-five BCE, Egypt split into competing regional powers before later kings reunited it. Ordinary towns didn't vanish. Power simply shifted into local hands.
 
-**Sam:** Both of these early river societies really did carry a hidden bill. Sumer got the salt trap, and Egypt got the cost of eternity.
+**Sam:** Both early river societies carried a hidden bill. Sumer got the salt trap, and Egypt got the cost of eternity.
 
-**Amy:** Right. And remember Giza's soft copper limit. Across western Asia and the eastern Mediterranean, metalworkers soon discovered that mixing copper with roughly one part in ten of a rare metal called tin created far harder, sharper bronze. There was just one big snag. Neither Egypt nor Mesopotamia had local tin mines.
+**Amy:** Right. And remember Giza's soft copper limit. Across western Asia and the eastern Mediterranean, metalworkers soon found that mixing copper with roughly one part in ten of rare tin created far harder, sharper bronze. One big snag: neither Egypt nor Mesopotamia had local tin mines.
 
-**Sam:** If you want bronze tools, you have to trade across huge distances.
+**Sam:** So getting bronze tools meant trading across huge distances.
 
-**Amy:** Two thousand miles of mountains and deserts. Next time, we follow the Bronze Age caravans, and see how merchants wrote private contracts to survive the risk.
+**Amy:** Two thousand miles of mountains and deserts. Next time, we follow Bronze Age caravans and see how merchants wrote private contracts to survive the risk.
 
 **Sam:** Thanks for listening to Serious History for Curious Kids.
 
