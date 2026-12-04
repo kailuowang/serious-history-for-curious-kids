@@ -1,0 +1,469 @@
+<svg id="fig04-3" viewBox="0 0 960 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.3: How a Babylonian Dispute Got Settled — Courtroom evidence, river ordeal, and anti-bribery oversight">
+  <defs>
+    <!-- Canvas & Top Editorial Spectrum Bar -->
+    <linearGradient id="f043-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="55%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </linearGradient>
+    <linearGradient id="f043-top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B85D3B"/>
+      <stop offset="28%" stop-color="#D9A34A"/>
+      <stop offset="56%" stop-color="#1E6A52"/>
+      <stop offset="80%" stop-color="#2D7DA3"/>
+      <stop offset="100%" stop-color="#A63D2F"/>
+    </linearGradient>
+
+    <!-- Card Surface Gradients -->
+    <linearGradient id="f043-card-warm" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAF5EC"/>
+    </linearGradient>
+    <linearGradient id="f043-card-green" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F8F5"/>
+    </linearGradient>
+    <linearGradient id="f043-card-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F8FB"/>
+    </linearGradient>
+    <linearGradient id="f043-card-crimson" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FDF4F2"/>
+    </linearGradient>
+    <linearGradient id="f043-pill-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FCF4E3"/>
+      <stop offset="50%" stop-color="#FBF3E4"/>
+      <stop offset="100%" stop-color="#F7EBD3"/>
+    </linearGradient>
+
+    <!-- Path Header Gradients -->
+    <linearGradient id="f043-hdr-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#144D3B"/>
+      <stop offset="60%" stop-color="#1E6A52"/>
+      <stop offset="100%" stop-color="#277F63"/>
+    </linearGradient>
+    <linearGradient id="f043-hdr-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D5975"/>
+      <stop offset="60%" stop-color="#2D7DA3"/>
+      <stop offset="100%" stop-color="#3990B8"/>
+    </linearGradient>
+    <linearGradient id="f043-hdr-crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7B281E"/>
+      <stop offset="60%" stop-color="#A63D2F"/>
+      <stop offset="100%" stop-color="#BD4B3B"/>
+    </linearGradient>
+
+    <!-- Icon Medallion Radial Gradients -->
+    <radialGradient id="f043-med-clay" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D17450"/>
+      <stop offset="100%" stop-color="#8C3E22"/>
+    </radialGradient>
+    <radialGradient id="f043-med-gold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E5B65E"/>
+      <stop offset="100%" stop-color="#9A6818"/>
+    </radialGradient>
+    <radialGradient id="f043-med-green" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#2F9475"/>
+      <stop offset="100%" stop-color="#144E3C"/>
+    </radialGradient>
+    <radialGradient id="f043-med-blue" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#48A0C9"/>
+      <stop offset="100%" stop-color="#1B5570"/>
+    </radialGradient>
+    <radialGradient id="f043-med-crimson" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#C95544"/>
+      <stop offset="100%" stop-color="#772318"/>
+    </radialGradient>
+
+    <!-- Soft Elevation Shadows -->
+    <filter id="f043-shadow-card" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="2.4" flood-color="#241D18" flood-opacity="0.08"/>
+    </filter>
+    <filter id="f043-shadow-pill" x="-2%" y="-10%" width="104%" height="126%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#241D18" flood-opacity="0.07"/>
+    </filter>
+
+    <!-- Arrowhead Markers -->
+    <marker id="f043-arr-ink" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1.5,1.5 L10.5,6 L1.5,10.5 L3.6,6 Z" fill="#7A6B5D"/>
+    </marker>
+    <marker id="f043-arr-green" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7.5" markerHeight="7.5" orient="auto">
+      <path d="M1.5,1.5 L10.5,6 L1.5,10.5 L3.6,6 Z" fill="#1E6A52"/>
+    </marker>
+    <marker id="f043-arr-blue" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7.5" markerHeight="7.5" orient="auto">
+      <path d="M1.5,1.5 L10.5,6 L1.5,10.5 L3.6,6 Z" fill="#2D7DA3"/>
+    </marker>
+    <marker id="f043-arr-crimson" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7.5" markerHeight="7.5" orient="auto">
+      <path d="M1.5,1.5 L10.5,6 L1.5,10.5 L3.6,6 Z" fill="#A63D2F"/>
+    </marker>
+
+    <!-- Crisp Card Clip Paths (so accent strips follow exact card rounding) -->
+    <clipPath id="f043-clip-step1">
+      <rect x="28" y="72" width="318" height="62" rx="10" ry="10"/>
+    </clipPath>
+    <clipPath id="f043-clip-step2">
+      <rect x="384" y="72" width="548" height="62" rx="10" ry="10"/>
+    </clipPath>
+    <clipPath id="f043-clip-tool1">
+      <rect x="28" y="160" width="438" height="96" rx="10" ry="10"/>
+    </clipPath>
+    <clipPath id="f043-clip-tool2">
+      <rect x="494" y="160" width="438" height="96" rx="10" ry="10"/>
+    </clipPath>
+    <clipPath id="f043-clip-pathA">
+      <rect x="28" y="290" width="272" height="202" rx="10" ry="10"/>
+    </clipPath>
+    <clipPath id="f043-clip-pathB">
+      <rect x="316" y="290" width="276" height="202" rx="10" ry="10"/>
+    </clipPath>
+    <clipPath id="f043-clip-pathC">
+      <rect x="608" y="290" width="324" height="202" rx="10" ry="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    #fig04-3 .f-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 19.5px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig04-3 .f-subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11.8px;
+      fill: #5E5248;
+    }
+    #fig04-3 .f-eyebrow {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.75px;
+    }
+    #fig04-3 .f-card-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig04-3 .f-path-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      fill: #FFFFFF;
+    }
+    #fig04-3 .f-body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      fill: #352C26;
+    }
+    #fig04-3 .f-body-compact {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 10.7px;
+      fill: #352C26;
+    }
+    #fig04-3 .f-footer-green {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 10.5px;
+      font-weight: 600;
+      fill: #1E6A52;
+    }
+    #fig04-3 .f-footer-blue {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 10.5px;
+      font-weight: 600;
+      fill: #1D5975;
+    }
+    #fig04-3 .f-bold {
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig04-3 .f-bold-crimson {
+      font-weight: 700;
+      fill: #A63D2F;
+    }
+    #fig04-3 .f-bold-green {
+      font-weight: 700;
+      fill: #175743;
+    }
+    #fig04-3 .f-badge-txt {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    #fig04-3 .f-twist-txt {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11.5px;
+      fill: #241D18;
+    }
+  </style>
+
+  <!-- Background Canvas & Top Editorial Accent Bar -->
+  <rect x="0" y="0" width="960" height="560" fill="url(#f043-bg)"/>
+  <rect x="0" y="0" width="960" height="4.5" fill="url(#f043-top-bar)"/>
+
+  <!-- Header -->
+  <text x="28" y="32" class="f-title">Figure 4.3 · How a Babylonian Dispute Got Settled</text>
+  <text x="28" y="50" class="f-subtitle">Real courts relied on clay contracts, sworn witnesses, and royal oversight—never citing Hammurabi's stone pillar clause by clause.</text>
+  <line x1="28" y1="61" x2="932" y2="61" stroke="#E2D8C8" stroke-width="1"/>
+
+  <!-- ===================================================================== -->
+  <!-- ROW 1: DISPUTE BEGINS -> LOCAL COURT HEARING                          -->
+  <!-- ===================================================================== -->
+
+  <!-- Step 1: Dispute Begins -->
+  <g filter="url(#f043-shadow-card)">
+    <rect x="28" y="72" width="318" height="62" rx="10" fill="url(#f043-card-warm)" stroke="#D8CFC2" stroke-width="1.2"/>
+    <g clip-path="url(#f043-clip-step1)">
+      <rect x="28" y="72" width="6" height="62" fill="#B85D3B"/>
+    </g>
+  </g>
+  <!-- Medallion 1: Broken Ditch / Dispute -->
+  <g transform="translate(58, 103)">
+    <circle cx="0" cy="0" r="18" fill="url(#f043-med-clay)" stroke="#F5E6D6" stroke-width="1.5"/>
+    <!-- Stylized cracked canal bank & water splash -->
+    <path d="M-10,6 L-4,6 L-2,1 L2,6 L10,6" fill="none" stroke="#FFF7EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-6,-2 C-4,-6 0,-6 2,-2 C4,1 7,1 9,-2" fill="none" stroke="#FAD8B8" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-1,-9 L0,-5 M4,-8 L2,-5 M-6,-7 L-3,-5" stroke="#FFF7EE" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="86" y="90" class="f-eyebrow" fill="#9E4A2C">STEP 1 · TRIGGER</text>
+  <text x="86" y="106" class="f-card-title">Dispute Begins</text>
+  <text x="86" y="123" class="f-body">Broken ditch, unpaid loan, theft, or family claim</text>
+
+  <!-- Connector Arrow: Step 1 -> Step 2 -->
+  <path d="M346,103 L378,103" fill="none" stroke="#7A6B5D" stroke-width="2.2" marker-end="url(#f043-arr-ink)"/>
+
+  <!-- Step 2: Local Court Hearing -->
+  <g filter="url(#f043-shadow-card)">
+    <rect x="384" y="72" width="548" height="62" rx="10" fill="url(#f043-card-warm)" stroke="#D8CFC2" stroke-width="1.2"/>
+    <g clip-path="url(#f043-clip-step2)">
+      <rect x="384" y="72" width="6" height="62" fill="#D9A34A"/>
+    </g>
+  </g>
+  <!-- Medallion 2: Assembly / Judges Panel -->
+  <g transform="translate(414, 103)">
+    <circle cx="0" cy="0" r="18" fill="url(#f043-med-gold)" stroke="#FBF3E4" stroke-width="1.5"/>
+    <!-- Three seated judges / assembly figures -->
+    <circle cx="0" cy="-6" r="3" fill="#FFFDF8"/>
+    <path d="M-4.5,3 C-4.5,-1 4.5,-1 4.5,3 L4.5,7 L-4.5,7 Z" fill="#FFFDF8"/>
+    <circle cx="-7.5" cy="-3.5" r="2.3" fill="#FBEBD0"/>
+    <path d="M-11,4 C-11,1 -4.5,1 -4.5,4 L-4.5,7 L-11,7 Z" fill="#FBEBD0"/>
+    <circle cx="7.5" cy="-3.5" r="2.3" fill="#FBEBD0"/>
+    <path d="M4.5,4 C4.5,1 11,1 11,4 L11,7 L4.5,7 Z" fill="#FBEBD0"/>
+  </g>
+  <text x="442" y="90" class="f-eyebrow" fill="#9A6818">STEP 2 · PUBLIC HEARING</text>
+  <text x="442" y="106" class="f-card-title">Local Court Hearing</text>
+  <!-- City pills on top right of Step 2 -->
+  <rect x="734" y="81" width="186" height="20" rx="10" fill="#FBF3E4" stroke="#E2D3B8" stroke-width="1"/>
+  <text x="827" y="95" text-anchor="middle" class="f-badge-txt" fill="#7A5622">Babylon · Sippar · Nippur · Larsa</text>
+  <text x="442" y="123" class="f-body">Panel of judges, mayors, elders, or city assembly (as in Nippur's c. 1850 BCE murder debate)</text>
+
+  <!-- ===================================================================== -->
+  <!-- FLOW MANIFOLD: ROW 1 -> ROW 2 (TWO PROOF TOOLS)                       -->
+  <!-- ===================================================================== -->
+  <g fill="none" stroke="#8C7B6B" stroke-width="2" stroke-linecap="round">
+    <path d="M658,134 L658,144 Q658,148 654,148 L252,148 Q248,148 248,152 L248,157" marker-end="url(#f043-arr-ink)"/>
+    <path d="M658,134 L658,144 Q658,148 662,148 L708,148 Q712,148 712,152 L712,157" marker-end="url(#f043-arr-ink)"/>
+  </g>
+  <circle cx="658" cy="148" r="2.8" fill="#7A6B5D"/>
+
+  <!-- ===================================================================== -->
+  <!-- ROW 2: TWO EVERYDAY PROOF CHECKS                                      -->
+  <!-- ===================================================================== -->
+
+  <!-- Tool 1: Written Proof -->
+  <g filter="url(#f043-shadow-card)">
+    <rect x="28" y="160" width="438" height="96" rx="10" fill="url(#f043-card-warm)" stroke="#D8CFC2" stroke-width="1.2"/>
+    <g clip-path="url(#f043-clip-tool1)">
+      <rect x="28" y="160" width="438" height="4.5" fill="#B85D3B"/>
+    </g>
+  </g>
+  <!-- Medallion 3: Clay Tablet & Seal -->
+  <g transform="translate(64, 210)">
+    <circle cx="0" cy="0" r="22" fill="url(#f043-med-clay)" stroke="#F5E6D6" stroke-width="1.5"/>
+    <!-- Rounded clay tablet -->
+    <rect x="-10" y="-12" width="16" height="22" rx="2.5" fill="#F9EFE1" stroke="#7A341C" stroke-width="1"/>
+    <!-- Cuneiform wedge strokes -->
+    <path d="M-7,-7 L-1,-7 M-7,-3 L2,-3 M-7,1 L0,1 M-7,5 L-2,5" stroke="#8C3E22" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- Round clay seal stamp -->
+    <circle cx="7" cy="6" r="5.5" fill="#D9A34A" stroke="#FFF8EC" stroke-width="1.2"/>
+    <circle cx="7" cy="6" r="2.2" fill="none" stroke="#7A4C10" stroke-width="1"/>
+  </g>
+  <text x="98" y="180" class="f-eyebrow" fill="#9E4A2C">TOOL 1 · WRITTEN PROOF</text>
+  <text x="98" y="197" class="f-card-title">Sealed Clay Contracts &amp; Receipts</text>
+  <text x="98" y="214" class="f-body">• Buying high-value goods or storing valuables without</text>
+  <text x="106" y="229" class="f-body">witnesses and a contract meant losing your claim.</text>
+  <text x="98" y="245" class="f-body">• Trading agents needed sealed receipts to prove repayment.</text>
+
+  <!-- Plus Badge Between Tool 1 & Tool 2 -->
+  <circle cx="480" cy="208" r="11" fill="#FBF3E4" stroke="#D8CFC2" stroke-width="1.2"/>
+  <path d="M475.5,208 L484.5,208 M480,203.5 L480,212.5" stroke="#5E5248" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Tool 2: Sworn Testimony -->
+  <g filter="url(#f043-shadow-card)">
+    <rect x="494" y="160" width="438" height="96" rx="10" fill="url(#f043-card-warm)" stroke="#D8CFC2" stroke-width="1.2"/>
+    <g clip-path="url(#f043-clip-tool2)">
+      <rect x="494" y="160" width="438" height="4.5" fill="#D9A34A"/>
+    </g>
+  </g>
+  <!-- Medallion 4: Temple Bronze Saw Emblem of Shamash -->
+  <g transform="translate(530, 210)">
+    <circle cx="0" cy="0" r="22" fill="url(#f043-med-gold)" stroke="#FBF3E4" stroke-width="1.5"/>
+    <!-- Subtle sun rays behind emblem -->
+    <path d="M0,-15 L0,-10.5 M-9,-12 L-6.5,-8.5 M9,-12 L6.5,-8.5 M-14,-4 L-10,-3.5 M14,-4 L10,-3.5" stroke="#FDE9BE" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- Iconic serrated curved bronze saw blade of Shamash -->
+    <path d="M-11,9 L-5,3 L-3,6 L0,1 L2.5,4 L5.5,-1 L8,2 L12,-5 C13,-8 9,-11 5.5,-8 L-12,6 Z" fill="#FFFDF7" stroke="#6E440C" stroke-width="1.1" stroke-linejoin="round"/>
+    <!-- Saw handle -->
+    <rect x="-13.5" y="5.5" width="6" height="4.2" rx="1.2" transform="rotate(-38 -10.5 7.5)" fill="#5C3808"/>
+  </g>
+  <text x="564" y="180" class="f-eyebrow" fill="#9A6818">TOOL 2 · SWORN TESTIMONY</text>
+  <text x="564" y="197" class="f-card-title">Oaths Before Sacred Temple Emblems</text>
+  <text x="564" y="214" class="f-body">• Witnesses swore truth before sacred temple symbols</text>
+  <text x="572" y="229" class="f-body">such as the bronze saw of sun god Shamash.</text>
+  <text x="564" y="245" class="f-body">• Unproven life-or-death accusers faced severe penalties.</text>
+
+  <!-- ===================================================================== -->
+  <!-- FLOW MANIFOLD: ROW 2 -> ROW 3 (THREE COLOR-CODED OUTCOME PATHS)       -->
+  <!-- ===================================================================== -->
+  <!-- Neutral stems from Tool 1 and Tool 2 into distribution rail -->
+  <g fill="none" stroke="#9C8B7B" stroke-width="1.8" stroke-linecap="round">
+    <path d="M248,256 L248,270"/>
+    <path d="M712,256 L712,270"/>
+    <path d="M248,270 L712,270"/>
+  </g>
+  <!-- Path A (Green) branch -->
+  <path d="M248,270 L170,270 Q164,270 164,276 L164,286" fill="none" stroke="#1E6A52" stroke-width="2.3" stroke-linecap="round" marker-end="url(#f043-arr-green)"/>
+  <!-- Path B (River Blue) branch -->
+  <path d="M454,270 L454,286" fill="none" stroke="#2D7DA3" stroke-width="2.3" stroke-linecap="round" marker-end="url(#f043-arr-blue)"/>
+  <!-- Path C (Crimson) branch -->
+  <path d="M712,270 L764,270 Q770,270 770,276 L770,286" fill="none" stroke="#A63D2F" stroke-width="2.3" stroke-linecap="round" marker-end="url(#f043-arr-crimson)"/>
+  <!-- Crisp junction dots -->
+  <circle cx="248" cy="270" r="3" fill="#1E6A52"/>
+  <circle cx="454" cy="270" r="3" fill="#2D7DA3"/>
+  <circle cx="712" cy="270" r="3" fill="#A63D2F"/>
+
+  <!-- ===================================================================== -->
+  <!-- ROW 3: THREE COLOR-CODED OUTCOME PATHS                                -->
+  <!-- ===================================================================== -->
+
+  <!-- PATH A: GREEN — SEALED WRITTEN VERDICT -->
+  <g filter="url(#f043-shadow-card)">
+    <rect x="28" y="290" width="272" height="202" rx="10" fill="url(#f043-card-green)" stroke="#B8D9CB" stroke-width="1.3"/>
+    <g clip-path="url(#f043-clip-pathA)">
+      <rect x="28" y="290" width="272" height="46" fill="url(#f043-hdr-green)"/>
+    </g>
+  </g>
+  <!-- Medallion 5: Balance / Verdict Seal -->
+  <g transform="translate(55, 313)">
+    <circle cx="0" cy="0" r="15.5" fill="url(#f043-med-green)" stroke="#CBEADF" stroke-width="1.4"/>
+    <!-- Balance beam & pans -->
+    <path d="M0,-8 L0,8 M-9,-4 L9,-4 M-4,8 L4,8" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M-9,-4 L-11,2 L-7,2 Z M9,-4 L7,2 L11,2 Z" fill="#D9A34A" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round"/>
+  </g>
+  <text x="79" y="309" class="f-eyebrow" fill="#CBEADF">PATH A · PROOF CLEAR</text>
+  <text x="79" y="326" class="f-path-title">Sealed Written Verdict</text>
+
+  <!-- Path A Body (Structured two-step boxes matching Path B & C visual polish) -->
+  <rect x="42" y="346" width="244" height="22" rx="6" fill="#E6F3ED" stroke="#BCDACB" stroke-width="1"/>
+  <text x="164" y="361" text-anchor="middle" class="f-badge-txt" fill="#175743">Everyday Courtroom Outcome</text>
+
+  <!-- Step A1 -->
+  <rect x="42" y="376" width="244" height="42" rx="6" fill="#FFFFFF" stroke="#C5E0D4" stroke-width="1"/>
+  <rect x="42" y="376" width="4.5" height="42" rx="2" fill="#1E6A52"/>
+  <text x="54" y="393" class="f-body"><tspan class="f-bold-green">Weigh proof:</tspan> judges or assembly</text>
+  <text x="54" y="409" class="f-body">check clay contracts &amp; sworn oaths.</text>
+
+  <!-- Step A2 -->
+  <rect x="42" y="424" width="244" height="44" rx="6" fill="#F4FAF7" stroke="#BCDACB" stroke-width="1"/>
+  <rect x="42" y="424" width="4.5" height="44" rx="2" fill="#D9A34A"/>
+  <text x="54" y="441" class="f-body"><tspan class="f-bold">Seal verdict:</tspan> scribe writes a sealed</text>
+  <text x="54" y="457" class="f-body">tablet so nobody can reopen the case.</text>
+
+  <text x="164" y="483" text-anchor="middle" class="f-footer-green">Final record backed by the state</text>
+
+
+  <!-- PATH B: RIVER BLUE — RIVER ORDEAL -->
+  <g filter="url(#f043-shadow-card)">
+    <rect x="316" y="290" width="276" height="202" rx="10" fill="url(#f043-card-blue)" stroke="#B7D7E7" stroke-width="1.3"/>
+    <g clip-path="url(#f043-clip-pathB)">
+      <rect x="316" y="290" width="276" height="46" fill="url(#f043-hdr-blue)"/>
+    </g>
+  </g>
+  <!-- Medallion 6: River Wave -->
+  <g transform="translate(343, 313)">
+    <circle cx="0" cy="0" r="15.5" fill="url(#f043-med-blue)" stroke="#CBE7F4" stroke-width="1.4"/>
+    <!-- Layered stylized river waves -->
+    <path d="M-9,-3 C-6,-6 -3,-6 0,-3 C3,0 6,0 9,-3" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M-9,2.5 C-6,-0.5 -3,-0.5 0,2.5 C3,5.5 6,5.5 9,2.5" fill="none" stroke="#D2EFFC" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M-6,7.5 C-3,5.5 0,5.5 3,7.5 C5,8.8 7,8.8 8.5,7.5" fill="none" stroke="#A6DCF4" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="367" y="309" class="f-eyebrow" fill="#CBE7F4">PATH B · ZERO PROOF</text>
+  <text x="367" y="326" class="f-path-title">The River Ordeal</text>
+
+  <!-- Path B Body -->
+  <rect x="330" y="346" width="248" height="22" rx="6" fill="#E6F3F9" stroke="#B7D7E7" stroke-width="1"/>
+  <text x="454" y="361" text-anchor="middle" class="f-badge-txt" fill="#1D5975">Rare Fallback (Secret Charge, e.g. Sorcery)</text>
+
+  <text x="332" y="385" class="f-body">Accused plunges into the river:</text>
+
+  <!-- Sub-outcome 1: Overcome -->
+  <rect x="330" y="394" width="248" height="34" rx="6" fill="#FFFFFF" stroke="#C4DFEC" stroke-width="1"/>
+  <rect x="330" y="394" width="4.5" height="34" rx="2" fill="#2D7DA3"/>
+  <text x="342" y="408" class="f-body"><tspan class="f-bold">If overcome:</tspan> accuser takes the</text>
+  <text x="342" y="422" class="f-body">accused person's estate.</text>
+
+  <!-- Sub-outcome 2: Cleared -->
+  <rect x="330" y="434" width="248" height="34" rx="6" fill="#FFF9F8" stroke="#E5C5BF" stroke-width="1"/>
+  <rect x="330" y="434" width="4.5" height="34" rx="2" fill="#A63D2F"/>
+  <text x="342" y="448" class="f-body"><tspan class="f-bold">If cleared:</tspan> the false accuser</text>
+  <text x="342" y="462" class="f-body">is put to death.</text>
+
+  <text x="454" y="483" text-anchor="middle" class="f-footer-blue">Hard limit of proof before forensics</text>
+
+
+  <!-- PATH C: CRIMSON — TWO ANTI-BRIBERY CHECKS -->
+  <g filter="url(#f043-shadow-card)">
+    <rect x="608" y="290" width="324" height="202" rx="10" fill="url(#f043-card-crimson)" stroke="#E4C1BA" stroke-width="1.3"/>
+    <g clip-path="url(#f043-clip-pathC)">
+      <rect x="608" y="290" width="324" height="46" fill="url(#f043-hdr-crimson)"/>
+    </g>
+  </g>
+  <!-- Medallion 7: Royal Guard Seal -->
+  <g transform="translate(635, 313)">
+    <circle cx="0" cy="0" r="15.5" fill="url(#f043-med-crimson)" stroke="#F6CFC8" stroke-width="1.4"/>
+    <!-- Royal guard shield / seal emblem -->
+    <path d="M0,-9 L8,-5.5 L8,1 C8,5.5 4.5,8.5 0,10 C-4.5,8.5 -8,5.5 -8,1 L-8,-5.5 Z" fill="#FBF3E4" stroke="#7B281E" stroke-width="1" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="3" fill="#A63D2F"/>
+    <path d="M0,-3 L0,3 M-3,0 L3,0" stroke="#FBF3E4" stroke-width="1"/>
+  </g>
+  <text x="659" y="309" class="f-eyebrow" fill="#F7D3CD">PATH C · CORRUPT JUDGE OR BRIBERY</text>
+  <text x="659" y="326" class="f-path-title">Two Anti-Bribery Checks</text>
+
+  <!-- Anti-Bribery Sub-check 1 -->
+  <rect x="622" y="346" width="296" height="58" rx="7" fill="#FFFFFF" stroke="#E7C6BF" stroke-width="1"/>
+  <circle cx="639" cy="363" r="9.5" fill="#A63D2F"/>
+  <text x="639" y="367" text-anchor="middle" class="f-badge-txt" fill="#FFFFFF">1</text>
+  <text x="655" y="366" class="f-body"><tspan class="f-bold">Judge Alters a Sealed Verdict</tspan></text>
+  <text x="632" y="383" class="f-body">Pays <tspan class="f-bold-crimson">12× the disputed penalty</tspan> and loses</text>
+  <text x="632" y="397" class="f-body">his judge's seat forever.</text>
+
+  <!-- Anti-Bribery Sub-check 2 -->
+  <rect x="622" y="411" width="296" height="72" rx="7" fill="#FFFDF8" stroke="#E4D1B1" stroke-width="1"/>
+  <circle cx="639" cy="428" r="9.5" fill="#B85D3B"/>
+  <text x="639" y="432" text-anchor="middle" class="f-badge-txt" fill="#FFFFFF">2</text>
+  <text x="655" y="431" class="f-body"><tspan class="f-bold">Direct Royal Oversight</tspan></text>
+  <text x="632" y="447" class="f-body-compact">Courier reports bribery → Hammurabi orders Larsa's</text>
+  <text x="632" y="461" class="f-body-compact">governor <tspan class="f-bold">Sin-iddinam</tspan> to seal the bribe silver &amp; send</text>
+  <text x="632" y="475" class="f-body-compact">suspects and witnesses under guard to Babylon.</text>
+
+  <!-- ===================================================================== -->
+  <!-- ROW 4: BOTTOM INSIGHT PILL — HISTORICAL TWIST                         -->
+  <!-- ===================================================================== -->
+  <g filter="url(#f043-shadow-pill)">
+    <rect x="28" y="504" width="904" height="44" rx="10" fill="url(#f043-pill-gold)" stroke="#D9A34A" stroke-width="1.4"/>
+  </g>
+  <rect x="38" y="514" width="128" height="24" rx="6" fill="#241D18"/>
+  <text x="102" y="530" text-anchor="middle" class="f-badge-txt" fill="#FBF3E4">HISTORICAL TWIST</text>
+  <text x="178" y="523" class="f-twist-txt">Across thousands of surviving trial tablets, <tspan class="f-bold">zero verdicts cite Hammurabi's stone pillar</tspan>—real courts</text>
+  <text x="178" y="539" class="f-twist-txt">ran on living local custom, sealed clay contracts, sworn witnesses, and direct royal decrees.</text>
+</svg>

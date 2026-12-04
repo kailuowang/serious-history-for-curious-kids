@@ -1,0 +1,30 @@
+flowchart TD
+    Dispute["1. Dispute Begins<br/>Broken ditch, unpaid loan, theft, or family claim"]
+    Hearing["2. Local Court Hearing<br/>Panel of local judges, mayors, village elders, or city assembly<br/>(as in Nippur's c. 1850 BCE murder debate)"]
+
+    Dispute --> Hearing
+
+    subgraph Proof["Everyday Proof Checks"]
+        direction LR
+        Written["Tool 1 · Written Proof<br/>Sealed clay contracts &amp; receipts<br/>High-value sales &amp; deposits need witnesses + contract;<br/>trading agents need sealed repayment receipts"]
+        Oath["Tool 2 · Sworn Testimony<br/>Witness oaths before sacred temple emblems<br/>(such as the bronze saw of Shamash);<br/>unproven life-or-death accusers face severe penalties"]
+    end
+
+    Hearing --> Written
+    Hearing --> Oath
+
+    Written --> Verdict
+    Oath --> Verdict
+    Written --> Ordeal
+    Oath --> Ordeal
+    Hearing --> Bribery
+
+    Verdict["Path A · Proof Clear: Sealed Written Verdict<br/>Scribe records a sealed clay verdict<br/>so nobody can reopen the case later"]
+    Ordeal["Path B · Zero Proof (Secret Charge, e.g. Sorcery): River Ordeal<br/>Accused plunges into the river:<br/>Overcome → accuser takes estate | Cleared → false accuser executed"]
+    Bribery["Path C · Corrupt Judge or Bribery: Two Anti-Bribery Checks<br/>(1) Judge altering a sealed verdict pays 12x penalty &amp; loses seat forever<br/>(2) Direct Royal Oversight: courier reports bribery → Hammurabi orders<br/>Larsa's governor Sin-iddinam to seal bribe silver &amp; send suspects + witnesses under guard to Babylon"]
+
+    Twist["Historical Twist: Across thousands of surviving trial tablets,<br/>zero verdicts cite Hammurabi's stone pillar—courts ran on<br/>living local custom, sealed contracts, and royal decrees."]
+
+    Verdict -.-> Twist
+    Ordeal -.-> Twist
+    Bribery -.-> Twist

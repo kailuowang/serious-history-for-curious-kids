@@ -9,7 +9,7 @@ When invoked with a chapter ID (e.g., `/draft-chapter ch01`):
 
 1. **Context Load:** Read `syllabus/style-anchor.md`, `ledger/concepts.json`, the chapter target in `syllabus/master-outline.md`, `.agents/rules/lexicon-style.md`, `.agents/rules/diagram-standards.md`, and `research/<chapter_id>-fact-sheet.md`.
 2. **Scene, Mystery Chain & Visual Plan (Stop for Approval):** Propose a 4-section chapter blueprint (~750 words per section, ~3,000 words total):
-   - Explicitly list **prior social institutions** reused from `ledger/concepts.json` and the **newly earned bolded social institutions** (durable economic, political, or organizational systems—never laws of physics or engineering forces) that the chapter's causal chain requires.
+   - Explicitly list **prior social institutions** reused from `ledger/concepts.json`, the **newly earned bolded social institutions** (durable economic, political, or organizational systems—never laws of physics or engineering forces) that the chapter's causal chain requires, and **~200–350 words (under one page)** of causally integrated, source-grounded cultural legends or human biographical narratives.
    - **Unfolding-Mystery Chain Map (Mandatory):** For every section and every major sub-beat, map out:
      `Mystery / Problem Opened → Exact Beat That Solves It → Next Mystery / Tension Handed Off`
      Verify before drafting that **zero** raised difficulties are skipped, deferred silently, or hand-waved away.
@@ -27,6 +27,7 @@ When invoked with a chapter ID (e.g., `/draft-chapter ch01`):
      - Keep chronological eras clearly anchored in plain dates and human scale (zero unexplained specialist period shorthand).
      - Reserve bold formatting strictly for the chapter's newly earned systemic concepts.
      - Maintain **Scope Humility**: present the chapter's mechanisms as concrete local examples rather than a grand universal formula or checklist for all civilizations.
+     - Weave **~200–350 words** of verified historical narratives or cultural legends naturally across the chapter, keeping mechanics as ~85–90% of the text and clearly signposting myth vs. surviving evidence.
    - **3b. Independent Section Quality Review (`section-reviewer`):** Launch a **fresh** read-only `section-reviewer` subagent instance (keeping `Model: "inherit"` for fast per-section flow checks, reserving heavy `Model: "pro"` gates for Stages 3–4) to read *only* Section `k` cold alongside `syllabus/style-anchor.md`, `.agents/rules/lexicon-style.md`, `research/<chapter_id>-fact-sheet.md`, and the closing paragraph of Section `k-1` (or the previous chapter for Section 1). Instruct it to evaluate:
      1. **Opening Hook & Mystery Payoff:** Does Section `k` pick up and pay off the preceding section's closing mystery organically?
      2. **Internal Micro-Causal Chain & Local Sanity:** Are there any dropped threads, causal teleports, premature terms/units, arithmetic/unit jumps, unglossed specialist terms, anachronisms, or fact-dump paragraphs?

@@ -1,0 +1,422 @@
+<svg id="fig04-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-label="Figure 4.4: Who Paid—and How Much? Status Ranks and Liability Rules in Ancient Babylon">
+  <defs>
+    <!-- ==================== SHADOW FILTERS ==================== -->
+    <filter id="f044-card-shadow" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="1.6" stdDeviation="2.2" flood-color="#3B2E24" flood-opacity="0.10"/>
+    </filter>
+    <filter id="f044-medallion-shadow" x="-10%" y="-10%" width="120%" height="124%">
+      <feDropShadow dx="0" dy="1.2" stdDeviation="1.4" flood-color="#241D18" flood-opacity="0.14"/>
+    </filter>
+
+    <!-- ==================== GRADIENTS ==================== -->
+    <linearGradient id="f044-paper-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCF9F3"/>
+      <stop offset="100%" stop-color="#F6EFE3"/>
+    </linearGradient>
+
+    <linearGradient id="f044-silver-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1F5F8"/>
+      <stop offset="45%" stop-color="#BCC7D0"/>
+      <stop offset="100%" stop-color="#76838E"/>
+    </linearGradient>
+
+    <linearGradient id="f044-gold-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4D38B"/>
+      <stop offset="50%" stop-color="#D9A34A"/>
+      <stop offset="100%" stop-color="#9B6A1F"/>
+    </linearGradient>
+
+    <linearGradient id="f044-clay-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFC4A0"/>
+      <stop offset="100%" stop-color="#B99468"/>
+    </linearGradient>
+
+    <linearGradient id="f044-brick-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CC7552"/>
+      <stop offset="100%" stop-color="#9A492C"/>
+    </linearGradient>
+
+    <linearGradient id="f044-water-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5BA8CC"/>
+      <stop offset="100%" stop-color="#236687"/>
+    </linearGradient>
+
+    <linearGradient id="f044-crimson-hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A63D2F"/>
+      <stop offset="100%" stop-color="#8A2F23"/>
+    </linearGradient>
+
+    <linearGradient id="f044-green-hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E6A52"/>
+      <stop offset="100%" stop-color="#16523F"/>
+    </linearGradient>
+
+    <linearGradient id="f044-slate-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8A7E73"/>
+      <stop offset="100%" stop-color="#524840"/>
+    </linearGradient>
+
+    <!-- ==================== CLIP PATHS ==================== -->
+    <clipPath id="f044-canal-clip">
+      <rect x="514" y="145" width="56" height="58" rx="8"/>
+    </clipPath>
+    <clipPath id="f044-house-clip">
+      <rect x="514" y="246" width="56" height="62" rx="8"/>
+    </clipPath>
+    <clipPath id="f044-lion-clip">
+      <rect x="514" y="395" width="50" height="50" rx="8"/>
+    </clipPath>
+    <clipPath id="f044-storm-clip">
+      <rect x="514" y="456" width="50" height="50" rx="8"/>
+    </clipPath>
+
+    <!-- ==================== SCOPED STYLES ==================== -->
+    <style>
+      #fig04-4 .page-bg { fill: url(#f044-paper-bg); }
+      #fig04-4 .panel-card { fill: #FFFFFF; stroke: #D8CFC2; stroke-width: 1.3; }
+      #fig04-4 .title { font-family: "Liberation Serif", Georgia, "Times New Roman", serif; font-size: 18.8px; font-weight: bold; fill: #241D18; letter-spacing: -0.15px; }
+      #fig04-4 .subtitle { font-family: "Liberation Sans", "DejaVu Sans", -apple-system, sans-serif; font-size: 11.4px; fill: #5E5248; }
+      #fig04-4 .ptitle { font-family: "Liberation Serif", Georgia, "Times New Roman", serif; font-size: 13.8px; font-weight: bold; fill: #241D18; }
+      #fig04-4 .badge-letter { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; }
+      #fig04-4 .row-title { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 700; fill: #241D18; }
+      #fig04-4 .row-term { font-family: "Liberation Serif", Georgia, "Times New Roman", serif; font-size: 11.6px; font-style: italic; fill: #5E5248; }
+      #fig04-4 .row-body { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.6px; fill: #4E433A; }
+      #fig04-4 .row-note { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.5px; fill: #5E5248; }
+      #fig04-4 .outcome-big { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 12.1px; font-weight: 700; text-anchor: middle; }
+      #fig04-4 .outcome-big-sm { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 11.5px; font-weight: 700; text-anchor: middle; }
+      #fig04-4 .outcome-sub { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.5px; fill: #5E5248; text-anchor: middle; }
+      #fig04-4 .cap-pill-txt { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.5px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; letter-spacing: 0.3px; }
+      #fig04-4 .sec-hdr-white { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 11.5px; font-weight: 700; fill: #FFFFFF; letter-spacing: 0.35px; }
+      #fig04-4 .sec-hdr-sub { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.5px; fill: #F5EAE7; text-anchor: end; }
+      #fig04-4 .sec-hdr-sub-g { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.5px; fill: #DFEFE9; text-anchor: end; }
+      #fig04-4 .divider-lbl { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.5px; font-weight: 700; fill: #6B5D51; text-anchor: middle; letter-spacing: 0.45px; }
+      #fig04-4 .crimson-bold { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.7px; font-weight: 700; fill: #932E22; }
+      #fig04-4 .green-bold { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.7px; font-weight: 700; fill: #16523F; }
+      #fig04-4 .gold-pill-txt { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.5px; font-weight: 700; fill: #7E510E; text-anchor: middle; }
+      #fig04-4 .half-badge { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 11px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; }
+      #fig04-4 .footnote { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 10.5px; fill: #5E5248; }
+    </style>
+  </defs>
+
+  <!-- ==================== PAGE CANVAS & HEADER ==================== -->
+  <rect class="page-bg" x="0" y="0" width="960" height="560" rx="10"/>
+  <rect x="0.75" y="0.75" width="958.5" height="558.5" rx="9.5" fill="none" stroke="#D8CFC2" stroke-width="1.5"/>
+
+  <rect x="20" y="13" width="4.5" height="36" rx="2" fill="#B85D3B"/>
+  <text class="title" x="34" y="30">Figure 4.4 · Who Paid—and How Much? Status Ranks and Liability Rules</text>
+  <text class="subtitle" x="34" y="47">Babylonian rules capped blood feuds and separated carelessness from bad luck, yet carved steep rank inequality into stone.</text>
+
+  <!-- ====================================================================== -->
+  <!-- PANEL A: SAME INJURY (BLINDING AN EYE), FOUR OUTCOMES                  -->
+  <!-- ====================================================================== -->
+  <rect class="panel-card" x="20" y="62" width="452" height="464" rx="8" filter="url(#f044-card-shadow)"/>
+  <circle cx="40" cy="82" r="10.5" fill="#B85D3B"/>
+  <text class="badge-letter" x="40" y="86">A</text>
+  <text class="ptitle" x="58" y="86.5">Same Injury (Blinding an Eye), Four Outcomes</text>
+
+  <!-- Benchmark context bar -->
+  <rect x="34" y="98" width="424" height="23" rx="5" fill="#FBF3E4" stroke="#E2CFA8" stroke-width="1"/>
+  <!-- Stylized Mesopotamian Eye Benchmark Icon -->
+  <g transform="translate(46, 109.5)">
+    <path d="M 0 0 Q 9 -6.8 18 0 Q 9 6.8 0 0 Z" fill="#FFFFFF" stroke="#7E510E" stroke-width="1.3"/>
+    <circle cx="9" cy="0" r="3.3" fill="#241D18"/>
+    <circle cx="10.2" cy="-1.1" r="1.1" fill="#FFFFFF"/>
+  </g>
+  <text class="row-note" x="72" y="113.2">Identical harm measured across earlier Sumerian law &amp; Hammurabi's ranks</text>
+
+  <!-- ==================== ROW 1: UR-NAMMU (c. 2100 BCE) ==================== -->
+  <g id="f044-row-urnammu">
+    <rect x="34" y="129" width="424" height="80" rx="6" fill="#F6FAFC" stroke="#C5DAE6" stroke-width="1.15"/>
+    <rect x="34" y="129" width="5.5" height="80" rx="2.5" fill="#2D7DA3"/>
+
+    <!-- Custom Medallion: Clay Tablet & Silver Half-Mina Ring Weight -->
+    <g transform="translate(65, 169)" filter="url(#f044-medallion-shadow)">
+      <circle cx="0" cy="0" r="22" fill="#E6F1F7" stroke="#2D7DA3" stroke-width="1.4"/>
+      <!-- Clay tablet behind -->
+      <rect x="-11" y="-12" width="16" height="20" rx="2.5" fill="url(#f044-clay-grad)" stroke="#7E5E3B" stroke-width="0.9"/>
+      <line x1="-8" y1="-7" x2="2" y2="-7" stroke="#6E4E2E" stroke-width="0.9"/>
+      <line x1="-8" y1="-3" x2="2" y2="-3" stroke="#6E4E2E" stroke-width="0.9"/>
+      <line x1="-8" y1="1" x2="-1" y2="1" stroke="#6E4E2E" stroke-width="0.9"/>
+      <!-- Silver coil ring weight -->
+      <circle cx="6.5" cy="5.5" r="7.5" fill="url(#f044-silver-metal)" stroke="#475866" stroke-width="1.1"/>
+      <circle cx="6.5" cy="5.5" r="3.1" fill="#E6F1F7" stroke="#475866" stroke-width="0.9"/>
+    </g>
+
+    <!-- Text block -->
+    <text class="row-title" x="96" y="148">Ur-Nammu (c. 2100 BCE)</text>
+    <text class="row-body" x="96" y="165">Earlier law: silver fine, no retaliation</text>
+    <text class="row-note" x="96" y="181">Settled fights with weighed silver</text>
+    <text class="row-note" x="96" y="197" fill="#236687">~350 years before Hammurabi</text>
+
+    <!-- Outcome pill -->
+    <rect x="312" y="138" width="136" height="62" rx="6" fill="#E9F3F8" stroke="#2D7DA3" stroke-width="1.15"/>
+    <text class="outcome-big" x="380" y="157" fill="#1B5A7A">30 shekels</text>
+    <text class="outcome-sub" x="380" y="172">½ mina of silver</text>
+    <!-- Relative silver bar (50% of 1 mina) -->
+    <rect x="328" y="183" width="104" height="8" rx="4" fill="#D2E2EC"/>
+    <rect x="328" y="183" width="52" height="8" rx="4" fill="url(#f044-silver-metal)" stroke="#2D7DA3" stroke-width="0.8"/>
+  </g>
+
+  <!-- Symmetrical Divider between Earlier Law & Hammurabi's Three Ranks -->
+  <line x1="34" y1="226" x2="112" y2="226" stroke="#D8CFC2" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+  <rect x="116" y="216.5" width="260" height="19" rx="9.5" fill="#F4EFE6" stroke="#D8CFC2" stroke-width="1"/>
+  <text class="divider-lbl" x="246" y="229.8">HAMMURABI'S THREE LEGAL RANKS</text>
+  <line x1="380" y1="226" x2="458" y2="226" stroke="#D8CFC2" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+
+  <!-- ==================== ROW 2: FREE FULL CITIZEN (AWĪLUM) ==================== -->
+  <g id="f044-row-awilum">
+    <rect x="34" y="243" width="424" height="83" rx="6" fill="#FDF6F5" stroke="#E4C1BC" stroke-width="1.15"/>
+    <rect x="34" y="243" width="5.5" height="83" rx="2.5" fill="#A63D2F"/>
+
+    <!-- Custom Medallion: Level 1-to-1 Balance Scale -->
+    <g transform="translate(65, 284.5)" filter="url(#f044-medallion-shadow)">
+      <circle cx="0" cy="0" r="22" fill="#FBECE9" stroke="#A63D2F" stroke-width="1.4"/>
+      <line x1="0" y1="-12" x2="0" y2="11" stroke="#7D291E" stroke-width="2" stroke-linecap="round"/>
+      <path d="M -7 12 L 7 12" stroke="#7D291E" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="-13" y1="-8" x2="13" y2="-8" stroke="#A63D2F" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="0" cy="-8" r="2.2" fill="#D9A34A" stroke="#7D291E" stroke-width="0.8"/>
+      <line x1="-12" y1="-8" x2="-15" y2="2" stroke="#7D291E" stroke-width="0.9"/>
+      <line x1="-12" y1="-8" x2="-9" y2="2" stroke="#7D291E" stroke-width="0.9"/>
+      <path d="M -16 2 Q -12 7 -8 2 Z" fill="url(#f044-gold-metal)" stroke="#7D291E" stroke-width="0.8"/>
+      <line x1="12" y1="-8" x2="9" y2="2" stroke="#7D291E" stroke-width="0.9"/>
+      <line x1="12" y1="-8" x2="15" y2="2" stroke="#7D291E" stroke-width="0.9"/>
+      <path d="M 8 2 Q 12 7 16 2 Z" fill="url(#f044-gold-metal)" stroke="#7D291E" stroke-width="0.8"/>
+    </g>
+
+    <!-- Text block -->
+    <text class="row-title" x="96" y="263">Free Full Citizen <tspan class="row-term">(awīlum)</tspan></text>
+    <text class="row-body" x="96" y="280">Equal-rank match: strict 1-to-1 ceiling</text>
+    <text class="row-note" x="96" y="296">Capped clan blood feuds, yet brutal</text>
+    <text class="row-note" x="96" y="312">Same rule for a broken bone or tooth</text>
+
+    <!-- Outcome pill -->
+    <rect x="312" y="253" width="136" height="63" rx="6" fill="#FBECE9" stroke="#A63D2F" stroke-width="1.15"/>
+    <text class="outcome-big" x="380" y="271" fill="#932E22">Eye for an eye</text>
+    <text class="outcome-sub" x="380" y="286">Physical retaliation</text>
+    <!-- 1:1 cap pill (generous 16px height for centered text) -->
+    <rect x="336" y="294" width="88" height="16" rx="8" fill="#A63D2F"/>
+    <text class="cap-pill-txt" x="380" y="305.5">1 : 1 CAP</text>
+  </g>
+
+  <!-- ==================== ROW 3: COMMONER (MUŠKĒNUM) ==================== -->
+  <g id="f044-row-muskenum">
+    <rect x="34" y="335" width="424" height="83" rx="6" fill="#FDFBF4" stroke="#E3D2AE" stroke-width="1.15"/>
+    <rect x="34" y="335" width="5.5" height="83" rx="2.5" fill="#D9A34A"/>
+
+    <!-- Custom Medallion: Two Beveled Silver Ingots & Coiled Ring (1 Full Mina) -->
+    <g transform="translate(65, 376.5)" filter="url(#f044-medallion-shadow)">
+      <circle cx="0" cy="0" r="22" fill="#FBF3E4" stroke="#C68E32" stroke-width="1.4"/>
+      <!-- Bottom beveled silver bar -->
+      <path d="M -13 10 L -10 2 L 10 2 L 13 10 Z" fill="url(#f044-silver-metal)" stroke="#5C6872" stroke-width="1" stroke-linejoin="round"/>
+      <!-- Top beveled silver bar -->
+      <path d="M -11 1 L -8 -7 L 8 -7 L 11 1 Z" fill="url(#f044-silver-metal)" stroke="#5C6872" stroke-width="1" stroke-linejoin="round"/>
+      <!-- Twin silver coil rings resting on top -->
+      <circle cx="-3.5" cy="-10.5" r="4.2" fill="url(#f044-silver-metal)" stroke="#5C6872" stroke-width="0.95"/>
+      <circle cx="-3.5" cy="-10.5" r="1.6" fill="#FBF3E4"/>
+      <circle cx="3.8" cy="-10.5" r="4.2" fill="url(#f044-silver-metal)" stroke="#5C6872" stroke-width="0.95"/>
+      <circle cx="3.8" cy="-10.5" r="1.6" fill="#FBF3E4"/>
+    </g>
+
+    <!-- Text block -->
+    <text class="row-title" x="96" y="355">Commoner <tspan class="row-term">(muškēnum)</tspan></text>
+    <text class="row-body" x="96" y="372">Lower free rank · silver replaces eye</text>
+    <text class="row-note" x="96" y="388">Full citizen kept his own eye</text>
+    <text class="row-note" x="96" y="404" fill="#7E510E">Also: 20 shekels of silver for a tooth</text>
+
+    <!-- Outcome pill -->
+    <rect x="312" y="345" width="136" height="63" rx="6" fill="#FBF3E4" stroke="#C99335" stroke-width="1.15"/>
+    <text class="outcome-big" x="380" y="364" fill="#7E510E">60 shekels</text>
+    <text class="outcome-sub" x="380" y="379">1 mina of silver</text>
+    <!-- Relative silver bar (100% = 2x Ur-Nammu) -->
+    <rect x="328" y="390" width="104" height="8" rx="4" fill="#EADBBF"/>
+    <rect x="328" y="390" width="104" height="8" rx="4" fill="url(#f044-silver-metal)" stroke="#9B6A1F" stroke-width="0.8"/>
+  </g>
+
+  <!-- ==================== ROW 4: ENSLAVED PERSON (WARDUM) ==================== -->
+  <g id="f044-row-wardum">
+    <rect x="34" y="427" width="424" height="85" rx="6" fill="#F7F5F2" stroke="#CFC6BA" stroke-width="1.15"/>
+    <rect x="34" y="427" width="5.5" height="85" rx="2.5" fill="#5E5248"/>
+
+    <!-- Custom Medallion: Split Price Weight with ½ Mark -->
+    <g transform="translate(65, 469.5)" filter="url(#f044-medallion-shadow)">
+      <circle cx="0" cy="0" r="22" fill="#ECE8E1" stroke="#6E6257" stroke-width="1.4"/>
+      <path d="M 0 -12 A 12 12 0 0 0 0 12 Z" fill="url(#f044-slate-grad)" stroke="#3D342E" stroke-width="1"/>
+      <path d="M 0 -12 A 12 12 0 0 1 0 12 Z" fill="#FFFFFF" stroke="#7A6E63" stroke-width="1" stroke-dasharray="2.2 1.6"/>
+      <line x1="0" y1="-14" x2="0" y2="14" stroke="#3D342E" stroke-width="1.2"/>
+      <text class="half-badge" x="-5.8" y="4">½</text>
+    </g>
+
+    <!-- Text block -->
+    <text class="row-title" x="96" y="447">Enslaved Person <tspan class="row-term">(wardum)</tspan></text>
+    <text class="row-body" x="96" y="464">Property tier · no personal claim</text>
+    <text class="row-note" x="96" y="481">Fine paid to the owner, not the</text>
+    <text class="row-note" x="96" y="497">injured enslaved person</text>
+
+    <!-- Outcome pill -->
+    <rect x="312" y="438" width="136" height="63" rx="6" fill="#EFECE7" stroke="#8C8074" stroke-width="1.15"/>
+    <text class="outcome-big-sm" x="380" y="457" fill="#241D18">½ purchase price</text>
+    <text class="outcome-sub" x="380" y="472">Paid to owner</text>
+    <!-- Half-property split bar -->
+    <rect x="328" y="483" width="104" height="8" rx="4" fill="#DCD6CE"/>
+    <rect x="328" y="483" width="52" height="8" rx="4" fill="url(#f044-slate-grad)"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- PANEL B: LIABILITY — CARELESSNESS VS. UNAVOIDABLE BAD LUCK             -->
+  <!-- ====================================================================== -->
+  <rect class="panel-card" x="488" y="62" width="452" height="464" rx="8" filter="url(#f044-card-shadow)"/>
+  <circle cx="508" cy="82" r="10.5" fill="#2D7DA3"/>
+  <text class="badge-letter" x="508" y="86">B</text>
+  <text class="ptitle" x="526" y="86.5">Liability: Carelessness vs. Unavoidable Bad Luck</text>
+
+  <!-- ==================== TOP SUB-CARD: CARELESSNESS = YOU PAY ==================== -->
+  <g id="f044-carelessness-card">
+    <rect x="502" y="102" width="424" height="238" rx="7" fill="#FDF7F6" stroke="#DDB1AA" stroke-width="1.2"/>
+    <!-- Crimson header bar -->
+    <path d="M 502 109 Q 502 102 509 102 L 919 102 Q 926 102 926 109 L 926 132 L 502 132 Z" fill="url(#f044-crimson-hdr)"/>
+    <!-- Warning triangle icon -->
+    <path d="M 516 123 L 523 110 L 530 123 Z" fill="#FBF3E4" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round"/>
+    <rect x="522.2" y="114.5" width="1.6" height="4.5" rx="0.6" fill="#A63D2F"/>
+    <circle cx="523" cy="121" r="1" fill="#A63D2F"/>
+    <text class="sec-hdr-white" x="538" y="121">CARELESSNESS = YOU PAY</text>
+    <text class="sec-hdr-sub" x="914" y="121">Preventable neglect</text>
+
+    <!-- SCENARIO 1: NEGLECTED CANAL BANK -->
+    <g id="f044-canal-scene">
+      <!-- Illustration medallion -->
+      <rect x="514" y="145" width="56" height="58" rx="8" fill="#EEF4F7" stroke="#C5A9A4" stroke-width="1.1"/>
+      <g clip-path="url(#f044-canal-clip)">
+        <rect x="514" y="145" width="56" height="32" fill="#F6EFE3"/>
+        <!-- Canal water -->
+        <path d="M 514 166 L 538 166 L 543 184 L 570 190 L 570 203 L 514 203 Z" fill="url(#f044-water-grad)"/>
+        <!-- Broken earthen levee -->
+        <path d="M 526 203 L 533 160 L 541 163 L 538 171 L 546 177 L 542 203 Z" fill="url(#f044-clay-grad)" stroke="#7E5E3B" stroke-width="1"/>
+        <!-- Spill wave -->
+        <path d="M 536 169 Q 548 172 557 183 Q 563 188 570 187" fill="none" stroke="#5BA8CC" stroke-width="3" stroke-linecap="round"/>
+        <path d="M 537 173 Q 547 177 556 187" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+        <!-- Bent barley stalks with golden grain heads -->
+        <path d="M 554 203 Q 557 189 563 180" fill="none" stroke="#B87E22" stroke-width="1.5"/>
+        <ellipse cx="563.5" cy="179" rx="2.2" ry="4" transform="rotate(28 563.5 179)" fill="#D9A34A"/>
+        <path d="M 561 203 Q 564 191 569 185" fill="none" stroke="#C68E32" stroke-width="1.4"/>
+        <ellipse cx="569" cy="184" rx="2" ry="3.5" transform="rotate(35 569 184)" fill="#E3B35C"/>
+      </g>
+      <rect x="514" y="145" width="56" height="58" rx="8" fill="none" stroke="#C5A9A4" stroke-width="1.1"/>
+
+      <!-- Text -->
+      <text class="row-title" x="582" y="158">Neglected Canal Bank</text>
+      <text class="row-body" x="582" y="175">Flood bursts weak dike and ruins neighbors' barley.</text>
+      <text class="crimson-bold" x="582" y="192">→ Replace all destroyed grain</text>
+      <text class="row-note" x="595" y="207">(or goods &amp; person sold to pay the harmed families)</text>
+    </g>
+
+    <!-- Subtle divider between Canal & House -->
+    <line x1="514" y1="218" x2="914" y2="218" stroke="#E8CECA" stroke-width="1"/>
+
+    <!-- SCENARIO 2: SHODDY MUDBRICK HOUSE -->
+    <g id="f044-house-scene">
+      <!-- Vertically centered taller illustration medallion showing weak foundation & cracking walls -->
+      <rect x="514" y="246" width="56" height="62" rx="8" fill="#F8F1E6" stroke="#C5A9A4" stroke-width="1.1"/>
+      <g clip-path="url(#f044-house-clip)">
+        <!-- Ground & crumbling foundation layer -->
+        <rect x="514" y="290" width="56" height="18" fill="#D9C4A3"/>
+        <path d="M 521 290 L 563 290 L 561 297 L 548 295 L 541 298 L 523 296 Z" fill="#A68B67"/>
+        <!-- Sagging timber roof beam -->
+        <path d="M 520 258 Q 542 264 564 257 L 564 262 Q 542 269 520 263 Z" fill="#6E4A2E"/>
+        <!-- Mudbrick walls -->
+        <rect x="523" y="263" width="38" height="27" fill="url(#f044-brick-grad)" stroke="#75331C" stroke-width="0.9"/>
+        <!-- Brick courses -->
+        <line x1="523" y1="272" x2="561" y2="272" stroke="#75331C" stroke-width="0.7" opacity="0.55"/>
+        <line x1="523" y1="281" x2="561" y2="281" stroke="#75331C" stroke-width="0.7" opacity="0.55"/>
+        <!-- Doorway -->
+        <rect x="537" y="274" width="10" height="16" fill="#3B271D"/>
+        <!-- Structural crack extending to foundation -->
+        <path d="M 532 263 L 529 271 L 533 278 L 528 289 L 531 295" fill="none" stroke="#241D18" stroke-width="1.6" stroke-linejoin="round"/>
+        <!-- Falling brick chips -->
+        <rect x="521" y="289" width="4.5" height="3" fill="#9A492C"/>
+        <rect x="556" y="289" width="5" height="3" fill="#B85D3B"/>
+      </g>
+      <rect x="514" y="246" width="56" height="62" rx="8" fill="none" stroke="#C5A9A4" stroke-width="1.1"/>
+
+      <!-- Title + Fee Pill -->
+      <text class="row-title" x="582" y="243">Shoddy Mudbrick House</text>
+      <rect x="742" y="229" width="172" height="20" rx="10" fill="#FBF3E4" stroke="#D9A34A" stroke-width="1"/>
+      <text class="gold-pill-txt" x="828" y="242.5">Fee: 2 shekels/sar (~36 sq m)</text>
+
+      <!-- Escalating builder liability tiers -->
+      <circle cx="587" cy="262" r="3" fill="#D9A34A"/>
+      <text class="row-body" x="596" y="266"><tspan font-weight="700" fill="#241D18">Buckling wall</tspan> → reinforce with builder's own silver</text>
+
+      <circle cx="587" cy="282" r="3" fill="#B85D3B"/>
+      <text class="row-body" x="596" y="286"><tspan font-weight="700" fill="#241D18">Collapse ruins goods</tspan> → replace &amp; rebuild free</text>
+
+      <circle cx="587" cy="302" r="3" fill="#A63D2F"/>
+      <text class="crimson-bold" x="596" y="306">Fatal collapse → builder executed</text>
+      <text class="row-note" x="596" y="322">(or builder's son, if the homeowner's son died)</text>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM SUB-CARD: BAD LUCK = PROTECTED ==================== -->
+  <g id="f044-badluck-card">
+    <rect x="502" y="352" width="424" height="160" rx="7" fill="#F4FAF7" stroke="#A8CFC0" stroke-width="1.2"/>
+    <!-- Green header bar -->
+    <path d="M 502 359 Q 502 352 509 352 L 919 352 Q 926 352 926 359 L 926 382 L 502 382 Z" fill="url(#f044-green-hdr)"/>
+    <!-- Shield icon -->
+    <path d="M 517 361 L 523 359 L 529 361 L 529 367 Q 529 372.5 523 375 Q 517 372.5 517 367 Z" fill="#DFEFE9" stroke="#FFFFFF" stroke-width="0.9"/>
+    <path d="M 520.5 367 L 522.4 369 L 526 365" fill="none" stroke="#1E6A52" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="sec-hdr-white" x="538" y="371">BAD LUCK = PROTECTED</text>
+    <text class="sec-hdr-sub-g" x="914" y="371">Unavoidable chance</text>
+
+    <!-- SCENARIO 3: LION KILLS RENTED OX -->
+    <g id="f044-lion-scene">
+      <rect x="514" y="395" width="50" height="50" rx="8" fill="#FBF3E4" stroke="#A8CFC0" stroke-width="1.1"/>
+      <g clip-path="url(#f044-lion-clip)">
+        <!-- Distant sun & open plain horizon -->
+        <circle cx="553" cy="406" r="5" fill="#F2D18A" opacity="0.8"/>
+        <rect x="514" y="429" width="50" height="16" fill="#E3D2AE"/>
+        <line x1="514" y1="429" x2="564" y2="429" stroke="#C9B387" stroke-width="0.8"/>
+        <!-- Refined Mesopotamian Lion silhouette -->
+        <path d="M 523 437 L 525 426 Q 525 420 532 419 L 541 418 Q 545 413 550 415 L 555 418 L 556 422 L 551 424 L 549 428 L 550 437 L 546 437 L 545 429 L 534 429 L 532 437 L 528 437 L 529 429 L 526 437 Z" fill="#9B6A1F"/>
+        <!-- Mane & eye -->
+        <path d="M 540 415 Q 546 411 552 415 Q 551 423 543 425 Q 539 421 540 415 Z" fill="#73480C"/>
+        <!-- Curled tufted tail -->
+        <path d="M 525 423 Q 518 418 521 413" fill="none" stroke="#9B6A1F" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="521" cy="412.5" r="1.8" fill="#73480C"/>
+      </g>
+      <rect x="514" y="395" width="50" height="50" rx="8" fill="none" stroke="#A8CFC0" stroke-width="1.1"/>
+
+      <text class="row-title" x="576" y="409">Lion Kills Rented Ox</text>
+      <text class="row-body" x="576" y="424.5">Stray lion attacks ox out on the open plain.</text>
+      <text class="green-bold" x="576" y="440">→ Loss falls on the owner, not the renter</text>
+    </g>
+
+    <!-- Subtle divider -->
+    <line x1="514" y1="450.5" x2="914" y2="450.5" stroke="#CBE0D7" stroke-width="1"/>
+
+    <!-- SCENARIO 4: STORM OR DROUGHT RUINS BARLEY -->
+    <g id="f044-storm-scene">
+      <rect x="514" y="456" width="50" height="50" rx="8" fill="#EBF4F8" stroke="#A8CFC0" stroke-width="1.1"/>
+      <g clip-path="url(#f044-storm-clip)">
+        <!-- Storm cloud -->
+        <path d="M 522 471 Q 522 464 529 464 Q 533 460 541 462 Q 548 462 549 468 Q 554 469 553 474 L 522 474 Z" fill="#6B8291"/>
+        <!-- Rain drops -->
+        <line x1="528" y1="476" x2="526" y2="481" stroke="#2D7DA3" stroke-width="1.35" stroke-linecap="round"/>
+        <line x1="538" y1="476" x2="536" y2="481" stroke="#2D7DA3" stroke-width="1.35" stroke-linecap="round"/>
+        <line x1="548" y1="476" x2="546" y2="481" stroke="#2D7DA3" stroke-width="1.35" stroke-linecap="round"/>
+        <!-- Wetted clay tablet -->
+        <rect x="524" y="484" width="30" height="18" rx="3" fill="url(#f044-clay-grad)" stroke="#7E5E3B" stroke-width="1"/>
+        <line x1="528" y1="489" x2="548" y2="489" stroke="#6E4E2E" stroke-width="0.9"/>
+        <line x1="528" y1="494" x2="544" y2="494" stroke="#6E4E2E" stroke-width="0.9"/>
+        <!-- Water droplet wetting the tablet -->
+        <path d="M 548 487 Q 551.5 492 548 496 Q 544.5 492 548 487 Z" fill="#2D7DA3"/>
+      </g>
+      <rect x="514" y="456" width="50" height="50" rx="8" fill="none" stroke="#A8CFC0" stroke-width="1.1"/>
+
+      <text class="row-title" x="576" y="470">Storm or Drought Ruins Barley</text>
+      <text class="row-body" x="576" y="485.5">Borrower "wets his clay tablet" to pause debt.</text>
+      <text class="green-bold" x="576" y="501">→ 0 grain &amp; 0 interest owed that year</text>
+    </g>
+  </g>
+
+  <!-- ==================== FOOTER / UNITS KEY ==================== -->
+  <text class="footnote" x="22" y="546">Sources: Laws of Ur-Nammu (c. 2100 BCE); Stele of Hammurabi (c. 1755–1750 BCE). Units: 1 mina = 60 shekels (~500 g silver); 1 sar ≈ 36 sq m.</text>
+</svg>

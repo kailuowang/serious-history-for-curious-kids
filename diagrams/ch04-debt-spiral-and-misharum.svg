@@ -1,0 +1,391 @@
+<svg id="fig04-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 550" role="img" aria-label="Figure 4.5: Interest Caps and the Royal Clean Slate Circuit Breaker — Annual interest rate comparison and the Babylonian Misharum two-gate debt relief reset loop">
+  <defs>
+    <!-- Canvas & Editorial Spectrum Bar -->
+    <linearGradient id="f045-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="55%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F5EFE3"/>
+    </linearGradient>
+    <linearGradient id="f045-top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B85D3B"/>
+      <stop offset="28%" stop-color="#D9A34A"/>
+      <stop offset="56%" stop-color="#1E6A52"/>
+      <stop offset="82%" stop-color="#2D7DA3"/>
+      <stop offset="100%" stop-color="#A63D2F"/>
+    </linearGradient>
+
+    <!-- Panel & Card Gradients -->
+    <linearGradient id="f045-panel-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAF6EE"/>
+    </linearGradient>
+    <linearGradient id="f045-panel-hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5EDE0"/>
+      <stop offset="100%" stop-color="#FAF4E8"/>
+    </linearGradient>
+    <linearGradient id="f045-callout-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCF5E8"/>
+      <stop offset="100%" stop-color="#F7EBD5"/>
+    </linearGradient>
+    <linearGradient id="f045-decree-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF6"/>
+      <stop offset="55%" stop-color="#FCF2DA"/>
+      <stop offset="100%" stop-color="#F5E2B8"/>
+    </linearGradient>
+    <linearGradient id="f045-gate1-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EEF7F3"/>
+    </linearGradient>
+    <linearGradient id="f045-gate2-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EEF6FA"/>
+    </linearGradient>
+    <linearGradient id="f045-spiral-warn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9F8"/>
+      <stop offset="100%" stop-color="#FBEAE7"/>
+    </linearGradient>
+
+    <!-- Calibrated Bar Gradients -->
+    <linearGradient id="f045-bar-green" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#175743"/>
+      <stop offset="100%" stop-color="#247D61"/>
+    </linearGradient>
+    <linearGradient id="f045-bar-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#226585"/>
+      <stop offset="100%" stop-color="#358DB5"/>
+    </linearGradient>
+    <linearGradient id="f045-bar-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C58B2A"/>
+      <stop offset="100%" stop-color="#E1AE56"/>
+    </linearGradient>
+    <linearGradient id="f045-bar-crimson" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8F2E21"/>
+      <stop offset="100%" stop-color="#BA4B3C"/>
+    </linearGradient>
+
+    <!-- Medallion Gradient -->
+    <radialGradient id="f045-seal-gold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#EBC170"/>
+      <stop offset="60%" stop-color="#C98E2E"/>
+      <stop offset="100%" stop-color="#8C5B12"/>
+    </radialGradient>
+
+    <!-- Shadows -->
+    <filter id="f045-shadow-panel" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#241D18" flood-opacity="0.07"/>
+    </filter>
+    <filter id="f045-shadow-card" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#241D18" flood-opacity="0.09"/>
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="f045-arr-crimson" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#A63D2F"/>
+    </marker>
+    <marker id="f045-arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#B57B1E"/>
+    </marker>
+    <marker id="f045-arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#1E6A52"/>
+    </marker>
+    <marker id="f045-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#2D7DA3"/>
+    </marker>
+
+    <!-- Clean Clip Paths for Rounded Headers & Accent Strips -->
+    <clipPath id="f045-clip-left">
+      <rect x="24" y="74" width="444" height="442" rx="10"/>
+    </clipPath>
+    <clipPath id="f045-clip-right">
+      <rect x="486" y="74" width="450" height="442" rx="10"/>
+    </clipPath>
+    <clipPath id="f045-clip-callout">
+      <rect x="38" y="400" width="416" height="102" rx="8"/>
+    </clipPath>
+    <clipPath id="f045-clip-s1">
+      <rect x="510" y="120" width="121" height="78" rx="7"/>
+    </clipPath>
+    <clipPath id="f045-clip-s2">
+      <rect x="650" y="120" width="129" height="78" rx="7"/>
+    </clipPath>
+    <clipPath id="f045-clip-s3">
+      <rect x="798" y="120" width="122" height="78" rx="7"/>
+    </clipPath>
+    <clipPath id="f045-clip-g1">
+      <rect x="510" y="335" width="197" height="137" rx="8"/>
+    </clipPath>
+    <clipPath id="f045-clip-g2">
+      <rect x="723" y="335" width="197" height="137" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    #fig04-5 text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    #fig04-5 .serif { font-family: Georgia, "Times New Roman", serif; }
+    #fig04-5 .title { font-size: 18px; font-weight: 700; fill: #241D18; }
+    #fig04-5 .subtitle { font-size: 12px; fill: #5E5248; }
+    #fig04-5 .panel-hdr { font-size: 11.5px; font-weight: 700; letter-spacing: 0.5px; fill: #241D18; }
+    #fig04-5 .bar-title { font-size: 11.5px; font-weight: 700; fill: #241D18; paint-order: stroke; stroke: #FCF9F4; stroke-width: 3px; stroke-linejoin: round; }
+    #fig04-5 .bar-sub { font-size: 10.5px; fill: #5E5248; paint-order: stroke; stroke: #FCF9F4; stroke-width: 3px; stroke-linejoin: round; }
+    #fig04-5 .bar-val { font-size: 12.5px; font-weight: 700; paint-order: stroke; stroke: #FCF9F4; stroke-width: 3px; stroke-linejoin: round; }
+    #fig04-5 .axis-lbl { font-size: 10.5px; fill: #5E5248; }
+    #fig04-5 .callout-hdr { font-size: 11.5px; font-weight: 700; letter-spacing: 0.4px; fill: #8C3F23; }
+    #fig04-5 .body-sm { font-size: 10.5px; fill: #241D18; }
+    #fig04-5 .body-muted { font-size: 10.5px; fill: #5E5248; }
+    #fig04-5 .step-title { font-size: 11px; font-weight: 700; }
+    #fig04-5 .gate-hdr { font-size: 10.5px; font-weight: 700; letter-spacing: 0.5px; fill: #FFFFFF; }
+    #fig04-5 .gate-title { font-size: 11.5px; font-weight: 700; }
+    #fig04-5 .footer { font-size: 10.5px; fill: #5E5248; }
+  </style>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="960" height="550" fill="url(#f045-bg)"/>
+  <rect x="0" y="0" width="960" height="4.5" fill="url(#f045-top-bar)"/>
+
+  <!-- Figure Header -->
+  <text x="24" y="30" class="serif title">Figure 4.5 · Interest Caps and the Royal "Clean Slate" Circuit Breaker</text>
+  <text x="24" y="49" class="subtitle">Babylon capped loan rates and periodically wiped out household survival debts while keeping merchant credit intact.</text>
+  <line x1="24" y1="61" x2="936" y2="61" stroke="#D8CFC2" stroke-width="1"/>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT PANEL: ANNUAL INTEREST RATE COMPARISON + 3-YEAR GUARDRAIL        -->
+  <!-- ===================================================================== -->
+  <g filter="url(#f045-shadow-panel)">
+    <rect x="24" y="74" width="444" height="442" rx="10" fill="url(#f045-panel-bg)" stroke="#D8CFC2" stroke-width="1.2"/>
+  </g>
+  <g clip-path="url(#f045-clip-left)">
+    <rect x="24" y="74" width="444" height="34" fill="url(#f045-panel-hdr)"/>
+    <rect x="24" y="74" width="5" height="34" fill="#B85D3B"/>
+    <line x1="24" y1="108" x2="468" y2="108" stroke="#E0D6C7" stroke-width="1"/>
+  </g>
+  <text x="39" y="95" class="panel-hdr">1. ANNUAL INTEREST RATE COMPARISON</text>
+  <rect x="366" y="81" width="90" height="20" rx="10" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="0.9"/>
+  <text x="411" y="95" text-anchor="middle" class="axis-lbl" font-weight="600">0%–65% / yr</text>
+
+  <!-- Calibrated Vertical Gridlines: x = 48 + pct * 6.0 (0% = 48, 65% = 438) -->
+  <g stroke="#E6DFD3" stroke-width="1" stroke-dasharray="3,3">
+    <line x1="108" y1="120" x2="108" y2="352"/>
+    <line x1="168" y1="120" x2="168" y2="352"/>
+    <line x1="228" y1="120" x2="228" y2="352"/>
+    <line x1="288" y1="120" x2="288" y2="352"/>
+    <line x1="348" y1="120" x2="348" y2="352"/>
+    <line x1="408" y1="120" x2="408" y2="352"/>
+    <line x1="438" y1="120" x2="438" y2="352"/>
+  </g>
+  <!-- Solid 0% Baseline, X-Axis Line & Calibrated Tick Marks -->
+  <line x1="48" y1="120" x2="48" y2="354" stroke="#8C7E71" stroke-width="1.3"/>
+  <line x1="48" y1="354" x2="438" y2="354" stroke="#8C7E71" stroke-width="1.2"/>
+  <g stroke="#8C7E71" stroke-width="1.1">
+    <line x1="48" y1="354" x2="48" y2="358"/>
+    <line x1="108" y1="354" x2="108" y2="358"/>
+    <line x1="168" y1="354" x2="168" y2="358"/>
+    <line x1="228" y1="354" x2="228" y2="358"/>
+    <line x1="288" y1="354" x2="288" y2="358"/>
+    <line x1="348" y1="354" x2="348" y2="358"/>
+    <line x1="408" y1="354" x2="408" y2="358"/>
+    <line x1="438" y1="354" x2="438" y2="358"/>
+  </g>
+
+  <!-- Axis Tick Labels -->
+  <g text-anchor="middle" class="axis-lbl">
+    <text x="48" y="371">0%</text>
+    <text x="108" y="371">10%</text>
+    <text x="168" y="371">20%</text>
+    <text x="228" y="371">30%</text>
+    <text x="288" y="371">40%</text>
+    <text x="348" y="371">50%</text>
+    <text x="408" y="371">60%</text>
+    <text x="441" y="371">65%</text>
+  </g>
+  <text x="243" y="388" text-anchor="middle" class="axis-lbl" font-style="italic">Annual interest rate (% of principal per year)</text>
+
+  <!-- Bar 1: Babylon Silver Loans (20% = 120px) -->
+  <g>
+    <text x="53" y="135" class="bar-title">Babylon · Silver Loans (Legal Cap)</text>
+    <text x="454" y="135" text-anchor="end" class="bar-sub">12 shekels per 60-shekel mina</text>
+    <rect x="48" y="142" width="120" height="22" rx="3" fill="url(#f045-bar-green)"/>
+    <rect x="48" y="142" width="120" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.20"/>
+    <text x="175" y="158" class="bar-val" fill="#1E6A52">20%</text>
+  </g>
+
+  <!-- Bar 2: Ch. 3 Kanesh Assyrian Merchants (30% = 180px) -->
+  <g>
+    <text x="53" y="191" class="bar-title">Ch. 3 Kanesh · Assyrian Merchants</text>
+    <text x="454" y="191" text-anchor="end" class="bar-sub">standard merchant rate</text>
+    <rect x="48" y="198" width="180" height="22" rx="3" fill="url(#f045-bar-blue)"/>
+    <rect x="48" y="198" width="180" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.20"/>
+    <text x="235" y="214" class="bar-val" fill="#2D7DA3">30%</text>
+  </g>
+
+  <!-- Bar 3: Babylon Barley Loans (33⅓% = 200px) -->
+  <g>
+    <text x="53" y="247" class="bar-title">Babylon · Barley Loans (Legal Cap)</text>
+    <text x="454" y="247" text-anchor="end" class="bar-sub">~100 liters per 300 liters borrowed</text>
+    <rect x="48" y="254" width="200" height="22" rx="3" fill="url(#f045-bar-gold)"/>
+    <rect x="48" y="254" width="200" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.22"/>
+    <text x="255" y="270" class="bar-val" fill="#9E6A16">33⅓%</text>
+  </g>
+
+  <!-- Bar 4: Ch. 3 Kanesh Local Borrowers (60% = 360px) -->
+  <g>
+    <text x="53" y="303" class="bar-title">Ch. 3 Kanesh · Local Borrowers</text>
+    <text x="454" y="303" text-anchor="end" class="bar-sub">steep local Anatolian loans</text>
+    <rect x="48" y="310" width="360" height="22" rx="3" fill="url(#f045-bar-crimson)"/>
+    <rect x="48" y="310" width="360" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.20"/>
+    <text x="415" y="326" class="bar-val" fill="#A63D2F">60%</text>
+  </g>
+
+  <!-- 3-Year Guardrail Callout Box (Clean Clipped Left Accent) -->
+  <g filter="url(#f045-shadow-card)">
+    <rect x="38" y="400" width="416" height="102" rx="8" fill="url(#f045-callout-bg)" stroke="#D9A34A" stroke-width="1.2"/>
+  </g>
+  <g clip-path="url(#f045-clip-callout)">
+    <rect x="38" y="400" width="6" height="102" fill="#B85D3B"/>
+  </g>
+  <!-- Vertically Centered Guardrail Shield Icon -->
+  <g transform="translate(55, 434)">
+    <path d="M13,0 L26,4.5 L26,15 C26,23 20,28.5 13,32 C6,28.5 0,23 0,15 L0,4.5 Z" fill="#B85D3B" fill-opacity="0.14" stroke="#B85D3B" stroke-width="1.5"/>
+    <text x="13" y="20" text-anchor="middle" font-size="11" font-weight="700" fill="#8C3F23">3 yr</text>
+  </g>
+  <text x="92" y="422" class="callout-hdr">3-YEAR GUARDRAIL AGAINST DEBT ABUSE</text>
+  <text x="92" y="443" class="body-sm">• Pledged wife, son, or daughter worked <tspan font-weight="700" fill="#8C3F23">3 years</tspan>, freed in <tspan font-weight="700" fill="#1E6A52">year 4</tspan>.</text>
+  <text x="92" y="463" class="body-sm">• Seizing grain without consent <tspan font-weight="700" fill="#A63D2F">forfeited the entire loan</tspan>.</text>
+  <text x="92" y="483" class="body-muted">• Storm or drought crop loss paused repayment for that year.</text>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT PANEL: THE MĪŠARUM ("CLEAN SLATE") TWO-GATE RESET LOOP          -->
+  <!-- ===================================================================== -->
+  <g filter="url(#f045-shadow-panel)">
+    <rect x="486" y="74" width="450" height="442" rx="10" fill="url(#f045-panel-bg)" stroke="#D8CFC2" stroke-width="1.2"/>
+  </g>
+  <g clip-path="url(#f045-clip-right)">
+    <rect x="486" y="74" width="450" height="34" fill="url(#f045-panel-hdr)"/>
+    <rect x="486" y="74" width="5" height="34" fill="#D9A34A"/>
+    <line x1="486" y1="108" x2="936" y2="108" stroke="#E0D6C7" stroke-width="1"/>
+  </g>
+  <text x="501" y="95" class="panel-hdr">2. THE MĪŠARUM ("CLEAN SLATE") RESET LOOP</text>
+
+  <!-- Return Feedback Arrow (completes the Reset Loop cleanly in x=497 channel) -->
+  <path d="M510,493 L501,493 Q496,493 496,488 L496,164 Q496,159 501,159 L507,159" fill="none" stroke="#1E6A52" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#f045-arr-green)"/>
+
+  <!-- TOP SPIRAL: 3 Connected Steps with Flush Clipped Top Bars -->
+  <!-- Step 1: Two Bad Harvests -->
+  <g filter="url(#f045-shadow-card)">
+    <rect x="510" y="120" width="121" height="78" rx="7" fill="#FFFFFF" stroke="#D8B3A8" stroke-width="1.2"/>
+  </g>
+  <g clip-path="url(#f045-clip-s1)">
+    <rect x="510" y="120" width="121" height="4.5" fill="#B85D3B"/>
+  </g>
+  <text x="570.5" y="140" text-anchor="middle" class="step-title" fill="#8C3F23">Two Bad Harvests</text>
+  <text x="570.5" y="157" text-anchor="middle" class="body-muted">Taxes still due;</text>
+  <text x="570.5" y="172" text-anchor="middle" class="body-muted">families borrow</text>
+  <text x="570.5" y="187" text-anchor="middle" class="body-muted">barley to survive</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="631" y1="159" x2="647" y2="159" stroke="#A63D2F" stroke-width="1.8" marker-end="url(#f045-arr-crimson)"/>
+
+  <!-- Step 2: 33⅓% Barley Debt Snowballs -->
+  <g filter="url(#f045-shadow-card)">
+    <rect x="650" y="120" width="129" height="78" rx="7" fill="#FFFDF7" stroke="#D9A34A" stroke-width="1.2"/>
+  </g>
+  <g clip-path="url(#f045-clip-s2)">
+    <rect x="650" y="120" width="129" height="4.5" fill="#D9A34A"/>
+  </g>
+  <text x="714.5" y="139" text-anchor="middle" class="step-title" fill="#8C5B12">33⅓% Barley Debt</text>
+  <text x="714.5" y="153" text-anchor="middle" class="step-title" fill="#8C5B12">Snowballs</text>
+  <text x="714.5" y="170" text-anchor="middle" class="body-muted">1 extra sack per 3;</text>
+  <text x="714.5" y="185" text-anchor="middle" class="body-muted">farms &amp; kin pledged</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="779" y1="159" x2="795" y2="159" stroke="#A63D2F" stroke-width="1.8" marker-end="url(#f045-arr-crimson)"/>
+
+  <!-- Step 3: Risk to the State -->
+  <g filter="url(#f045-shadow-card)">
+    <rect x="798" y="120" width="122" height="78" rx="7" fill="url(#f045-spiral-warn)" stroke="#A63D2F" stroke-width="1.3"/>
+  </g>
+  <g clip-path="url(#f045-clip-s3)">
+    <rect x="798" y="120" width="122" height="4.5" fill="#A63D2F"/>
+  </g>
+  <text x="859" y="140" text-anchor="middle" class="step-title" fill="#A63D2F">Risk to the State</text>
+  <text x="859" y="157" text-anchor="middle" class="body-sm">Losing free</text>
+  <text x="859" y="172" text-anchor="middle" class="body-sm">taxpayers, canal</text>
+  <text x="859" y="187" text-anchor="middle" class="body-sm">diggers &amp; soldiers</text>
+
+  <!-- Downward Trigger Connector -->
+  <path d="M859,198 L859,209 Q859,213 854,213 L720,213 Q715,213 715,217 L715,223" fill="none" stroke="#B57B1E" stroke-width="1.8" marker-end="url(#f045-arr-gold)"/>
+  <text x="706" y="217" text-anchor="end" class="body-muted" font-style="italic">King pulls emergency lever</text>
+
+  <!-- CENTER TRIGGER CARD: ROYAL MĪŠARUM DECREE -->
+  <g filter="url(#f045-shadow-card)">
+    <rect x="524" y="227" width="382" height="74" rx="9" fill="url(#f045-decree-bg)" stroke="#C58B2A" stroke-width="1.8"/>
+  </g>
+  <!-- Royal Seal Medallion (Rod & Ring Symbol) -->
+  <g transform="translate(562, 264)">
+    <circle cx="0" cy="0" r="21" fill="url(#f045-seal-gold)" stroke="#8C5B12" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="16.5" fill="none" stroke="#FFF6DF" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+    <line x1="-8" y1="6" x2="8" y2="-6" stroke="#FFFDF6" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="4" cy="4" r="5" fill="none" stroke="#FFFDF6" stroke-width="1.8"/>
+  </g>
+  <text x="598" y="248" class="serif" font-size="13" font-weight="700" fill="#241D18">Royal Mīšarum ("Clean Slate") Decree</text>
+  <text x="598" y="266" class="body-sm" fill="#4A3F35">Hammurabi &amp; later Ammi-saduqa (c. 1646 BCE)</text>
+  <rect x="598" y="273" width="236" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.86" stroke="#D9A34A" stroke-width="0.9"/>
+  <text x="716" y="287" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8C5B12">Cited directly in real Babylonian courts</text>
+
+  <!-- Two-Gate Split Fork -->
+  <path d="M715,301 L715,313 Q715,317 710,317 L613,317 Q608,317 608,322 L608,331" fill="none" stroke="#1E6A52" stroke-width="2" marker-end="url(#f045-arr-green)"/>
+  <path d="M715,301 L715,313 Q715,317 720,317 L817,317 Q822,317 822,322 L822,331" fill="none" stroke="#2D7DA3" stroke-width="2" marker-end="url(#f045-arr-blue)"/>
+
+  <!-- GATE 1 (Green): Household Survival Debts & Back Taxes -->
+  <g filter="url(#f045-shadow-card)">
+    <rect x="510" y="335" width="197" height="137" rx="8" fill="url(#f045-gate1-bg)" stroke="#1E6A52" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#f045-clip-g1)">
+    <rect x="510" y="335" width="197" height="26" fill="#1E6A52"/>
+  </g>
+  <text x="608.5" y="352" text-anchor="middle" class="gate-hdr">GATE 1 · WIPED CLEAN</text>
+  <!-- Broken Clay Tablet Icon -->
+  <g transform="translate(675, 371)">
+    <path d="M0,2 Q0,0 2,0 L11,0 L9,7 L12,12 L9,19 L2,19 Q0,19 0,17 Z" fill="#D9B991" stroke="#8C5B12" stroke-width="0.9"/>
+    <path d="M14,0 L21,0 Q23,0 23,2 L23,17 Q23,19 21,19 L12,19 L15,12 L12,7 Z" fill="#E3C7A3" stroke="#8C5B12" stroke-width="0.9"/>
+    <line x1="3" y1="5" x2="8" y2="5" stroke="#7A5226" stroke-width="0.9"/>
+    <line x1="3" y1="10" x2="8" y2="10" stroke="#7A5226" stroke-width="0.9"/>
+    <line x1="16" y1="7" x2="20" y2="7" stroke="#7A5226" stroke-width="0.9"/>
+    <line x1="16" y1="13" x2="20" y2="13" stroke="#7A5226" stroke-width="0.9"/>
+  </g>
+  <text x="522" y="380" class="gate-title" fill="#144D3B">Household Survival</text>
+  <text x="522" y="395" class="gate-title" fill="#144D3B">Debts &amp; Back Taxes</text>
+  <text x="522" y="415" class="body-sm">• Clay tablets literally broken</text>
+  <text x="522" y="432" class="body-sm">• Unpaid survival barley</text>
+  <text x="531" y="446" class="body-sm">loans wiped clean</text>
+  <text x="522" y="463" class="body-sm" font-weight="700" fill="#1E6A52">• Family farms survive</text>
+
+  <!-- GATE 2 (Blue): Commercial Silver Loans & Partnerships -->
+  <g filter="url(#f045-shadow-card)">
+    <rect x="723" y="335" width="197" height="137" rx="8" fill="url(#f045-gate2-bg)" stroke="#2D7DA3" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#f045-clip-g2)">
+    <rect x="723" y="335" width="197" height="26" fill="#2D7DA3"/>
+  </g>
+  <text x="821.5" y="352" text-anchor="middle" class="gate-hdr">GATE 2 · STILL REPAID</text>
+  <!-- Balance Scale Icon -->
+  <g transform="translate(888, 371)">
+    <line x1="11" y1="1" x2="11" y2="18" stroke="#1E5875" stroke-width="1.3"/>
+    <line x1="6" y1="18" x2="16" y2="18" stroke="#1E5875" stroke-width="1.4"/>
+    <line x1="2" y1="5" x2="20" y2="5" stroke="#1E5875" stroke-width="1.3"/>
+    <path d="M2,5 L0,12 L5,12 Z" fill="#9DC8DE" stroke="#1E5875" stroke-width="0.9"/>
+    <path d="M20,5 L17,12 L22,12 Z" fill="#9DC8DE" stroke="#1E5875" stroke-width="0.9"/>
+  </g>
+  <text x="735" y="380" class="gate-title" fill="#1B5572">Commercial Silver</text>
+  <text x="735" y="395" class="gate-title" fill="#1B5572">Loans &amp; Partnerships</text>
+  <text x="735" y="415" class="body-sm">• Left out of clean slate</text>
+  <text x="735" y="432" class="body-sm">• Business contracts stay</text>
+  <text x="744" y="446" class="body-sm">fully enforceable</text>
+  <text x="735" y="463" class="body-sm" font-weight="700" fill="#2D7DA3">• Long-distance trade runs</text>
+
+  <!-- Result Bar at Bottom of Right Panel -->
+  <rect x="510" y="480" width="410" height="26" rx="6" fill="#F5EDE0" stroke="#D8CFC2" stroke-width="1"/>
+  <text x="715" y="497" text-anchor="middle" class="body-sm"><tspan font-weight="700" fill="#241D18">Reset Outcome:</tspan> Independent farms stay intact — without freezing business credit.</text>
+
+  <!-- Footer Grounding Line -->
+  <text x="24" y="537" class="footer">Sources: Laws of Eshnunna &amp; clay copies of Hammurabi's rules (interest caps, 3-year debt limit); Edict of Ammi-saduqa (c. 1646 BCE); Kanesh tablets (Ch. 3).</text>
+</svg>

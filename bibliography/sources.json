@@ -91,6 +91,43 @@
       ]
     },
     {
+      "id": "black-green-1992",
+      "type": "book",
+      "authors": [
+        "Jeremy Black",
+        "Anthony Green"
+      ],
+      "year": 1992,
+      "title": "Gods, Demons and Symbols of Ancient Mesopotamia: An Illustrated Dictionary",
+      "publisher": "British Museum Press / University of Texas Press",
+      "place": "London and Austin",
+      "isbn": "978-0-7141-1705-8",
+      "notes": "Illustrations by Tessa Rickards. Entry 'rod and ring' on p. 156; also covers apkallu (Seven Sages).",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
+      "id": "bottero-1992",
+      "type": "book",
+      "authors": [
+        "Jean Bottéro"
+      ],
+      "translators": [
+        "Zainab Bahrani",
+        "Marc Van De Mieroop"
+      ],
+      "year": 1992,
+      "title": "Mesopotamia: Writing, Reasoning, and the Gods",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago and London",
+      "isbn": "978-0-226-06727-8",
+      "notes": "Includes the chapter \"The 'Code' of Hammurabi\".",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
       "id": "butzer-1976",
       "type": "book",
       "authors": [
@@ -103,6 +140,40 @@
       "isbn": "978-0-226-08635-4",
       "chapters_used": [
         "ch02"
+      ]
+    },
+    {
+      "id": "charpin-2010",
+      "type": "book",
+      "authors": [
+        "Dominique Charpin"
+      ],
+      "translators": [
+        "Jane Marie Todd"
+      ],
+      "year": 2010,
+      "title": "Writing, Law, and Kingship in Old Babylonian Mesopotamia",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago and London",
+      "isbn": "978-0-226-10158-3",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
+      "id": "charpin-2012",
+      "type": "book",
+      "authors": [
+        "Dominique Charpin"
+      ],
+      "year": 2012,
+      "title": "Hammurabi of Babylon",
+      "publisher": "I.B. Tauris",
+      "place": "London and New York",
+      "isbn": "978-1-84885-752-0",
+      "notes": "English translation of Hammu-rabi de Babylone (2003).",
+      "chapters_used": [
+        "ch04"
       ]
     },
     {
@@ -162,6 +233,37 @@
       ]
     },
     {
+      "id": "frankena-1966",
+      "type": "primary_text",
+      "authors": [
+        "Rintje Frankena"
+      ],
+      "year": 1966,
+      "title": "Briefe aus dem British Museum (LIH und CT 2–33)",
+      "publisher": "E.J. Brill",
+      "place": "Leiden",
+      "notes": "Altbabylonische Briefe in Umschrift und Übersetzung (AbB), Heft 2; includes Hammurabi's anti-bribery letter AbB 2, 11 (BM 12829 / LIH 11).",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
+      "id": "geller-2010",
+      "type": "book",
+      "authors": [
+        "Markham J. Geller"
+      ],
+      "year": 2010,
+      "title": "Ancient Babylonian Medicine: Theory and Practice",
+      "publisher": "Wiley-Blackwell",
+      "place": "Malden, MA and Oxford",
+      "isbn": "978-1-4051-2652-6",
+      "notes": "Ancient Cultures series; examines cuneiform medical compendia (BAM/AMT) including retrospective attributions such as eye salves linked to Hammurabi (e.g., BAM 159).",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
       "id": "graeber-wengrow-2021",
       "type": "book",
       "authors": [
@@ -199,6 +301,38 @@
       ]
     },
     {
+      "id": "harris-1975",
+      "type": "book",
+      "authors": [
+        "Rivkah Harris"
+      ],
+      "year": 1975,
+      "title": "Ancient Sippar: A Demographic Study of an Old-Babylonian City (1894–1595 B.C.)",
+      "publisher": "Nederlands Historisch-Archaeologisch Instituut",
+      "place": "Istanbul and Leiden",
+      "isbn": "978-90-6258-036-1",
+      "notes": "PIHANS, Vol. 36.",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
+      "id": "hudson-van-de-mieroop-2002",
+      "type": "book",
+      "editors": [
+        "Michael Hudson",
+        "Marc Van De Mieroop"
+      ],
+      "year": 2002,
+      "title": "Debt and Economic Renewal in the Ancient Near East",
+      "publisher": "CDL Press",
+      "place": "Bethesda, MD",
+      "isbn": "978-1-883053-71-0",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
       "id": "jacobsen-1943",
       "type": "article",
       "authors": [
@@ -213,6 +347,23 @@
       "doi": "10.1086/370672",
       "chapters_used": [
         "ch01"
+      ]
+    },
+    {
+      "id": "jacobsen-1959",
+      "type": "chapter",
+      "authors": [
+        "Thorkild Jacobsen"
+      ],
+      "year": 1959,
+      "title": "An Ancient Mesopotamian Trial for Homicide",
+      "container_title": "Studia Biblica et Orientalia, Vol. 3 (Analecta Biblica 12)",
+      "pages": "130-150",
+      "publisher": "Pontificio Istituto Biblico",
+      "place": "Rome",
+      "notes": "Reprinted in Toward the Image of Tammuz and Other Essays on Mesopotamian History and Culture (Harvard University Press, 1970, ISBN 978-0-674-89810-3). Primary analysis of Nippur homicide trial tablets (3N-T 340+403+273, 2N-T 54).",
+      "chapters_used": [
+        "ch04"
       ]
     },
     {
@@ -278,6 +429,37 @@
       "isbn": "978-0-415-82726-3",
       "chapters_used": [
         "ch02"
+      ]
+    },
+    {
+      "id": "king-1900",
+      "type": "primary_text",
+      "authors": [
+        "Leonard W. King"
+      ],
+      "year": 1900,
+      "title": "The Letters and Inscriptions of Hammurabi, King of Babylon, about B.C. 2200",
+      "publisher": "Luzac and Co.",
+      "place": "London",
+      "notes": "3 vols. (1898–1900); Vol. 3 contains English translations including LIH 11 (BM 12829). Note that King's 1900 dating reflects pre-Middle Chronology scholarship.",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
+      "id": "kraus-1984",
+      "type": "book",
+      "authors": [
+        "Fritz R. Kraus"
+      ],
+      "year": 1984,
+      "title": "Königliche Verfügungen in altbabylonischer Zeit",
+      "publisher": "E.J. Brill",
+      "place": "Leiden",
+      "isbn": "978-90-04-06924-4",
+      "notes": "Studia et Documenta ad Iura Orientis Antiqui Pertinentia, Vol. 11; critical edition and study of Old Babylonian mīšarum decrees including the Edict of Ammi-ṣaduqa.",
+      "chapters_used": [
+        "ch04"
       ]
     },
     {
@@ -464,7 +646,8 @@
       "place": "Oxford",
       "isbn": "978-0-19-537799-6",
       "chapters_used": [
-        "ch01"
+        "ch01",
+        "ch04"
       ]
     },
     {
@@ -480,7 +663,8 @@
       "isbn": "978-0-19-005904-0",
       "chapters_used": [
         "ch01",
-        "ch03"
+        "ch03",
+        "ch04"
       ]
     },
     {
@@ -586,6 +770,63 @@
       ]
     },
     {
+      "id": "roth-1997",
+      "type": "book",
+      "authors": [
+        "Martha T. Roth"
+      ],
+      "editors": [
+        "Piotr Michalowski"
+      ],
+      "year": 1997,
+      "title": "Law Collections from Mesopotamia and Asia Minor",
+      "edition": "2nd ed.",
+      "publisher": "Scholars Press (Society of Biblical Literature)",
+      "place": "Atlanta",
+      "isbn": "978-0-7885-0378-8",
+      "notes": "Writings from the Ancient World, Vol. 6 (with a contribution by Harry A. Hoffner, Jr.). Standard critical translation of the Laws of Ur-Nammu, Lipit-Ishtar, Eshnunna, and Hammurabi.",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
+      "id": "roth-1998",
+      "type": "chapter",
+      "authors": [
+        "Martha T. Roth"
+      ],
+      "editors": [
+        "Victor H. Matthews",
+        "Bernard M. Levinson",
+        "Tikva Frymer-Kensky"
+      ],
+      "year": 1998,
+      "title": "Gender and Law: A Case Study from Ancient Mesopotamia",
+      "container_title": "Gender and Law in the Hebrew Bible and the Ancient Near East",
+      "pages": "173-184",
+      "publisher": "Sheffield Academic Press",
+      "place": "Sheffield",
+      "notes": "Re-examination of the Nippur Homicide Trial in Old Babylonian legal pedagogy.",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
+      "id": "scheil-1902",
+      "type": "primary_text",
+      "authors": [
+        "Jean-Vincent Scheil"
+      ],
+      "year": 1902,
+      "title": "Mémoires de la Délégation en Perse, Tome IV: Textes élamites-sémitiques, deuxième série",
+      "publisher": "Ernest Leroux",
+      "place": "Paris",
+      "notes": "Editio princeps of the Stele of Hammurabi (Musée du Louvre, Inventory Sb 8 / AS 6064; black basalt, 225 × 79 × 47 cm), excavated at Susa in 1901–1902 by Jacques de Morgan.",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
       "id": "shaw-2000",
       "type": "book",
       "editors": [
@@ -686,6 +927,22 @@
       ]
     },
     {
+      "id": "van-de-mieroop-2005",
+      "type": "book",
+      "authors": [
+        "Marc Van De Mieroop"
+      ],
+      "year": 2005,
+      "title": "King Hammurabi of Babylon: A Biography",
+      "publisher": "Blackwell Publishing",
+      "place": "Malden, MA and Oxford",
+      "isbn": "978-1-4051-2660-1",
+      "notes": "Blackwell Ancient Lives, Vol. 20.",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
       "id": "van-de-mieroop-2016",
       "type": "book",
       "authors": [
@@ -699,7 +956,8 @@
       "isbn": "978-1-118-71816-2",
       "chapters_used": [
         "ch01",
-        "ch03"
+        "ch03",
+        "ch04"
       ]
     },
     {
@@ -739,6 +997,23 @@
       ]
     },
     {
+      "id": "verbrugghe-wickersham-1996",
+      "type": "book",
+      "authors": [
+        "Gerald P. Verbrugghe",
+        "John M. Wickersham"
+      ],
+      "year": 1996,
+      "title": "Berossos and Manetho, Introduced and Translated: Native Traditions in Ancient Mesopotamia and Egypt",
+      "publisher": "University of Michigan Press",
+      "place": "Ann Arbor",
+      "isbn": "978-0-472-10722-3",
+      "notes": "English translation and commentary on Berossus's Babyloniaka (c. 281 BCE), including Book 1 fragments on Oannes bringing writing, cities, and law.",
+      "chapters_used": [
+        "ch04"
+      ]
+    },
+    {
       "id": "verner-2001",
       "type": "book",
       "authors": [
@@ -751,6 +1026,27 @@
       "isbn": "978-0-8021-1703-8",
       "chapters_used": [
         "ch02"
+      ]
+    },
+    {
+      "id": "westbrook-2003",
+      "type": "chapter",
+      "authors": [
+        "Raymond Westbrook"
+      ],
+      "editors": [
+        "Raymond Westbrook"
+      ],
+      "year": 2003,
+      "title": "Old Babylonian Period",
+      "container_title": "A History of Ancient Near Eastern Law, Vol. 1",
+      "pages": "361-430",
+      "publisher": "Brill",
+      "place": "Leiden and Boston",
+      "isbn": "978-90-04-12995-5",
+      "notes": "Handbook of Oriental Studies, Section 1: The Near and Middle East, Vol. 72.",
+      "chapters_used": [
+        "ch04"
       ]
     },
     {

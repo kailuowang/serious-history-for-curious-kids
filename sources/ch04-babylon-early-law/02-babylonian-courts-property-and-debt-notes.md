@@ -1,0 +1,51 @@
+# Seed Reference Packet — Chapter 4: Babylonian Courts, Property Rights, Liability & Debt Relief (c. 1850–1646 BCE)
+
+Compiled from mainstream Assyriological and legal-history scholarship: Martha T. Roth (*Law Collections from Mesopotamia and Asia Minor*, 2nd ed., 1997; "Gender and Law: A Case Study from Ancient Mesopotamia," 1998), Raymond Westbrook ("Old Babylonian Period" in *A History of Ancient Near Eastern Law*, Vol. 1, 2003), Jean Bottéro (*Mesopotamia: Writing, Reasoning, and the Gods*, 1992), Dominique Charpin (*Writing, Law, and Kingship in Old Babylonian Mesopotamia*, 2010; *Hammurabi of Babylon*, 2012), Marc Van De Mieroop (*King Hammurabi of Babylon*, 2005; *A History of the Ancient Near East*, 3rd ed., 2016), Rivkah Harris (*Ancient Sippar*, 1975), Fritz R. Kraus (*Königliche Verfügungen in altbabylonischer Zeit*, 1984), Michael Hudson & Marc Van De Mieroop, eds. (*Debt and Economic Renewal in the Ancient Near East*, 2002), Rintje Frankena (*AbB 2*, 1966), Leonard W. King (*LIH*, 1900), Thorkild Jacobsen ("An Ancient Mesopotamian Trial for Homicide," 1959), and Amanda H. Podany (*Weavers, Scribes, and Kings*, 2022).
+
+---
+
+## 1. How Old Babylonian Courts Actually Worked (And the Stele Debate)
+
+- **Zero Direct Citations of the Stele in Surviving Court Records:** Out of thousands of surviving trial tablets from Babylon, Sippar, Nippur, and Larsa, **not a single surviving court verdict cites a paragraph of Hammurabi's stele** as statutory authority (`bottero-1992`; `westbrook-2003`; `roth-1997`; `charpin-2010`). Leading Assyriologists—including Jean Bottéro, Martha Roth, Raymond Westbrook, Dominique Charpin, and Marc Van De Mieroop—conclude that the stele was NOT a modern statutory lawbook flipped through clause by clause in court, but a royal monument of legitimacy and scribal jurisprudence showcasing ideal *"just verdicts"* (*dīnāt mīšarim*) that drew upon and overlapped with living local custom and royal decrees.
+- **Actual Court Architecture:** Everyday disputes went before panels of local **judges** (*dayyānū*), city assemblies (*puḫrum*), mayors (*rabiānum*), and elders (*šībūtum*). Courts examined sealed clay contracts, heard witnesses under oath before sacred temple emblems (such as Shamash's bronze saw), and issued sealed written verdicts (*ṭuppi dīnim*) (`westbrook-2003`; `charpin-2010`; `van-de-mieroop-2005`).
+- **Evidence Rules, River Ordeal & Anti-Corruption (`LH §§1–5, 7, 104–105, 122–123`):**
+  - **`LH §§1–4`:** Severe penalties for unproven capital accusations or false testimony in court (`roth-1997`).
+  - **`LH §2` (River Ordeal):** When no witnesses or written proof existed in secret accusations such as sorcery, the accused plunged into the Divine River (*Id*). If the River overcame them, the accuser took their estate; if the River cleared them, the false accuser was put to death—illustrating the hard evidentiary limit of ancient courts before forensics (`roth-1997`; `westbrook-2003`).
+  - **`LH §5` (Corrupt Judges):** If a judge renders a judgment, issues a sealed document, and afterward alters his judgment, he must pay **12 times** the penalty in that judgment and is permanently expelled from the judicial bench in the assembly (`roth-1997`).
+  - **`LH §7`, `§§104–105`, `§§122–123` (Written Proof & Receipts):** Buying silver, gold, livestock, or slaves from a dependent without witnesses and a written contract (`§7`) brands the buyer a thief; depositing valuables for safekeeping without witnesses and a written contract (`§§122–123`) leaves the depositor with zero legal claim; a trading agent (*šamallûm*) returning silver to a merchant without securing a sealed receipt (`§§104–105`) cannot credit the unreceipted sum to his account (`roth-1997`).
+- **Real Surviving Court & Royal Oversight Primary Texts:**
+  - **Hammurabi's Anti-Bribery Letter to Governor Sîn-iddinam (`BM 12829` = `AbB 2, 11` = `LIH 11`):** After a courier named **Šumman-lā-ilum** reported bribery in the southern coppersmiths' town of **Dūr-gurgurri** (Bad-tibira), Hammurabi dispatched him back with royal guards and ordered his governor **Sîn-iddinam** at Larsa to investigate immediately, **put an official seal on the bribe silver and tainted goods**, and send both the accused officials and the eyewitnesses straight to Babylon (`frankena-1966`; `king-1900`; `charpin-2012`; `van-de-mieroop-2005`).
+  - **The Nippur Homicide Trial (`3N-T 340 + 403 + 273` / `2N-T 54`, c. 1850 BCE):** A famous model court record from the reign of King Ur-Ninurta of Isin (copied in Old Babylonian scribal schools roughly a century before Hammurabi's stele). Three men murdered temple official Lu-Inanna and informed his wife **Nin-dada**, who kept silent. The king referred the case to the **Assembly of Nippur**, where citizens debated whether her silence made her equally guilty of capital murder before reaching a verdict—showing reasoned, multi-voice civic deliberation (`jacobsen-1959`; `roth-1998`).
+
+---
+
+## 2. Property Rights, Women's Deeds & Liability vs. Bad Luck
+
+- **Sippar's *Nadītu* Women & Property Deeds:** Cloistered temple women (*nadītu*) devoted to Shamash in **Sippar** owned, bought, leased, and bequeathed fields, orchards, and houses in their own names. Surviving Sippar archives show *nadītu* women actively defending their clay deeds in court against male relatives trying to reclaim family land, and using formal court testimony to reconstitute lost or damaged tablets (`harris-1975`; `charpin-2010`; `podany-2022`).
+- **Royal Land Protection (`Šamaš-ḫāzir` Letters):** Scores of Hammurabi's surviving letters to southern crown-estate manager **Šamaš-ḫāzir** intervene directly to stop local governors and officials from seizing smallholders' *ilkum* (service-allotted) fields (`charpin-2012`; `van-de-mieroop-2005`).
+- **Canal Dike Negligence (`LH §53`):** If a farmer is lazy about reinforcing his field embankment/dike and a breach floods and washes away his neighbors' barley land, he must replace all destroyed grain—and if he cannot pay, his property and person can be sold to compensate the harmed neighbors (`roth-1997`).
+- **Builder Fees & Structural Liability (`LH §§228–233`):**
+  - **`LH §228`:** Sets a standard construction fee of **2 shekels of silver per *sar*** (~36 sq m / ~388 sq ft) of finished house.
+  - **`LH §233`:** If a newly built wall buckles or fails due to faulty work, the builder must reinforce it using his own silver.
+  - **`LH §232`:** If a collapsed house destroys the owner's goods, the builder must replace the ruined goods and rebuild the house entirely at his own expense.
+  - **`LH §229` & `§230`:** If a collapsed house kills the homeowner, the builder is put to death (`§229`); if it kills the homeowner's son, the builder's own son is put to death (`§230` — illustrating harsh vicarious liability) (`roth-1997`; `westbrook-2003`).
+- **Unavoidable Accident / "Act of God" (`LH §244` & `§48`):**
+  - **`LH §244`:** If someone rents an ox or donkey and a lion kills it out in the open field, the loss falls on the owner, not the renter.
+  - **`LH §48`:** If a storm floods a debtor's field or drought ruins the barley harvest, in that year the farmer owes no grain and no interest—he "wets his clay tablet" to reset the obligation for that year (`roth-1997`).
+
+---
+
+## 3. Statutory Interest Caps, Debt Bondage & Royal *Mīšarum* Edicts
+
+- **Pre-Coinage Weighed Silver Continuity & Metrology:** No coins existed in Hammurabi's Babylon; silver was weighed in **shekels** (1 shekel = **180 barleycorns [*še*]**, ~8.3–8.4 g; 1 mina = **60 shekels**, ~500 g), and barley was measured by volume in ***sila*** (~1 liter) and ***gur*** (1 *gur* = **300 *sila***, ~300 liters) (`roth-1997`; `van-de-mieroop-2016`).
+- **Statutory Interest Rate Ceilings (`LH gap §t` / `§88`, reconstructed from clay tablet copies; matching `Laws of Eshnunna`):**
+  - **Silver loans:** Capped at **20% per year** — expressed as **36 barleycorns per 180-barleycorn shekel** (`36/180 = 1/5 = 20%`), equivalent to **12 shekels per 60-shekel mina**.
+  - **Barley (grain) loans:** Capped at **33⅓% per year** — expressed as **100 *sila* per 300-*sila* *gur*** (`100/300 = 1/3 = 33⅓%`).
+  - Creditors who manipulated weight standards or illegally compounded interest faced forfeiture of the loan (`LH gap §u–§x`), and a creditor who seized grain from a debtor's granary without consent had to return the grain and forfeit the entire loan (`LH §113`) (`roth-1997`; `hudson-van-de-mieroop-2002`; `westbrook-2003`).
+- **Protection Against Abuse & 3-Year Cap on Debt Bondage (`LH §§116–117`):**
+  - **`LH §116`:** If a debtor's pledged family member dies from beatings or neglect while held by a creditor, the creditor forfeits the loan and faces severe retribution (execution of the creditor's son if the victim was a free man's son, or 20 shekels of silver if enslaved).
+  - **`LH §117`:** If debt forces a man to sell or hand over his wife, son, or daughter into debt service, they work in the creditor's household for **3 years** and **must gain their freedom in the 4th year** (`roth-1997`; `hudson-van-de-mieroop-2002`).
+- **Royal *Mīšarum* ("Redress / Clean Slate") Edicts:**
+  - Babylonian kings—including **Hammurabi** and, in the best-preserved surviving edict text, later First Dynasty king **Ammi-ṣaduqa** (c. **1646 BCE**)—periodically proclaimed royal *mīšarum* edicts, which actual court tablets *did* explicitly cite (`kraus-1984`; `charpin-2010`; `westbrook-2003`).
+  - **Statecraft Logic:** When drought or bad harvests trapped farming families in runaway barley loans, wealthy lenders could swallow up independent farms and turn free citizens into debt-servants—eroding the kingdom's base of taxpayers, canal workers, and foot soldiers. A *mīšarum* decree ordered scribes to break clay debt tablets for unpaid agrarian/survival debts and back taxes, freeing debt-servants and restoring family land (`kraus-1984`; `hudson-van-de-mieroop-2002`; `van-de-mieroop-2005`).
+  - **Commercial Loan Carve-Out:** Surviving edicts (e.g., **Edict of Ammi-ṣaduqa §6**) explicitly **exempted commercial silver loans and merchant partnerships** documented by formal contracts so long-distance trade and productive credit would not freeze whenever a king declared a reset (`kraus-1984`; `hudson-van-de-mieroop-2002`).

@@ -35,3 +35,8 @@ Before writing or editing any file in `manuscript/`, read `syllabus/style-anchor
 ## 5. Avoid Grand Idiosyncratic Claims
 - Present each chapter's newly earned concepts (`surplus`, `tax`, `ledger`, `contract`, etc.) strictly as concrete solutions and historical examples from that specific time and place.
 - Never inflate a chapter's tools into a sweeping universal theory or personal framework—avoid phrases like *"the basic operating kit of all civilization"*, *"the N pillars of society"*, or sweeping claims that *"every city everywhere"* ran on the same checklist.
+
+## 6. Woven Historical Narratives & Cultural Legends (~200–350 words)
+- **Strict Ink Budget:** Keep structural mechanics as ~85–90% of every chapter, spending roughly **200–350 words total (well under one page)** on verified period legends, origin myths, or vivid biographical human narratives.
+- **Causal Integration:** Never paste legends in as a disconnected trivia detour. Every narrative beat must open a real institutional mystery, anchor a human stake, or illuminate how a society built **legitimacy** and cultural memory.
+- **Source Grounding & Explicit Myth-vs-History Framing:** Every legend or biographical story must trace strictly to `research/chXX-fact-sheet.md`. Always mark the boundary explicitly (*"Babylonian storytellers told…"* vs. *"surviving clay letters show…"*) so a 9-year-old never confuses ancient folklore with archaeological evidence.

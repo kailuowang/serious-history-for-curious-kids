@@ -1,0 +1,29 @@
+flowchart TD
+    subgraph Caps["1. Annual Interest Rate Comparison (0%–65%)"]
+        direction TB
+        C1["Babylon · Silver Loans (Legal Cap): 20%/yr<br/>12 shekels per 60-shekel mina"]
+        C2["Ch. 3 Kanesh · Assyrian Merchants: 30%/yr<br/>Standard merchant rate"]
+        C3["Babylon · Barley Loans (Legal Cap): 33⅓%/yr<br/>~100 liters per 300 liters borrowed"]
+        C4["Ch. 3 Kanesh · Local Borrowers: 60%/yr<br/>Steep local Anatolian loans"]
+        G["3-Year Guardrail<br/>Pledged wife, son, or daughter worked 3 years, freed in year 4<br/>Seizing grain without consent forfeited the entire loan"]
+        C3 --> G
+    end
+
+    subgraph Loop["2. The Mīšarum ('Clean Slate') Two-Gate Reset Loop"]
+        direction TB
+        S1["Two Bad Harvests<br/>Taxes still due; households borrow barley to eat"]
+        S2["33⅓% Barley Debt Snowballs<br/>1 extra sack per 3; farms & family labor pledged"]
+        S3["Risk to the State<br/>Losing independent tax-paying farmers, canal diggers & soldiers"]
+        D["Royal Mīšarum ('Clean Slate') Decree<br/>Hammurabi & Ammi-saduqa (c. 1646 BCE)<br/>Cited directly in real Babylonian courts"]
+        G1["Gate 1 · Household Survival Debts & Back Taxes<br/>Clay tablets broken · Unpaid survival barley loans wiped clean<br/>Family farms survive"]
+        G2["Gate 2 · Commercial Silver Loans & Partnerships<br/>Explicitly left out · Still repaid<br/>Long-distance trade & business credit keep running"]
+        R["Result: Independent farms keep paying taxes & digging canals<br/>without freezing merchant credit"]
+
+        S1 --> S2 --> S3
+        S3 -->|"King pulls emergency lever"| D
+        D -->|"Wiped clean"| G1
+        D -->|"Exempt"| G2
+        G1 --> R
+        G2 --> R
+        R -.->|"Countryside stabilized until next crisis"| S1
+    end

@@ -1,0 +1,518 @@
+{
+  "chapter": "ch04",
+  "title": "Chapter 4: Carving Rules in Stone",
+  "style": "phrase-keyed end-of-chapter notes",
+  "sections": [
+    {
+      "section": 1,
+      "heading": "1. A Stone Pillar Built to Outlast Blood Feuds",
+      "notes": [
+        {
+          "phrase": "a wise half-fish, half-human sage named Oannes walked out of the Persian Gulf every morning",
+          "note": "Primeval Mesopotamian tradition credited writing, cities, land boundaries, and written laws to the Seven Sages (Apkallū) sent by wisdom-god Enki/Ea. The Babylonian priest Berossus preserved the famous account of the first sage, Oannes (Uanna), in Greek around 281 BCE in his Babyloniaka.",
+          "citations": [
+            {
+              "source_id": "verbrugghe-wickersham-1996",
+              "locator": "Berossus Babyloniaka Book 1 fragments on Oannes",
+              "verified_page": false
+            },
+            {
+              "source_id": "black-green-1992",
+              "locator": "entry 'apkallu' (Seven Sages)",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Over a forty-two-year reign from about 1792 to 1750 BCE",
+          "note": "Under the standard Middle Chronology, Hammurabi ruled Babylon for 42 years (c. 1792–1750 BCE), expanding from a central Euphrates city-state by conquering Larsa (1763 BCE), subduing Eshnunna (~1762 BCE), conquering Mari (1761 BCE), and dismantling Mari's walls (1759 BCE).",
+          "citations": [
+            {
+              "source_id": "van-de-mieroop-2005",
+              "locator": "Hammurabi's reign and military unification",
+              "verified_page": false
+            },
+            {
+              "source_id": "charpin-2012",
+              "locator": "conquests of Larsa, Eshnunna, and Mari",
+              "verified_page": false
+            },
+            {
+              "source_id": "van-de-mieroop-2016",
+              "locator": "Old Babylonian unification chronology",
+              "verified_page": false
+            },
+            {
+              "source_id": "podany-2022",
+              "locator": "Hammurabi's kingdom and city-state consolidation",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "King Ur-Nammu of Ur already recorded silver fines on clay tablets",
+          "note": "The Sumerian Laws of Ur-Nammu (c. 2100–2050 BCE; primary Nippur tablet Ni 3191, Istanbul Archaeology Museums) predate Hammurabi's stele by ~350 years and set silver fines for bodily injuries: 30 shekels (½ mina) for an eye (LU §18), 10 shekels for a foot (§19), 60 shekels (1 mina) for a smashed limb (§20), 40 shekels (⅔ mina) for a nose (§21), and 2 shekels for a tooth (§22). Later collections include Lipit-Ishtar of Isin (c. 1930 BCE) and the Akkadian Laws of Eshnunna (c. 1770 BCE; Tell Harmal tablets IM 51059 & IM 52614, Iraq Museum Baghdad).",
+          "citations": [
+            {
+              "source_id": "roth-1997",
+              "locator": "Laws of Ur-Nammu §§18-22, Laws of Lipit-Ishtar, and Laws of Eshnunna",
+              "verified_page": false
+            },
+            {
+              "source_id": "westbrook-2003",
+              "locator": "pp. 361-430",
+              "verified_page": true
+            },
+            {
+              "source_id": "van-de-mieroop-2016",
+              "locator": "early Mesopotamian law collections",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "a polished pillar of hard black volcanic rock called basalt",
+          "note": "The Stele of Hammurabi (Musée du Louvre, Inventory Sb 8 / AS 6064), carved c. 1755–1750 BCE, is black basalt (not diorite, as older works stated), measuring 2.25 m high × 0.79 m wide × 0.47 m thick, inscribed with ~49–51 columns (~4,130 lines) containing a Prologue, ~282 casuistic provisions, and an Epilogue.",
+          "citations": [
+            {
+              "source_id": "scheil-1902",
+              "locator": "editio princeps of Louvre Sb 8",
+              "verified_page": false
+            },
+            {
+              "source_id": "roth-1997",
+              "locator": "Laws of Hammurabi introduction, Prologue, and Epilogue",
+              "verified_page": false
+            },
+            {
+              "source_id": "charpin-2010",
+              "locator": "monumental layout and inscriptions of Hammurabi",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "a surveyor's measuring stick and coiled measuring rope",
+          "note": "Most scholars identify the 'rod and ring' held by seated sun-god Shamash at the top of Louvre Sb 8 as a surveyor's measuring rod and coiled measuring line—linking straight, honest measurement directly to royal justice.",
+          "citations": [
+            {
+              "source_id": "black-green-1992",
+              "locator": "p. 156 (entry 'rod and ring')",
+              "verified_page": true
+            },
+            {
+              "source_id": "van-de-mieroop-2005",
+              "locator": "stele relief iconography and Shamash",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Babylonian society divided people into three ranked legal groups",
+          "note": "Hammurabi's assault provisions (LH §§196–205) distinguish three ranked tiers—awīlum (free full citizen), muškēnum (palace-dependent commoner), and wardum/amtum (enslaved person)—matching eye/bone/tooth among equal citizens (§§196, 197, 200), while setting 1 mina (60 shekels) for a commoner's eye/bone (§198), ⅓ mina (20 shekels) for a commoner's tooth (§201), half purchase price to the owner for an enslaved worker's eye/bone (§199), 60 ox-hide lashes for striking a social superior (§202), and ear amputation for an enslaved person striking a free citizen's cheek (§205).",
+          "citations": [
+            {
+              "source_id": "roth-1997",
+              "locator": "Laws of Hammurabi §§196-205",
+              "verified_page": false
+            },
+            {
+              "source_id": "westbrook-2003",
+              "locator": "pp. 361-430",
+              "verified_page": true
+            },
+            {
+              "source_id": "podany-2014",
+              "locator": "social hierarchy and retaliation ceilings in early law",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "heading": "2. Inside Babylon's Courts: Witnesses, Seals, and Honest Judges",
+      "notes": [
+        {
+          "phrase": "punished anyone who skipped the written record",
+          "note": "Hammurabi's rules required witnesses and written contracts for buying high-value property from a household dependent (LH §7) and depositing valuables for safekeeping (§§122–123), and required trading agents to take sealed clay receipts when repaying merchants (§§104–105).",
+          "citations": [
+            {
+              "source_id": "roth-1997",
+              "locator": "Laws of Hammurabi §§7, 104-105, 122-123",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "a famous murder case from Nippur about a century before Hammurabi's pillar, around 1850 BCE",
+          "note": "The Nippur Homicide Trial (tablets 3N-T 340+403+273 and 2N-T 54, reign of Ur-Ninurta of Isin, copied in Old Babylonian scribal schools) records the Assembly of Nippur debating whether murdered priest Lu-Inanna's silent wife Nin-dada shared capital guilt with the three killers.",
+          "citations": [
+            {
+              "source_id": "jacobsen-1959",
+              "locator": "pp. 130-150",
+              "verified_page": true
+            },
+            {
+              "source_id": "roth-1998",
+              "locator": "pp. 173-184",
+              "verified_page": true
+            }
+          ]
+        },
+        {
+          "phrase": "Witnesses stood before sacred temple emblems—such as the bronze saw of Shamash",
+          "note": "Old Babylonian courts (panels of local judges dayyānū, mayors, elders, and city assemblies) heard witnesses under oath before temple emblems, punished false capital accusations and perjury (LH §§1–4), and issued sealed written verdicts (ṭuppi dīnim).",
+          "citations": [
+            {
+              "source_id": "westbrook-2003",
+              "locator": "pp. 361-430",
+              "verified_page": true
+            },
+            {
+              "source_id": "charpin-2010",
+              "locator": "Old Babylonian judicial procedures and oaths",
+              "verified_page": false
+            },
+            {
+              "source_id": "roth-1997",
+              "locator": "Laws of Hammurabi §§1-4",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Babylonian rules fell back on the River Ordeal",
+          "note": "Under LH §2, when no witnesses or written proof existed in secret accusations such as sorcery, the accused plunged into the Divine River (Id): if the River overcame them, the accuser took their estate; if the River cleared them, the false accuser was put to death.",
+          "citations": [
+            {
+              "source_id": "roth-1997",
+              "locator": "Laws of Hammurabi §2",
+              "verified_page": false
+            },
+            {
+              "source_id": "westbrook-2003",
+              "locator": "pp. 361-430",
+              "verified_page": true
+            }
+          ]
+        },
+        {
+          "phrase": "pay twelve times the disputed penalty and was thrown off the judge's seat forever",
+          "note": "LH §5 penalized any judge who altered his own sealed written judgment with twelvefold restitution and permanent expulsion from the judicial assembly.",
+          "citations": [
+            {
+              "source_id": "roth-1997",
+              "locator": "Laws of Hammurabi §5",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "One surviving clay letter from Hammurabi to Sin-iddinam, his governor in Larsa",
+          "note": "In British Museum tablet BM 12829 (AbB 2, 11 / LIH 11), after courier Šumman-lā-ilum reported bribery in Dūr-gurgurri (Bad-tibira), Hammurabi dispatched him back with royal guards and ordered Larsa's governor Sîn-iddinam to investigate, place an official seal on the bribe silver and goods, and send suspects and eyewitnesses to Babylon.",
+          "citations": [
+            {
+              "source_id": "frankena-1966",
+              "locator": "AbB 2, 11 (BM 12829)",
+              "verified_page": false
+            },
+            {
+              "source_id": "king-1900",
+              "locator": "LIH 11",
+              "verified_page": false
+            },
+            {
+              "source_id": "charpin-2012",
+              "locator": "Hammurabi's correspondence with Sîn-iddinam",
+              "verified_page": false
+            },
+            {
+              "source_id": "van-de-mieroop-2005",
+              "locator": "royal oversight and anti-bribery letters",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "not a single one cites a paragraph from Hammurabi's black stone pillar",
+          "note": "Out of thousands of surviving Old Babylonian trial verdicts from Babylon, Sippar, Nippur, and Larsa, not one cites a clause of Hammurabi's stele as statutory authority—a foundational finding of Jean Bottéro, Martha Roth, Raymond Westbrook, and Dominique Charpin.",
+          "citations": [
+            {
+              "source_id": "bottero-1992",
+              "locator": "chapter 'The \"Code\" of Hammurabi'",
+              "verified_page": false
+            },
+            {
+              "source_id": "westbrook-2003",
+              "locator": "pp. 361-430",
+              "verified_page": true
+            },
+            {
+              "source_id": "roth-1997",
+              "locator": "nature of Mesopotamian law collections",
+              "verified_page": false
+            },
+            {
+              "source_id": "charpin-2010",
+              "locator": "stele vs. living courtroom practice",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "heading": "3. Property, Canals, and Who Pays When Things Break",
+      "notes": [
+        {
+          "phrase": "dedicated temple women called *nadītu*, devoted to the sun god Shamash",
+          "note": "Old Babylonian archives from Sippar (c. 1894–1595 BCE) document cloistered nadītu temple women buying, leasing, inheriting, and defending fields, orchards, and houses in court in their own names, including formal witness hearings to reconstitute broken or lost clay deeds.",
+          "citations": [
+            {
+              "source_id": "harris-1975",
+              "locator": "Sippar nadītu property and litigation archives",
+              "verified_page": false
+            },
+            {
+              "source_id": "charpin-2010",
+              "locator": "reconstitution of lost property tablets",
+              "verified_page": false
+            },
+            {
+              "source_id": "podany-2022",
+              "locator": "Sippar nadītu women's economic records",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Surviving letters from Hammurabi to his land manager",
+          "note": "Scores of Hammurabi's letters to southern crown-estate manager Šamaš-ḫāzir intervene to prevent local officials from seizing smallholders' service-allotted (ilkum) fields.",
+          "citations": [
+            {
+              "source_id": "charpin-2012",
+              "locator": "letters to Šamaš-ḫāzir on ilkum land",
+              "verified_page": false
+            },
+            {
+              "source_id": "van-de-mieroop-2005",
+              "locator": "royal protection of smallholders' fields",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "if a farmer failed to strengthen his field bank and floodwater burst through",
+          "note": "Under LH §53, a farmer negligent in reinforcing his field embankment had to replace all neighbors' grain washed away by the breach—and if unable to pay, his goods and person could be sold to compensate them.",
+          "citations": [
+            {
+              "source_id": "roth-1997",
+              "locator": "Laws of Hammurabi §53",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "two shekels of silver per *sar*—roughly thirty-six square meters",
+          "note": "LH §§228–233 set a house builder's standard fee at 2 shekels of silver per sar (~36 sq m, §228) and imposed strict structural liability: reinforcing a buckling wall at the builder's own cost (§233), replacing ruined goods and rebuilding free (§232), execution of the builder if collapse killed the homeowner (§229), and vicarious execution of the builder's son if it killed the homeowner's son (§230).",
+          "citations": [
+            {
+              "source_id": "roth-1997",
+              "locator": "Laws of Hammurabi §§228-233",
+              "verified_page": false
+            },
+            {
+              "source_id": "westbrook-2003",
+              "locator": "pp. 361-430",
+              "verified_page": true
+            }
+          ]
+        },
+        {
+          "phrase": "you \"wetted your clay tablet\" to press pause on the debt",
+          "note": "Babylonian rules separated negligence from unavoidable bad luck: under LH §244, a lion killing a rented ox in open country fell on the owner rather than the renter; under LH §48, if storm or drought destroyed a barley crop, the borrower owed zero grain and zero interest that year ('wetting his tablet').",
+          "citations": [
+            {
+              "source_id": "roth-1997",
+              "locator": "Laws of Hammurabi §48 and §244",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "heading": "4. The Debt Trap, Clean Slates, and the Limits of Stone Rules",
+      "notes": [
+        {
+          "phrase": "Silver loans were capped at twenty percent per year",
+          "note": "Both the Laws of Eshnunna and reconstructed clay copies of Hammurabi's erased columns (LH gap §t / §88) set statutory interest ceilings of 20% per year on silver (36 barleycorns per 180-barleycorn shekel = 1/5 = 12 shekels per 60-shekel mina) and 33⅓% per year on barley (100 sila per 300-sila gur, roughly 100 liters per 300 liters).",
+          "citations": [
+            {
+              "source_id": "roth-1997",
+              "locator": "Laws of Eshnunna and Laws of Hammurabi gap §t–§x",
+              "verified_page": false
+            },
+            {
+              "source_id": "hudson-van-de-mieroop-2002",
+              "locator": "Mesopotamian interest rate standards",
+              "verified_page": false
+            },
+            {
+              "source_id": "westbrook-2003",
+              "locator": "pp. 361-430",
+              "verified_page": true
+            }
+          ]
+        },
+        {
+          "phrase": "A pledged wife, son, or daughter worked for three years; in the fourth year, they had to go free",
+          "note": "LH §113 forfeited the entire loan if a lender seized grain without consent; LH §116 penalized fatal abuse or neglect of a pledged family member; and LH §117 capped debt service for a pledged wife, son, or daughter at 3 years with mandatory release in the 4th year.",
+          "citations": [
+            {
+              "source_id": "roth-1997",
+              "locator": "Laws of Hammurabi §§113, 116-117",
+              "verified_page": false
+            },
+            {
+              "source_id": "hudson-van-de-mieroop-2002",
+              "locator": "debt bondage limits in Old Babylonian law",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "proclaimed a *mīšarum*, a royal \"clean slate.\"",
+          "note": "Royal mīšarum edicts—proclaimed by Hammurabi and best preserved in the Edict of Ammi-ṣaduqa (c. 1646 BCE)—were cited directly in surviving court tablets. They broke clay tablets for unpaid agrarian survival debts and back taxes to preserve free farming families, while explicitly exempting commercial silver loans and merchant partnerships (Edict of Ammi-ṣaduqa §6).",
+          "citations": [
+            {
+              "source_id": "kraus-1984",
+              "locator": "Edict of Ammi-ṣaduqa and Old Babylonian mīšarum decrees",
+              "verified_page": false
+            },
+            {
+              "source_id": "hudson-van-de-mieroop-2002",
+              "locator": "clean-slate edicts and commercial-loan exemption",
+              "verified_page": false
+            },
+            {
+              "source_id": "charpin-2010",
+              "locator": "court citations of mīšarum edicts",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "an invading Elamite king named Shutruk-Nahhunte seized the tall basalt pillar as war plunder",
+          "note": "Around 1158 BCE (~600 years after Hammurabi), Elamite king Šutruk-Naḫḫunte looted Louvre Sb 8 over 250 miles east to Susa (modern Iran) and chiseled 5–7 columns smooth off its lower front (~35–40 laws erased). Jacques de Morgan's French expedition excavated it at Susa in 1901–1902, and Jean-Vincent Scheil published the first translation in 1902.",
+          "citations": [
+            {
+              "source_id": "scheil-1902",
+              "locator": "Susa excavation and first decipherment",
+              "verified_page": false
+            },
+            {
+              "source_id": "charpin-2012",
+              "locator": "1158 BCE Elamite looting and Susa discovery",
+              "verified_page": false
+            },
+            {
+              "source_id": "van-de-mieroop-2005",
+              "locator": "afterlife of the stele at Susa",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "they pressed \"a proven salve of Hammurabi\" onto recipes for eye ointments",
+          "note": "Mesopotamian scribes copied Hammurabi's law text on clay tablets for over a millennium (into Ashurbanipal's library at Nineveh and Nabonidus's era), remembering him as the legendary 'King of Justice' so deeply that first-millennium medical tablets (e.g., BAM 159 and Late Babylonian Uruk tablets) attributed tested eye-ointment recipes (teqīt ša Hammurabi latku) to his name.",
+          "citations": [
+            {
+              "source_id": "geller-2010",
+              "locator": "cuneiform medical compendia and Hammurabi eye-salve attributions (BAM 159)",
+              "verified_page": false
+            },
+            {
+              "source_id": "van-de-mieroop-2005",
+              "locator": "1,000-year scribal afterlife of Hammurabi",
+              "verified_page": false
+            },
+            {
+              "source_id": "charpin-2012",
+              "locator": "memory of Hammurabi as 'King of Justice'",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "figure": "Figure 4.1",
+      "title": "Where Chapter 4 Takes Place (c. 1792–1750 BCE)",
+      "sources": [
+        "van-de-mieroop-2005",
+        "charpin-2012",
+        "van-de-mieroop-2016",
+        "podany-2022"
+      ],
+      "note": "Opening geographic locator map built from Public Domain Natural Earth 50m/110m coastlines, complete Nile, Euphrates, and Tigris river networks, and faint modern country borders, plus an orthographic Afro-Eurasia globe inset—showing Babylon's river kingdom (Babylon, Sippar, Nippur, Larsa, Eshnunna, Mari) and neighboring Susa (Elam) alongside earlier chapters in Sumer (Uruk & Ur, Ch. 1), Egypt (Giza, Ch. 2), and Assyria and Anatolia (Assur & Kanesh, Ch. 3)."
+    },
+    {
+      "figure": "Figure 4.2",
+      "title": "Anatomy of Hammurabi's Black Basalt Pillar (c. 1755–1750 BCE)",
+      "sources": [
+        "scheil-1902",
+        "roth-1997",
+        "black-green-1992",
+        "charpin-2010",
+        "van-de-mieroop-2005",
+        "westbrook-2003"
+      ],
+      "note": "True-to-scale artifact field plate of the 2.25 m × 0.79 m × 0.47 m black basalt stele (Musée du Louvre, Sb 8) beside a 9-year-old (~1.35 m) and adult (~1.75 m) silhouette, detailing the top Shamash surveyor's rod-and-rope relief, Prologue, ~49–51 columns (~4,130 lines, ~282 provisions), 5–7 erased lower-front columns, Epilogue, and a 350-year precursor timeline (Ur-Nammu c. 2100 BCE, Lipit-Ishtar c. 1930 BCE, Eshnunna c. 1770 BCE, Hammurabi c. 1755–1750 BCE)."
+    },
+    {
+      "figure": "Figure 4.3",
+      "title": "How a Babylonian Dispute Got Settled",
+      "sources": [
+        "roth-1997",
+        "westbrook-2003",
+        "bottero-1992",
+        "charpin-2010",
+        "jacobsen-1959",
+        "roth-1998",
+        "frankena-1966",
+        "king-1900"
+      ],
+      "note": "Courtroom decision flowchart tracing local hearings (judges, elders, city assemblies such as Nippur's c. 1850 BCE murder debate), written contracts/receipts (LH §§7, 104–105, 122–123), sworn witnesses before Shamash's bronze saw emblem, sealed verdicts, the River Ordeal fallback (LH §2), judicial anti-bribery penalties (12× restitution & permanent expulsion, LH §5), Hammurabi's royal anti-bribery letter to Larsa governor Sîn-iddinam (BM 12829 / AbB 2, 11), and the historical finding that zero surviving verdicts cite the stone pillar."
+    },
+    {
+      "figure": "Figure 4.4",
+      "title": "Who Paid—and How Much? Status Ranks and Liability Rules",
+      "sources": [
+        "roth-1997",
+        "westbrook-2003",
+        "van-de-mieroop-2005",
+        "podany-2014"
+      ],
+      "note": "Two-panel comparative matrix contrasting eye-injury penalties under Ur-Nammu (c. 2100 BCE, 30 shekels / ½ mina silver) against Hammurabi's three ranked legal classes (awīlum eye for an eye; muškēnum 60 shekels / 1 mina silver; wardum half purchase price paid to owner) alongside liability rules separating carelessness (neglected canal bank LH §53; shoddy mudbrick house LH §§228–233 at 2 shekels/sar) from unavoidable bad luck (lion killing rented ox LH §244; storm/drought debt pause LH §48)."
+    },
+    {
+      "figure": "Figure 4.5",
+      "title": "Interest Caps and the Royal \"Clean Slate\" Circuit Breaker",
+      "sources": [
+        "roth-1997",
+        "kraus-1984",
+        "hudson-van-de-mieroop-2002",
+        "charpin-2010",
+        "westbrook-2003"
+      ],
+      "note": "Calibrated bar chart comparing Babylon's statutory interest ceilings (20% silver = 12/60 shekels; 33⅓% barley = ~100/300 liters) with Chapter 3 Kanesh rates (30% Assyrian / 60% local Anatolian) and the 3-year debt-service guardrail (LH §§113, 117), paired with the two-gate royal mīšarum ('clean slate') reset loop under Hammurabi and Ammi-ṣaduqa (c. 1646 BCE) wiping household survival debts while keeping commercial silver loans enforceable."
+    }
+  ]
+}

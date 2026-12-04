@@ -42,6 +42,7 @@ CURATED_CHAPTER_MEDIA: dict[str, tuple[str, str]] = {
     "ch01": ("diagrams/ch01-mesopotamia-map.svg", "photos/ch01-ziggurat-ur.jpg"),
     "ch02": ("diagrams/ch02-pyramid-evolution-and-compression.svg", "photos/ch02-great-pyramid-giza.jpg"),
     "ch03": ("diagrams/ch03-locator-map.svg", "photos/ch03-silver-debt-envelope.jpg"),
+    "ch04": ("diagrams/ch04-stele-anatomy-and-scale.svg", "photos/ch04-hammurabi-shamash-relief.jpg"),
 }
 
 CURATED_BIG_MYSTERIES: dict[str, str] = {
@@ -56,6 +57,10 @@ CURATED_BIG_MYSTERIES: dict[str, str] = {
     "ch03": (
         "How did Assur's merchant families pool money-sacks, sealed clay credit, and "
         "sworn palace treaties to haul tin and wool 650 miles over snowy mountains without coins or an empire?"
+    ),
+    "ch04": (
+        "How did Babylon replace clan blood feuds with courts, sealed deeds, liability rules, and "
+        "royal clean-slate decrees—even though real judges never cited Hammurabi's stone pillar?"
     ),
 }
 
