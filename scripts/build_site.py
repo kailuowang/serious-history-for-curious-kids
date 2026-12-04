@@ -1432,6 +1432,24 @@ def build_site_css() -> str:
     object-fit: cover;
   }
 
+  .exhibit-photo.is-portrait {
+    background: #EFE9DD;
+    padding: 0.55rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .exhibit-photo.is-portrait img {
+    inline-size: auto;
+    block-size: auto;
+    min-block-size: 0;
+    max-inline-size: 100%;
+    max-block-size: 17.5rem;
+    object-fit: contain;
+    border-radius: 3px;
+  }
+
   .exhibit-body {
     padding-block: 1.45rem;
     padding-inline: clamp(1.1rem, 0.85rem + 1.4vw, 1.85rem);
@@ -2063,8 +2081,13 @@ def build_index_html(
                 if ch.featured_plate is not None
                 else ""
             )
+            photo_cls = (
+                "exhibit-photo is-portrait"
+                if (ch.featured_photo is not None and ch.featured_photo.width < ch.featured_photo.height)
+                else "exhibit-photo"
+            )
             photo_part = (
-                f'<div class="exhibit-photo"><img src="assets/media/{html.escape(ch.featured_photo.filename)}" '
+                f'<div class="{photo_cls}"><img src="assets/media/{html.escape(ch.featured_photo.filename)}" '
                 f'alt="{html.escape(ch.featured_photo.alt)}" width="{ch.featured_photo.width}" '
                 f'height="{ch.featured_photo.height}" loading="lazy"></div>'
                 if ch.featured_photo is not None

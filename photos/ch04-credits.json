@@ -15,7 +15,12 @@
       "credit": "Istanbul Archaeology Museums, Tablet Ni.3191, via Wikimedia Commons (CC0 1.0)",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Ur_Nammu_code_Istanbul.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ur_Nammu_code_Istanbul.jpg",
+      "width": 811,
+      "height": 1616,
+      "aspect_ratio": 0.5,
+      "orientation": "portrait",
+      "layout": "portrait-strip"
     },
     {
       "id": "p4-1b",
@@ -31,7 +36,12 @@
       "credit": "Photo by Sailko, Musée du Louvre (Sb 8), via Wikimedia Commons (CC BY 2.5)",
       "license": "CC BY 2.5",
       "license_url": "https://creativecommons.org/licenses/by/2.5/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Codice_di_hammurabi_03.JPG"
+      "source_url": "https://commons.wikimedia.org/wiki/File:Codice_di_hammurabi_03.JPG",
+      "width": 1200,
+      "height": 1600,
+      "aspect_ratio": 0.75,
+      "orientation": "portrait",
+      "layout": "portrait-strip"
     },
     {
       "id": "p4-2a",
@@ -47,7 +57,12 @@
       "credit": "Metropolitan Museum of Art, Open Access (CC0 1.0)",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cylinder_seal_MET_DP-12499-007.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cylinder_seal_MET_DP-12499-007.jpg",
+      "width": 1200,
+      "height": 960,
+      "aspect_ratio": 1.25,
+      "orientation": "landscape",
+      "layout": "strip"
     },
     {
       "id": "p4-2b",
@@ -63,7 +78,12 @@
       "credit": "Metropolitan Museum of Art, Acc. 86.11.150 (Open Access, CC0 1.0)",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_record_of_sale_MET_ME86_11_150.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_record_of_sale_MET_ME86_11_150.jpg",
+      "width": 800,
+      "height": 637,
+      "aspect_ratio": 1.26,
+      "orientation": "landscape",
+      "layout": "strip"
     },
     {
       "id": "p4-3a",
@@ -78,7 +98,11 @@
       "credit": "Photo by Jayel Aheram, via Wikimedia Commons (CC BY 2.0)",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:The_Euphrates_River-Iraq.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Euphrates_River-Iraq.jpg",
+      "width": 800,
+      "height": 600,
+      "aspect_ratio": 1.33,
+      "orientation": "landscape"
     },
     {
       "id": "p4-4a",
@@ -95,13 +119,16 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet_case_impressed_with_stamp_seal,_for_cuneiform_tablet_54.117.27b-_loan_of_silver_MET_ME54_117_27a,b.jpg",
-      "layout": "single"
+      "layout": "single",
+      "width": 800,
+      "height": 639,
+      "aspect_ratio": 1.25,
+      "orientation": "landscape"
     },
     {
       "id": "p4-4b",
-      "group": "strip-4",
+      "group": "portrait-float-4",
       "section": 4,
-      "after_paragraph": 8,
       "filename": "ch04-hammurabi-stele-full.jpg",
       "title": "The Full 2.25-Meter Black Basalt Pillar (Musée du Louvre)",
       "caption": "Look closely near the bottom of the dark stone: the smooth, blank lower band marks where Elamite raiders chiseled away five to seven columns of laws after hauling the pillar to Susa around 1158 BCE.",
@@ -111,13 +138,20 @@
       "credit": "Photo by Mbzt, Musée du Louvre (Sb 8), via Wikimedia Commons (CC BY 3.0)",
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+      "source_url": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+      "width": 1200,
+      "height": 1975,
+      "aspect_ratio": 0.61,
+      "orientation": "portrait",
+      "layout": "portrait-float",
+      "side": "right",
+      "before_paragraph": 8
     },
     {
       "id": "p4-4c",
-      "group": "strip-4",
+      "group": "single-4b",
       "section": 4,
-      "after_paragraph": 8,
+      "after_paragraph": 9,
       "filename": "ch04-susa-excavation-site.jpg",
       "title": "Excavated Mounds and Archaeological Fortress at Susa, Iran",
       "caption": "More than 250 miles east of Babylon, French archaeologists led by Jacques de Morgan built this hilltop excavation base at ancient Susa—uncovering Hammurabi's looted basalt pillar in 1901 and 1902.",
@@ -125,7 +159,12 @@
       "credit": "Photo by Saeed Hamedian, via Wikimedia Commons (CC0 1.0)",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Shush_Castle_(French_Castle).jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shush_Castle_(French_Castle).jpg",
+      "width": 1200,
+      "height": 900,
+      "aspect_ratio": 1.33,
+      "orientation": "landscape",
+      "layout": "single"
     }
   ]
 }
