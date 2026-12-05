@@ -40,7 +40,7 @@ HERO_MOSAIC_SPECS: list[tuple[str, str, str, int, int]] = [
 
 CURATED_CHAPTER_MEDIA: dict[str, tuple[str, str]] = {
     "ch01": ("diagrams/ch01-mesopotamia-map.svg", "photos/ch01-ziggurat-ur.jpg"),
-    "ch02": ("diagrams/ch02-pyramid-evolution-and-compression.svg", "photos/ch02-great-pyramid-giza.jpg"),
+    "ch02": ("diagrams/ch02-giza-food-logistics.svg", "photos/ch02-great-pyramid-giza.jpg"),
     "ch03": ("diagrams/ch03-locator-map.svg", "photos/ch03-silver-debt-envelope.jpg"),
     "ch04": ("diagrams/ch04-stele-anatomy-and-scale.svg", "photos/ch04-hammurabi-shamash-relief.jpg"),
 }

@@ -547,6 +547,22 @@
       ]
     },
     {
+      "id": "lichtheim-1973",
+      "type": "book",
+      "authors": [
+        "Miriam Lichtheim"
+      ],
+      "year": 1973,
+      "title": "Ancient Egyptian Literature: Volume I: The Old and Middle Kingdoms",
+      "publisher": "University of California Press",
+      "place": "Berkeley and Los Angeles",
+      "isbn": "978-0-520-02899-6",
+      "notes": "Includes scholarly English translation of the Westcar Papyrus (Papyrus Berlin 3033, pp. 215–222).",
+      "chapters_used": [
+        "ch02"
+      ]
+    },
+    {
       "id": "liverani-2006",
       "type": "book",
       "authors": [
@@ -1047,6 +1063,22 @@
       "notes": "Handbook of Oriental Studies, Section 1: The Near and Middle East, Vol. 72.",
       "chapters_used": [
         "ch04"
+      ]
+    },
+    {
+      "id": "wildung-1977",
+      "type": "book",
+      "authors": [
+        "Dietrich Wildung"
+      ],
+      "year": 1977,
+      "title": "Egyptian Saints: Deification in Pharaonic Egypt",
+      "publisher": "New York University Press",
+      "place": "New York",
+      "isbn": "978-0-8147-9169-1",
+      "notes": "Hagop Kevorkian Series on Near Eastern Art and Civilization; traces Imhotep from historical architect to scribal patron and deified sage.",
+      "chapters_used": [
+        "ch02"
       ]
     },
     {

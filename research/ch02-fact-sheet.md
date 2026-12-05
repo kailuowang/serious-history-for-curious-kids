@@ -5,6 +5,7 @@
 **Ingested Sources:**
 - `sources/ch02-egypt/01-scholarly-reference-notes.md` (compiled from Mark Lehner, Pierre Tallet, Richard W. Redding, Barry J. Kemp, Karl W. Butzer, Toby A. H. Wilkinson, Ian Shaw, and Jean-Daniel Stanley et al.)
 - `sources/ch02-egypt/02-political-unification-and-engineering-notes.md` (compiled from Toby A. H. Wilkinson, Barry J. Kemp, Ian Shaw, Mark Lehner, Miroslav Verner, Dieter Arnold, Denys A. Stocks, Abdoulaye Fall et al., and Jean-Daniel Stanley et al.)
+- `sources/ch02-egypt/03-cultural-narratives-imhotep-and-westcar.md` (compiled from Dietrich Wildung and Miriam Lichtheim)
 
 ---
 
@@ -71,6 +72,15 @@
 3. **Heit el-Ghurab Bakeries, Galleries & Animal Bone Middens (c. 2558–2472 BCE):** Excavated since 1988 by Mark Lehner & AERA south of Giza; >175,000 animal bones analyzed by Richard Redding, thousands of ceramic *bedja* bread-mold sherds, pillared barracks, and adjacent workers' cemeteries excavated by Zahi Hawass (e.g., overseer Idu; healed-fracture skeletons) (`01-scholarly-reference-notes.md`, §2; `lehner-2015`, `redding-2010`, `redding-2016`).
 4. **Great Pyramid Relieving-Chamber Quarry Graffiti (c. 2560 BCE):** Red-ochre painted builders' marks inside Khufu's relieving chambers preserving Khufu's royal name and proud crew names such as **"Friends of Khufu"** (alongside **"Drunkards of Menkaure"** at Menkaure's complex) (`01-scholarly-reference-notes.md`, §2; `lehner-1997`, `verner-2001`).
 5. **Tomb Painting of Djehutihotep (c. 1880 BCE, Deir el-Bersha):** Later Middle Kingdom tomb painting (~700 years after Giza) showing 172 haulers pulling a colossal ~60–80 ton stone statue on a wooden sledge while a man pours liquid onto the sand in front of the runners (`02-political-unification-and-engineering-notes.md`, §3; `arnold-1991`, `fall-et-al-2014`).
+6. **Statue Base of King Djoser Naming Imhotep (c. 2670 BCE, Saqqara):** Damaged limestone statue pedestal excavated at the Step Pyramid complex; **Egyptian Museum, Cairo (JE 49889)**. Contemporary archaeological proof of Imhotep as a real historical official (*Chancellor of the King of Lower Egypt*, *First under the King*, *High Priest of Heliopolis*, *Chief of Sculptors and Carpenters*) (`03-cultural-narratives-imhotep-and-westcar.md`, §1; `wildung-1977`, `wilkinson-2010`).
+7. **The Westcar Papyrus — *Papyrus Berlin 3033* (copied c. 1650–1550 BCE; composed ~600–800 years after Khufu):** Preserved at the **Ägyptisches Museum und Papyrussammlung, Berlin**; translated by Miriam Lichtheim (`lichtheim-1973`, pp. 215–222, esp. pp. 219–220).
+
+---
+
+## 5b. Woven Historical Narratives & Cultural Legends
+
+- **Imhotep: From Real Architect to Patron of Scribes and Healing (Myth vs. History):** Contemporary inscriptions (Djoser's statue base `JE 49889`, c. 2670 BCE) record Imhotep strictly as a mortal royal official and master builder of Saqqara's six-tier Step Pyramid—**no text from his lifetime calls him a physician or god**. As Dietrich Wildung (*Egyptian Saints*, 1977) demonstrated, later generations elevated him gradually: by roughly 1,300 years after his death, Egyptian scribes and priests honored Imhotep by pouring a few drops of water from their writing bowls onto the ground as an offering before work; roughly two thousand years after his lifetime, Egyptians worshipped him as a full god of wisdom and healing, commonly portrayed seated with an unrolled papyrus scroll across his lap (`03-cultural-narratives-imhotep-and-westcar.md`, §1; `wildung-1977`, `wilkinson-2010`; `verified_page: false`).
+- **King Khufu and the Old Sage Djedi (Westcar Papyrus Folklore):** Explicitly framed as **later Egyptian storytelling** (composed 600–800 years after Khufu and copied c. 1650–1550 BCE on *Papyrus Berlin 3033*), the tale pictures a bored Khufu summoning a **110-year-old wise man named Djedi**, rumored to be able to join a severed head back onto a living body. When Khufu orders a condemned prisoner brought from the dungeon to test the trick, Djedi refuses straight to the king's face—insisting it is not permitted to harm a human being, whom Egyptians called **"the noble cattle"** (the gods' protected flock). Instead, Djedi restores a **goose's** severed head until the bird waddles off cackling, then delivers a quiet warning that another royal family will eventually take Egypt's throne—showing that even in folklore, royal **legitimacy** was bounded by *Ma'at* (`03-cultural-narratives-imhotep-and-westcar.md`, §2; `lichtheim-1973` pp. 215–222, esp. pp. 219–220; `verified_page: true`).
 
 ---
 
