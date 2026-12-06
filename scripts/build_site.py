@@ -4,7 +4,7 @@
 Zero-dependency Python 3 builder (Option C: Museum Exhibition & Story-Atlas):
 - index.html: Deep-lapis museum exhibition cover with real museum photo wall,
   published chapter spreads (featured SVG plate + museum photo + Big Mystery +
-  direct PDF download + inline podcast player), accessible 6-Era Timeline tabs,
+  direct PDF download + inline podcast player), accessible multi-volume Timeline tabs,
   Social Institutions ledger, and an AI Authorship & 8-Stage Harness disclosure.
 - chapters/chXX.html: All compiled build/chXX-preview.html readers enhanced with
   book home navigation, top-toolbar PDF download, automatic podcast play widget,
@@ -89,6 +89,7 @@ class OutlineChapter:
     synopsis: str
     part_label: str
     part_title: str
+    part_era: str = ""
 
 
 @dataclass
@@ -145,7 +146,7 @@ def strip_tags(raw_html: str) -> str:
 def parse_master_outline(path: Path) -> list[OutlinePart]:
     parts: list[OutlinePart] = []
     current_part: OutlinePart | None = None
-    part_re = re.compile(r"^##\s+(Part\s+[IVX]+):\s+(.+?)\s+\(([^)]+)\)\s*$")
+    part_re = re.compile(r"^##\s+((?:Volume|Part)\s+[IVX]+):\s+(.+?)\s+\(([^)]+)\)\s*$")
     chapter_re = re.compile(r"^(\d+)\.\s+\*\*(.+?):\*\*\s+(.+?)\s*$")
     paren_re = re.compile(r"^(.+?)\s+\(([^)]+)\)$")
 
@@ -180,6 +181,7 @@ def parse_master_outline(path: Path) -> list[OutlinePart]:
                     synopsis=synopsis,
                     part_label=current_part.label,
                     part_title=current_part.title,
+                    part_era=current_part.era,
                 )
             )
     return parts
@@ -194,7 +196,12 @@ def parse_concepts(path: Path) -> list[dict[str, str]]:
 
 def load_photo_credits(repo: Path) -> dict[str, dict[str, str]]:
     credits: dict[str, dict[str, str]] = {}
-    for p in sorted(repo.glob("photos/ch[0-9][0-9]-credits.json")):
+    credit_files: list[tuple[int, Path]] = []
+    for p in repo.glob("photos/ch*-credits.json"):
+        m = re.match(r"ch(\d{2,3})-credits\.json$", p.name)
+        if m:
+            credit_files.append((int(m.group(1)), p))
+    for _, p in sorted(credit_files, key=lambda item: item[0]):
         data = json.loads(p.read_text(encoding="utf-8"))
         for entry in data.get("photos", []):
             fname = entry.get("filename")
@@ -246,7 +253,7 @@ def parse_podcast_durations(feed_path: Path) -> dict[str, str]:
         dur_el = item.find("itunes:duration", ns)
         if enclosure is not None and dur_el is not None and dur_el.text:
             url = enclosure.attrib.get("url", "")
-            m = re.search(r"(ch\d{2}(?:-p\d+)?)-episode\.mp3", url)
+            m = re.search(r"(ch\d{2,3}(?:-p\d+)?)-episode\.mp3", url)
             if m:
                 durations[m.group(1)] = dur_el.text.strip()
     return durations
@@ -364,11 +371,12 @@ def discover_published_chapters(
     photo_credits: dict[str, dict[str, str]],
 ) -> list[PublishedChapter]:
     published: list[PublishedChapter] = []
-    for preview_path in sorted(repo.glob("build/ch[0-9][0-9]-preview.html")):
-        m = re.match(r"ch(\d{2})-preview\.html$", preview_path.name)
-        if not m:
-            continue
-        num = int(m.group(1))
+    preview_candidates: list[tuple[int, Path]] = []
+    for preview_path in repo.glob("build/ch*-preview.html"):
+        m = re.match(r"ch(\d{2,3})-preview\.html$", preview_path.name)
+        if m:
+            preview_candidates.append((int(m.group(1)), preview_path))
+    for num, preview_path in sorted(preview_candidates, key=lambda item: item[0]):
         ch_id = f"ch{num:02d}"
         raw_html = preview_path.read_text(encoding="utf-8")
 
@@ -410,21 +418,29 @@ def discover_published_chapters(
     return published
 
 
-def render_inline_md(text: str) -> str:
+def render_inline_md(text: str, *, stage_cues: bool = False) -> str:
     escaped = html.escape(text)
-    escaped = re.sub(
-        r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
-        r'<a href="\2" target="_blank" rel="noopener">\1</a>',
-        escaped,
-    )
+    links: list[str] = []
+
+    def stash_link(m: re.Match[str]) -> str:
+        idx = len(links)
+        links.append(
+            f'<a href="{m.group(2)}" target="_blank" rel="noopener">{m.group(1)}</a>'
+        )
+        return f"\x00LINK{idx}\x00"
+
+    escaped = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", stash_link, escaped)
     escaped = re.sub(r"`([^`]+)`", r"<code>\1</code>", escaped)
     escaped = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", escaped)
     escaped = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", escaped)
-    escaped = re.sub(
-        r"\[([a-zA-Z][^\]\n]{1,40})\]",
-        r'<span class="stage-cue">[\1]</span>',
-        escaped,
-    )
+    if stage_cues:
+        escaped = re.sub(
+            r"\[([a-zA-Z][^\]\n]{1,40})\]",
+            r'<span class="stage-cue">[\1]</span>',
+            escaped,
+        )
+    for idx, anchor in enumerate(links):
+        escaped = escaped.replace(f"\x00LINK{idx}\x00", anchor)
     return escaped
 
 
@@ -480,11 +496,11 @@ def render_script_html(ch: PublishedChapter, ep: PodcastEpisode) -> str:
             continue
         if line.startswith("## "):
             close_list()
-            body_parts.append(f"<h2>{render_inline_md(line[3:].strip())}</h2>")
+            body_parts.append(f"<h2>{render_inline_md(line[3:].strip(), stage_cues=True)}</h2>")
             continue
         if line.startswith("### "):
             close_list()
-            body_parts.append(f"<h3>{render_inline_md(line[4:].strip())}</h3>")
+            body_parts.append(f"<h3>{render_inline_md(line[4:].strip(), stage_cues=True)}</h3>")
             continue
         if line == "---":
             close_list()
@@ -494,7 +510,7 @@ def render_script_html(ch: PublishedChapter, ep: PodcastEpisode) -> str:
             if not in_list:
                 body_parts.append("<ul>")
                 in_list = True
-            body_parts.append(f"<li>{render_inline_md(line[2:].strip())}</li>")
+            body_parts.append(f"<li>{render_inline_md(line[2:].strip(), stage_cues=True)}</li>")
             continue
 
         close_list()
@@ -506,11 +522,11 @@ def render_script_html(ch: PublishedChapter, ep: PodcastEpisode) -> str:
             body_parts.append(
                 f'<p class="dialogue-turn">'
                 f'<span class="speaker speaker-{slug}">{html.escape(speaker)}</span> '
-                f'{render_inline_md(utterance)}'
+                f'{render_inline_md(utterance, stage_cues=True)}'
                 f"</p>"
             )
         else:
-            body_parts.append(f"<p>{render_inline_md(line)}</p>")
+            body_parts.append(f"<p>{render_inline_md(line, stage_cues=True)}</p>")
 
     close_list()
 
@@ -523,10 +539,8 @@ def render_script_html(ch: PublishedChapter, ep: PodcastEpisode) -> str:
             else f"Episode {ch.number}"
         )
         dl_link = (
-            f'<a class="btn-stone" href="{html.escape(ep.mp3_url)}" download="{ep.episode_id}-episode.mp3">'
+            f'<a class="btn-stone" href="{ep.episode_id}-episode.mp3" download="{ep.episode_id}-episode.mp3">'
             f"Download {ep_label} MP3{dur_label}</a>"
-            if ep.mp3_url
-            else ""
         )
         audio_block = f"""
       <div class="transcript-audio">
@@ -845,6 +859,20 @@ def build_chapter_html(
         )
         raw = raw.replace("<body>", crumb, 1)
 
+    # 2a. Keep chapter volume kicker in sync with syllabus/master-outline.md
+    if ch.outline is not None:
+        kicker_text = (
+            f"{html.escape(ch.outline.part_label)} &middot; "
+            f"{html.escape(ch.outline.part_title)} ({html.escape(ch.outline.part_era)})"
+        )
+        raw, _ = re.subn(
+            r'<div class="part-kicker">.*?</div>',
+            f'<div class="part-kicker">{kicker_text}</div>',
+            raw,
+            count=1,
+            flags=re.DOTALL,
+        )
+
     # 2b. Add prominent Download PDF button beside Print / Save PDF in top toolbar
     if ch.pdf_url is not None:
         pp = f" ({ch.pdf_pages} pp.)" if ch.pdf_pages else ""
@@ -874,9 +902,7 @@ def build_chapter_html(
                 else ""
             )
             mp3_dl_link = (
-                f'<a href="{html.escape(ep.mp3_url)}" download="{ep.episode_id}-episode.mp3">Download MP3</a>'
-                if ep.mp3_url
-                else ""
+                f'<a href="../podcasts/{ep.episode_id}-episode.mp3" download="{ep.episode_id}-episode.mp3">Download MP3</a>'
             )
             bar_blocks.append(
                 f'      <div class="podcast-bar screen-only site-nav-only">\n'
@@ -1594,7 +1620,7 @@ def build_site_css() -> str:
     gap: 0.5rem 1rem;
   }
 
-  /* Accessible Single-Row 6-Era Timeline Tabs */
+  /* Accessible Volume Timeline Tabs (horizontal strip on mobile, 3x3 grid on tablet/desktop) */
   .timeline-bar {
     display: flex;
     overflow-x: auto;
@@ -1606,7 +1632,10 @@ def build_site_css() -> str:
   .era-tab {
     appearance: none;
     position: relative;
-    flex: 1 0 10.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    flex: 1 0 13.5rem;
     scroll-snap-align: start;
     text-align: start;
     background: var(--paper);
@@ -1617,6 +1646,19 @@ def build_site_css() -> str:
     cursor: pointer;
     color: var(--ink);
     min-block-size: 4.5rem;
+  }
+
+  @media (min-width: 48rem) {
+    .timeline-bar {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      overflow-x: visible;
+      gap: 0.6rem;
+    }
+
+    .era-tab {
+      min-block-size: 4.5rem;
+    }
   }
 
   .era-tab:hover {
@@ -2137,9 +2179,9 @@ def build_index_html(
                 else ""
             )
             mp3_dl = (
-                f'<a href="{html.escape(ep.mp3_url)}" download="{ep.episode_id}-episode.mp3">'
+                f'<a href="podcasts/{ep.episode_id}-episode.mp3" download="{ep.episode_id}-episode.mp3">'
                 f"Download {short_label} MP3{dur_paren}</a>"
-                if ep.mp3_url is not None
+                if ep.mp3_path is not None
                 else ""
             )
             podcast_strips.append(
@@ -2160,7 +2202,7 @@ def build_index_html(
         <div class="exhibit-body">
           <p class="exhibit-meta">Chapter {ch.number} &middot; {html.escape(ch.meta)}</p>
           <h3>{html.escape(ch.title)}</h3>
-          <p class="mystery-q"><strong>Big Mystery:</strong> {html.escape(mystery)}</p>
+          <p class="mystery-q"><strong>Big Mystery:</strong> {render_inline_md(mystery)}</p>
           {concept_list_html}
           <div class="exhibit-actions">
             <a class="btn-lapis" href="chapters/{ch.ch_id}.html">Read Illustrated Chapter {ch.number} &rarr;</a>
@@ -2171,18 +2213,23 @@ def build_index_html(
       </article>"""
         )
 
-    # Accessible 6-Era Timeline Tabs
+    # Accessible Volume Timeline Tabs
     era_tabs: list[str] = []
     era_panels: list[str] = []
     for idx, part in enumerate(parts):
         selected = "true" if idx == 0 else "false"
         tabindex = "0" if idx == 0 else "-1"
         hidden_attr = "" if idx == 0 else ' hidden="until-found"'
+        ch_range = (
+            f" &middot; Ch. {part.chapters[0].number}&ndash;{part.chapters[-1].number}"
+            if part.chapters
+            else ""
+        )
 
         era_tabs.append(
             f'        <button type="button" class="era-tab" role="tab" id="era-tab-{idx}" '
-            f'aria-selected="{selected}" tabindex="{tabindex}">'
-            f'<span class="era-date">{html.escape(part.era)}</span>'
+            f'aria-controls="era-panel-{idx}" aria-selected="{selected}" tabindex="{tabindex}">'
+            f'<span class="era-date">{html.escape(part.era)}{ch_range}</span>'
             f'<span class="era-label">{html.escape(part.label)}: {html.escape(part.title)}</span>'
             f"</button>"
         )
@@ -2207,12 +2254,14 @@ def build_index_html(
             rows.append(
                 f"""              <li>
                 <div class="era-row-head">{title_html} {badge_html}</div>
-                <p>{html.escape(item.synopsis)}</p>
+                <p>{render_inline_md(item.synopsis)}</p>
               </li>"""
             )
 
+        has_live = any(item.number in published_by_num for item in part.chapters)
+        panel_tabindex = "" if has_live else ' tabindex="0"'
         era_panels.append(
-            f"""        <div role="tabpanel" aria-labelledby="era-tab-{idx}"{hidden_attr}>
+            f"""        <div role="tabpanel" id="era-panel-{idx}" aria-labelledby="era-tab-{idx}"{panel_tabindex}{hidden_attr}>
           <div class="era-panel-inner">
             <ol class="era-list" role="list">
 {chr(10).join(rows)}
@@ -2267,8 +2316,8 @@ def build_index_html(
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Serious History for Curious Kids | 42-Chapter Illustrated History</title>
-  <meta name="description" content="A 42-chapter illustrated history of human civilization written in plain everyday language, with custom vector diagrams, museum photographs, companion podcast episodes, and full scholarly citations.">
+  <title>Serious History for Curious Kids | {total_outline}-Chapter Illustrated History</title>
+  <meta name="description" content="A {len(parts)}-volume, {total_outline}-chapter illustrated history of human civilization written in plain everyday language, with custom vector diagrams, museum photographs, companion podcast episodes, and full scholarly citations.">
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -2281,7 +2330,7 @@ def build_index_html(
         <nav aria-label="Primary">
           <ul class="nav-list">
             <li><a href="#chapters">Chapters</a></li>
-            <li><a href="#timeline">42-Chapter Timeline</a></li>
+            <li><a href="#timeline">{total_outline}-Chapter Timeline</a></li>
             <li><a href="#institutions">Social Institutions</a></li>
             <li><a href="#about-ai">How AI Built This</a></li>
             <li><a href="{REPO_URL}" target="_blank" rel="noopener">GitHub</a></li>
@@ -2292,9 +2341,9 @@ def build_index_html(
 
     <div class="wrap hero-split">
       <div>
-        <p class="eyebrow">42-Chapter Illustrated History &middot; {len(published)} of {total_outline} Chapters Live</p>
+        <p class="eyebrow">{len(parts)} Volumes &middot; {total_outline} Chapters &middot; {len(published)} Live</p>
         <h1 id="main-content" tabindex="-1">Serious History for Curious Kids</h1>
-        <p class="hero-hook">How do you water dry desert mud without pumps&mdash;or stack 2.3 million multi-ton limestone blocks with soft copper tools? Open any chapter to follow real physical puzzles, museum artifacts, custom engineering plates, and companion audio episodes.</p>
+        <p class="hero-hook">From Sumer&rsquo;s first clay barley ledgers to Athens, Timbuktu, the printing press, and the modern world&mdash;explore the rules, turning-point events, economic puzzles, and remarkable minds that shaped human civilization, with museum artifacts, custom visual plates, and companion audio episodes.</p>
         <div class="hero-cta-row">
           {first_cta}
           {first_pdf_cta}
@@ -2318,9 +2367,9 @@ def build_index_html(
     </section>
 
     <section id="timeline" aria-labelledby="timeline-heading">
-      <h2 id="timeline-heading">The 42-Chapter Timeline</h2>
-      <p class="section-intro">Choose any historical era to explore the full journey from early river canals to modern power grids and microchips.</p>
-      <div class="timeline-bar" role="tablist" aria-label="42-Chapter Historical Eras">
+      <h2 id="timeline-heading">The {total_outline}-Chapter Timeline</h2>
+      <p class="section-intro">Explore all {len(parts)} volumes&mdash;from early river kingdoms and classical turning points to global faiths, revolutions, world wars, and our connected planet.</p>
+      <div class="timeline-bar" role="tablist" aria-label="{total_outline}-Chapter Historical Volumes">
 {chr(10).join(era_tabs)}
       </div>
       <div class="era-panels">
@@ -2369,8 +2418,16 @@ def build_index_html(
 
   <script>
     (() => {{
+      const tablist = document.querySelector('.timeline-bar');
       const tabs = Array.from(document.querySelectorAll('.timeline-bar [role="tab"]'));
       const panels = Array.from(document.querySelectorAll('.era-panels [role="tabpanel"]'));
+
+      function gridCols() {{
+        if (!tablist) return 1;
+        const style = getComputedStyle(tablist);
+        if (style.display !== 'grid') return 1;
+        return style.gridTemplateColumns.trim().split(/\\s+/).length || 1;
+      }}
 
       function selectTab(nextIndex, moveFocus) {{
         tabs.forEach((tab, idx) => {{
@@ -2396,9 +2453,20 @@ def build_index_html(
         tab.addEventListener('click', () => selectTab(idx, false));
         tab.addEventListener('keydown', (event) => {{
           let next = null;
+          const cols = gridCols();
           if (event.key === 'ArrowRight') next = (idx + 1) % tabs.length;
           else if (event.key === 'ArrowLeft') next = (idx - 1 + tabs.length) % tabs.length;
-          else if (event.key === 'Home') next = 0;
+          else if (event.key === 'ArrowDown' && cols > 1) {{
+            next = (idx + cols < tabs.length) ? idx + cols : idx % cols;
+          }} else if (event.key === 'ArrowUp' && cols > 1) {{
+            let target = idx - cols;
+            if (target < 0) {{
+              const rem = idx % cols;
+              target = tabs.length - 1;
+              while (target % cols !== rem && target > 0) target--;
+            }}
+            next = target;
+          }} else if (event.key === 'Home') next = 0;
           else if (event.key === 'End') next = tabs.length - 1;
           if (next !== null) {{
             event.preventDefault();

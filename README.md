@@ -1,6 +1,6 @@
 # Serious History for Curious Kids
 
-A 42-chapter (~500-page) history of human civilization written for an analytically sharp 9-year-old reader: how societies build rules and politics, how economies and money work, and how monumental engineering solves stubborn physical problems—explained in concrete everyday language with zero condescension and zero unexplained jargon.
+A 9-volume, 116-chapter (~2,150 illustrated pages) history of human civilization written for an analytically sharp 9-year-old reader: how societies build rules and politics, how economies and money work, the turning-point events and shared building projects that shaped daily life, and the remarkable minds whose ideas and art outlived their empires—explained in concrete everyday language with zero condescension and zero unexplained jargon.
 
 **Read Online (GitHub Pages):** [kailuowang.github.io/serious-history-for-curious-kids](https://kailuowang.github.io/serious-history-for-curious-kids/)
 
@@ -24,7 +24,7 @@ A 42-chapter (~500-page) history of human civilization written for an analytical
 ## Repository Layout
 
 - [`AGENTS.md`](AGENTS.md) & [`.agents/`](.agents/) — Authoring rules and 8-stage chapter pipeline skills (`/ingest-sources`, `/draft-chapter`, `/review-writing`, `/audit-chapter`, `/illustrate-chapter`, `/curate-photos`, `/typeset-preview`, `/produce-podcast`).
-- [`syllabus/`](syllabus/) — 42-chapter master outline ([`master-outline.md`](syllabus/master-outline.md)) and prose voice anchor ([`style-anchor.md`](syllabus/style-anchor.md)).
+- [`syllabus/`](syllabus/) — 116-chapter, 9-volume master outline ([`master-outline.md`](syllabus/master-outline.md)) and prose voice anchor ([`style-anchor.md`](syllabus/style-anchor.md)).
 - [`ledger/concepts.json`](ledger/concepts.json) — Cumulative registry of earned systemic concepts across chapters.
 - [`sources/`](sources/) & [`research/`](research/) — Scholarly reference packets and verified causal fact sheets.
 - [`manuscript/`](manuscript/) — Final audited chapter manuscripts.

@@ -1,7 +1,7 @@
 # Project: Serious History for Curious Kids
 
 ## Mission
-Write a 500-page (~126,000-word, 42-chapter) history of human civilization for an analytically sharp 9-year-old reader.
+Write a 9-volume (~2,150-page, ~348,000-word, 116-chapter) history of human civilization for an analytically sharp 9-year-old reader.
 Our goal is Will and Ariel Durant's civilizational sweep—how societies organize rules, how economies and money operate, how shared building projects and everyday tools shape human life, and the remarkable minds—philosophers, writers, artists, scientists, and builders—whose ideas and creations shaped their world and outlived their empires—written in crisp, concrete, everyday language with zero condescension and zero unexplained academic jargon.
 
 ## Non-Negotiable Principles
@@ -27,7 +27,7 @@ Our goal is Will and Ariel Durant's civilizational sweep—how societies organiz
 Keep `AGENTS.md`, `.agents/rules/`, and `.agents/skills/` self-contained so both Antigravity and CLI agents (e.g., Claude Code) share identical workspace state.
 
 ## Repository Map
-- `syllabus/master-outline.md` — 42-chapter architecture across 6 historical parts.
+- `syllabus/master-outline.md` — 116-chapter architecture across 9 historical volumes.
 - `syllabus/style-anchor.md` — Gold-standard prose voice reference. Read before writing any prose.
 - `ledger/concepts.json` — Cumulative registry of systemic concepts introduced by chapter.
 - `bibliography/sources.json` — Master Chicago-style bibliography registry across all chapters.
