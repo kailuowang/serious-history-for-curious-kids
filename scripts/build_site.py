@@ -43,6 +43,7 @@ CURATED_CHAPTER_MEDIA: dict[str, tuple[str, str]] = {
     "ch02": ("diagrams/ch02-giza-food-logistics.svg", "photos/ch02-great-pyramid-giza.jpg"),
     "ch03": ("diagrams/ch03-locator-map.svg", "photos/ch03-silver-debt-envelope.jpg"),
     "ch04": ("diagrams/ch04-stele-anatomy-and-scale.svg", "photos/ch04-hammurabi-shamash-relief.jpg"),
+    "ch05": ("diagrams/ch05-city-grid-and-drainage.svg", "photos/ch05-great-bath-mohenjo-daro.jpg"),
 }
 
 CURATED_BIG_MYSTERIES: dict[str, str] = {
@@ -61,6 +62,10 @@ CURATED_BIG_MYSTERIES: dict[str, str] = {
     "ch04": (
         "How did Babylon replace clan blood feuds with courts, sealed deeds, liability rules, and "
         "royal clean-slate decrees—even though real judges never cited Hammurabi's stone pillar?"
+    ),
+    "ch05": (
+        "How did Indus cities house 40,000 people with straight streets, covered drains, and identical "
+        "stone weights across a thousand kilometers—without royal palaces, golden tombs, or a single readable law pillar?"
     ),
 }
 

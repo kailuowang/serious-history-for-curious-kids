@@ -9,9 +9,9 @@ description: Enforces concrete, plain-spoken prose with adult structural rigor a
 Before writing or editing any file in `manuscript/`, read `syllabus/style-anchor.md`.
 
 ## 1. Earn Every Concept Before Naming It
-- Never drop an abstract term cold. Show the physical problem first, show how humans solved it, and only then introduce the term in bold (e.g., **tax**, **contract**, **interest**, **keystone**).
+- Never drop an abstract term cold. Show the physical problem first, show how humans solved it, and only then introduce the term in bold (e.g., **tax**, **contract**, **interest**, **legitimacy**).
 - Introduce as many newly earned systemic concepts as the chapter's causal chain genuinely needs (no rigid numeric cap—just avoid dumping a vocabulary list), and reserve bold formatting strictly for those newly earned concepts.
-- Explain unfamiliar units or concrete engineering terms (e.g., *hectare*, *ration*, *shearing*) in plain everyday words the first time they appear.
+- Explain unfamiliar units or concrete physical terms (e.g., *hectare*, *ration*, *silt*) in plain everyday words the first time they appear, and cut specialist trade or engineering jargon unless the human story truly needs it.
 
 ## 2. Banned Vocabulary & AI Tics
 - **Ban Latinate academic abstractions:** Do not use words like *stratification, hegemony, agrarian, socio-political, mercantilism, institutionalize, bureaucracy* (unless explicitly introducing *bureaucracy* via desk-scribes), *proliferation, catalyst, paradigm, multifaceted*.
@@ -36,7 +36,12 @@ Before writing or editing any file in `manuscript/`, read `syllabus/style-anchor
 - Present each chapter's newly earned concepts (`surplus`, `tax`, `ledger`, `contract`, etc.) strictly as concrete solutions and historical examples from that specific time and place.
 - Never inflate a chapter's tools into a sweeping universal theory or personal framework—avoid phrases like *"the basic operating kit of all civilization"*, *"the N pillars of society"*, or sweeping claims that *"every city everywhere"* ran on the same checklist.
 
-## 6. Woven Historical Narratives & Cultural Legends (~200–350 words)
-- **Strict Ink Budget:** Keep structural mechanics as ~85–90% of every chapter, spending roughly **200–350 words total (well under one page)** on verified period legends, origin myths, or vivid biographical human narratives.
-- **Causal Integration:** Never paste legends in as a disconnected trivia detour. Every narrative beat must open a real institutional mystery, anchor a human stake, or illuminate how a society built **legitimacy** and cultural memory.
-- **Source Grounding & Explicit Myth-vs-History Framing:** Every legend or biographical story must trace strictly to `research/chXX-fact-sheet.md`. Always mark the boundary explicitly (*"Babylonian storytellers told…"* vs. *"surviving clay letters show…"*) so a 9-year-old never confuses ancient folklore with archaeological evidence.
+## 6. Woven Historical Narratives, Remarkable Minds & Cultural Legends (~200–400 words)
+- **Strict Ink Budget:** Keep structural mechanics as ~80–85% of every chapter, spending roughly **200–400 words total (about one page)** on verified period legends, origin myths, or portraits of remarkable minds—philosophers, writers, artists, scientists, builders, and everyday human voices (only when verified records supply them—skip rather than forcing portraits when names do not survive).
+- **Causal Integration:** Never paste biographies or legends in as disconnected trivia detours. Every narrative beat must open a real institutional mystery, anchor a human stake, or illuminate how ideas, art, and belief shaped **legitimacy**, daily culture, and cultural memory.
+- **Source Grounding & Explicit Myth-vs-History Framing:** Every legend, portrait, or biographical story must trace strictly to `research/chXX-fact-sheet.md`. Always mark the boundary explicitly (*"Babylonian storytellers told…"* vs. *"surviving clay letters show…"*) so a 9-year-old never confuses ancient folklore with archaeological evidence.
+
+## 7. Keep Technical Engineering Light & Story-First
+- **Human Story Over Construction Manuals:** Keep prose anchored on people, rules, trade-offs, daily life, and coordination. Never let a section turn into a step-by-step building, plumbing, mining, or workshop manual.
+- **One-Sentence Physical-Why Test:** Keep a technical detail (such as wetting sled sand, the 1:2:4 brick ratio, or covered street drains) only when it directly explains a *human* stake—labor cost, fairness, health, trust, or upkeep rules. Cut fabrication recipes, secondary tolerances, mortar/alloy formulas, and long force-vector walkthroughs.
+- **Prose Ink Cap & Visual Offload:** In general chapters, limit deep physical or engineering explanation to **at most ~15–20% of total prose** (a few brisk paragraphs, not an entire 1,000-word section), handing layered cross-sections off to **at most one** focused visual plate. Even in chapters explicitly centered on a famous structure or invention, boil the physics down to 1–2 vivid everyday analogies rather than stacks of blueprint specifications.

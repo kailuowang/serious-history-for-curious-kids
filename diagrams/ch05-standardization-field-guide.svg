@@ -1,0 +1,769 @@
+<svg id="fig05-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Figure 5.3: Shared Tools of Trust — Bricks, Chert Weights, and Cargo Seals. Three exhibit panels showing the 1:2:4 Indus brick ratio and staggered interlocking wall, the binary and decimal banded chert weight ladder, and a square soapstone stamp seal pressed into wet clay over knotted cargo cord.">
+  <defs>
+    <!-- Canvas & Card Surfaces -->
+    <linearGradient id="f053-bgGrad" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#FCF9F4"/>
+      <stop offset="60%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F3ECE1"/>
+    </linearGradient>
+    <linearGradient id="f053-cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FDFBF7"/>
+    </linearGradient>
+    <linearGradient id="f053-stageGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF5EC"/>
+      <stop offset="100%" stop-color="#F1E8D8"/>
+    </linearGradient>
+
+    <!-- Panel Badge Gradients -->
+    <radialGradient id="f053-badgeTerra" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#CF734F"/>
+      <stop offset="65%" stop-color="#B85D3B"/>
+      <stop offset="100%" stop-color="#8A4125"/>
+    </radialGradient>
+    <radialGradient id="f053-badgeGreen" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#2D8A6C"/>
+      <stop offset="65%" stop-color="#1E6A52"/>
+      <stop offset="100%" stop-color="#134A38"/>
+    </radialGradient>
+    <radialGradient id="f053-badgeBlue" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#4396BC"/>
+      <stop offset="65%" stop-color="#2D7DA3"/>
+      <stop offset="100%" stop-color="#1D5975"/>
+    </radialGradient>
+
+    <!-- Grounded Object Shadows -->
+    <radialGradient id="f053-groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2C1D12" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#2C1D12" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#2C1D12" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft Drop Shadows -->
+    <filter id="f053-cardShadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.4" flood-color="#3A281A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="f053-objShadow" x="-14%" y="-14%" width="130%" height="134%">
+      <feDropShadow dx="1.5" dy="3.5" stdDeviation="2.8" flood-color="#24180F" flood-opacity="0.22"/>
+    </filter>
+    <filter id="f053-smallShadow" x="-20%" y="-20%" width="145%" height="150%">
+      <feDropShadow dx="1" dy="2" stdDeviation="1.4" flood-color="#24180F" flood-opacity="0.22"/>
+    </filter>
+
+    <!-- Terracotta Brick Gradients (Kiln 1 & Kiln 2) -->
+    <linearGradient id="f053-brickTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DC8662"/>
+      <stop offset="55%" stop-color="#C86D49"/>
+      <stop offset="100%" stop-color="#B55B39"/>
+    </linearGradient>
+    <linearGradient id="f053-brickLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B55937"/>
+      <stop offset="100%" stop-color="#944326"/>
+    </linearGradient>
+    <linearGradient id="f053-brickRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8C3E22"/>
+      <stop offset="100%" stop-color="#6F2F19"/>
+    </linearGradient>
+
+    <!-- Kiln 2 slightly warmer ochre-terracotta for clear two-kiln wall contrast -->
+    <linearGradient id="f053-kiln2Top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAB57F"/>
+      <stop offset="100%" stop-color="#D4925A"/>
+    </linearGradient>
+    <linearGradient id="f053-kiln2Face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DC995E"/>
+      <stop offset="100%" stop-color="#BA743C"/>
+    </linearGradient>
+
+    <!-- Clay / Terracotta Stipple Pattern -->
+    <pattern id="f053-clayGrain" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="3.5" r="0.65" fill="#4A2112" fill-opacity="0.18"/>
+      <circle cx="9.5" cy="2" r="0.5" fill="#FFF0DB" fill-opacity="0.26"/>
+      <circle cx="12" cy="8.5" r="0.7" fill="#3D1A0E" fill-opacity="0.15"/>
+      <circle cx="5.5" cy="11" r="0.55" fill="#FFF0DB" fill-opacity="0.22"/>
+      <circle cx="11" cy="13" r="0.5" fill="#4A2112" fill-opacity="0.14"/>
+    </pattern>
+
+    <!-- Banded Gray Chert Stone Gradients (3 Isometric Faces with distinct sedimentary strata) -->
+    <linearGradient id="f053-chertTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CEC7BA"/>
+      <stop offset="22%" stop-color="#A39B8F"/>
+      <stop offset="36%" stop-color="#C2BBB0"/>
+      <stop offset="52%" stop-color="#877F74"/>
+      <stop offset="68%" stop-color="#B0A89C"/>
+      <stop offset="84%" stop-color="#7F776C"/>
+      <stop offset="100%" stop-color="#9E968A"/>
+    </linearGradient>
+    <linearGradient id="f053-chertLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#999185"/>
+      <stop offset="18%" stop-color="#70685E"/>
+      <stop offset="34%" stop-color="#948C80"/>
+      <stop offset="52%" stop-color="#5E574E"/>
+      <stop offset="68%" stop-color="#857D72"/>
+      <stop offset="85%" stop-color="#585148"/>
+      <stop offset="100%" stop-color="#6B6359"/>
+    </linearGradient>
+    <linearGradient id="f053-chertRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#756E64"/>
+      <stop offset="20%" stop-color="#4F4942"/>
+      <stop offset="38%" stop-color="#6E675D"/>
+      <stop offset="56%" stop-color="#433E38"/>
+      <stop offset="74%" stop-color="#615A51"/>
+      <stop offset="90%" stop-color="#3B3630"/>
+      <stop offset="100%" stop-color="#4A443D"/>
+    </linearGradient>
+
+    <!-- Highlighted Ratio 16 Chert (crisp banded polish) -->
+    <linearGradient id="f053-chertTopHi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFD7C8"/>
+      <stop offset="25%" stop-color="#ADA394"/>
+      <stop offset="45%" stop-color="#CEC6B7"/>
+      <stop offset="68%" stop-color="#8C8375"/>
+      <stop offset="100%" stop-color="#ABA192"/>
+    </linearGradient>
+
+    <!-- Soapstone (Steatite) Stamp Seal Gradients -->
+    <linearGradient id="f053-steatiteFace" x1="0.1" y1="0.05" x2="0.9" y2="0.95">
+      <stop offset="0%" stop-color="#F7F2E6"/>
+      <stop offset="50%" stop-color="#EAE1CE"/>
+      <stop offset="100%" stop-color="#D5C8B0"/>
+    </linearGradient>
+    <linearGradient id="f053-steatiteSide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C6B89E"/>
+      <stop offset="100%" stop-color="#9E8F76"/>
+    </linearGradient>
+
+    <!-- Hardened Clay Cargo Sealing Gradients -->
+    <radialGradient id="f053-claySealGrad" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#DEAC7B"/>
+      <stop offset="55%" stop-color="#C28A59"/>
+      <stop offset="100%" stop-color="#8F5D35"/>
+    </radialGradient>
+    <linearGradient id="f053-ropeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B99463"/>
+      <stop offset="50%" stop-color="#D4B281"/>
+      <stop offset="100%" stop-color="#8C6A3E"/>
+    </linearGradient>
+
+    <!-- Arrowhead Markers -->
+    <marker id="f053-arrowInk" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 z" fill="#5E5248"/>
+    </marker>
+    <marker id="f053-arrowTerra" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B85D3B"/>
+    </marker>
+    <marker id="f053-arrowDim" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 1 2 L 7 4 L 1 6 z" fill="#5E5248"/>
+    </marker>
+  </defs>
+
+  <style>
+    #fig05-3 text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      fill: #241D18;
+    }
+    #fig05-3 .title {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      fill: #241D18;
+    }
+    #fig05-3 .subtitle {
+      font-size: 11.8px;
+      fill: #5E5248;
+    }
+    #fig05-3 .panel-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig05-3 .panel-sub {
+      font-size: 10.6px;
+      fill: #5E5248;
+    }
+    #fig05-3 .badge-txt {
+      font-size: 12px;
+      font-weight: 700;
+      fill: #FFFFFF;
+      text-anchor: middle;
+    }
+    #fig05-3 .kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      fill: #5E5248;
+    }
+    #fig05-3 .label {
+      font-size: 10.8px;
+      fill: #241D18;
+    }
+    #fig05-3 .label-bold {
+      font-size: 11px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig05-3 .label-muted {
+      font-size: 10.5px;
+      fill: #5E5248;
+    }
+    #fig05-3 .ratio-num {
+      font-size: 11px;
+      font-weight: 700;
+      fill: #241D18;
+      text-anchor: middle;
+    }
+    #fig05-3 .ratio-hi {
+      font-size: 11.5px;
+      font-weight: 700;
+      fill: #8E5B10;
+      text-anchor: middle;
+    }
+    #fig05-3 .note-text {
+      font-size: 10.6px;
+      fill: #3A2E25;
+    }
+    #fig05-3 .footer-text {
+      font-size: 11px;
+      fill: #241D18;
+    }
+    #fig05-3 .dim-label {
+      font-size: 10.6px;
+      font-weight: 700;
+      fill: #6E3219;
+    }
+    #fig05-3 .card {
+      fill: url(#f053-cardGrad);
+      stroke: #D8CFC2;
+      stroke-width: 1.1;
+      filter: url(#f053-cardShadow);
+    }
+    #fig05-3 .stage {
+      fill: url(#f053-stageGrad);
+      stroke: #E4DAC9;
+      stroke-width: 0.9;
+    }
+    #fig05-3 .callout-warm {
+      fill: #FBF3E4;
+      stroke: #DFC9A4;
+      stroke-width: 1;
+    }
+    #fig05-3 .callout-warn {
+      fill: #FDF4F1;
+      stroke: #DFB5AB;
+      stroke-width: 1;
+    }
+  </style>
+
+  <!-- Parchment Background -->
+  <rect x="0" y="0" width="960" height="560" fill="url(#f053-bgGrad)"/>
+  <rect x="6" y="6" width="948" height="548" rx="6" fill="none" stroke="#E2D9CB" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="20" y="31" class="title">Figure 5.3 · Shared Tools of Trust: Bricks, Chert Weights, and Cargo Seals</text>
+  <text x="20" y="50" class="subtitle">How standardization worked across more than 1,000 kilometers (over 600 miles) without coins or royal armies</text>
+  <line x1="20" y1="61" x2="940" y2="61" stroke="#D8CFC2" stroke-width="1"/>
+
+  <!-- ===================================================================== -->
+  <!-- PANEL A: THE 1 : 2 : 4 BRICK RATIO (x=20..292, w=272)                 -->
+  <!-- ===================================================================== -->
+  <g id="f053-panel-a">
+    <rect x="20" y="72" width="272" height="444" rx="8" class="card"/>
+
+    <!-- Panel A Header -->
+    <circle cx="42" cy="95" r="12" fill="url(#f053-badgeTerra)"/>
+    <text x="42" y="99.5" class="badge-txt">A</text>
+    <text x="62" y="93" class="panel-title">The 1 : 2 : 4 Brick Ratio</text>
+    <text x="62" y="108" class="panel-sub">Baked locally to one shared proportion</text>
+    <line x1="32" y1="118" x2="280" y2="118" stroke="#EAE2D6" stroke-width="1"/>
+
+    <!-- Upper Stage: 3D Tactile Terracotta Brick -->
+    <rect x="32" y="126" width="248" height="154" rx="6" class="stage"/>
+
+    <!-- Ground shadow under 3D brick -->
+    <ellipse cx="164" cy="214" rx="82" ry="15" fill="url(#f053-groundShadow)"/>
+
+    <!-- 3D Isometric Brick (crisp 1 : 2 : 4 visual proportions)
+         Length vector (4 units): (+96, +26) -> ~99.5px
+         Width vector  (2 units): (+42, -21) -> ~47px
+         Height vector (1 unit):  (0, +23)   -> 23px
+         Top-back vertex: (136, 148)
+         Top-left vertex: (94, 169)
+         Top-front vertex: (190, 195)
+         Top-right vertex: (232, 174)
+         Bottom-left: (94, 192)
+         Bottom-front: (190, 218)
+         Bottom-right: (232, 197)
+    -->
+    <g filter="url(#f053-objShadow)">
+      <!-- Top Face -->
+      <polygon points="94,169 136,148 232,174 190,195" fill="url(#f053-brickTop)" stroke="#7F371D" stroke-width="0.9"/>
+      <polygon points="94,169 136,148 232,174 190,195" fill="url(#f053-clayGrain)"/>
+      <!-- Bevel highlight on top edge -->
+      <polyline points="95.5,169 136,149.2 230.5,174" fill="none" stroke="#F0B191" stroke-width="1.1" stroke-opacity="0.72"/>
+      <!-- Front-Left Face (Length = 4) -->
+      <polygon points="94,169 190,195 190,218 94,192" fill="url(#f053-brickLeft)" stroke="#6E2E17" stroke-width="0.9"/>
+      <polygon points="94,169 190,195 190,218 94,192" fill="url(#f053-clayGrain)"/>
+      <!-- Front-Right Face (Width = 2) -->
+      <polygon points="190,195 232,174 232,197 190,218" fill="url(#f053-brickRight)" stroke="#5A2411" stroke-width="0.9"/>
+      <polygon points="190,195 232,174 232,197 190,218" fill="url(#f053-clayGrain)"/>
+      <!-- Crisp front corner edge highlight -->
+      <line x1="190" y1="195" x2="190" y2="217" stroke="#D98B6A" stroke-width="0.85" stroke-opacity="0.65"/>
+    </g>
+
+    <!-- Dimension Callouts on Brick -->
+    <!-- 1 (thickness) along left vertical edge -->
+    <line x1="86" y1="169" x2="86" y2="192" stroke="#6E3219" stroke-width="1.1" marker-start="url(#f053-arrowDim)" marker-end="url(#f053-arrowDim)"/>
+    <text x="58" y="178" class="dim-label" text-anchor="middle">1</text>
+    <text x="58" y="190" class="label-muted" text-anchor="middle">(thickness)</text>
+
+    <!-- 4 (length) along bottom-left edge -->
+    <line x1="96" y1="201" x2="186" y2="225" stroke="#6E3219" stroke-width="1.1" marker-start="url(#f053-arrowDim)" marker-end="url(#f053-arrowDim)"/>
+    <text x="102" y="234" class="dim-label">4 (length)</text>
+
+    <!-- 2 (width) along right receding edge -->
+    <line x1="197" y1="222" x2="236" y2="202" stroke="#6E3219" stroke-width="1.1" marker-start="url(#f053-arrowDim)" marker-end="url(#f053-arrowDim)"/>
+    <text x="214" y="229" class="dim-label">2 (width)</text>
+
+    <!-- Two Brick Sizes Strip -->
+    <rect x="38" y="243" width="236" height="31" rx="4" fill="#FFFFFF" stroke="#E2D8C8" stroke-width="0.9"/>
+    <text x="45" y="256" class="label-bold">House brick:</text>
+    <text x="114" y="256" class="label">~7 × 14 × 28 cm</text>
+    <text x="45" y="269.5" class="label-bold">City wall:</text>
+    <text x="114" y="269.5" class="label">~10 × 20 × 40 cm (same ratio)</text>
+
+    <!-- Lower Stage: Interlocking Staggered Wall from 2 Local Kilns -->
+    <text x="34" y="297" class="kicker">STAGGERED INTERLOCKING SEAMS</text>
+
+    <rect x="32" y="304" width="248" height="146" rx="6" class="stage"/>
+
+    <!-- Mini Legend: Kiln 1 vs Kiln 2 -->
+    <rect x="42" y="313" width="12" height="8" rx="1.5" fill="url(#f053-brickLeft)" stroke="#6E2E17" stroke-width="0.6"/>
+    <text x="58" y="321" class="label-muted">Kiln 1 bricks</text>
+    <rect x="136" y="313" width="12" height="8" rx="1.5" fill="url(#f053-kiln2Face)" stroke="#7A4221" stroke-width="0.6"/>
+    <text x="152" y="321" class="label-muted">Kiln 2 bricks</text>
+
+    <!-- Tactile Staggered Brick Wall Elevation (3 courses, zero aligned vertical seams) -->
+    <!-- Mortar bed backdrop: total width = 208px (Courses 1&3: 68+2+68+2+68; Course 2: 33+2+68+2+68+2+33) -->
+    <g transform="translate(52, 333)" filter="url(#f053-smallShadow)">
+      <rect x="-2" y="-2" width="212" height="71" rx="2" fill="#E3D9C8" stroke="#BFB29E" stroke-width="0.9"/>
+
+      <!-- Course 1 (Top): three 4-unit stretchers (seams at x=69, x=139) -->
+      <rect x="0" y="0" width="68" height="21" rx="1.2" fill="url(#f053-brickLeft)" stroke="#6E2E17" stroke-width="0.7"/>
+      <rect x="70" y="0" width="68" height="21" rx="1.2" fill="url(#f053-kiln2Face)" stroke="#7A4221" stroke-width="0.7"/>
+      <rect x="140" y="0" width="68" height="21" rx="1.2" fill="url(#f053-brickLeft)" stroke="#6E2E17" stroke-width="0.7"/>
+
+      <!-- Course 2 (Middle - offset by half a brick: header, stretcher, stretcher, header; seams at x=34, x=104, x=174) -->
+      <rect x="0" y="23" width="33" height="21" rx="1.2" fill="url(#f053-kiln2Face)" stroke="#7A4221" stroke-width="0.7"/>
+      <rect x="35" y="23" width="68" height="21" rx="1.2" fill="url(#f053-brickLeft)" stroke="#6E2E17" stroke-width="0.7"/>
+      <rect x="105" y="23" width="68" height="21" rx="1.2" fill="url(#f053-kiln2Face)" stroke="#7A4221" stroke-width="0.7"/>
+      <rect x="175" y="23" width="33" height="21" rx="1.2" fill="url(#f053-brickLeft)" stroke="#6E2E17" stroke-width="0.7"/>
+
+      <!-- Course 3 (Bottom): three 4-unit stretchers (seams at x=69, x=139) -->
+      <rect x="0" y="46" width="68" height="21" rx="1.2" fill="url(#f053-kiln2Face)" stroke="#7A4221" stroke-width="0.7"/>
+      <rect x="70" y="46" width="68" height="21" rx="1.2" fill="url(#f053-brickLeft)" stroke="#6E2E17" stroke-width="0.7"/>
+      <rect x="140" y="46" width="68" height="21" rx="1.2" fill="url(#f053-kiln2Face)" stroke="#7A4221" stroke-width="0.7"/>
+
+      <!-- Subtle clay texture overlay on wall -->
+      <rect x="0" y="0" width="208" height="67" fill="url(#f053-clayGrain)" pointer-events="none"/>
+
+      <!-- Staggered seam highlight ticks showing clean offset (x=69 -> x=34 -> x=69) -->
+      <line x1="69" y1="0" x2="69" y2="21" stroke="#1E6A52" stroke-width="2"/>
+      <line x1="34" y1="23" x2="34" y2="44" stroke="#1E6A52" stroke-width="2"/>
+      <line x1="69" y1="46" x2="69" y2="67" stroke="#1E6A52" stroke-width="2"/>
+    </g>
+
+    <!-- Wall explanation caption inside stage -->
+    <text x="156" y="422" class="label-bold" text-anchor="middle">2 widths (2 + 2) = 1 length (4)</text>
+    <text x="156" y="438" class="label-muted" text-anchor="middle">Vertical seams stagger cleanly — no weak splits</text>
+
+    <!-- Bottom Callout Box -->
+    <rect x="32" y="458" width="248" height="46" rx="5" class="callout-warm"/>
+    <text x="42" y="476" class="note-text">Towns baked bricks locally instead of hauling</text>
+    <text x="42" y="492" class="note-text">them downriver, yet every yard's bricks fit.</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- PANEL B: CUBICAL BANDED CHERT WEIGHTS (x=306..642, w=336)             -->
+  <!-- ===================================================================== -->
+  <g id="f053-panel-b">
+    <rect x="306" y="72" width="336" height="444" rx="8" class="card"/>
+
+    <!-- Panel B Header -->
+    <circle cx="328" cy="95" r="12" fill="url(#f053-badgeGreen)"/>
+    <text x="328" y="99.5" class="badge-txt">B</text>
+    <text x="348" y="93" class="panel-title">Cubical Banded Chert Weights</text>
+    <text x="348" y="108" class="panel-sub">Hard Rohri Hills stone · smooth unmarked cubes</text>
+    <line x1="318" y1="118" x2="630" y2="118" stroke="#EAE2D6" stroke-width="1"/>
+
+    <!-- TRACK 1: DOUBLING STEPS (BINARY) -->
+    <text x="320" y="135" class="kicker">DOUBLING STEPS (BINARY)</text>
+    <rect x="318" y="141" width="312" height="128" rx="6" class="stage"/>
+
+    <!-- Baseline shelf line -->
+    <line x1="326" y1="194" x2="622" y2="194" stroke="#E0D5C3" stroke-width="1"/>
+
+    <!-- 7 Tactile 3D Isometric Banded Chert Cubes (sitting on y_base = 194) -->
+    <!-- Cube 1: cx=334, dx=5, dy=3, h=6 -->
+    <g id="f053-cube-1">
+      <ellipse cx="334" cy="195" rx="6.5" ry="2.2" fill="url(#f053-groundShadow)"/>
+      <polygon points="334,182 339,185 334,188 329,185" fill="url(#f053-chertTop)" stroke="#4D463E" stroke-width="0.6"/>
+      <polygon points="329,185 334,188 334,194 329,191" fill="url(#f053-chertLeft)" stroke="#4D463E" stroke-width="0.6"/>
+      <polygon points="334,188 339,185 339,191 334,194" fill="url(#f053-chertRight)" stroke="#3E3831" stroke-width="0.6"/>
+      <text x="334" y="209" class="ratio-num">1</text>
+      <text x="342" y="224" class="label-muted" text-anchor="middle">~0.86 g</text>
+    </g>
+
+    <!-- Arrow 1->2 -->
+    <text x="351" y="185" class="label-muted" text-anchor="middle">→</text>
+
+    <!-- Cube 2: cx=369, dx=6.5, dy=3.8, h=7.8 -->
+    <g id="f053-cube-2">
+      <ellipse cx="369" cy="195" rx="8" ry="2.6" fill="url(#f053-groundShadow)"/>
+      <polygon points="369,178.6 375.5,182.4 369,186.2 362.5,182.4" fill="url(#f053-chertTop)" stroke="#4D463E" stroke-width="0.65"/>
+      <polygon points="362.5,182.4 369,186.2 369,194 362.5,190.2" fill="url(#f053-chertLeft)" stroke="#4D463E" stroke-width="0.65"/>
+      <polygon points="369,186.2 375.5,182.4 375.5,190.2 369,194" fill="url(#f053-chertRight)" stroke="#3E3831" stroke-width="0.65"/>
+      <text x="369" y="209" class="ratio-num">2</text>
+    </g>
+
+    <!-- Arrow 2->4 -->
+    <text x="387" y="185" class="label-muted" text-anchor="middle">→</text>
+
+    <!-- Cube 4: cx=407, dx=8.5, dy=4.9, h=10 -->
+    <g id="f053-cube-4">
+      <ellipse cx="407" cy="195" rx="10.5" ry="3.2" fill="url(#f053-groundShadow)"/>
+      <polygon points="407,174.2 415.5,179.1 407,184 398.5,179.1" fill="url(#f053-chertTop)" stroke="#4D463E" stroke-width="0.7"/>
+      <polygon points="398.5,179.1 407,184 407,194 398.5,189.1" fill="url(#f053-chertLeft)" stroke="#4D463E" stroke-width="0.7"/>
+      <polygon points="407,184 415.5,179.1 415.5,189.1 407,194" fill="url(#f053-chertRight)" stroke="#3E3831" stroke-width="0.7"/>
+      <text x="407" y="209" class="ratio-num">4</text>
+    </g>
+
+    <!-- Arrow 4->8 -->
+    <text x="427" y="185" class="label-muted" text-anchor="middle">→</text>
+
+    <!-- Cube 8: cx=448, dx=10.5, dy=6.1, h=12.5 -->
+    <g id="f053-cube-8">
+      <ellipse cx="448" cy="195" rx="13" ry="3.8" fill="url(#f053-groundShadow)"/>
+      <polygon points="448,169.3 458.5,175.4 448,181.5 437.5,175.4" fill="url(#f053-chertTop)" stroke="#4D463E" stroke-width="0.7"/>
+      <polygon points="437.5,175.4 448,181.5 448,194 437.5,187.9" fill="url(#f053-chertLeft)" stroke="#4D463E" stroke-width="0.7"/>
+      <polygon points="448,181.5 458.5,175.4 458.5,187.9 448,194" fill="url(#f053-chertRight)" stroke="#3E3831" stroke-width="0.7"/>
+      <text x="448" y="209" class="ratio-num">8</text>
+    </g>
+
+    <!-- Arrow 8->16 -->
+    <text x="469.5" y="185" class="label-muted" text-anchor="middle">→</text>
+
+    <!-- Cube 16 (HIGHLIGHTED EVERYDAY WORKHORSE): cx=498, dx=13.5, dy=7.8, h=16 -->
+    <g id="f053-cube-16">
+      <!-- Gold highlight backdrop pill -->
+      <rect x="479" y="156" width="38" height="58" rx="6" fill="#FBF3E4" stroke="#D9A34A" stroke-width="1.3"/>
+      <ellipse cx="498" cy="195" rx="16" ry="4.5" fill="url(#f053-groundShadow)"/>
+      <polygon points="498,162.4 511.5,170.2 498,178 484.5,170.2" fill="url(#f053-chertTopHi)" stroke="#5E4A24" stroke-width="0.8"/>
+      <polygon points="484.5,170.2 498,178 498,194 484.5,186.2" fill="url(#f053-chertLeft)" stroke="#5E4A24" stroke-width="0.8"/>
+      <polygon points="498,178 511.5,170.2 511.5,186.2 498,194" fill="url(#f053-chertRight)" stroke="#4A3A1B" stroke-width="0.8"/>
+      <!-- Crisp geological banding lines on Ratio 16 -->
+      <polyline points="484.5,176 498,183.8 511.5,176" fill="none" stroke="#DFD7C8" stroke-width="0.8" stroke-opacity="0.45"/>
+      <line x1="487" y1="170" x2="498" y2="164" stroke="#FFFFFF" stroke-width="1.1" stroke-opacity="0.75"/>
+      <text x="498" y="209" class="ratio-hi">16</text>
+    </g>
+
+    <!-- Arrow 16->32 -->
+    <text x="526.5" y="185" class="label-muted" text-anchor="middle">→</text>
+
+    <!-- Cube 32: cx=552, dx=16, dy=9.2, h=19 -->
+    <g id="f053-cube-32">
+      <ellipse cx="552" cy="195" rx="19" ry="5.2" fill="url(#f053-groundShadow)"/>
+      <polygon points="552,156.6 568,165.8 552,175 536,165.8" fill="url(#f053-chertTop)" stroke="#4D463E" stroke-width="0.75"/>
+      <polygon points="536,165.8 552,175 552,194 536,184.8" fill="url(#f053-chertLeft)" stroke="#4D463E" stroke-width="0.75"/>
+      <polygon points="552,175 568,165.8 568,184.8 552,194" fill="url(#f053-chertRight)" stroke="#3E3831" stroke-width="0.75"/>
+      <polyline points="536,173 552,182.2 568,173" fill="none" stroke="#DFD7C8" stroke-width="0.8" stroke-opacity="0.4"/>
+      <text x="552" y="209" class="ratio-num">32</text>
+    </g>
+
+    <!-- Arrow 32->64 -->
+    <text x="578" y="185" class="label-muted" text-anchor="middle">→</text>
+
+    <!-- Cube 64: cx=608, dx=18, dy=10.4, h=21.5 -->
+    <g id="f053-cube-64">
+      <ellipse cx="608" cy="195" rx="21.5" ry="5.8" fill="url(#f053-groundShadow)"/>
+      <polygon points="608,151.7 626,162.1 608,172.5 590,162.1" fill="url(#f053-chertTop)" stroke="#4D463E" stroke-width="0.8"/>
+      <polygon points="590,162.1 608,172.5 608,194 590,183.6" fill="url(#f053-chertLeft)" stroke="#4D463E" stroke-width="0.8"/>
+      <polygon points="608,172.5 626,162.1 626,183.6 608,194" fill="url(#f053-chertRight)" stroke="#3E3831" stroke-width="0.8"/>
+      <polyline points="590,170 608,180.4 626,170" fill="none" stroke="#DFD7C8" stroke-width="0.9" stroke-opacity="0.45"/>
+      <polyline points="590,177.5 608,187.9 626,177.5" fill="none" stroke="#47413A" stroke-width="0.75" stroke-opacity="0.45"/>
+      <line x1="592" y1="162" x2="608" y2="153.5" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.6"/>
+      <text x="608" y="209" class="ratio-num">64</text>
+    </g>
+
+    <!-- Callout pointer & banner for Ratio 16 -->
+    <line x1="498" y1="214" x2="498" y2="225" stroke="#D9A34A" stroke-width="1.4"/>
+    <rect x="372" y="226" width="248" height="36" rx="5" fill="#FBF3E4" stroke="#D9A34A" stroke-width="1.1"/>
+    <text x="496" y="241" class="label-bold" text-anchor="middle">Ratio 16 (~13.7 g) · Everyday market unit</text>
+    <text x="496" y="255" class="label-muted" text-anchor="middle">Just under 3 U.S. nickels (5 g each)</text>
+
+    <!-- TRACK 2: MULTIPLES OF TEN (DECIMAL) -->
+    <text x="320" y="285" class="kicker">MULTIPLES OF TEN (DECIMAL)</text>
+    <rect x="318" y="291" width="312" height="105" rx="6" class="stage"/>
+
+    <!-- Baseline shelf line -->
+    <line x1="328" y1="360" x2="620" y2="360" stroke="#E0D5C3" stroke-width="1"/>
+
+    <!-- Cube 160: cx=360, dx=17, dy=9.8, h=20 -->
+    <g id="f053-cube-160">
+      <ellipse cx="360" cy="361" rx="20" ry="5.5" fill="url(#f053-groundShadow)"/>
+      <polygon points="360,320.4 377,330.2 360,340 343,330.2" fill="url(#f053-chertTop)" stroke="#4D463E" stroke-width="0.8"/>
+      <polygon points="343,330.2 360,340 360,360 343,350.2" fill="url(#f053-chertLeft)" stroke="#4D463E" stroke-width="0.8"/>
+      <polygon points="360,340 377,330.2 377,350.2 360,360" fill="url(#f053-chertRight)" stroke="#3E3831" stroke-width="0.8"/>
+      <polyline points="343,337.5 360,347.3 377,337.5" fill="none" stroke="#DFD7C8" stroke-width="0.9" stroke-opacity="0.45"/>
+      <line x1="345" y1="330" x2="360" y2="322" stroke="#FFFFFF" stroke-width="0.9" stroke-opacity="0.55"/>
+      <text x="360" y="375" class="ratio-num">160</text>
+      <text x="360" y="389" class="label-muted" text-anchor="middle">~137 g</text>
+    </g>
+
+    <text x="394" y="346" class="label-muted" text-anchor="middle">→</text>
+
+    <!-- Cube 200: cx=432, dx=19.5, dy=11.2, h=23 -->
+    <g id="f053-cube-200">
+      <ellipse cx="432" cy="361" rx="23" ry="6.2" fill="url(#f053-groundShadow)"/>
+      <polygon points="432,314.6 451.5,325.8 432,337 412.5,325.8" fill="url(#f053-chertTop)" stroke="#4D463E" stroke-width="0.8"/>
+      <polygon points="412.5,325.8 432,337 432,360 412.5,348.8" fill="url(#f053-chertLeft)" stroke="#4D463E" stroke-width="0.8"/>
+      <polygon points="432,337 451.5,325.8 451.5,348.8 432,360" fill="url(#f053-chertRight)" stroke="#3E3831" stroke-width="0.8"/>
+      <polyline points="412.5,333.5 432,344.7 451.5,333.5" fill="none" stroke="#DFD7C8" stroke-width="0.95" stroke-opacity="0.45"/>
+      <polyline points="412.5,341.5 432,352.7 451.5,341.5" fill="none" stroke="#47413A" stroke-width="0.8" stroke-opacity="0.45"/>
+      <line x1="415" y1="325.5" x2="432" y2="316" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.55"/>
+      <text x="432" y="375" class="ratio-num">200</text>
+    </g>
+
+    <text x="470" y="346" class="label-muted" text-anchor="middle">→</text>
+
+    <!-- Cube 320: cx=511, dx=22, dy=12.6, h=26 -->
+    <g id="f053-cube-320">
+      <ellipse cx="511" cy="361" rx="26" ry="7" fill="url(#f053-groundShadow)"/>
+      <polygon points="511,308.8 533,321.4 511,334 489,321.4" fill="url(#f053-chertTop)" stroke="#4D463E" stroke-width="0.85"/>
+      <polygon points="489,321.4 511,334 511,360 489,347.4" fill="url(#f053-chertLeft)" stroke="#4D463E" stroke-width="0.85"/>
+      <polygon points="511,334 533,321.4 533,347.4 511,360" fill="url(#f053-chertRight)" stroke="#3E3831" stroke-width="0.85"/>
+      <polyline points="489,330 511,342.6 533,330" fill="none" stroke="#DFD7C8" stroke-width="1" stroke-opacity="0.48"/>
+      <polyline points="489,339 511,351.6 533,339" fill="none" stroke="#47413A" stroke-width="0.85" stroke-opacity="0.45"/>
+      <line x1="491" y1="321" x2="511" y2="310" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.6"/>
+      <text x="511" y="375" class="ratio-num">320</text>
+    </g>
+
+    <text x="553" y="346" class="label-muted" text-anchor="middle">→</text>
+
+    <!-- Cube 640: cx=596, dx=25, dy=14.4, h=29.5 -->
+    <g id="f053-cube-640">
+      <ellipse cx="596" cy="361" rx="29" ry="7.8" fill="url(#f053-groundShadow)"/>
+      <polygon points="596,301.7 621,316.1 596,330.5 571,316.1" fill="url(#f053-chertTop)" stroke="#4D463E" stroke-width="0.9"/>
+      <polygon points="571,316.1 596,330.5 596,360 571,345.6" fill="url(#f053-chertLeft)" stroke="#4D463E" stroke-width="0.9"/>
+      <polygon points="596,330.5 621,316.1 621,345.6 596,360" fill="url(#f053-chertRight)" stroke="#3E3831" stroke-width="0.9"/>
+      <polyline points="571,325.5 596,339.9 621,325.5" fill="none" stroke="#DFD7C8" stroke-width="1.1" stroke-opacity="0.48"/>
+      <polyline points="571,335.5 596,349.9 621,335.5" fill="none" stroke="#47413A" stroke-width="0.9" stroke-opacity="0.45"/>
+      <line x1="573" y1="316" x2="596" y2="303.5" stroke="#FFFFFF" stroke-width="1.1" stroke-opacity="0.6"/>
+      <text x="596" y="375" class="ratio-num">640</text>
+    </g>
+
+    <!-- Tamper-Proof Polished Faces Callout Box (with mini chipped-cube diagram) -->
+    <rect x="318" y="402" width="312" height="102" rx="6" class="callout-warn"/>
+
+    <!-- Mini Chipped Cube Diagram on Left -->
+    <g transform="translate(358, 450)">
+      <ellipse cx="0" cy="23" rx="22" ry="6" fill="url(#f053-groundShadow)"/>
+      <!-- Cube body -->
+      <polygon points="0,-24 20,-12 0,0 -20,-12" fill="url(#f053-chertTop)" stroke="#4D463E" stroke-width="0.8"/>
+      <polygon points="-20,-12 0,0 0,22 -20,10" fill="url(#f053-chertLeft)" stroke="#4D463E" stroke-width="0.8"/>
+      <polygon points="0,0 20,-12 20,10 0,22" fill="url(#f053-chertRight)" stroke="#3E3831" stroke-width="0.8"/>
+      <polyline points="-20,-3 0,9 20,-3" fill="none" stroke="#DFD7C8" stroke-width="0.85" stroke-opacity="0.45"/>
+      <!-- Obvious jagged chip scar on front-right corner -->
+      <polygon points="10,-6 20,-12 20,-1 13,3 8,-1" fill="#F2ECE1" stroke="#A63D2F" stroke-width="1"/>
+      <polyline points="11,-5 14,-2 19,-6" fill="none" stroke="#B7A99A" stroke-width="0.8"/>
+      <!-- Crimson highlight ring around chip -->
+      <circle cx="15" cy="-4" r="10.5" fill="none" stroke="#A63D2F" stroke-width="1.5" stroke-dasharray="3,2"/>
+    </g>
+    <text x="358" y="492" class="label-bold" text-anchor="middle" style="fill:#A63D2F;">Obvious scar</text>
+
+    <!-- Right Text in Tamper-Proof Box -->
+    <text x="404" y="422" class="label-bold" style="fill:#8E2B1E;">Built-In Cheat Detection</text>
+    <text x="404" y="439" class="note-text">Craftsmen polished all six faces smooth</text>
+    <text x="404" y="454" class="note-text">with zero carved marks. Anyone who</text>
+    <text x="404" y="469" class="note-text">chipped stone off to lighten a weight left</text>
+    <text x="404" y="484" class="note-text">a pale scar buyers spotted immediately.</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- PANEL C: STAMP SEAL & CLAY CARGO SEALING (x=656..940, w=284)          -->
+  <!-- ===================================================================== -->
+  <g id="f053-panel-c">
+    <rect x="656" y="72" width="284" height="444" rx="8" class="card"/>
+
+    <!-- Panel C Header -->
+    <circle cx="678" cy="95" r="12" fill="url(#f053-badgeBlue)"/>
+    <text x="678" y="99.5" class="badge-txt">C</text>
+    <text x="698" y="93" class="panel-title">Stamp Seal &amp; Cargo Sealing</text>
+    <text x="698" y="108" class="panel-sub">Proving origin and exposing tampering</text>
+    <line x1="668" y1="118" x2="928" y2="118" stroke="#EAE2D6" stroke-width="1"/>
+
+    <!-- Main Side-by-Side Exhibit Stage -->
+    <rect x="668" y="126" width="260" height="218" rx="6" class="stage"/>
+
+    <!-- Action Banner Across Top of Stage -->
+    <rect x="678" y="135" width="240" height="24" rx="4" fill="#FFFFFF" stroke="#E0D6C6" stroke-width="0.9"/>
+    <text x="798" y="151" class="label-bold" text-anchor="middle" style="fill:#8C3E22;">Presses into wet clay over tied cord</text>
+
+    <!-- LEFT SIDE: Square Soapstone (Steatite) Stamp Seal -->
+    <g id="f053-steatite-seal" transform="translate(684, 176)">
+      <!-- Soft shadow -->
+      <rect x="4" y="6" width="88" height="88" rx="4" fill="#2C1D12" fill-opacity="0.18"/>
+      <!-- 3D beveled side thickness (right & bottom) -->
+      <polygon points="88,0 94,5 94,93 88,88" fill="url(#f053-steatiteSide)" stroke="#8B7C64" stroke-width="0.7"/>
+      <polygon points="0,88 88,88 94,93 6,93" fill="#A5957C" stroke="#8B7C64" stroke-width="0.7"/>
+      <!-- Front square soapstone face -->
+      <rect x="0" y="0" width="88" height="88" rx="2.5" fill="url(#f053-steatiteFace)" stroke="#8F8068" stroke-width="1.1"/>
+      <!-- Inner carved frame bevel -->
+      <rect x="4.5" y="4.5" width="79" height="79" rx="1.5" fill="none" stroke="#C5B89E" stroke-width="0.8"/>
+
+      <!-- Top Register: 5 Crisp Carved Indus-Style Signs (intaglio dark brown-taupe) -->
+      <g stroke="#5E4F3D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <!-- Sign 1: U-jar sign -->
+        <path d="M 11,11 L 11,19 C 11,22 18,22 18,19 L 18,11 M 9.5,11 L 12.5,11 M 16.5,11 L 19.5,11"/>
+        <!-- Sign 2: Fish-like oval sign -->
+        <path d="M 27,13 C 30,10 33,13 33,17 C 33,20 30,22 27,19 C 24,22 24,10 27,13 Z"/>
+        <line x1="25" y1="22" x2="29" y2="22"/>
+        <!-- Sign 3: 3 short vertical strokes -->
+        <line x1="40" y1="12" x2="40" y2="19"/>
+        <line x1="44" y1="12" x2="44" y2="19"/>
+        <line x1="48" y1="12" x2="48" y2="19"/>
+        <!-- Sign 4: Diamond / lozenge -->
+        <polygon points="58,11 63,16 58,21 53,16"/>
+        <!-- Sign 5: Fork / trident sign -->
+        <path d="M 70,11 L 70,16 L 76,16 L 76,11 M 73,16 L 73,22"/>
+      </g>
+
+      <!-- Subtle register divider -->
+      <line x1="10" y1="27" x2="78" y2="27" stroke="#CBBFA7" stroke-width="0.7" stroke-dasharray="2,2"/>
+
+      <!-- Carved One-Horned Bull ("Unicorn") in Profile + Ritual Stand -->
+      <g fill="#6B5A45" stroke="#4D3F2E" stroke-width="0.7">
+        <!-- Ritual incense stand / manger on left -->
+        <rect x="13" y="54" width="11" height="6" rx="1"/>
+        <rect x="17" y="60" width="3" height="14"/>
+        <line x1="13" y1="74" x2="24" y2="74" stroke-width="1.6"/>
+        <!-- Bull body, chest dewlap & muscular neck -->
+        <path d="M 30,44 C 28,41 25,40 23,41 C 22,42 23,45 26,46 L 31,47 C 32.5,52 34.5,56.5 38,58 C 43,60 54,59.5 64,57 C 68,56 71,52 72,48 C 72,44 68,42 62,43 C 54,44 46,43 40,40 C 37,39 33,40 30,44 Z"/>
+        <!-- Eye dot -->
+        <circle cx="28.5" cy="43" r="0.9" fill="#EAE1CE" stroke="none"/>
+        <!-- Curved single horn sweeping forward & up -->
+        <path d="M 29,41 C 26,35 23,31 18.5,31.5" fill="none" stroke="#4D3F2E" stroke-width="2" stroke-linecap="round"/>
+        <!-- Ear -->
+        <path d="M 33,41 L 36,38" stroke="#4D3F2E" stroke-width="1.4" stroke-linecap="round"/>
+        <!-- Collar / shoulder blanket bands -->
+        <path d="M 36,44 C 38,49 41,53 45,55" fill="none" stroke="#EAE1CE" stroke-width="1.2"/>
+        <path d="M 39,43 C 41,48 44,52 48,54" fill="none" stroke="#EAE1CE" stroke-width="1.2"/>
+        <!-- Four slender legs with hooves -->
+        <path d="M 41,58 L 39,74 M 46,58.5 L 46,74 M 62,57 L 61,74 M 67,56 L 69,74" stroke="#4D3F2E" stroke-width="2.1" stroke-linecap="round"/>
+        <!-- Tail with tuft -->
+        <path d="M 71,49 C 75,52 76,58 75,65" fill="none" stroke="#4D3F2E" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Stamp Seal Size Scale Bar under Seal -->
+    <line x1="684" y1="281" x2="772" y2="281" stroke="#5E5248" stroke-width="1" marker-start="url(#f053-arrowDim)" marker-end="url(#f053-arrowDim)"/>
+    <text x="731" y="297" class="label-bold" text-anchor="middle">2–4 cm square</text>
+    <text x="731" y="311" class="label-muted" text-anchor="middle">Soapstone (steatite)</text>
+    <text x="731" y="325" class="label-muted" text-anchor="middle">Postage-stamp size</text>
+
+    <!-- CENTER PROCESS ARROW -->
+    <g>
+      <line x1="783" y1="220" x2="813" y2="220" stroke="#B85D3B" stroke-width="2.6" marker-end="url(#f053-arrowTerra)"/>
+      <text x="798" y="210" class="label-bold" text-anchor="middle" style="fill:#B85D3B;">Stamp</text>
+    </g>
+
+    <!-- RIGHT SIDE: Hardened Clay Cargo Sealing over Knotted Rope -->
+    <g id="f053-clay-sealing" transform="translate(820, 172)">
+      <!-- Twisted hemp cargo cords crossing behind the clay lump -->
+      <g stroke-linecap="round">
+        <!-- Diagonal cord 1 -->
+        <path d="M 8,10 L 88,88" stroke="#7A5A32" stroke-width="7"/>
+        <path d="M 8,10 L 88,88" stroke="url(#f053-ropeGrad)" stroke-width="5"/>
+        <path d="M 8,10 L 88,88" stroke="#6E4F29" stroke-width="5" stroke-dasharray="3,4" stroke-opacity="0.55"/>
+        <!-- Diagonal cord 2 -->
+        <path d="M 88,10 L 8,88" stroke="#7A5A32" stroke-width="7"/>
+        <path d="M 88,10 L 8,88" stroke="url(#f053-ropeGrad)" stroke-width="5"/>
+        <path d="M 88,10 L 8,88" stroke="#6E4F29" stroke-width="5" stroke-dasharray="3,4" stroke-opacity="0.55"/>
+      </g>
+
+      <!-- Organic thumb-pressed clay lump over the knot -->
+      <g filter="url(#f053-objShadow)">
+        <path d="M 48,10 C 66,9 82,20 86,38 C 90,56 80,78 60,84 C 40,89 16,80 11,60 C 6,40 16,18 34,12 C 39,10.5 43,10 48,10 Z" fill="url(#f053-claySealGrad)" stroke="#704623" stroke-width="1.1"/>
+        <path d="M 48,10 C 66,9 82,20 86,38 C 90,56 80,78 60,84 C 40,89 16,80 11,60 C 6,40 16,18 34,12 C 39,10.5 43,10 48,10 Z" fill="url(#f053-clayGrain)"/>
+        <!-- Pressed square stamp depression in clay -->
+        <rect x="23" y="23" width="50" height="50" rx="2" fill="#B57B4B" stroke="#7A4C27" stroke-width="1"/>
+        <rect x="24.5" y="24.5" width="47" height="47" rx="1.2" fill="none" stroke="#E8C299" stroke-width="0.7" stroke-opacity="0.6"/>
+
+        <!-- Raised impression: horizontally mirrored [fork][diamond][3 strokes][fish-oval][U-jar] -->
+        <g stroke="#F0D2AE" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <!-- Sign 5 mirrored (leftmost): Fork / trident -->
+          <path d="M 27.5,28.5 L 27.5,31.5 L 31.5,31.5 L 31.5,28.5 M 29.5,31.5 L 29.5,34.5"/>
+          <!-- Sign 4 mirrored: Diamond -->
+          <polygon points="37.5,28.5 40,31.5 37.5,34.5 35,31.5"/>
+          <!-- Sign 3 mirrored: 3 vertical strokes -->
+          <line x1="44.5" y1="29" x2="44.5" y2="34"/>
+          <line x1="47" y1="29" x2="47" y2="34"/>
+          <line x1="49.5" y1="29" x2="49.5" y2="34"/>
+          <!-- Sign 2 mirrored: Fish-like oval -->
+          <path d="M 55.8,29.5 C 57.5,28 59,29.5 59,31.8 C 59,33.5 57.5,34.5 55.8,33 C 54.1,34.5 54.1,28 55.8,29.5 Z"/>
+          <line x1="54.6" y1="34.7" x2="57" y2="34.7"/>
+          <!-- Sign 1 mirrored (rightmost): U-jar (upright) -->
+          <path d="M 63.2,28.5 L 63.2,33 C 63.2,34.7 67.6,34.7 67.6,33 L 67.6,28.5 M 62.3,28.5 L 64.1,28.5 M 66.7,28.5 L 68.5,28.5"/>
+        </g>
+
+        <!-- Raised mirrored bull facing right + mirrored ritual stand on right -->
+        <g fill="#E6BE93" stroke="#7D4F29" stroke-width="0.6">
+          <!-- Mirrored bull facing right -->
+          <path d="M 55,48.5 C 56.5,46.5 58.5,46.2 59.5,47.2 C 59.8,48.5 58.2,49.8 55.5,50.5 C 53.8,54.5 51.5,57 48,58 C 43,59 36,58 32,55.5 C 30,53.5 30,49.5 34,48.5 C 39.5,48.5 45.5,49 50.5,46.5 C 52,45.5 53.8,46.5 55,48.5 Z"/>
+          <!-- Curved single horn sweeping right & up -->
+          <path d="M 56,46.5 C 57.5,42.5 59.5,40.5 62,41" fill="none" stroke="#E6BE93" stroke-width="1.45" stroke-linecap="round"/>
+          <!-- Four slender legs -->
+          <path d="M 50,58 L 51,67 M 46.5,58 L 46.5,67 M 37,57 L 37.5,67 M 33.5,56 L 32.5,67" stroke="#E6BE93" stroke-width="1.45" stroke-linecap="round"/>
+          <!-- Tail on left -->
+          <path d="M 31,51 C 28.5,53 28,57.5 28.5,62" fill="none" stroke="#E6BE93" stroke-width="1.1" stroke-linecap="round"/>
+          <!-- Mirrored ritual stand / manger on the right -->
+          <rect x="60.5" y="55" width="6.5" height="3.5" rx="0.6"/>
+          <rect x="62.8" y="58.5" width="1.9" height="8.5"/>
+          <line x1="60.5" y1="67" x2="67" y2="67" stroke="#E6BE93" stroke-width="1.3"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Clay Cargo Sealing Labels -->
+    <text x="865" y="297" class="label-bold" text-anchor="middle">Clay cargo sealing</text>
+    <text x="865" y="311" class="label-muted" text-anchor="middle">Hardens over rope knot</text>
+    <text x="865" y="325" class="label-muted" text-anchor="middle">Raised stamp = origin</text>
+
+    <!-- Lower Stage: Two-Step Trust Check (Intact vs. Broken) -->
+    <text x="670" y="362" class="kicker">HOW IT PROTECTED LONG-DISTANCE CARGO</text>
+
+    <!-- Intact Pill -->
+    <rect x="668" y="370" width="260" height="36" rx="5" fill="#F2F8F5" stroke="#B6D6C8" stroke-width="1"/>
+    <circle cx="686" cy="388" r="8" fill="#1E6A52"/>
+    <polyline points="682,388 685,391 690.5,384.5" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="702" y="385" class="label-bold" style="fill:#144D3B;">Intact clay = trusted shipment</text>
+    <text x="702" y="399" class="label-muted">Animal + ~5 signs identify who sent the bale</text>
+
+    <!-- Broken Pill -->
+    <rect x="668" y="413" width="260" height="36" rx="5" class="callout-warn"/>
+    <circle cx="686" cy="431" r="8" fill="#A63D2F"/>
+    <path d="M 682.5,427.5 L 689.5,434.5 M 689.5,427.5 L 682.5,434.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="702" y="428" class="label-bold" style="fill:#8E2B1E;">Broken clay = tampered knot</text>
+    <text x="702" y="442" class="label-muted">Untying the cord cracks the clay</text>
+
+    <!-- Bottom Callout Box -->
+    <rect x="668" y="458" width="260" height="46" rx="5" class="callout-warm"/>
+    <text x="678" y="476" class="note-text">Used on jars, bales, and storerooms across</text>
+    <text x="678" y="492" class="note-text">Indus towns and overseas sea routes.</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER TAKEAWAY BAR                                                   -->
+  <!-- ===================================================================== -->
+  <rect x="20" y="524" width="920" height="26" rx="5" class="callout-warm"/>
+  <text x="480" y="541" class="footer-text" text-anchor="middle"><tspan font-weight="700">Self-enforcing standardization:</tspan> Once buyers and toll-checkers expect uniform bricks, unmarked cubes, and intact seals, cheaters simply lose customers.</text>
+</svg>

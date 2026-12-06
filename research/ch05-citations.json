@@ -1,0 +1,545 @@
+{
+  "chapter": "ch05",
+  "title": "Chapter 5: Plumbing, Weights, and Standardized Bricks",
+  "style": "phrase-keyed end-of-chapter notes",
+  "sections": [
+    {
+      "section": 1,
+      "heading": "1. The Railway Bricks and the Missing Palace",
+      "notes": [
+        {
+          "phrase": "roughly ninety-three miles—about one hundred fifty kilometers—of track bed across the flat Punjab plain",
+          "note": "In 1856, British railway engineer William Brunton quarried millions of kiln-fired bricks from the mounds of Harappa as ballast for roughly 93 miles (~150 km) of the Multan–Lahore railway line, while his brother John Brunton quarried the ruined city of Brahminabad on the Karachi–Kotri line in Sind.",
+          "citations": [
+            {
+              "source_id": "lahiri-2005",
+              "locator": "1856 Brunton railway brick-robbing at Harappa and Brahminabad",
+              "verified_page": false
+            },
+            {
+              "source_id": "possehl-2002",
+              "locator": "early colonial discovery of Harappa",
+              "verified_page": false
+            },
+            {
+              "source_id": "mcintosh-2008",
+              "locator": "rediscovery of the Indus Civilization",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "In 1875, an early British surveyor published a sketch of a tiny carved stone seal from Harappa",
+          "note": "Sir Alexander Cunningham, first Director-General of the Archaeological Survey of India, visited Harappa in 1853, 1856, and 1872–73 and published the first drawing of an engraved Harappan bull seal in 1875 without realizing its antiquity. Indian archaeologists Daya Ram Sahni (Harappa, 1921) and Rakhaldas Banerji (Mohenjo-daro, 1922) matched the seals, leading Sir John Marshall to announce the forgotten civilization in 1924.",
+          "citations": [
+            {
+              "source_id": "lahiri-2005",
+              "locator": "Cunningham 1875 seal report; Sahni 1921, Banerji 1922, Marshall 1924",
+              "verified_page": false
+            },
+            {
+              "source_id": "marshall-1931",
+              "locator": "Vol. 1 introduction on 1922–1927 Mohenjo-daro excavations",
+              "verified_page": false
+            },
+            {
+              "source_id": "possehl-2002",
+              "locator": "history of Indus excavations",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "between about 2600 and 1900 BCE—while Sumerian towns traded grain and Egyptian workers stacked stone pyramids",
+          "note": "The urban Mature Harappan phase lasted roughly 700 years (c. 2600–1900 BCE), running alongside early Sumer and Old Kingdom Egypt and ending roughly a century before Hammurabi's reign in Babylon (c. 1792–1750 BCE). Settlements spanned more than 1,000,000 square kilometers across Pakistan, northwest India, and northeastern Afghanistan.",
+          "citations": [
+            {
+              "source_id": "kenoyer-1998",
+              "locator": "Indus chronology and geographic extent",
+              "verified_page": false
+            },
+            {
+              "source_id": "wright-2010",
+              "locator": "Greater Indus Valley geography and chronology",
+              "verified_page": false
+            },
+            {
+              "source_id": "mcintosh-2008",
+              "locator": "Indus territorial footprint and timeline",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Growing enough surplus to feed large cities across such varied land took two farming seasons each year",
+          "note": "Indus farmers combined winter-season crops (wheat, barley, peas, lentils, chickpeas) with warm-season sesame, dates, and cotton, plus millets and rice in rain-fed eastern and southern zones, alongside zebu cattle, water buffalo, sheep, goats, and dried river and coastal fish.",
+          "citations": [
+            {
+              "source_id": "wright-2010",
+              "locator": "agro-pastoral economy and two-season cropping",
+              "verified_page": false
+            },
+            {
+              "source_id": "kenoyer-1998",
+              "locator": "Indus agriculture, cotton, and livestock",
+              "verified_page": false
+            },
+            {
+              "source_id": "mcintosh-2008",
+              "locator": "Indus subsistence and diet",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "covered roughly 250 hectares—about 618 acres, since one hectare equals nearly two and a half acres",
+          "note": "Mohenjo-daro spanned roughly 250 hectares with an estimated peak population of 35,000 to 40,000+ residents; Harappa on the Ravi River covered roughly 150 hectares (~370 acres), alongside major centers such as Rakhigarhi and Dholavira.",
+          "citations": [
+            {
+              "source_id": "kenoyer-1998",
+              "locator": "Mohenjo-daro and Harappa urban footprints and populations",
+              "verified_page": false
+            },
+            {
+              "source_id": "possehl-2002",
+              "locator": "major Mature Harappan urban centers",
+              "verified_page": false
+            },
+            {
+              "source_id": "jansen-1989",
+              "locator": "pp. 177–192",
+              "verified_page": true
+            }
+          ]
+        },
+        {
+          "phrase": "the entire statue stands just 17.5 centimeters—under seven inches—tall, shorter than a paperback book",
+          "note": "The carved white steatite bust popularly nicknamed the 'Priest-King' (find DK 1909, National Museum of Pakistan, Karachi, Acc. NMP 50.852) was unearthed at Mohenjo-daro in 1925–1926 by K. N. Dikshit. Measuring 17.5 cm tall by 11 cm wide, it carries no inscription proving the figure was either a priest or a king; Indus ruins have yielded zero monumental royal palaces, royal gold tombs, or war reliefs.",
+          "citations": [
+            {
+              "source_id": "marshall-1931",
+              "locator": "DK area excavations and steatite bust DK 1909",
+              "verified_page": false
+            },
+            {
+              "source_id": "kenoyer-1998",
+              "locator": "Priest-King sculpture and absence of royal monuments",
+              "verified_page": false
+            },
+            {
+              "source_id": "green-2021",
+              "locator": "pp. 153–202",
+              "verified_page": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "heading": "2. Clue 1: Where the Surplus Went",
+      "notes": [
+        {
+          "phrase": "front walls stayed strictly behind the original street line",
+          "note": "Mohenjo-daro and Harappa were built on massive raised mud-brick and earth flood platforms with straight right-angle street grids. Excavated house fronts remained behind street boundaries across repeated rebuilding layers over centuries, pointing to active civic enforcement.",
+          "citations": [
+            {
+              "source_id": "jansen-1989",
+              "locator": "pp. 177–192",
+              "verified_page": true
+            },
+            {
+              "source_id": "kenoyer-1998",
+              "locator": "urban platforms, street grids, and boundary upkeep",
+              "verified_page": false
+            },
+            {
+              "source_id": "wright-2010",
+              "locator": "Indus urban planning and civic organization",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "surveys estimate over seven hundred brick-lined wells dotted the city",
+          "note": "Michael Jansen's hydrological survey estimates over 700 cylindrical brick-lined wells across Mohenjo-daro (far more than at Harappa, which sat closer to the Ravi River), paired with household sloped baked-brick bathing floors, covered street drains, removable brick covers, and buried settling/soak jars across both modest and large homes.",
+          "citations": [
+            {
+              "source_id": "jansen-1989",
+              "locator": "pp. 177–192",
+              "verified_page": true
+            },
+            {
+              "source_id": "kenoyer-1998",
+              "locator": "Mohenjo-daro wells, bathing rooms, and street drains",
+              "verified_page": false
+            },
+            {
+              "source_id": "wright-2010",
+              "locator": "comparison of Harappa and Mohenjo-daro water systems",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "cut and lined a chain of large rainwater reservoirs to catch seasonal monsoon runoff",
+          "note": "Built on arid Khadir Bet island in Gujarat's Rann of Kutch, Dholavira adapted to the absence of a perennial river by constructing a linked series of large stone-and-earth rainwater harvesting reservoirs.",
+          "citations": [
+            {
+              "source_id": "kenoyer-1998",
+              "locator": "Dholavira water reservoirs",
+              "verified_page": false
+            },
+            {
+              "source_id": "possehl-2002",
+              "locator": "Dholavira urban plan and reservoirs",
+              "verified_page": false
+            },
+            {
+              "source_id": "wright-2010",
+              "locator": "regional water-management adaptations",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Measuring roughly twelve meters long, seven meters wide, and nearly two and a half meters deep",
+          "note": "The Great Bath on Mohenjo-daro's raised western mound measures roughly 11.88 m long by 7.01 m wide and 2.43 m deep (~39 × 23 × 8 ft), waterproofed with tightly fitted baked bricks, gypsum mortar, and natural bitumen (tar), supplied by an adjacent well and interpreted as a shared civic or ritual facility.",
+          "citations": [
+            {
+              "source_id": "marshall-1931",
+              "locator": "Great Bath excavations on the SD mound",
+              "verified_page": false
+            },
+            {
+              "source_id": "jansen-1989",
+              "locator": "pp. 177–192",
+              "verified_page": true
+            },
+            {
+              "source_id": "possehl-2002",
+              "locator": "Great Bath architecture and civic function",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "heading": "3. Clue 2: How Distant Strangers Shared One Rulebook",
+      "notes": [
+        {
+          "phrase": "Everyday house bricks measured around 7 by 14 by 28 centimeters",
+          "note": "Across Indus cities separated by hundreds of kilometers, both kiln-fired and mud bricks followed a consistent 1 : 2 : 4 ratio (thickness : width : length)—commonly ~7 × 14 × 28 cm for residential walls and ~10 × 20 × 40 cm for thicker walls and platforms—allowing clean interlocking seams across different local kilns.",
+          "citations": [
+            {
+              "source_id": "kenoyer-1998",
+              "locator": "1:2:4 standardized brick proportions",
+              "verified_page": false
+            },
+            {
+              "source_id": "possehl-2002",
+              "locator": "Harappan brick metrology",
+              "verified_page": false
+            },
+            {
+              "source_id": "mcintosh-2008",
+              "locator": "brick sizes and architectural uniformity",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "The everyday workhorse weight sat at roughly 13.7 grams—just under the weight of three modern U.S. nickels",
+          "note": "Unmarked polished cubical weights of banded gray chert (commonly quarried from Sind's Rohri Hills) followed a binary lower ladder (1, 2, 4, 8, 16, 32, 64) from a ~0.856 g base and shifted to decimal multiples (160, 200, 320, 640+). Ratio 16 (~13.65–13.7 g, just under three 5.0 g U.S. nickels) was the standard everyday market weight; polished faces made tampering by chipping immediately visible.",
+          "citations": [
+            {
+              "source_id": "kenoyer-1998",
+              "locator": "cubical chert weights and binary-decimal system",
+              "verified_page": false
+            },
+            {
+              "source_id": "marshall-1931",
+              "locator": "A. S. Hemmy metrology analysis of Mohenjo-daro weights",
+              "verified_page": false
+            },
+            {
+              "source_id": "possehl-2002",
+              "locator": "Indus weight standardization",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "small square stamp seals carved from soapstone, measuring two to four centimeters across",
+          "note": "Carved square steatite stamp seals—typically depicting a one-horned bull ('unicorn'), zebu, or elephant beneath a brief row of signs—were pressed into wet clay over tied cords to create tamper-evident clay cargo sealings.",
+          "citations": [
+            {
+              "source_id": "kenoyer-1998",
+              "locator": "steatite stamp seals and clay sealings",
+              "verified_page": false
+            },
+            {
+              "source_id": "parpola-1994",
+              "locator": "Indus seal iconography and sealing use",
+              "verified_page": false
+            },
+            {
+              "source_id": "wright-2010",
+              "locator": "seals in Indus commerce",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "a rectangular kiln-baked brick basin roughly 214 meters long and 36 meters wide",
+          "note": "Indus trade drew lapis lazuli from Shortughai in northern Afghanistan, carnelian and shells from Gujarat, and copper from Rajasthan and Oman. At Lothal in Gujarat, excavator S. R. Rao interpreted the ~214–215 × 36–37 m brick basin as a tidal maritime dockyard, while Lawrence S. Leshnik (1968) argued its layout fits a freshwater irrigation or storage tank.",
+          "citations": [
+            {
+              "source_id": "leshnik-1968",
+              "locator": "pp. 911–922",
+              "verified_page": true
+            },
+            {
+              "source_id": "possehl-2002",
+              "locator": "Lothal basin debate and raw-material networks",
+              "verified_page": false
+            },
+            {
+              "source_id": "mcintosh-2008",
+              "locator": "Shortughai, Lothal, and Gulf trade routes",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "King Sargon of Akkad boasted in a royal inscription that ships from Meluhha—the Mesopotamian name for the Indus world—moored right at his royal docks",
+          "note": "In royal inscription RIME 2.1.1.11 (c. 2334–2279 BCE), Sargon of Akkad declared that he moored the ships of Meluhha (the Indus Valley), Magan (Oman/UAE), and Dilmun (Bahrain) at the quay of Agade.",
+          "citations": [
+            {
+              "source_id": "frayne-1993",
+              "locator": "RIME 2.1.1.11 (Sargon quay of Agade inscription)",
+              "verified_page": false
+            },
+            {
+              "source_id": "van-de-mieroop-2016",
+              "locator": "Akkadian maritime trade with Meluhha, Magan, and Dilmun",
+              "verified_page": false
+            },
+            {
+              "source_id": "possehl-2002",
+              "locator": "Meluhha in Mesopotamian cuneiform records",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Shu-ilishu, interpreter of the Meluhhan language",
+          "note": "A Late Akkadian serpentine cylinder seal (Musée du Louvre, AO 22310, c. 2340–2200 BCE, 2.9 cm tall × 1.8 cm diameter) depicts a seated deity with a divine child, attendants, and a visitor holding a small goat or antelope, with cuneiform inscription šu-i-li-šu / eme-bal / me-luh-ha-ki (Sumerian eme-bal literally means 'language-turner').",
+          "citations": [
+            {
+              "source_id": "parpola-1994",
+              "locator": "Shu-ilishu Meluhhan interpreter seal (Louvre AO 22310)",
+              "verified_page": false
+            },
+            {
+              "source_id": "podany-2022",
+              "locator": "Shu-ilishu cylinder seal and Mesopotamian-Indus trade",
+              "verified_page": false
+            },
+            {
+              "source_id": "possehl-2002",
+              "locator": "Mesopotamian evidence for Meluhhan interpreters",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "heading": "4. The Verdict—and What Stays Locked",
+      "notes": [
+        {
+          "phrase": "the average line holds only about five signs, and even the longest single line runs just seventeen",
+          "note": "Over 4,000 inscribed Indus objects contain roughly 400–600 distinct signs averaging ~5 signs per inscription (longest continuous single line: 17 signs on Mohenjo-daro seal M-314; longest multi-face object: 26 signs across three faces of molded tablets M-494/M-495). At Dholavira's north gate, R. S. Bisht (1990) unearthed a fallen public signboard of 10 white gypsum-inlay signs each ~37 cm (~14.5 in) tall.",
+          "citations": [
+            {
+              "source_id": "parpola-1994",
+              "locator": "Indus sign inventory, length statistics, and Dholavira signboard",
+              "verified_page": false
+            },
+            {
+              "source_id": "kenoyer-1998",
+              "locator": "Indus script corpus and Dholavira gate signboard",
+              "verified_page": false
+            },
+            {
+              "source_id": "farmer-sproat-witzel-2004",
+              "locator": "pp. 19–57",
+              "verified_page": true
+            }
+          ]
+        },
+        {
+          "phrase": "Most specialists think the signs record a spoken language, possibly an early relative of southern India's Dravidian tongues",
+          "note": "With no bilingual key, scholars debate whether the signs encode a spoken language (such as early Dravidian, supported by statistical entropy analysis in Rao et al. 2009) or served as non-linguistic clan, shop, and ritual emblems (Farmer, Sproat & Witzel 2004). Because the signs remain undeciphered, zero local Indus myths or stories survive.",
+          "citations": [
+            {
+              "source_id": "parpola-1994",
+              "locator": "Dravidian linguistic hypothesis for the Indus script",
+              "verified_page": false
+            },
+            {
+              "source_id": "rao-et-al-2009",
+              "locator": "p. 1165",
+              "verified_page": true
+            },
+            {
+              "source_id": "farmer-sproat-witzel-2004",
+              "locator": "pp. 19–57",
+              "verified_page": true
+            }
+          ]
+        },
+        {
+          "phrase": "Rival merchant families, craft leaders, and religious figures may have balanced one another on competing city councils",
+          "note": "Leading archaeological models contrast competing merchant, craft, and religious elite councils balancing one another (Kenoyer 1998; Wright 2010) with broader egalitarian collective governance checking single-family wealth hoarding (Green 2021)—while noting house sizes still varied and exact official titles remain unknown.",
+          "citations": [
+            {
+              "source_id": "green-2021",
+              "locator": "pp. 153–202",
+              "verified_page": true
+            },
+            {
+              "source_id": "kenoyer-1998",
+              "locator": "competing elite groups and Indus civic order",
+              "verified_page": false
+            },
+            {
+              "source_id": "wright-2010",
+              "locator": "Indus political economy and social networks",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "In 1964, a careful re-study dismantled that myth",
+          "note": "George F. Dales (1964) refuted Mortimer Wheeler's 'Aryan invasion massacre' hypothesis at Mohenjo-daro by showing that the unburied skeletons belonged to different archaeological strata, lacked weapon wounds, and gave zero evidence of a citywide siege.",
+          "citations": [
+            {
+              "source_id": "dales-1964",
+              "locator": "pp. 36–43",
+              "verified_page": true
+            },
+            {
+              "source_id": "possehl-2002",
+              "locator": "refutation of the invasion-collapse theory",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "summer monsoon rains weakened sharply around 2100 BCE—about 4,100 years ago",
+          "note": "Oxygen-isotope shell records from paleolake Kotla Dahar in northwest India document an abrupt weakening of the Indian summer monsoon around 4,100 years ago (~2100 BCE); fluvial mapping shows the eastern Ghaggar-Hakra plain depended on monsoonal channels that shrank or dried; and settlement studies trace gradual de-urbanization (c. 1900–1700 BCE) into smaller multi-crop rural villages planting millets and rice.",
+          "citations": [
+            {
+              "source_id": "dixit-et-al-2014",
+              "locator": "pp. 339–342",
+              "verified_page": true
+            },
+            {
+              "source_id": "giosan-et-al-2012",
+              "locator": "pp. E1688–E1694",
+              "verified_page": true
+            },
+            {
+              "source_id": "petrie-et-al-2017",
+              "locator": "pp. 1–30",
+              "verified_page": true
+            },
+            {
+              "source_id": "wright-2010",
+              "locator": "Late Harappan de-urbanization and rural resilience",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "figure": "Figure 5.1",
+      "file": "diagrams/ch05-locator-map.svg",
+      "title": "Where Our Story Takes Place: The Indus Valley World (c. 2600–1900 BCE)",
+      "sources": [
+        "kenoyer-1998",
+        "wright-2010",
+        "possehl-2002",
+        "mcintosh-2008"
+      ],
+      "note": "Opening geographic locator map built from Public Domain Natural Earth 50m/110m coastlines, continuous Indus, Punjab tributary, Tigris/Euphrates, and Nile river networks, dashed seasonal Ghaggar-Hakra channel, faint modern country borders, and an orthographic globe inset—showing major Indus hubs (Harappa, Mohenjo-daro, Rakhigarhi, Dholavira, Lothal, Shortughai) alongside earlier chapters (Uruk, Giza, Assur, Babylon)."
+    },
+    {
+      "figure": "Figure 5.2",
+      "file": "diagrams/ch05-city-grid-and-drainage.svg",
+      "title": "Inside a Mohenjo-daro Street Corner: Urban Planning & Sanitation",
+      "sources": [
+        "jansen-1989",
+        "kenoyer-1998",
+        "wright-2010",
+        "marshall-1931",
+        "possehl-2002"
+      ],
+      "note": "Three-quarter architectural cutaway of a Mohenjo-daro street corner illustrating thick raised mud-brick flood platforms, right-angle street boundaries held across centuries, brick-lined neighborhood wells (over 700 across the city), household bathing floors, and covered street drains with removable brick lids and settling jars, paired with Mohenjo-daro's Great Bath (~12 × 7 × 2.4 m) and Dholavira's rainwater reservoirs."
+    },
+    {
+      "figure": "Figure 5.3",
+      "file": "diagrams/ch05-standardization-field-guide.svg",
+      "title": "Shared Tools of Trust: Bricks, Chert Weights, and Cargo Seals",
+      "sources": [
+        "kenoyer-1998",
+        "marshall-1931",
+        "possehl-2002",
+        "parpola-1994",
+        "mcintosh-2008"
+      ],
+      "note": "Three-panel artifact field guide illustrating the 1:2:4 Indus brick ratio (~7 × 14 × 28 cm house bricks and ~10 × 20 × 40 cm wall bricks) with staggered running-bond seams, the full binary-and-decimal cubical chert weight ladder (1 [~0.86 g] through 16 [~13.7 g, under three U.S. nickels] to 64 and 160–640), and a square soapstone stamp seal mirrored onto a hardened clay cargo sealing over knotted cord."
+    },
+    {
+      "figure": "Figure 5.4",
+      "file": "diagrams/ch05-meluhha-trade-network.svg",
+      "title": "From the Indus Valley to Mesopotamia: The Meluhha Trade Network",
+      "sources": [
+        "kenoyer-1998",
+        "wright-2010",
+        "frayne-1993",
+        "van-de-mieroop-2016",
+        "podany-2022",
+        "parpola-1994",
+        "leshnik-1968"
+      ],
+      "note": "Regional resource and maritime trade map built from Natural Earth 50m coastlines and rivers, linking Shortughai (lapis lazuli), Rohri Hills (banded chert), Rajasthan (copper), and Gujarat / Lothal (carnelian, shells, debated dockyard/water tank) across the Arabian Sea and Persian Gulf via Oman (Magan) and Bahrain (Dilmun) to Sargon's docks at Agade (RIME 2.1.1.11), with an inset on Shu-ilishu's cylinder seal (Louvre AO 22310)."
+    },
+    {
+      "figure": "Figure 5.5",
+      "file": "diagrams/ch05-governance-comparison.svg",
+      "title": "Two Ways to Run a City: Palace States vs. Shared Indus Order",
+      "sources": [
+        "green-2021",
+        "kenoyer-1998",
+        "wright-2010",
+        "parpola-1994",
+        "farmer-sproat-witzel-2004",
+        "rao-et-al-2009",
+        "dales-1964",
+        "dixit-et-al-2014",
+        "giosan-et-al-2012",
+        "petrie-et-al-2017"
+      ],
+      "note": "Comparative institutional infographic contrasting top-down palace states (Old Kingdom Egypt and Hammurabi's Babylon) against archaeological evidence for shared Indus civic order (collective governance, 17.5 cm 'Priest-King', unread short script), paired with a three-step de-urbanization strip summarizing Dales's 1964 refutation of the invasion myth alongside monsoon weakening (~2100 BCE), shrinking Ghaggar-Hakra channels, shifting Gulf trade, and rural migration (c. 1900–1700 BCE)."
+    }
+  ]
+}

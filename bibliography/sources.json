@@ -177,6 +177,22 @@
       ]
     },
     {
+      "id": "dales-1964",
+      "type": "article",
+      "authors": [
+        "George F. Dales"
+      ],
+      "year": 1964,
+      "title": "The Mythical Massacre at Mohenjo-Daro",
+      "container_title": "Expedition",
+      "volume": "6",
+      "issue": "3",
+      "pages": "36-43",
+      "chapters_used": [
+        "ch05"
+      ]
+    },
+    {
       "id": "dercksen-1996",
       "type": "book",
       "authors": [
@@ -209,6 +225,25 @@
       ]
     },
     {
+      "id": "dixit-et-al-2014",
+      "type": "article",
+      "authors": [
+        "Yama Dixit",
+        "David A. Hodell",
+        "Cameron A. Petrie"
+      ],
+      "year": 2014,
+      "title": "Abrupt weakening of the summer monsoon in northwest India ~4100 yr ago",
+      "container_title": "Geology",
+      "volume": "42",
+      "issue": "4",
+      "pages": "339-342",
+      "doi": "10.1130/G35236.1",
+      "chapters_used": [
+        "ch05"
+      ]
+    },
+    {
       "id": "fall-et-al-2014",
       "type": "article",
       "authors": [
@@ -233,6 +268,25 @@
       ]
     },
     {
+      "id": "farmer-sproat-witzel-2004",
+      "type": "article",
+      "authors": [
+        "Steve Farmer",
+        "Richard Sproat",
+        "Michael Witzel"
+      ],
+      "year": 2004,
+      "title": "The Collapse of the Indus-Script Thesis: The Myth of a Literate Harappan Civilization",
+      "container_title": "Electronic Journal of Vedic Studies",
+      "volume": "11",
+      "issue": "2",
+      "pages": "19-57",
+      "doi": "10.11588/ejvs.2004.2.620",
+      "chapters_used": [
+        "ch05"
+      ]
+    },
+    {
       "id": "frankena-1966",
       "type": "primary_text",
       "authors": [
@@ -245,6 +299,22 @@
       "notes": "Altbabylonische Briefe in Umschrift und Übersetzung (AbB), Heft 2; includes Hammurabi's anti-bribery letter AbB 2, 11 (BM 12829 / LIH 11).",
       "chapters_used": [
         "ch04"
+      ]
+    },
+    {
+      "id": "frayne-1993",
+      "type": "book",
+      "authors": [
+        "Douglas R. Frayne"
+      ],
+      "year": 1993,
+      "title": "Sargonic and Gutian Periods (2334-2113 BC)",
+      "publisher": "University of Toronto Press",
+      "place": "Toronto, Buffalo, and London",
+      "isbn": "978-0-8020-0593-9",
+      "notes": "The Royal Inscriptions of Mesopotamia, Early Periods (RIME), Vol. 2.",
+      "chapters_used": [
+        "ch05"
       ]
     },
     {
@@ -264,6 +334,37 @@
       ]
     },
     {
+      "id": "giosan-et-al-2012",
+      "type": "article",
+      "authors": [
+        "Liviu Giosan",
+        "Peter D. Clift",
+        "Mark G. Macklin",
+        "Dorian Q. Fuller",
+        "Stefan Constantinescu",
+        "Julie A. Durcan",
+        "Thomas Stevens",
+        "Geoff A. T. Duller",
+        "Ali R. Tabrez",
+        "Kavita Gangal",
+        "Ronojoy Adhikari",
+        "Anwar Alizai",
+        "Florin Filip",
+        "Sam VanLaningham",
+        "James P. M. Syvitski"
+      ],
+      "year": 2012,
+      "title": "Fluvial landscapes of the Harappan civilization",
+      "container_title": "Proceedings of the National Academy of Sciences",
+      "volume": "109",
+      "issue": "26",
+      "pages": "E1688-E1694",
+      "doi": "10.1073/pnas.1112743109",
+      "chapters_used": [
+        "ch05"
+      ]
+    },
+    {
       "id": "graeber-wengrow-2021",
       "type": "book",
       "authors": [
@@ -277,6 +378,23 @@
       "isbn": "978-0-374-15735-7",
       "chapters_used": [
         "ch01"
+      ]
+    },
+    {
+      "id": "green-2021",
+      "type": "article",
+      "authors": [
+        "Adam S. Green"
+      ],
+      "year": 2021,
+      "title": "Killing the Priest-King: Addressing Egalitarianism in the Indus Civilization",
+      "container_title": "Journal of Archaeological Research",
+      "volume": "29",
+      "issue": "2",
+      "pages": "153-202",
+      "doi": "10.1007/s10814-020-09147-9",
+      "chapters_used": [
+        "ch05"
       ]
     },
     {
@@ -401,6 +519,23 @@
       ]
     },
     {
+      "id": "jansen-1989",
+      "type": "article",
+      "authors": [
+        "Michael Jansen"
+      ],
+      "year": 1989,
+      "title": "Water supply and sewage disposal at Mohenjo-Daro",
+      "container_title": "World Archaeology",
+      "volume": "21",
+      "issue": "2",
+      "pages": "177-192",
+      "doi": "10.1080/00438243.1989.9980100",
+      "chapters_used": [
+        "ch05"
+      ]
+    },
+    {
       "id": "katz-1993",
       "type": "primary_text",
       "authors": [
@@ -432,6 +567,21 @@
       ]
     },
     {
+      "id": "kenoyer-1998",
+      "type": "book",
+      "authors": [
+        "Jonathan Mark Kenoyer"
+      ],
+      "year": 1998,
+      "title": "Ancient Cities of the Indus Valley Civilization",
+      "publisher": "Oxford University Press and American Institute of Pakistan Studies",
+      "place": "Karachi and Oxford",
+      "isbn": "978-0-19-577940-0",
+      "chapters_used": [
+        "ch05"
+      ]
+    },
+    {
       "id": "king-1900",
       "type": "primary_text",
       "authors": [
@@ -460,6 +610,21 @@
       "notes": "Studia et Documenta ad Iura Orientis Antiqui Pertinentia, Vol. 11; critical edition and study of Old Babylonian mīšarum decrees including the Edict of Ammi-ṣaduqa.",
       "chapters_used": [
         "ch04"
+      ]
+    },
+    {
+      "id": "lahiri-2005",
+      "type": "book",
+      "authors": [
+        "Nayanjot Lahiri"
+      ],
+      "year": 2005,
+      "title": "Finding Forgotten Cities: How the Indus Civilization Was Discovered",
+      "publisher": "Permanent Black",
+      "place": "Ranikhet and New Delhi",
+      "isbn": "978-81-7824-159-3",
+      "chapters_used": [
+        "ch05"
       ]
     },
     {
@@ -547,6 +712,23 @@
       ]
     },
     {
+      "id": "leshnik-1968",
+      "type": "article",
+      "authors": [
+        "Lawrence S. Leshnik"
+      ],
+      "year": 1968,
+      "title": "The Harappan 'Port' at Lothal: Another View",
+      "container_title": "American Anthropologist",
+      "volume": "70",
+      "issue": "5",
+      "pages": "911-922",
+      "doi": "10.1525/aa.1968.70.5.02a00070",
+      "chapters_used": [
+        "ch05"
+      ]
+    },
+    {
       "id": "lichtheim-1973",
       "type": "book",
       "authors": [
@@ -579,6 +761,37 @@
       "isbn": "978-1-84553-191-1",
       "chapters_used": [
         "ch01"
+      ]
+    },
+    {
+      "id": "marshall-1931",
+      "type": "book",
+      "editors": [
+        "John Marshall"
+      ],
+      "year": 1931,
+      "title": "Mohenjo-daro and the Indus Civilization: Being an Official Account of Archaeological Excavations at Mohenjo-daro Carried Out by the Government of India between the Years 1922 and 1927",
+      "publisher": "Arthur Probsthain",
+      "place": "London",
+      "notes": "3 vols.",
+      "chapters_used": [
+        "ch05"
+      ]
+    },
+    {
+      "id": "mcintosh-2008",
+      "type": "book",
+      "authors": [
+        "Jane R. McIntosh"
+      ],
+      "year": 2008,
+      "title": "The Ancient Indus Valley: New Perspectives",
+      "publisher": "ABC-CLIO",
+      "place": "Santa Barbara, CA",
+      "isbn": "978-1-57607-907-2",
+      "notes": "Understanding Ancient Civilizations series.",
+      "chapters_used": [
+        "ch05"
       ]
     },
     {
@@ -634,6 +847,21 @@
       ]
     },
     {
+      "id": "parpola-1994",
+      "type": "book",
+      "authors": [
+        "Asko Parpola"
+      ],
+      "year": 1994,
+      "title": "Deciphering the Indus Script",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "978-0-521-43079-1",
+      "chapters_used": [
+        "ch05"
+      ]
+    },
+    {
       "id": "parzinger-boroffka-2003",
       "type": "book",
       "authors": [
@@ -648,6 +876,37 @@
       "notes": "Archäologie in Iran und Turan, Band 5.",
       "chapters_used": [
         "ch03"
+      ]
+    },
+    {
+      "id": "petrie-et-al-2017",
+      "type": "article",
+      "authors": [
+        "Cameron A. Petrie",
+        "Ravindra N. Singh",
+        "Jennifer Bates",
+        "Yama Dixit",
+        "Charly A. I. French",
+        "David A. Hodell",
+        "Penelope J. Jones",
+        "Carla Lancelotti",
+        "Frank Lynam",
+        "Sayantani Neogi",
+        "Arun K. Pandey",
+        "Danika Parikh",
+        "Vikas Pawar",
+        "David I. Redhouse",
+        "Dheerendra P. Singh"
+      ],
+      "year": 2017,
+      "title": "Adaptation to Variable Environments, Resilience to Climate Change: Investigating Land, Water and Settlement in Indus Northwest India",
+      "container_title": "Current Anthropology",
+      "volume": "58",
+      "issue": "1",
+      "pages": "1-30",
+      "doi": "10.1086/690112",
+      "chapters_used": [
+        "ch05"
       ]
     },
     {
@@ -680,7 +939,23 @@
       "chapters_used": [
         "ch01",
         "ch03",
-        "ch04"
+        "ch04",
+        "ch05"
+      ]
+    },
+    {
+      "id": "possehl-2002",
+      "type": "book",
+      "authors": [
+        "Gregory L. Possehl"
+      ],
+      "year": 2002,
+      "title": "The Indus Civilization: A Contemporary Perspective",
+      "publisher": "AltaMira Press",
+      "place": "Walnut Creek, CA",
+      "isbn": "978-0-7591-0172-2",
+      "chapters_used": [
+        "ch05"
       ]
     },
     {
@@ -723,6 +998,28 @@
       "doi": "10.1126/sciadv.abq3766",
       "chapters_used": [
         "ch03"
+      ]
+    },
+    {
+      "id": "rao-et-al-2009",
+      "type": "article",
+      "authors": [
+        "Rajesh P. N. Rao",
+        "Nisha Yadav",
+        "Mayank N. Vahia",
+        "Hrishikesh Joglekar",
+        "Ronojoy Adhikari",
+        "Iravatham Mahadevan"
+      ],
+      "year": 2009,
+      "title": "Entropic Evidence for Linguistic Structure in the Indus Script",
+      "container_title": "Science",
+      "volume": "324",
+      "issue": "5931",
+      "pages": "1165",
+      "doi": "10.1126/science.1170391",
+      "chapters_used": [
+        "ch05"
       ]
     },
     {
@@ -973,7 +1270,8 @@
       "chapters_used": [
         "ch01",
         "ch03",
-        "ch04"
+        "ch04",
+        "ch05"
       ]
     },
     {
@@ -1123,6 +1421,22 @@
       "place": "London and Philadelphia",
       "chapters_used": [
         "ch01"
+      ]
+    },
+    {
+      "id": "wright-2010",
+      "type": "book",
+      "authors": [
+        "Rita P. Wright"
+      ],
+      "year": 2010,
+      "title": "The Ancient Indus: Urbanism, Economy, and Society",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "978-0-521-57652-9",
+      "notes": "Case Studies in Early Societies series.",
+      "chapters_used": [
+        "ch05"
       ]
     },
     {

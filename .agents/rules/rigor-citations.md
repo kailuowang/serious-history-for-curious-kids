@@ -15,5 +15,5 @@ description: Academic grounding, bibliographic tracking, and anti-hallucination 
    - **Energy & Surplus:** Crops, calories, geography, transport limits.
    - **Rules & Statecraft:** Taxes, laws, enforcement, record-keeping.
    - **Markets & Money:** Wages, trade goods, mediums of exchange, bottlenecks.
-   - **Engineering & Material Works:** Materials, geometry/forces, labor organization, concrete primary artifacts.
+   - **Engineering & Material Works:** Materials, key dimensions/forces, labor organization, concrete primary artifacts. *(Record verified specs here for diagram and caption accuracy; prose drafts should pull only the minimum physical details needed to drive the human story.)*
 7. **End-of-Chapter Phrase-Keyed Notes (`research/chXX-citations.json`):** Every chapter must maintain a companion `research/chXX-citations.json` mapping verbatim anchor phrases from `manuscript/chXX-*.md` (plus every `Figure XX.N` diagram) to `bibliography/sources.json` IDs, keeping the main text uncluttered for a 9-year-old reader while maintaining full scholarly traceability.
