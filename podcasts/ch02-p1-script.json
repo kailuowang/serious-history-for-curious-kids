@@ -12,7 +12,6 @@
     "Euphrates": "yoo-FRAY-teez",
     "Tigris": "TY-gris",
     "dusu": "doo-soo",
-    "Anatolia": "an-uh-TOH-lee-uh",
     "Amanus": "uh-MAY-nuhs",
     "Magan": "MAH-gahn",
     "bitumen": "bih-TOO-men",
@@ -28,7 +27,10 @@
     "Sneferu": "SNEH-fuh-roo",
     "Djoser's": "JOH-serz",
     "Djoser": "JOH-ser",
+    "Imhotep's": "im-HOH-teps",
     "Imhotep": "im-HOH-tep",
+    "Djedi's": "JEH-deez",
+    "Djedi": "JEH-dee",
     "Saqqara": "suh-KAH-ruh",
     "Dahshur": "dah-SHOOR",
     "Hierakonpolis": "Hee-eh-rah-KON-poh-lis",
@@ -53,7 +55,37 @@
     "Djehutihotep's": "jeh-HOO-tee-HOH-teps",
     "Djehutihotep": "jeh-HOO-tee-HOH-tep",
     "nomarchs": "NOH-marks",
-    "nomarch": "NOH-mark"
+    "nomarch": "NOH-mark",
+    "Assur's": "AH-shoorz",
+    "Assur": "AH-shoor",
+    "Kanesh's": "kah-NESH-iz",
+    "Kanesh": "kah-NESH",
+    "Kültepe": "KOOL-teh-peh",
+    "Kestel": "KES-tel",
+    "kutānum": "koo-TAH-noom",
+    "Lamassī": "lah-MAH-see",
+    "Tarām-Kūbi's": "Tuh-ROM KOO-beez",
+    "Tarām-Kūbi": "Ta-RAHM KOO-bee",
+    "shekels": "SHEH-kulz",
+    "shekel": "SHEH-kul",
+    "minas": "MEE-nuhz",
+    "mina": "MEE-nuh",
+    "naruqqu": "nah-ROOK-koo",
+    "Amur-Ištar's": "AH-moor ISH-tarz",
+    "Amur-Ištar": "AH-moor ISH-tar",
+    "Erišum": "eh-REE-shoom",
+    "Kārum": "KAH-room",
+    "kārum": "KAH-room",
+    "Hahhum": "HAH-hoom",
+    "pazzurtum": "pah-ZOOR-toom",
+    "Pūšu-kēn's": "POO-shoo KAYNZ",
+    "Pūšu-kēn": "POO-shoo KAYN",
+    "Innaya": "ee-NAH-yuh",
+    "Imdī-ilum's": "im-DEE EE-loomz",
+    "Imdī-ilum": "im-DEE EE-loom",
+    "Hammurabi's": "hah-moo-RAH-beez",
+    "Hammurabi": "hah-moo-RAH-bee",
+    "storeroom": "store room"
   },
   "acts": [
     {
@@ -72,7 +104,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Picture a white stone mountain rising into the sky at Giza: King Khufu's Great Pyramid. It climbed four hundred and eighty-one feet high in a single reign of roughly twenty to twenty-seven years."
+          "text": "Picture a white stone mountain rising into the sky at Giza, King Khufu's Great Pyramid. It climbed four hundred and eighty-one feet high in a single reign of roughly twenty to twenty-seven years."
         },
         {
           "speaker": "Sam",
@@ -80,11 +112,11 @@
         },
         {
           "speaker": "Amy",
-          "text": "Archaeologists estimate two point three million limestone blocks, averaging two and a half tons each, roughly a full-size pickup truck. [short pause] Deep inside, builders roofed the burial chamber with red granite beams weighing twenty-five to eighty tons apiece, floated downriver from over five hundred miles away with no iron tools and no heavy wheeled carts."
+          "text": "Archaeologists estimate two point three million limestone blocks, averaging two and a half tons each, roughly a full-size pickup truck. [short pause] Deep inside, builders roofed the burial chamber with huge red granite beams. Each one weighed twenty-five to eighty tons. They floated them downriver from over five hundred miles away, with no iron tools and no heavy wheeled carts."
         },
         {
           "speaker": "Sam",
-          "text": "Back in southern Mesopotamia, every walled city-state guarded its own stretch of river. Merchants could pay to trade cloth across borders, but if a king tried taxing cattle or floating granite barges five hundred miles past rival docks, he'd hit heavy tolls or spark a war. Why didn't Egypt split up the same way?"
+          "text": "Back in southern Mesopotamia, every walled city-state guarded its own stretch of river. Merchants could pay to trade cloth across borders. Still, if a king tried taxing cattle or floating granite barges five hundred miles past rival docks, he'd hit heavy tolls or spark a war. Why didn't Egypt split up the same way?"
         },
         {
           "speaker": "Amy",
@@ -112,7 +144,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Dry desert. Through southern Egypt, called Upper Egypt because it sits upstream, green farmland forms a narrow ribbon only five to ten miles wide. North of modern Cairo, the river fans into the triangular Nile Delta, called Lower Egypt, covering nearly ten thousand square miles."
+          "text": "Dry desert. Southern Egypt is called Upper Egypt because it sits upstream, and its green farmland forms a narrow ribbon only five to ten miles wide. North of modern Cairo, the river fans out into the triangular Nile Delta, called Lower Egypt. That Delta covers nearly ten thousand square miles."
         },
         {
           "speaker": "Sam",
@@ -120,7 +152,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "That's where the Nile worked like a natural two-way highway. Picture an airport moving walkway carrying heavy suitcases north for free, while a steady wind blows south so you can open a sail and glide back upstream. The Nile's current carried heavy barges north toward the sea with almost no rowing. Meanwhile, prevailing winds off the Mediterranean blew south, pushing sailboats right back upriver against the flow."
+          "text": "That's where the Nile worked like a natural two-way highway. Picture an airport moving walkway carrying heavy suitcases north for free. At the same time, a steady wind blows south, so you can open a sail and glide back upstream. The Nile's current carried heavy barges north toward the sea with almost no rowing. Meanwhile, prevailing winds off the Mediterranean blew south, pushing sailboats right back upriver against the flow."
         },
         {
           "speaker": "Sam",
@@ -128,7 +160,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Right. Rivers don't unite people on their own, though. Over centuries before roughly thirty-one hundred BCE, about five hundred years before Khufu, southern rulers joined Upper and Lower Egypt through trade, alliances, royal marriages, and war. They built a new royal capital at Memphis right where the narrow valley meets the wide Delta, like a single toll gate watching and taxing every passing boat."
+          "text": "Right. Rivers don't unite people on their own, though. Over centuries before roughly thirty-one hundred BCE, about five hundred years before Khufu, southern rulers slowly joined Upper and Lower Egypt. They did it through trade, alliances, royal marriages, and war. They built a new royal capital at Memphis right where the narrow valley meets the wide Delta. It worked like a single toll gate watching and taxing every passing boat."
         },
         {
           "speaker": "Sam",
@@ -136,7 +168,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "We do, the Narmer Palette, from around thirty-one hundred BCE. It's a two-foot dark green siltstone slab from the falcon temple at Hierakonpolis, shaped like an eye-paint grinding stone. On one side, King Narmer wears Upper Egypt's White Crown and raises a stone club over a kneeling foe, while the falcon god Horus perches on Delta reeds. Flip it over, and he marches in Lower Egypt's Red Crown, with two mythical long-necked beasts twisting their necks together."
+          "text": "We do, the Narmer Palette, from around thirty-one hundred BCE. It's a two-foot dark green siltstone slab from the falcon temple at Hierakonpolis, shaped like an eye-paint grinding stone. On one side, King Narmer wears Upper Egypt's White Crown and raises a stone club over a kneeling foe. Right beside him, the falcon god Horus perches on Delta reeds. Flip it over, and he marches in Lower Egypt's Red Crown, with two mythical long-necked beasts twisting their necks together."
         },
         {
           "speaker": "Sam",
@@ -144,7 +176,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Not quite. Historians point out that the Narmer Palette is a royal statement of kingship, not a snapshot of one overnight war. Still, by around three thousand BCE, one government set rules, collected taxes, and ran shared projects across the whole valley. Historians call that a centralized state, one government commanding rules and taxes across an entire region instead of one independent city."
+          "text": "Not quite. Historians point out that the Narmer Palette is a royal statement of kingship, not a snapshot of one overnight war. Still, by around three thousand BCE, one government set rules, collected taxes, and ran shared projects across the whole valley. That's a centralized state. Instead of one independent city, one government commands rules and taxes across an entire region."
         },
         {
           "speaker": "Sam",
@@ -184,7 +216,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "[thoughtfully] Exactly. Historians call that shared trust legitimacy, when people accept a ruler's authority as right and proper rather than obeying only out of fear. Along the Nile, religious legitimacy held distant river towns together."
+          "text": "[thoughtfully] Exactly. That shared trust is legitimacy. People accept a ruler's authority as right and proper, not just because they're afraid. Along the Nile, religious legitimacy held distant river towns together."
         },
         {
           "speaker": "Sam",
@@ -240,7 +272,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "That rumor goes back more than two thousand years. In the fifth century BCE, roughly two thousand years after Khufu, the Greek historian Herodotus repeated a claim that a hundred thousand forced men labored on the Great Pyramid. Later movies ran with that story."
+          "text": "That rumor goes back more than two thousand years. In the fifth century BCE, roughly two thousand years after Khufu, the Greek historian Herodotus visited Egypt. He repeated a claim that a hundred thousand forced men labored on the Great Pyramid. Later movies ran with that story."
         },
         {
           "speaker": "Sam",
@@ -248,7 +280,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "That myth fell apart. Since nineteen eighty-eight, excavators have uncovered a planned workers' town just south of Giza called Heit el-Ghurab, meaning Wall of the Crow. One honest detail up front: most of this buried town dates to the decades right after Khufu, when his son Khafre and grandson Menkaure built their pyramids next door. Even so, it shows us clearly how Giza's building machine ran."
+          "text": "That myth fell apart. Since nineteen eighty-eight, excavators have uncovered a planned workers' town just south of Giza called Heit el-Ghurab, meaning Wall of the Crow. One honest detail up front, though. Most of this buried town dates to the decades right after Khufu, when his son Khafre and grandson Menkaure built their pyramids next door. Even so, it shows us clearly how Giza's building machine ran."
         },
         {
           "speaker": "Sam",
@@ -256,7 +288,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Past a guarded mudbrick gatehouse, broad paved streets run seventeen feet wide. The planned settlement spans more than seventeen acres, roughly seven big city blocks over three hundred feet on each side. Inside sits a royal headquarters with five sunken grain silos, right beside four huge blocks of long pillared sleeping halls, like barracks, for rotating crews."
+          "text": "Past a guarded mudbrick gatehouse, broad paved streets run seventeen feet wide. The planned settlement spans more than seventeen acres, roughly seven big city blocks over three hundred feet on each side. Inside, you find a royal headquarters with five sunken grain silos. Right next to it, there are four huge blocks of long pillared sleeping halls, like barracks for rotating crews."
         },
         {
           "speaker": "Sam",
@@ -264,7 +296,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Not even close. Based on these buildings and the stonework itself, archaeologists estimate roughly twenty thousand to twenty-five thousand people worked at peak on Khufu's Great Pyramid, and around ten thousand on Menkaure's smaller pyramid nearby."
+          "text": "Not even close. Archaeologists looked at these buildings and the stonework itself to make a realistic count. They estimate roughly twenty thousand to twenty-five thousand people worked at peak on Khufu's Great Pyramid, and around ten thousand on Menkaure's smaller pyramid nearby."
         },
         {
           "speaker": "Sam",
@@ -272,7 +304,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Follow your nose down those buried streets, and you hit industrial bakeries. Excavators uncovered dozens of mudbrick rooms packed with ash pits and thousands of broken clay bread molds called bedja. Picture a giant school-cafeteria pan line, except bakers filled tall, bell-shaped clay pots with emmer wheat dough to turn out standardized loaves by the thousands, right beside busy beer breweries."
+          "text": "Follow your nose down those buried streets, and you hit industrial bakeries. Excavators uncovered dozens of mudbrick rooms packed with ash pits and thousands of broken clay bread molds called bedja. Picture a giant school-cafeteria pan line. Bakers filled tall, bell-shaped clay pots with emmer wheat dough to turn out standardized loaves by the thousands, right beside busy beer breweries."
         },
         {
           "speaker": "Sam",
@@ -304,7 +336,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "At Kom el-Hisn, village trash heaps were strangely missing prime young male cattle bones, leaving mostly pigs and older female cows kept for breeding and milk. [soft laugh] Down south, Giza's kitchen trash held the missing half of the puzzle: huge piles of prime young male cattle, mostly one to two years old, plus sheep and goats shipped from the Delta."
+          "text": "At Kom el-Hisn, village trash heaps were strangely missing prime young male cattle bones. They left mostly pigs and older female cows kept for breeding and milk. [soft laugh] Down south, Giza's kitchen trash held the missing half of the puzzle. It was packed with huge piles of prime young male cattle, mostly one to two years old, plus sheep and goats shipped from the Delta."
         },
         {
           "speaker": "Sam",
@@ -320,7 +352,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "We do, because excavators led by Zahi Hawass uncovered workers' cemeteries right beside the royal pyramids. Ordinary laborers and gang bosses, including an overseer named Idu, rested in mudbrick tombs buried with beer jars and food offerings. Their skeletons tell an honest story: worn joints, arthritis, and compressed lower spines from heavy lifting, right alongside broken arms and legs that had been professionally set and fully healed."
+          "text": "We do, because excavators led by Zahi Hawass uncovered workers' cemeteries right beside the royal pyramids. Ordinary laborers and gang bosses, including an overseer named Idu, were buried in mudbrick tombs with beer jars and food offerings. Their skeletons tell an honest story. You see worn joints, arthritis, and compressed lower spines from heavy lifting. Right alongside that, you see broken arms and legs that were professionally set and fully healed."
         },
         {
           "speaker": "Sam",
@@ -332,11 +364,11 @@
         },
         {
           "speaker": "Sam",
-          "text": "The crown pulls grain, cattle, and seasonal labor from all over Egypt, then turns around and hands it right back out as beef, bread, barracks, and bone-setting care."
+          "text": "So the crown pulls grain, cattle, and seasonal labor from all over Egypt. Then it turns around and hands them right back out as beef, bread, barracks, and bone-setting care."
         },
         {
           "speaker": "Amy",
-          "text": "Exactly. Historians call that system redistribution, collecting crops, livestock, and labor taxes from across a region and handing them back out as rations, housing, tools, and care for shared projects."
+          "text": "Exactly. Historians call that system redistribution. The central authority collects crops, livestock, and labor taxes from across a region. Then it hands them back out as rations, housing, tools, and care for shared projects."
         }
       ]
     },
@@ -348,7 +380,7 @@
       "turns": [
         {
           "speaker": "Sam",
-          "text": "Step back and look at how those pieces fit together along the Nile. One narrow river highway helped unite a centralized state. Shared belief in Horus and Ma'at gave kings legitimacy. The summer flood opened a labor window without starving the harvest, and coinless redistribution turned Delta cattle and grain into beef, bread, barracks, and medical care at Giza."
+          "text": "Step back and look at how those pieces fit together along the Nile. One narrow river highway helped unite a centralized state. Shared belief in Horus and Ma'at gave kings legitimacy. The summer flood opened a labor window without starving the harvest. Then coinless redistribution turned Delta cattle and grain into beef, bread, barracks, and medical care at Giza."
         },
         {
           "speaker": "Amy",
@@ -360,7 +392,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Exactly. In Part Two, we'll see how Egypt organized those crowds into rival work teams, skipped Mesopotamia's heavy clay tablets to use rollable papyrus river logs, and cracked the stone physics of cutting, dragging, and stacking two point three million blocks with soft copper tools."
+          "text": "Exactly. In Part Two, we'll see how Egypt organized those crowds into rival work teams and swapped Mesopotamia's heavy clay tablets for rollable papyrus river logs. We'll also crack the stone physics of cutting, dragging, and stacking two point three million blocks with soft copper tools."
         },
         {
           "speaker": "Sam",

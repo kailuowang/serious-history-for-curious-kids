@@ -110,7 +110,7 @@ def build_31_prompt(
         "performance notes, and context are direction only. Do NOT speak them.\n"
         "Speak ONLY the lines under #### TRANSCRIPT.\n\n"
         "# AUDIO PROFILE: Amy and Sam\n"
-        "## Two curious, chill AI podcast co-hosts unpacking human history\n\n"
+        "## Two curious, chill podcast co-hosts unpacking human history\n\n"
         "## SCENE: Cozy podcast studio\n"
         f"{scene_context.strip()}\n\n"
         "### PERFORMANCE\n"
@@ -118,7 +118,7 @@ def build_31_prompt(
         "Pace: Natural, conversational, unhurried back-and-forth with crisp timing on dry jokes and thoughtful beats after big clues.\n"
         "Accent: Natural American English.\n\n"
         "### CONTEXT\n"
-        "Amy and Sam are two candid, sharp AIs hosting a history-and-engineering mystery podcast for curious listeners. "
+        "Amy and Sam are two candid, sharp hosts running a history mystery podcast for curious listeners. "
         "They talk like relaxed intellectual peers, never cheesy or lecturing.\n\n"
         "#### TRANSCRIPT\n"
         + "\n".join(transcript_lines)

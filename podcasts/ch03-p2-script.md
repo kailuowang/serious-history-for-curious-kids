@@ -25,7 +25,7 @@
 
 **Sam:** And in Kanesh, that receipt was clay.
 
-**Amy:** Right, the same sealed clay envelopes earlier Mesopotamian cities invented. Scribes wrote the amount owed, due date, and names of the witnesses on wet clay. Then they wrapped it inside a thin clay shell stamped with cylinder seals, so nobody could alter a number without smashing it open. Letting someone take goods or silver today on a formal promise to pay later is called credit.
+**Amy:** Right, the same sealed clay envelopes earlier Mesopotamian cities invented. Scribes wrote the amount owed, due date, and names of the witnesses on wet clay. Then they wrapped it inside a thin clay shell stamped with cylinder seals, so nobody could alter a number without smashing it open. That's credit, letting someone take goods or silver today on a formal promise to pay later.
 
 **Sam:** That unfreezes the warehouse. Smiths get tin right away, retailers hit the road, and trade keeps moving.
 
@@ -43,11 +43,11 @@
 
 **Sam:** If clay can't chase anyone down, how did Assur police its own agents six hundred fifty miles away on foreign land?
 
-**Amy:** Look at Assur's politics back home, nothing like a single god-king ruling Egypt from the top down. Citizens declared the city god Assur was the true king. Even a major human ruler like Erišum the First, early in this boom around nineteen seventy-four to nineteen thirty-five BCE, held only the modest title of steward or overseer.
+**Amy:** Look at Assur's politics back home, nothing like a single god-king ruling Egypt from the top down. Citizens declared the city god Assur was the true king. Take Erišum the First, a major human ruler early in this boom, around nineteen seventy-four to nineteen thirty-five BCE. Even he held only the modest title of steward or overseer.
 
 **Sam:** If the human ruler was just a steward, who ran the city?
 
-**Amy:** A City Assembly of citizens and elders decided major verdicts and trade rules, and City Hall carried them out. Every year, Assur picked the head of City Hall by drawing names at random, like pulling one leading family's name from a bowl [soft laugh] so nobody could hog the chair. That official gave his name to the year, letting distant traders share one calendar for partnerships and loans.
+**Amy:** A City Assembly of citizens and elders decided major verdicts and trade rules, and City Hall carried them out. Every year, Assur picked the head of City Hall by drawing names at random. It was like pulling one leading family's name from a bowl [soft laugh] so nobody could hog the chair. That official gave his name to the year, letting distant traders share one calendar for partnerships and loans.
 
 **Sam:** Okay, that explains Assur. How did they bring those rules into Kanesh?
 
@@ -55,7 +55,7 @@
 
 **Sam:** Hold on. Why would Kanesh's local king let foreigners run their own assembly and court outside his walls?
 
-**Amy:** Picture a big weekend sports venue renting one hall to a visiting chess league with its own rulebook and referees. The owner collects steady fees and stays out of chess arguments. Same in Kanesh. Merchants would not risk fortunes far from home without familiar laws, and self-policing kept tin and tariff income flowing to the palace.
+**Amy:** Picture a big weekend sports venue renting one hall to a visiting chess league with its own rulebook and referees. The owner collects steady fees and stays out of chess arguments. Same in Kanesh. Merchants wouldn't risk fortunes far from home without familiar laws, and self-policing kept tin and trade-tax income flowing to the palace.
 
 **Sam:** So if an agent denied a debt, what happened?
 
@@ -73,7 +73,7 @@
 
 **Sam:** Stealing one load would cut off his tax income and starve his own bronzesmiths of tin.
 
-**Amy:** Exactly. So incoming caravans marched straight to the palace gate for inspection. The palace took five percent on wool cloth, one cloth in twenty, and two minas out of each sixty-five-mina tin pack, roughly three percent, with one mina weighing just over a pound. A border tax like that, charged by a local ruler on foreign goods entering their territory, is called a tariff.
+**Amy:** Exactly. So incoming caravans marched straight to the palace gate for inspection. The palace took five percent on wool cloth, one cloth in twenty. On tin, it took two minas out of each sixty-five-mina pack, roughly three percent, with one mina weighing just over a pound. We call a border tax like that a tariff, when a local ruler taxes foreign goods entering their territory.
 
 **Sam:** Did the palace claim anything beyond that border cut?
 
@@ -85,7 +85,7 @@
 
 **Sam:** [thoughtfully] Wait, the king repaid merchants if bandits escaped? What if a trader was killed?
 
-**Amy:** The ruler swore to hand over the real killer, never substituting an innocent bystander, and pay heavy blood money to the victim's family. Two clay tablets dug up at Kanesh preserve those sworn deals with rulers of Kanesh and neighboring Hahhum. A formal sworn agreement between two separate cities or rulers setting shared border rules is called a treaty.
+**Amy:** The ruler swore to hand over the real killer, never substituting an innocent bystander, and pay heavy blood money to the victim's family. Two clay tablets dug up at Kanesh preserve those sworn deals with rulers of Kanesh and neighboring Hahhum. That's a treaty, a formal sworn agreement between two separate cities or rulers setting shared border rules.
 
 **Sam:** So Assur and local rulers locked road safety, payback, and murder rules straight into a sworn treaty.
 
@@ -107,7 +107,7 @@
 
 **Sam:** If treaties allowed kings to arrest rule-breakers, did anyone get caught?
 
-**Amy:** Even Pūšu-kēn, one of the wealthiest Assyrian merchants in Kanesh, got caught smuggling. [soft laugh] Even rich merchants hated paying that five percent. Guards threw him into a local palace prison until fines were paid, and repeated smuggling threatened the road treaties for every honest trader.
+**Amy:** Even Pūšu-kēn got caught smuggling, and he was one of the wealthiest Assyrian merchants in Kanesh. [soft laugh] Even rich merchants hated paying that five percent. Guards threw him into a local palace prison until fines were paid, and repeated smuggling threatened the road treaties for every honest trader.
 
 **Sam:** Chasing bigger profits pushed rich merchants to risk prison and threaten everyone's road deals.
 
@@ -117,9 +117,9 @@
 
 **Amy:** Not quietly. Unlike royal monuments about kings, Kanesh's clay letters let women inside merchant homes speak up. During a food shortage in Assur, Tarām-Kūbi wrote to her husband Innaya, "Since your departure, a terrible famine took over the city of Assur, and you had not thought to leave even a liter of barley."
 
-**Sam:** [soft laugh] She did not hold back at all. Did other relatives push back on the chase for silver?
+**Sam:** [soft laugh] She didn't hold back at all. Did other relatives push back on the chase for silver?
 
-**Amy:** Yes. Tarām-Kūbi and her sister wrote to their brother Imdī-ilum in Kanesh, passing on a warning from diviners who read signs and messages from the gods. They told him, "The god Assur keeps on warning you. You love money so much that you despise your own life."
+**Amy:** Yes. Tarām-Kūbi and her sister wrote to their brother Imdī-ilum in Kanesh. They passed on a warning from diviners, who read signs and messages from the gods. They told him, "The god Assur keeps on warning you. You love money so much that you despise your own life."
 
 **Sam:** Even his own sisters warned him he loved silver too much. That took a real toll at home.
 
@@ -127,11 +127,11 @@
 
 **Sam:** Why would any farming family sign a sixty percent loan?
 
-**Amy:** After a poor harvest or hard winter, a family often had no choice. They had to borrow grain or silver right away to eat and buy spring seed, or lose everything. Miss repayment after another bad harvest, and unpaid interest piled onto old interest like a wet snowball rolling downhill.
+**Amy:** After a poor harvest or hard winter, a family often had no choice. They had to borrow grain or silver right away to eat and buy spring seed, or lose everything. If they missed repayment after another bad harvest, unpaid interest piled onto old interest like a wet snowball rolling downhill.
 
 **Sam:** [sighs] Could a struggling household ever climb out of a snowball like that?
 
-**Amy:** Often they lost land or handed over relatives as debt-servants. Occasionally a local king stepped in with a royal order canceling crushing debts and freeing debt-servants so ruined farmers would not abandon the fields.
+**Amy:** Often they lost land or handed over relatives as debt-servants. Occasionally a local king stepped in with a royal order canceling crushing debts and freeing debt-servants, so ruined farmers wouldn't abandon the fields.
 
 **Sam:** Smugglers, strained families, and snowballing debt traps. That's a heavy load on one network.
 
@@ -149,7 +149,7 @@
 
 **Sam:** So the fire that ended Kanesh's boom actually preserved the whole story.
 
-**Amy:** Exactly. Without ruling an empire or owning a tin mine, Assur moved eighty to one hundred tons of tin and roughly one hundred thousand wool cloths across borders. Merchants did it with markets, partnerships, sealed credit, interest, tariffs, and sworn treaties, a regional toolkit that held up for over a century despite real flaws.
+**Amy:** Exactly. Assur never ruled an empire or owned a tin mine. Still, it moved eighty to one hundred tons of tin and roughly one hundred thousand wool cloths across borders. Merchants did it with markets, partnerships, sealed credit, interest, tariffs, and sworn treaties, a regional toolkit that held up for over a century despite real flaws.
 
 **Sam:** Still, those trapped borrowers leave one big question hanging. Local kings only stepped in to cancel debts once in a while. Who steps in when deals go wrong across a whole countryside?
 

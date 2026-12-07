@@ -12,7 +12,6 @@
     "Euphrates": "yoo-FRAY-teez",
     "Tigris": "TY-gris",
     "dusu": "doo-soo",
-    "Anatolia": "an-uh-TOH-lee-uh",
     "Amanus": "uh-MAY-nuhs",
     "Magan": "MAH-gahn",
     "bitumen": "bih-TOO-men",
@@ -28,7 +27,10 @@
     "Sneferu": "SNEH-fuh-roo",
     "Djoser's": "JOH-serz",
     "Djoser": "JOH-ser",
+    "Imhotep's": "im-HOH-teps",
     "Imhotep": "im-HOH-tep",
+    "Djedi's": "JEH-deez",
+    "Djedi": "JEH-dee",
     "Saqqara": "suh-KAH-ruh",
     "Dahshur": "dah-SHOOR",
     "Hierakonpolis": "Hee-eh-rah-KON-poh-lis",
@@ -53,7 +55,37 @@
     "Djehutihotep's": "jeh-HOO-tee-HOH-teps",
     "Djehutihotep": "jeh-HOO-tee-HOH-tep",
     "nomarchs": "NOH-marks",
-    "nomarch": "NOH-mark"
+    "nomarch": "NOH-mark",
+    "Assur's": "AH-shoorz",
+    "Assur": "AH-shoor",
+    "Kanesh's": "kah-NESH-iz",
+    "Kanesh": "kah-NESH",
+    "Kültepe": "KOOL-teh-peh",
+    "Kestel": "KES-tel",
+    "kutānum": "koo-TAH-noom",
+    "Lamassī": "lah-MAH-see",
+    "Tarām-Kūbi's": "Tuh-ROM KOO-beez",
+    "Tarām-Kūbi": "Ta-RAHM KOO-bee",
+    "shekels": "SHEH-kulz",
+    "shekel": "SHEH-kul",
+    "minas": "MEE-nuhz",
+    "mina": "MEE-nuh",
+    "naruqqu": "nah-ROOK-koo",
+    "Amur-Ištar's": "AH-moor ISH-tarz",
+    "Amur-Ištar": "AH-moor ISH-tar",
+    "Erišum": "eh-REE-shoom",
+    "Kārum": "KAH-room",
+    "kārum": "KAH-room",
+    "Hahhum": "HAH-hoom",
+    "pazzurtum": "pah-ZOOR-toom",
+    "Pūšu-kēn's": "POO-shoo KAYNZ",
+    "Pūšu-kēn": "POO-shoo KAYN",
+    "Innaya": "ee-NAH-yuh",
+    "Imdī-ilum's": "im-DEE EE-loomz",
+    "Imdī-ilum": "im-DEE EE-loom",
+    "Hammurabi's": "hah-moo-RAH-beez",
+    "Hammurabi": "hah-moo-RAH-bee",
+    "storeroom": "store room"
   },
   "acts": [
     {
@@ -68,7 +100,7 @@
         },
         {
           "speaker": "Sam",
-          "text": "[warmly] And I'm Sam. On this show, we pop the hood on history and look at the gears underneath—not memorizing dates or royal legends, just how ordinary people solved stubborn survival problems."
+          "text": "[warmly] And I'm Sam. On this show, we pop the hood on history and look at how it actually worked. Not just memorizing dates, but the rules, real puzzles, and remarkable stories behind how human societies ran."
         },
         {
           "speaker": "Amy",
@@ -104,7 +136,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Really dry. South of modern Baghdad, the plain gets less than a hundred and fifty millimeters of rain in a whole year, just four to six inches. Barley needs at least two hundred to two hundred and fifty millimeters to grow on rain alone. Toss seeds on that dry dirt and they simply die."
+          "text": "Really dry. South of modern Baghdad, the plain gets less than a hundred and fifty millimeters of rain all year. That's only four to six inches. Barley needs at least two hundred to two hundred and fifty millimeters to grow on rain alone. Toss seeds on that dry dirt and they simply die."
         },
         {
           "speaker": "Sam",
@@ -112,7 +144,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "You'd think so, especially if you picture Egypt's Nile flooding gently right before planting season. Here, the Tigris and the Euphrates did almost the exact opposite. [short pause] Up north in the mountains of Anatolia, winter snow melts fast every spring, sending violent brown floodwaters crashing down both rivers in April and May."
+          "text": "You'd think so, especially if you picture Egypt's Nile flooding gently right before planting season. Here, the Tigris and the Euphrates did almost the exact opposite. [short pause] Up north in the mountains of Anatolia, winter snow melts fast every spring. That sends violent brown floodwaters crashing down both rivers in April and May."
         },
         {
           "speaker": "Sam",
@@ -136,7 +168,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "It did. Picture a garden hose running along the top of a raised flowerbed above a lower lawn. If you poke a notch in that dirt rim and fit a little sliding gate inside to open and shut the flow, gravity pulls water downhill across the grass for free. Farmers did the exact same thing. They cut gates through the raised banks into feeder canals, stacked high earth dikes to block spring floods, and dug low basins to store extra water for autumn planting. It kept the barley from drowning or drying out, though it took an unbelievable amount of digging in heavy mud."
+          "text": "It did. Picture a garden hose running along the top of a raised flowerbed above a lower lawn. Poke a notch in that dirt rim and slide a little gate inside to open and shut the flow. Gravity pulls water downhill across the grass for free. Farmers did the exact same thing. They cut gates through the raised banks into feeder canals and stacked high earth dikes to block spring floods. They also dug low basins to store extra water for autumn planting. It kept the barley from drowning or drying out, though it took an unbelievable amount of digging in heavy mud."
         }
       ]
     },
@@ -168,7 +200,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Exactly. Imagine your backyard garden suddenly growing enough food not just for your own dinner table, but for your next-door neighbor who weaves cloth, the neighbor across the street who hammers tools, and the builder down the block. Now those neighbors never have to touch a plow. That extra food beyond what farming families eat themselves is a surplus."
+          "text": "Exactly. Imagine your backyard garden suddenly growing way more food than your family needs. Now it feeds your next-door neighbor who weaves cloth, the neighbor across the street who hammers tools, and the builder down the block. None of them ever have to touch a plow. That extra food beyond what farming families eat themselves is a surplus."
         },
         {
           "speaker": "Sam",
@@ -176,7 +208,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Right. There's just one huge catch baked into how they grew that surplus. One family can dig a tiny garden ditch to its own barley patch. One family cannot build a flood dike against the Euphrates or dig a long main canal across the plain."
+          "text": "Right. There's just one huge catch baked into how they grew that surplus. One family can dig a tiny garden ditch to its own barley patch. One family can't build a flood dike against the Euphrates or dig a long main canal across the plain."
         },
         {
           "speaker": "Sam",
@@ -232,7 +264,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "That brings in idea number two. Later records describe town assemblies of elders and free citizens gathering to make big decisions. When an emergency hit, like a violent flood or a border fight over land and water, an assembly could pick a temporary commander called a lugal, which literally means big man."
+          "text": "That brings in idea number two. Later records describe town assemblies of elders and free citizens gathering to make big decisions. When an emergency hit, like a violent flood or a border fight over land and water, an assembly could pick a temporary commander. They called him a lugal, which literally means big man."
         },
         {
           "speaker": "Sam",
@@ -240,7 +272,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Historians think some crisis commanders kept that seat for good, turning emergency leadership into permanent kingship beside the temple. And that leads to idea three: plain leverage over food and guards. Whoever controlled the grain storehouses, the canal gates, and armed guards could reward helpers with food and punish anyone who broke the rules."
+          "text": "Historians think some crisis commanders kept that seat for good. That's how temporary leaders became permanent kings right beside the temple. And that leads to idea three, which is plain leverage over food and guards. Whoever controlled the grain storehouses, the canal gates, and armed guards could reward helpers with food and punish anyone who broke the rules."
         },
         {
           "speaker": "Sam",
@@ -248,7 +280,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Put those pieces together and you're looking at early city politics. It's how a huge crowd of strangers who aren't one family works out who sets shared rules, how to divide scarce water and grain, and how to make sure people actually follow through."
+          "text": "Put those pieces together and you're looking at early city politics. It's how a huge crowd of strangers who aren't one family works out who sets shared rules. They also have to divide scarce water and grain, and make sure people actually follow through."
         },
         {
           "speaker": "Sam",
@@ -272,7 +304,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "City leaders collected the two things everyone actually had: time and grain. Free families owed seasonal work shifts, known later as dusu. That usually meant fifteen to thirty days a year dredging silt from canals, patching flood dikes, harvesting temple fields, or molding mudbricks."
+          "text": "City leaders collected the two things everyone actually had, time and grain. Free families owed seasonal work shifts, known later as dusu. That usually meant fifteen to thirty days a year dredging silt from canals, patching flood dikes, harvesting temple fields, or molding mudbricks."
         },
         {
           "speaker": "Sam",
@@ -288,7 +320,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Thousands of plain clay bowls lying in the dirt. Around Uruk's temples and canals, archaeologists dig up huge piles of rough, wide-rimmed bowls from over five thousand years ago. Each bowl holds nearly a liter, about four kitchen measuring cups. People used them and tossed them in huge piles, almost like ancient throwaway takeout containers."
+          "text": "Thousands of plain clay bowls lying in the dirt. Around Uruk's temples and canals, archaeologists dig up huge piles of rough, wide-rimmed bowls from over five thousand years ago. Each bowl holds nearly a liter, about four kitchen measuring cups. People used them and tossed them aside in heaps, almost like ancient throwaway takeout containers."
         },
         {
           "speaker": "Sam",
@@ -296,7 +328,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "That's actually a real detective debate. Because the clay has no writing, archaeologist Hans Nissen thinks they were standardized ration scoops for handing out daily barley or porridge. Another scholar, Daniel Potts, argues workers used those same bowls as clay molds to bake standard loaves of bread—which big bakeries could still hand out as daily rations. Either way, they point to organized, mass-produced food for work crews."
+          "text": "That's actually a real detective debate. Because the clay has no writing, archaeologist Hans Nissen thinks they were standardized ration scoops for handing out daily barley or porridge. Another scholar, Daniel Potts, argues workers used those same bowls as clay molds to bake standard loaves of bread. Big bakeries could still hand those loaves out as daily rations. Either way, they point to organized, mass-produced food for work crews."
         },
         {
           "speaker": "Sam",
@@ -304,7 +336,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "They did, once writing takes off. Let's jump ahead about a thousand years, to around four thousand years ago, in the city of Ur. Clay tablets there spell out fixed monthly barley pay called še-ba. An adult man got sixty sila a month, which is roughly sixty liters."
+          "text": "They did, once writing took off. Let's jump ahead about a thousand years, to around four thousand years ago, in the city of Ur. Clay tablets there spell out fixed monthly barley pay called še-ba. An adult man got sixty sila a month, which is roughly sixty liters."
         },
         {
           "speaker": "Sam",
@@ -324,7 +356,7 @@
         },
         {
           "speaker": "Sam",
-          "text": "So families gave the city weeks of canal labor and shares of their harvest, and in return the city kept the dikes standing and fed work crews from public granaries."
+          "text": "So families gave the city weeks of canal labor and shares of their harvest. In return, the city kept the dikes standing and fed work crews from public granaries."
         },
         {
           "speaker": "Amy",
@@ -344,7 +376,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Picture what an early Uruk storekeeper was juggling without a single written record. Thousands of families owing canal work, grain pouring into storehouses after harvest, daily bowls of food going out to work crews, sheep and oil jars coming in and out—all stored inside human heads."
+          "text": "Picture what an early Uruk storekeeper was juggling without a single written record. Thousands of families owed canal work, and grain poured into storehouses after harvest. Daily bowls of food went out to work crews, while sheep and oil jars came in and out. All of it had to live inside human heads."
         },
         {
           "speaker": "Sam",
@@ -360,7 +392,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Exactly. Next time in Part 2, we watch storekeepers invent a memory made of clay, and find out why almost nine out of ten of the world's oldest tablets have zero hero stories on them. We'll also see how a treeless mud plain built rainproof mudbrick mountains—and ran into a slow disaster creeping up through its own dirt."
+          "text": "Exactly. Next time in Part 2, we watch storekeepers invent a memory made of clay. We'll also find out why almost nine out of ten of the world's oldest tablets have zero hero stories on them. Plus, we'll see how a treeless mud plain built rainproof mudbrick mountains, and ran into a slow disaster creeping up through its own dirt."
         },
         {
           "speaker": "Sam",

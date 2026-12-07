@@ -12,7 +12,6 @@
     "Euphrates": "yoo-FRAY-teez",
     "Tigris": "TY-gris",
     "dusu": "doo-soo",
-    "Anatolia": "an-uh-TOH-lee-uh",
     "Amanus": "uh-MAY-nuhs",
     "Magan": "MAH-gahn",
     "bitumen": "bih-TOO-men",
@@ -28,7 +27,10 @@
     "Sneferu": "SNEH-fuh-roo",
     "Djoser's": "JOH-serz",
     "Djoser": "JOH-ser",
+    "Imhotep's": "im-HOH-teps",
     "Imhotep": "im-HOH-tep",
+    "Djedi's": "JEH-deez",
+    "Djedi": "JEH-dee",
     "Saqqara": "suh-KAH-ruh",
     "Dahshur": "dah-SHOOR",
     "Hierakonpolis": "Hee-eh-rah-KON-poh-lis",
@@ -53,7 +55,37 @@
     "Djehutihotep's": "jeh-HOO-tee-HOH-teps",
     "Djehutihotep": "jeh-HOO-tee-HOH-tep",
     "nomarchs": "NOH-marks",
-    "nomarch": "NOH-mark"
+    "nomarch": "NOH-mark",
+    "Assur's": "AH-shoorz",
+    "Assur": "AH-shoor",
+    "Kanesh's": "kah-NESH-iz",
+    "Kanesh": "kah-NESH",
+    "Kültepe": "KOOL-teh-peh",
+    "Kestel": "KES-tel",
+    "kutānum": "koo-TAH-noom",
+    "Lamassī": "lah-MAH-see",
+    "Tarām-Kūbi's": "Tuh-ROM KOO-beez",
+    "Tarām-Kūbi": "Ta-RAHM KOO-bee",
+    "shekels": "SHEH-kulz",
+    "shekel": "SHEH-kul",
+    "minas": "MEE-nuhz",
+    "mina": "MEE-nuh",
+    "naruqqu": "nah-ROOK-koo",
+    "Amur-Ištar's": "AH-moor ISH-tarz",
+    "Amur-Ištar": "AH-moor ISH-tar",
+    "Erišum": "eh-REE-shoom",
+    "Kārum": "KAH-room",
+    "kārum": "KAH-room",
+    "Hahhum": "HAH-hoom",
+    "pazzurtum": "pah-ZOOR-toom",
+    "Pūšu-kēn's": "POO-shoo KAYNZ",
+    "Pūšu-kēn": "POO-shoo KAYN",
+    "Innaya": "ee-NAH-yuh",
+    "Imdī-ilum's": "im-DEE EE-loomz",
+    "Imdī-ilum": "im-DEE EE-loom",
+    "Hammurabi's": "hah-moo-RAH-beez",
+    "Hammurabi": "hah-moo-RAH-bee",
+    "storeroom": "store room"
   },
   "acts": [
     {
@@ -72,7 +104,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "If you're jumping in fresh, we're in southern Iraq, over five thousand years ago, in the early city of Uruk. Last time, we saw how people there tamed wrong-season river floods with gravity canals, grew a huge barley surplus, and worked out early city politics and taxes to keep an estimated forty thousand residents fed."
+          "text": "If you're jumping in fresh, we're in southern Iraq, over five thousand years ago, in the early city of Uruk. Last time, people there tamed wrong-season river floods with gravity canals and grew a huge barley surplus. They also worked out early city politics and taxes to keep an estimated forty thousand residents fed."
         },
         {
           "speaker": "Sam",
@@ -120,7 +152,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Even better. Picture a tiny carved rolling pin moving across wet cookie dough, leaving one continuous picture wrapping all the way around the clay ball. Once it dries hard, nobody can slice it open to sneak a token out without leaving a ruined pattern behind."
+          "text": "Even better. Picture a tiny carved rolling pin moving across wet cookie dough. It leaves one continuous picture wrapped all the way around the clay ball. Once it dries hard, nobody can slice it open to sneak a token out without leaving a ruined pattern behind."
         },
         {
           "speaker": "Sam",
@@ -160,7 +192,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Zero stories, actually. Out of roughly five thousand early Uruk tablets, eighty-five to ninety percent are plain business tallies—barley receipts, beer brewing inputs, sheep herds, land counts, and worker rosters. Stories and royal hymns don't show up until centuries later."
+          "text": "Zero stories, actually. Out of roughly five thousand early Uruk tablets, eighty-five to ninety percent are plain business tallies. They're barley receipts, beer brewing inputs, sheep herds, land counts, and worker rosters. Stories and royal hymns don't show up until centuries later."
         },
         {
           "speaker": "Sam",
@@ -168,7 +200,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Student practice word lists. Scribes-in-training copied standard lists of jobs, tools, trees, and cities. Think of it like a shared school spelling dictionary across towns, so the clay mark for a sheep or a plow meant the exact same thing in every storehouse."
+          "text": "Student practice word lists. Scribes-in-training copied standard lists of jobs, tools, trees, and cities. Think of it like a shared school spelling dictionary across towns. That way, the clay mark for a sheep or a plow meant the exact same thing in every storehouse."
         },
         {
           "speaker": "Sam",
@@ -192,7 +224,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Exactly. Picture a scoreboard that never wipes clean at halftime. When you keep a running written record like that, tracking what came in, what went out, and who owes what across months and years, that's a ledger."
+          "text": "Exactly. Picture a scoreboard that never wipes clean at halftime. You keep a running written record tracking what came in, what went out, and who owes what across months and years. That's a ledger."
         },
         {
           "speaker": "Sam",
@@ -232,7 +264,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "It can. Inside a core of millions of sun-dried mudbricks, builders laid woven reed mats and reed cables every few rows, like sturdy belts around a giant stack of blocks. Those layers soaked up dampness and kept the middle from sliding apart."
+          "text": "It can. Builders started with a core of millions of sun-dried mudbricks. Every few rows, they laid down woven reed mats and reed cables, like sturdy belts around a giant stack of blocks. Those layers soaked up dampness and kept the middle from sliding apart."
         },
         {
           "speaker": "Sam",
@@ -240,7 +272,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "That's why they gave it a tough raincoat of kiln-baked brick set in waterproof tar called bitumen. At the city of Ur, that outer shell was nearly two and a half meters thick—wider than a tall adult lying head to toe. Crews also pierced narrow weep-holes through the skin, like drain holes in a flowerpot, so trapped rainwater dripped out instead of softening the mud inside."
+          "text": "That's why they gave it a tough raincoat of kiln-baked brick set in waterproof tar called bitumen. At the city of Ur, that outer shell was nearly two and a half meters thick. That's wider than a tall adult lying head to toe. Crews also pierced narrow weep-holes through the skin, like drain holes in a flowerpot. Trapped rainwater dripped out instead of softening the mud inside."
         },
         {
           "speaker": "Sam",
@@ -256,7 +288,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "It did. Not long after Ur-Nammu, around four thousand years ago, all that trade meant strangers were making deals every day in cities like Ur and Babylon. Private grain loans, cloth orders, even hiring someone to cover your mandatory canal shift, called dusu. That brought a tricky trust problem. What stopped someone from altering a clay tablet or claiming a deal said five jars instead of fifty?"
+          "text": "It did. Not long after Ur-Nammu, around four thousand years ago, all that trade meant strangers were making deals every day in Ur and Babylon. Private grain loans, cloth orders, even hiring someone to cover your mandatory canal shift, called dusu. That brought a tricky trust problem. What stopped someone from altering a clay tablet or claiming a deal said five jars instead of fifty?"
         }
       ]
     },
@@ -280,7 +312,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Next, the scribe wrapped a thin fresh sheet of damp clay completely around that dried tablet, almost like wrapping a pie crust all the way around a filling. [warmly] Now the original tablet is sealed safely out of sight inside."
+          "text": "Next, the scribe wrapped a thin fresh sheet of damp clay completely around that dried tablet. Picture wrapping a pie crust all the way around a filling. [warmly] Now the original tablet is sealed safely out of sight inside."
         },
         {
           "speaker": "Sam",
@@ -300,11 +332,11 @@
         },
         {
           "speaker": "Sam",
-          "text": "You just cannot cheat the inside without breaking the shell first."
+          "text": "You just can't cheat the inside without breaking the shell first."
         },
         {
           "speaker": "Amy",
-          "text": "Right. And notice what just clicked into place for everyday life in those cities. When two people write down a promise with proof nobody can secretly change, and a judge can actually enforce it if someone breaks their word, that's a contract."
+          "text": "Right. And notice what just clicked into place for everyday life in those cities. Two people write down a promise with proof nobody can secretly change, and a judge can actually enforce it if someone breaks their word. That's a contract."
         },
         {
           "speaker": "Sam",
@@ -312,7 +344,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "From the outside, it really does look unstoppable. Inside hundreds of years of southern clay harvest tablets, though, those exact grain ledgers we talked about earlier, historians spotted a slow-moving disaster that took centuries to build. And the strangest part is that it came straight from the river water that fed the cities."
+          "text": "From the outside, it really does look unstoppable. Then historians checked hundreds of years of southern clay harvest tablets, those exact grain ledgers we talked about earlier. Inside them, they spotted a slow-moving disaster that took centuries to build. And the strangest part is that it came straight from the river water that fed the cities."
         }
       ]
     },
@@ -360,7 +392,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Because those clay ledgers kept the score. Across seven hundred years of southern harvest tablets, from roughly forty-four hundred down to thirty-seven hundred years ago, stretching right across the time of Ur-Nammu and early Babylon, we can watch salt-sensitive wheat collapse. Wheat dropped from about sixteen percent of the grain harvest to under two percent, and in some southern cities it vanished altogether. Farmers leaned more and more on tougher barley, which handles salt better, as white salt crusts coated the topsoil."
+          "text": "Because those clay ledgers kept the score. We have seven hundred years of southern harvest tablets, from roughly forty-four hundred down to thirty-seven hundred years ago. They stretch right across the time of Ur-Nammu and early Babylon, and you can watch salt-sensitive wheat collapse. Wheat dropped from about sixteen percent of the grain harvest to under two percent, and in some southern cities it vanished altogether. Farmers leaned more and more on tougher barley, which handles salt better, as white salt crusts coated the topsoil."
         },
         {
           "speaker": "Sam",
@@ -368,7 +400,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "In southern Mesopotamia, yes. As those oldest southern fields weakened, that soil trouble helped shift political power northward toward cities like Babylon. [thoughtfully] People in Uruk and Ur weren't careless. The canals and raised banks that fed their cities quietly brought along their hardest problem—and the clay ledgers built for barley and beer ended up leaving us the record."
+          "text": "In southern Mesopotamia, yes. As those oldest southern fields weakened, that soil trouble helped shift political power northward toward cities like Babylon. [thoughtfully] People in Uruk and Ur weren't careless. The canals and raised banks that fed their cities quietly brought along their hardest problem. And the clay ledgers built for barley and beer ended up leaving us the record."
         },
         {
           "speaker": "Sam",
@@ -376,7 +408,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Not at all. Next time, we head west to Egypt's Nile—a desert river that watered fields for thousands of years without salting them up, and helped one kingdom feed enough workers to build towering stone pyramids."
+          "text": "Not at all. Next time, we head west to Egypt's Nile. It's a desert river that watered fields for thousands of years without salting them up, and helped one kingdom feed enough workers to build towering stone pyramids."
         },
         {
           "speaker": "Sam",

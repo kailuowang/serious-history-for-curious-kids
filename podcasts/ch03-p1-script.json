@@ -27,7 +27,10 @@
     "Sneferu": "SNEH-fuh-roo",
     "Djoser's": "JOH-serz",
     "Djoser": "JOH-ser",
+    "Imhotep's": "im-HOH-teps",
     "Imhotep": "im-HOH-tep",
+    "Djedi's": "JEH-deez",
+    "Djedi": "JEH-dee",
     "Saqqara": "suh-KAH-ruh",
     "Dahshur": "dah-SHOOR",
     "Hierakonpolis": "Hee-eh-rah-KON-poh-lis",
@@ -55,20 +58,34 @@
     "nomarch": "NOH-mark",
     "Assur's": "AH-shoorz",
     "Assur": "AH-shoor",
-    "Kanesh's": "Kah-nesh-iz",
-    "Kanesh": "Kah-nesh",
+    "Kanesh's": "kah-NESH-iz",
+    "Kanesh": "kah-NESH",
     "Kültepe": "KOOL-teh-peh",
     "Kestel": "KES-tel",
     "kutānum": "koo-TAH-noom",
     "Lamassī": "lah-MAH-see",
-    "Tarām-Kūbi": "tah-RAHM KOO-bee",
+    "Tarām-Kūbi's": "Tuh-ROM KOO-beez",
+    "Tarām-Kūbi": "Ta-RAHM KOO-bee",
     "shekels": "SHEH-kulz",
     "shekel": "SHEH-kul",
     "minas": "MEE-nuhz",
     "mina": "MEE-nuh",
     "naruqqu": "nah-ROOK-koo",
     "Amur-Ištar's": "AH-moor ISH-tarz",
-    "Amur-Ištar": "AH-moor ISH-tar"
+    "Amur-Ištar": "AH-moor ISH-tar",
+    "Erišum": "eh-REE-shoom",
+    "Kārum": "KAH-room",
+    "kārum": "KAH-room",
+    "Hahhum": "HAH-hoom",
+    "pazzurtum": "pah-ZOOR-toom",
+    "Pūšu-kēn's": "POO-shoo KAYNZ",
+    "Pūšu-kēn": "POO-shoo KAYN",
+    "Innaya": "ee-NAH-yuh",
+    "Imdī-ilum's": "im-DEE EE-loomz",
+    "Imdī-ilum": "im-DEE EE-loom",
+    "Hammurabi's": "hah-moo-RAH-beez",
+    "Hammurabi": "hah-moo-RAH-bee",
+    "storeroom": "store room"
   },
   "acts": [
     {
@@ -103,7 +120,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Not even close. No single king ruled the trails, no coins existed anywhere on Earth, and private trading families had to haul tin across more than two thousand miles of rival kingdoms and mountain passes. So why was one tiny tenth of tin worth that gamble, and how did private families pull it off? To see why smiths wouldn't settle for anything else, let's start inside the furnace."
+          "text": "Not even close. No single king ruled the trails, and no coins existed anywhere on Earth. Private trading families had to haul tin across more than two thousand miles of rival kingdoms and mountain passes. So why was one tiny tenth of tin worth that gamble, and how did private families pull it off? To see why smiths wouldn't settle for anything else, let's start inside the furnace."
         }
       ]
     },
@@ -119,7 +136,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Try melting pure copper first. It needs one thousand eighty-five degrees Celsius, while boiling water is just one hundred. Even molten, pure copper pours sluggishly, like cold honey refusing to fill the sharp corners of an ice-cube tray. Hammered cool, it still stays soft."
+          "text": "Try melting pure copper first. It needs one thousand eighty-five degrees Celsius, while boiling water is just one hundred. Even when it's molten, pure copper pours sluggishly, like cold honey refusing to fill the sharp corners of an ice-cube tray. Even after you hammer it cool, it still stays soft."
         },
         {
           "speaker": "Sam",
@@ -127,7 +144,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Pure tin melts at two hundred thirty-two degrees Celsius, basically kitchen-oven heat. Mix one part tin into nine parts copper, and the batch melts around nine hundred fifty to one thousand degrees. It flows into tight molds like warm maple syrup. Better still, hammering locks its tiny metal crystals tight, like snapping plastic bricks together, making the edge roughly twice as hard as hammered pure copper."
+          "text": "Pure tin melts at two hundred thirty-two degrees Celsius, basically kitchen-oven heat. Mix one part tin into nine parts copper, and the batch melts around nine hundred fifty to one thousand degrees. It flows into tight molds like warm maple syrup. Better still, hammering locks its tiny metal crystals tight, like snapping plastic bricks together. That makes the edge roughly twice as hard as hammered pure copper."
         },
         {
           "speaker": "Sam",
@@ -159,7 +176,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "No, it moved in relays. Central Asia to Assur covered over fifteen hundred miles, then Assur to central Anatolia took six weeks, roughly six hundred fifty miles across the Euphrates and Taurus Mountains. Combined, tin traveled roughly twenty-two hundred to twenty-five hundred miles, about New York to Las Vegas, [soft laugh] without a single highway or rest stop."
+          "text": "No, it moved in relays. Central Asia to Assur covered over fifteen hundred miles. From Assur to central Anatolia took six weeks, roughly six hundred fifty miles across the Euphrates and Taurus Mountains. Combined, tin traveled roughly twenty-two hundred to twenty-five hundred miles, about New York to Las Vegas, [soft laugh] without a single highway or rest stop."
         },
         {
           "speaker": "Sam",
@@ -167,7 +184,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Archaeologists dug into those mountains and found early underground tin tunnels at Kestel. Scholars still debate whether those mines were too small or partly worked out by nineteen fifty BCE. Chemical tests on later tin bars also point to Taurus, Central Asian, and European sources. For Assur's trade, though, the clay tablets leave zero doubt that tens of tons of tin flowed west into Anatolia, moved by private families across rival kingdoms and winter-blocked passes."
+          "text": "Archaeologists dug into those mountains and found early underground tin tunnels at Kestel. Scholars still debate whether those mines were too small or partly worked out by nineteen fifty BCE. Chemical tests on later tin bars also point to Taurus, Central Asian, and European sources. For Assur's trade, though, the clay tablets leave zero doubt. Tens of tons of tin flowed west into Anatolia, moved by private families across rival kingdoms and winter-blocked passes."
         },
         {
           "speaker": "Sam",
@@ -223,7 +240,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Picture a tiny seesaw. A merchant tipped silver rings and scraps onto one pan until it balanced against official stone weights on the other, checked by city officials so nobody could sneak in a shaved stone. One shekel weighed roughly eight point three grams, about a house key, and sixty shekels made one mina, just over a pound."
+          "text": "Picture a tiny seesaw. A merchant tipped silver rings and scraps onto one pan until it balanced against official stone weights on the other. City officials checked those weights so nobody could sneak in a shaved stone. One shekel weighed roughly eight point three grams, about a house key, and sixty shekels made one mina, just over a pound."
         },
         {
           "speaker": "Sam",
@@ -239,7 +256,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Anatolia had everyday local wool, but Mesopotamian workshops had spent centuries perfecting specialized weaving. Anatolian palaces and wealthy buyers eagerly paid for those fine prestige fabrics. A kutānum garment costing three and a half to five and a half shekels in Assur sold for ten to fifteen shekels in Kanesh, nearly tripling in value."
+          "text": "Anatolia had everyday local wool, but Mesopotamian workshops had spent centuries perfecting specialized weaving. Anatolian palaces and wealthy buyers eagerly paid for those fine prestige fabrics. A kutānum garment cost three and a half to five and a half shekels in Assur. In Kanesh, it sold for ten to fifteen shekels, nearly tripling in value."
         },
         {
           "speaker": "Sam",
@@ -263,7 +280,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Right down to the exact weight. Packers tied two sealed side packs onto each flank, sixty-five minas, just over seventy-one pounds, on each side. That came to roughly one hundred forty-three pounds of main tin cargo. Textile donkeys carried twenty-five to thirty-five folded wool garments, matching about the same limit."
+          "text": "Right down to the exact weight. Packers tied one sealed side pack onto each flank, sixty-five minas, just over seventy-one pounds, on each side. That came to roughly one hundred forty-three pounds of main tin cargo. Textile donkeys carried twenty-five to thirty-five folded wool garments, matching about the same limit."
         },
         {
           "speaker": "Sam",
@@ -271,7 +288,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "That's the clever part. On top of the saddle sat a smaller pack holding a few wool cloths plus ten to twelve minas, around twelve pounds, of loose hand-tin, bringing the full load close to one hundred sixty-five pounds. Drivers paid tolls and bought donkey feed out of that loose top pocket. That kept the main side packs sealed with unbroken clay, proving to Anatolian border tax inspectors that nobody had skimmed tin along the road."
+          "text": "That's the clever part. They put a smaller pack right on top of the saddle. It held a few wool cloths plus ten to twelve minas, around twelve pounds, of loose hand-tin. That brought the full load close to one hundred sixty-five pounds. Drivers paid tolls and bought donkey feed out of that loose top pocket. That kept the main side packs sealed with unbroken clay, proving to Anatolian border tax inspectors that nobody had skimmed tin along the road."
         },
         {
           "speaker": "Sam",
@@ -287,7 +304,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Not at all. Silver weighed roughly one-seventh as much as tin for the same value. Imagine swapping seven heavy crates of metal for one small pouch of silver. Seven tin donkeys shrank to one compact silver load going home. Merchants often sold extra donkeys right in Kanesh, [soft laugh] rather than feeding six empty animals for six weeks home."
+          "text": "Not at all. Silver weighed roughly one-seventh as much as tin for the same value. Imagine swapping seven heavy crates of metal for one small pouch of silver. Seven tin donkeys shrank to one compact silver load going home. Merchants often sold extra donkeys right in Kanesh, [soft laugh] rather than feeding six empty animals on the six-week walk home."
         },
         {
           "speaker": "Sam",
@@ -295,7 +312,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Between roughly nineteen fifty and eighteen thirty-five BCE, scholars estimate Assur's private caravans hauled eighty to one hundred tons of tin and roughly one hundred thousand woolen textiles across the mountains."
+          "text": "Between roughly nineteen fifty and eighteen thirty-five BCE, those private caravans moved massive cargo. Scholars estimate Assur's families hauled eighty to one hundred tons of tin and roughly one hundred thousand woolen textiles across the mountains."
         },
         {
           "speaker": "Sam",
@@ -303,7 +320,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Behind that math sat a brutal trap. Outfitting a caravan of donkeys, tin, cloth, harnesses, and drivers cost a small fortune up front. One bandit ambush on a mountain track or an early snowstorm trapping donkeys in the passes could wipe out a family's savings overnight."
+          "text": "That math hid a brutal trap, though. Outfitting a caravan of donkeys, tin, cloth, harnesses, and drivers cost a small fortune up front. One bandit ambush on a mountain track or an early snowstorm trapping donkeys in the passes could wipe out a family's savings overnight."
         }
       ]
     },
@@ -319,7 +336,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "They split the gamble across many families. Investors pooled their savings into a shared multi-year fund registered with Assur's city officials, called a naruqqu, literally a leather money-sack. One surviving clay tablet records the exact deal for a merchant named Amur-Ištar. Around a dozen or more backers pooled silver counted on the tablet as thirty minas of gold, about thirty-three pounds, for twelve full years. Four minas were Amur-Ištar's own stake, keeping his personal fortune on the line beside theirs."
+          "text": "They split the gamble across many families. Investors pooled their savings into a shared multi-year fund registered with Assur's city officials. They called it a naruqqu, literally a leather money-sack. One surviving clay tablet records the exact deal for a merchant named Amur-Ištar. Around a dozen or more backers pooled silver counted on the tablet as thirty minas of gold, about thirty-three pounds, for twelve full years. Four minas were Amur-Ištar's own stake, keeping his personal fortune on the line beside theirs."
         },
         {
           "speaker": "Sam",
@@ -351,7 +368,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "Exactly, and historians call a shared business venture like that, where backers pool savings to split both gains and risks, a partnership."
+          "text": "Exactly. When backers pool savings into a shared business venture like that to split both gains and risks, that's a partnership."
         },
         {
           "speaker": "Sam",
@@ -359,7 +376,7 @@
         },
         {
           "speaker": "Amy",
-          "text": "[short pause] Not quite. Three brand-new traps await on foreign soil. Buyers rarely have heavy silver ready on the spot, your distant agent lives six hundred fifty miles out of sight, and armed Anatolian kings control the roads. Next time, in Part Two, we see how Assur's merchants handled all three, without instant silver, without an army, and without a higher court above rival kings."
+          "text": "[short pause] Not quite. Three brand-new traps are waiting on foreign soil. Buyers rarely have heavy silver ready on the spot, your distant agent lives six hundred fifty miles out of sight, and armed Anatolian kings control the roads. Next time, in Part Two, we see how Assur's merchants handled all three, without instant silver, without an army, and without a higher court above rival kings."
         },
         {
           "speaker": "Sam",

@@ -7,7 +7,7 @@
 
 **Sam:** And I'm Sam.
 
-**Amy:** If you're jumping in fresh, we're in southern Iraq, over five thousand years ago, in the early city of Uruk. Last time, we saw how people there tamed wrong-season river floods with gravity canals, grew a huge barley surplus, and worked out early city politics and taxes to keep an estimated forty thousand residents fed.
+**Amy:** If you're jumping in fresh, we're in southern Iraq, over five thousand years ago, in the early city of Uruk. Last time, people there tamed wrong-season river floods with gravity canals and grew a huge barley surplus. They also worked out early city politics and taxes to keep an estimated forty thousand residents fed.
 
 **Sam:** Which is impressive, except we left early Uruk's storekeepers stuck on a huge problem. Nobody had invented writing yet.
 
@@ -29,7 +29,7 @@
 
 **Sam:** Wait, like a stamp?
 
-**Amy:** Even better. Picture a tiny carved rolling pin moving across wet cookie dough, leaving one continuous picture wrapping all the way around the clay ball. Once it dries hard, nobody can slice it open to sneak a token out without leaving a ruined pattern behind.
+**Amy:** Even better. Picture a tiny carved rolling pin moving across wet cookie dough. It leaves one continuous picture wrapped all the way around the clay ball. Once it dries hard, nobody can slice it open to sneak a token out without leaving a ruined pattern behind.
 
 **Sam:** Once that clay ball dries hard as a rock, how does the person at the other end check how many tokens are inside?
 
@@ -47,11 +47,11 @@
 
 **Sam:** If they aren't writing poems or bragging about kings, what's actually on them?
 
-**Amy:** Zero stories, actually. Out of roughly five thousand early Uruk tablets, eighty-five to ninety percent are plain business tallies—barley receipts, beer brewing inputs, sheep herds, land counts, and worker rosters. Stories and royal hymns don't show up until centuries later.
+**Amy:** Zero stories, actually. Out of roughly five thousand early Uruk tablets, eighty-five to ninety percent are plain business tallies. They're barley receipts, beer brewing inputs, sheep herds, land counts, and worker rosters. Stories and royal hymns don't show up until centuries later.
 
 **Sam:** Almost nine out of ten are pure bookkeeping. What about the other ten or fifteen percent?
 
-**Amy:** Student practice word lists. Scribes-in-training copied standard lists of jobs, tools, trees, and cities. Think of it like a shared school spelling dictionary across towns, so the clay mark for a sheep or a plow meant the exact same thing in every storehouse.
+**Amy:** Student practice word lists. Scribes-in-training copied standard lists of jobs, tools, trees, and cities. Think of it like a shared school spelling dictionary across towns. That way, the clay mark for a sheep or a plow meant the exact same thing in every storehouse.
 
 **Sam:** That's practical. Out of all those thousands of barley and sheep tallies, do we actually know the name of anyone who wrote one?
 
@@ -63,7 +63,7 @@
 
 **Sam:** You don't have to trust anybody's memory across three years when the whole running count sits right there in dried clay.
 
-**Amy:** Exactly. Picture a scoreboard that never wipes clean at halftime. When you keep a running written record like that, tracking what came in, what went out, and who owes what across months and years, that's a ledger.
+**Amy:** Exactly. Picture a scoreboard that never wipes clean at halftime. You keep a running written record tracking what came in, what went out, and who owes what across months and years. That's a ledger.
 
 **Sam:** Clay ledgers finally gave early cities a memory that outlasted any single storekeeper.
 
@@ -81,11 +81,11 @@
 
 **Sam:** Hold on. If you stack mudbricks that huge, doesn't all that heavy mud crack and slide sideways?
 
-**Amy:** It can. Inside a core of millions of sun-dried mudbricks, builders laid woven reed mats and reed cables every few rows, like sturdy belts around a giant stack of blocks. Those layers soaked up dampness and kept the middle from sliding apart.
+**Amy:** It can. Builders started with a core of millions of sun-dried mudbricks. Every few rows, they laid down woven reed mats and reed cables, like sturdy belts around a giant stack of blocks. Those layers soaked up dampness and kept the middle from sliding apart.
 
 **Sam:** That holds the inside steady. What happens the first time it rains? Wouldn't water melt the outside back into sloppy mud?
 
-**Amy:** That's why they gave it a tough raincoat of kiln-baked brick set in waterproof tar called bitumen. At the city of Ur, that outer shell was nearly two and a half meters thick—wider than a tall adult lying head to toe. Crews also pierced narrow weep-holes through the skin, like drain holes in a flowerpot, so trapped rainwater dripped out instead of softening the mud inside.
+**Amy:** That's why they gave it a tough raincoat of kiln-baked brick set in waterproof tar called bitumen. At the city of Ur, that outer shell was nearly two and a half meters thick. That's wider than a tall adult lying head to toe. Crews also pierced narrow weep-holes through the skin, like drain holes in a flowerpot. Trapped rainwater dripped out instead of softening the mud inside.
 
 **Sam:** Alright, mudbrick engineering gets you towering walls. Mud still won't forge a copper tool or span a wide wooden roof, though. How did cities buy timber and metal from far away?
 
@@ -93,7 +93,7 @@
 
 **Sam:** Turning bulky grain into light wool cloth let a mud plain buy cedar, copper, and rare stone from far away.
 
-**Amy:** It did. Not long after Ur-Nammu, around four thousand years ago, all that trade meant strangers were making deals every day in cities like Ur and Babylon. Private grain loans, cloth orders, even hiring someone to cover your mandatory canal shift, called dusu. That brought a tricky trust problem. What stopped someone from altering a clay tablet or claiming a deal said five jars instead of fifty?
+**Amy:** It did. Not long after Ur-Nammu, around four thousand years ago, all that trade meant strangers were making deals every day in Ur and Babylon. Private grain loans, cloth orders, even hiring someone to cover your mandatory canal shift, called dusu. That brought a tricky trust problem. What stopped someone from altering a clay tablet or claiming a deal said five jars instead of fifty?
 
 ## Act 4: Walnut-Shell Envelopes and Early Courts
 
@@ -103,7 +103,7 @@
 
 **Sam:** Got it, so the real deal is dried solid. What's step two?
 
-**Amy:** Next, the scribe wrapped a thin fresh sheet of damp clay completely around that dried tablet, almost like wrapping a pie crust all the way around a filling. [warmly] Now the original tablet is sealed safely out of sight inside.
+**Amy:** Next, the scribe wrapped a thin fresh sheet of damp clay completely around that dried tablet. Picture wrapping a pie crust all the way around a filling. [warmly] Now the original tablet is sealed safely out of sight inside.
 
 **Sam:** Wait. If the original tablet is hidden inside a clay crust, how do you read it during the year without breaking it?
 
@@ -113,13 +113,13 @@
 
 **Amy:** That's step four, and it's the best part. Both sides bring the sealed clay packet to court. [short pause] The judge cracks that outer shell open like a walnut and pulls out the untouched inner tablet. Whatever's pressed inside settles the dispute on the spot.
 
-**Sam:** You just cannot cheat the inside without breaking the shell first.
+**Sam:** You just can't cheat the inside without breaking the shell first.
 
-**Amy:** Right. And notice what just clicked into place for everyday life in those cities. When two people write down a promise with proof nobody can secretly change, and a judge can actually enforce it if someone breaks their word, that's a contract.
+**Amy:** Right. And notice what just clicked into place for everyday life in those cities. Two people write down a promise with proof nobody can secretly change, and a judge can actually enforce it if someone breaks their word. That's a contract.
 
 **Sam:** Two strangers can lend barley or trade wool without gambling on a handshake. Step back and look at that whole toolkit built out of river mud. Clay ledgers to remember, mudbrick towers and wool trade to build, and walnut-shell contracts to enforce trust. It sounds like a machine that could run forever.
 
-**Amy:** From the outside, it really does look unstoppable. Inside hundreds of years of southern clay harvest tablets, though, those exact grain ledgers we talked about earlier, historians spotted a slow-moving disaster that took centuries to build. And the strangest part is that it came straight from the river water that fed the cities.
+**Amy:** From the outside, it really does look unstoppable. Then historians checked hundreds of years of southern clay harvest tablets, those exact grain ledgers we talked about earlier. Inside them, they spotted a slow-moving disaster that took centuries to build. And the strangest part is that it came straight from the river water that fed the cities.
 
 ## Act 5: The Salt Trap and the Next River
 
@@ -141,15 +141,15 @@
 
 **Sam:** How do historians even know the soil got saltier four thousand years ago?
 
-**Amy:** Because those clay ledgers kept the score. Across seven hundred years of southern harvest tablets, from roughly forty-four hundred down to thirty-seven hundred years ago, stretching right across the time of Ur-Nammu and early Babylon, we can watch salt-sensitive wheat collapse. Wheat dropped from about sixteen percent of the grain harvest to under two percent, and in some southern cities it vanished altogether. Farmers leaned more and more on tougher barley, which handles salt better, as white salt crusts coated the topsoil.
+**Amy:** Because those clay ledgers kept the score. We have seven hundred years of southern harvest tablets, from roughly forty-four hundred down to thirty-seven hundred years ago. They stretch right across the time of Ur-Nammu and early Babylon, and you can watch salt-sensitive wheat collapse. Wheat dropped from about sixteen percent of the grain harvest to under two percent, and in some southern cities it vanished altogether. Farmers leaned more and more on tougher barley, which handles salt better, as white salt crusts coated the topsoil.
 
 **Sam:** So the very same canals that fed those early cities slowly poisoned their own farmland.
 
-**Amy:** In southern Mesopotamia, yes. As those oldest southern fields weakened, that soil trouble helped shift political power northward toward cities like Babylon. [thoughtfully] People in Uruk and Ur weren't careless. The canals and raised banks that fed their cities quietly brought along their hardest problem—and the clay ledgers built for barley and beer ended up leaving us the record.
+**Amy:** In southern Mesopotamia, yes. As those oldest southern fields weakened, that soil trouble helped shift political power northward toward cities like Babylon. [thoughtfully] People in Uruk and Ur weren't careless. The canals and raised banks that fed their cities quietly brought along their hardest problem. And the clay ledgers built for barley and beer ended up leaving us the record.
 
 **Sam:** Which makes me wonder. Did every ancient river civilization hit that exact same salt trap?
 
-**Amy:** Not at all. Next time, we head west to Egypt's Nile—a desert river that watered fields for thousands of years without salting them up, and helped one kingdom feed enough workers to build towering stone pyramids.
+**Amy:** Not at all. Next time, we head west to Egypt's Nile. It's a desert river that watered fields for thousands of years without salting them up, and helped one kingdom feed enough workers to build towering stone pyramids.
 
 **Sam:** I definitely want to see how the Nile pulled that off. Thanks for listening to Serious History for Curious Kids.
 

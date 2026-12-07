@@ -15,17 +15,17 @@
 
 **Sam:** Wait. Back in Egypt, one king floated granite down a single peaceful river. Did some giant empire rule all the copper mines and tin mines?
 
-**Amy:** Not even close. No single king ruled the trails, no coins existed anywhere on Earth, and private trading families had to haul tin across more than two thousand miles of rival kingdoms and mountain passes. So why was one tiny tenth of tin worth that gamble, and how did private families pull it off? To see why smiths wouldn't settle for anything else, let's start inside the furnace.
+**Amy:** Not even close. No single king ruled the trails, and no coins existed anywhere on Earth. Private trading families had to haul tin across more than two thousand miles of rival kingdoms and mountain passes. So why was one tiny tenth of tin worth that gamble, and how did private families pull it off? To see why smiths wouldn't settle for anything else, let's start inside the furnace.
 
 ## Act 1: The Furnace Trick and the Two-Thousand-Mile Tin Problem
 
 **Sam:** Okay, we're beside a clay furnace around nineteen fifty BCE. Why does ten percent tin change copper so much?
 
-**Amy:** Try melting pure copper first. It needs one thousand eighty-five degrees Celsius, while boiling water is just one hundred. Even molten, pure copper pours sluggishly, like cold honey refusing to fill the sharp corners of an ice-cube tray. Hammered cool, it still stays soft.
+**Amy:** Try melting pure copper first. It needs one thousand eighty-five degrees Celsius, while boiling water is just one hundred. Even when it's molten, pure copper pours sluggishly, like cold honey refusing to fill the sharp corners of an ice-cube tray. Even after you hammer it cool, it still stays soft.
 
 **Sam:** Now drop in ten percent tin. What changes?
 
-**Amy:** Pure tin melts at two hundred thirty-two degrees Celsius, basically kitchen-oven heat. Mix one part tin into nine parts copper, and the batch melts around nine hundred fifty to one thousand degrees. It flows into tight molds like warm maple syrup. Better still, hammering locks its tiny metal crystals tight, like snapping plastic bricks together, making the edge roughly twice as hard as hammered pure copper.
+**Amy:** Pure tin melts at two hundred thirty-two degrees Celsius, basically kitchen-oven heat. Mix one part tin into nine parts copper, and the batch melts around nine hundred fifty to one thousand degrees. It flows into tight molds like warm maple syrup. Better still, hammering locks its tiny metal crystals tight, like snapping plastic bricks together. That makes the edge roughly twice as hard as hammered pure copper.
 
 **Sam:** Wait. Back in Egypt, copper had traces of arsenic. Couldn't smiths just use arsenic instead of hunting down rare tin?
 
@@ -41,11 +41,11 @@
 
 **Sam:** How far is that overland? Could one caravan really walk that whole stretch?
 
-**Amy:** No, it moved in relays. Central Asia to Assur covered over fifteen hundred miles, then Assur to central Anatolia took six weeks, roughly six hundred fifty miles across the Euphrates and Taurus Mountains. Combined, tin traveled roughly twenty-two hundred to twenty-five hundred miles, about New York to Las Vegas, [soft laugh] without a single highway or rest stop.
+**Amy:** No, it moved in relays. Central Asia to Assur covered over fifteen hundred miles. From Assur to central Anatolia took six weeks, roughly six hundred fifty miles across the Euphrates and Taurus Mountains. Combined, tin traveled roughly twenty-two hundred to twenty-five hundred miles, about New York to Las Vegas, [soft laugh] without a single highway or rest stop.
 
 **Sam:** Wait. Anatolia has huge mountains. Are scholars sure it had zero local tin?
 
-**Amy:** Archaeologists dug into those mountains and found early underground tin tunnels at Kestel. Scholars still debate whether those mines were too small or partly worked out by nineteen fifty BCE. Chemical tests on later tin bars also point to Taurus, Central Asian, and European sources. For Assur's trade, though, the clay tablets leave zero doubt that tens of tons of tin flowed west into Anatolia, moved by private families across rival kingdoms and winter-blocked passes.
+**Amy:** Archaeologists dug into those mountains and found early underground tin tunnels at Kestel. Scholars still debate whether those mines were too small or partly worked out by nineteen fifty BCE. Chemical tests on later tin bars also point to Taurus, Central Asian, and European sources. For Assur's trade, though, the clay tablets leave zero doubt. Tens of tons of tin flowed west into Anatolia, moved by private families across rival kingdoms and winter-blocked passes.
 
 **Sam:** With no king giving orders and rival rulers along the trail, why did private families in Assur risk their savings?
 
@@ -71,7 +71,7 @@
 
 **Sam:** And without coins, how did they measure the exact price?
 
-**Amy:** Picture a tiny seesaw. A merchant tipped silver rings and scraps onto one pan until it balanced against official stone weights on the other, checked by city officials so nobody could sneak in a shaved stone. One shekel weighed roughly eight point three grams, about a house key, and sixty shekels made one mina, just over a pound.
+**Amy:** Picture a tiny seesaw. A merchant tipped silver rings and scraps onto one pan until it balanced against official stone weights on the other. City officials checked those weights so nobody could sneak in a shaved stone. One shekel weighed roughly eight point three grams, about a house key, and sixty shekels made one mina, just over a pound.
 
 **Sam:** Hold on. Anatolia had silver and copper, and Assur bought eastern tin. Did Assur's households make anything to sell too?
 
@@ -79,7 +79,7 @@
 
 **Sam:** Wait, Anatolia had hills and sheep too. Why pay extra for imported wool?
 
-**Amy:** Anatolia had everyday local wool, but Mesopotamian workshops had spent centuries perfecting specialized weaving. Anatolian palaces and wealthy buyers eagerly paid for those fine prestige fabrics. A kutānum garment costing three and a half to five and a half shekels in Assur sold for ten to fifteen shekels in Kanesh, nearly tripling in value.
+**Amy:** Anatolia had everyday local wool, but Mesopotamian workshops had spent centuries perfecting specialized weaving. Anatolian palaces and wealthy buyers eagerly paid for those fine prestige fabrics. A kutānum garment cost three and a half to five and a half shekels in Assur. In Kanesh, it sold for ten to fifteen shekels, nearly tripling in value.
 
 **Sam:** Double on tin, nearly triple on wool cloth. That math looks great on clay, until you have to haul tons of metal and cloth over rocky mountains. How did they move it?
 
@@ -89,11 +89,11 @@
 
 **Sam:** So they had to split the tin evenly on both sides of the donkey.
 
-**Amy:** Right down to the exact weight. Packers tied two sealed side packs onto each flank, sixty-five minas, just over seventy-one pounds, on each side. That came to roughly one hundred forty-three pounds of main tin cargo. Textile donkeys carried twenty-five to thirty-five folded wool garments, matching about the same limit.
+**Amy:** Right down to the exact weight. Packers tied one sealed side pack onto each flank, sixty-five minas, just over seventy-one pounds, on each side. That came to roughly one hundred forty-three pounds of main tin cargo. Textile donkeys carried twenty-five to thirty-five folded wool garments, matching about the same limit.
 
 **Sam:** Hold on, what about buying donkey food or paying road tolls on a six-week march? Did drivers slice open the main tin packs every few days?
 
-**Amy:** That's the clever part. On top of the saddle sat a smaller pack holding a few wool cloths plus ten to twelve minas, around twelve pounds, of loose hand-tin, bringing the full load close to one hundred sixty-five pounds. Drivers paid tolls and bought donkey feed out of that loose top pocket. That kept the main side packs sealed with unbroken clay, proving to Anatolian border tax inspectors that nobody had skimmed tin along the road.
+**Amy:** That's the clever part. They put a smaller pack right on top of the saddle. It held a few wool cloths plus ten to twelve minas, around twelve pounds, of loose hand-tin. That brought the full load close to one hundred sixty-five pounds. Drivers paid tolls and bought donkey feed out of that loose top pocket. That kept the main side packs sealed with unbroken clay, proving to Anatolian border tax inspectors that nobody had skimmed tin along the road.
 
 **Sam:** Okay, the donkeys are packed and sealed. Walk me through the trip itself.
 
@@ -101,21 +101,21 @@
 
 **Sam:** Now they've sold their tin and cloth and they're holding bags of silver. Did they march the whole giant donkey herd back to Assur empty?
 
-**Amy:** Not at all. Silver weighed roughly one-seventh as much as tin for the same value. Imagine swapping seven heavy crates of metal for one small pouch of silver. Seven tin donkeys shrank to one compact silver load going home. Merchants often sold extra donkeys right in Kanesh, [soft laugh] rather than feeding six empty animals for six weeks home.
+**Amy:** Not at all. Silver weighed roughly one-seventh as much as tin for the same value. Imagine swapping seven heavy crates of metal for one small pouch of silver. Seven tin donkeys shrank to one compact silver load going home. Merchants often sold extra donkeys right in Kanesh, [soft laugh] rather than feeding six empty animals on the six-week walk home.
 
 **Sam:** Across all those donkey trains, how much metal and cloth are we talking about?
 
-**Amy:** Between roughly nineteen fifty and eighteen thirty-five BCE, scholars estimate Assur's private caravans hauled eighty to one hundred tons of tin and roughly one hundred thousand woolen textiles across the mountains.
+**Amy:** Between roughly nineteen fifty and eighteen thirty-five BCE, those private caravans moved massive cargo. Scholars estimate Assur's families hauled eighty to one hundred tons of tin and roughly one hundred thousand woolen textiles across the mountains.
 
 **Sam:** Eighty to a hundred tons of tin and a hundred thousand cloths, all moved by donkeys. That makes the whole machine sound almost unstoppable.
 
-**Amy:** Behind that math sat a brutal trap. Outfitting a caravan of donkeys, tin, cloth, harnesses, and drivers cost a small fortune up front. One bandit ambush on a mountain track or an early snowstorm trapping donkeys in the passes could wipe out a family's savings overnight.
+**Amy:** That math hid a brutal trap, though. Outfitting a caravan of donkeys, tin, cloth, harnesses, and drivers cost a small fortune up front. One bandit ambush on a mountain track or an early snowstorm trapping donkeys in the passes could wipe out a family's savings overnight.
 
 ## Act 4: Leather Money-Sacks and Splitting the Gamble
 
 **Sam:** No single household could safely bet its whole future on one mountain crossing. How did Assur's merchants survive that risk?
 
-**Amy:** They split the gamble across many families. Investors pooled their savings into a shared multi-year fund registered with Assur's city officials, called a naruqqu, literally a leather money-sack. One surviving clay tablet records the exact deal for a merchant named Amur-Ištar. Around a dozen or more backers pooled silver counted on the tablet as thirty minas of gold, about thirty-three pounds, for twelve full years. Four minas were Amur-Ištar's own stake, keeping his personal fortune on the line beside theirs.
+**Amy:** They split the gamble across many families. Investors pooled their savings into a shared multi-year fund registered with Assur's city officials. They called it a naruqqu, literally a leather money-sack. One surviving clay tablet records the exact deal for a merchant named Amur-Ištar. Around a dozen or more backers pooled silver counted on the tablet as thirty minas of gold, about thirty-three pounds, for twelve full years. Four minas were Amur-Ištar's own stake, keeping his personal fortune on the line beside theirs.
 
 **Sam:** [thoughtfully] Hold on. Four out of thirty minas is less than a seventh. Did he only keep a seventh of the profits?
 
@@ -131,11 +131,11 @@
 
 **Sam:** So families locked their savings together so nobody could panic and wreck the fund mid-trip.
 
-**Amy:** Exactly, and historians call a shared business venture like that, where backers pool savings to split both gains and risks, a partnership.
+**Amy:** Exactly. When backers pool savings into a shared business venture like that to split both gains and risks, that's a partnership.
 
 **Sam:** That's a huge leap. Turning a ruinous solo gamble into a twelve-year partnership meant funded caravans could finally cross the mountains into Anatolia. Once those donkeys reach Kanesh's gate, is the hard part over?
 
-**Amy:** [short pause] Not quite. Three brand-new traps await on foreign soil. Buyers rarely have heavy silver ready on the spot, your distant agent lives six hundred fifty miles out of sight, and armed Anatolian kings control the roads. Next time, in Part Two, we see how Assur's merchants handled all three, without instant silver, without an army, and without a higher court above rival kings.
+**Amy:** [short pause] Not quite. Three brand-new traps are waiting on foreign soil. Buyers rarely have heavy silver ready on the spot, your distant agent lives six hundred fifty miles out of sight, and armed Anatolian kings control the roads. Next time, in Part Two, we see how Assur's merchants handled all three, without instant silver, without an army, and without a higher court above rival kings.
 
 **Sam:** Thanks for listening to Serious History for Curious Kids.
 
