@@ -13,6 +13,7 @@ A 9-volume, 116-chapter (~2,150 illustrated pages) history of human civilization
 | **Ch. 3** | *Bronze, Tin, and Long-Distance Risk* (Assur & Kanesh, c. 1950–1835 BCE) | Complete & Audited | [Full Print PDF (21 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch03-full.pdf) · [Podcast Pt. 1 (15:40 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch03-p1-episode.mp3) · [Podcast Pt. 2 (15:05 MP3)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/podcasts/ch03-p2-episode.mp3) |
 | **Ch. 4** | *Carving Rules in Stone* (Babylon & Early Law, c. 1792–1750 BCE) | Complete & Audited (Stages 1–7) | [Full Print PDF (18 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch04-full.pdf) |
 | **Ch. 5** | *Plumbing, Weights, and Standardized Bricks* (Indus Valley, c. 2600–1900 BCE) | Complete & Audited (Stages 1–7) | [Full Print PDF (17 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch05-full.pdf) |
+| **Ch. 8** | *Labyrinths, Ships, and Heroes of Song* (Minoans, Mycenaeans, Homer & Troy, c. 2000–1200 BCE) | Complete & Audited (Stages 1–7) | [Full Print PDF (20 pp.)](https://raw.githubusercontent.com/kailuowang/serious-history-for-curious-kids/main/build/ch08-full.pdf) |
 
 ## Core Principles
 

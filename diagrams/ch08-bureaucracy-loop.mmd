@@ -1,0 +1,25 @@
+flowchart TD
+    subgraph Hierarchy["MYCENAEAN PALACE CHAIN OF COMMAND"]
+        direction LR
+        W["1. Wanax (King)<br/>Supreme palace ruler"] --> L["2. Second-in-Command<br/>War leader"]
+        L --> G["3. District Governors<br/>Local oversight"]
+        G --> S["4. Trained Linear B Scribes<br/>~89 syllable signs + base-10 numbers"]
+    end
+
+    subgraph Loop["ANNUAL CLAY ACCOUNTING & QUOTA LOOP"]
+        direction TB
+        N1["1. Flocks & Farms<br/>80,000-100,000 sheep tracked at Knossos;<br/>grain & figs collected as tax"]
+        N2["2. Palace Weighing & Clay Ledgers<br/>Scribes record every jar, fleece,<br/>and metal bar in wet clay"]
+        N3["3. Fixed Work Quotas & Rations<br/>Unworked bronze weighed out to smiths;<br/>raw wool to hundreds of Pylos textile workers<br/>paid monthly grain & fig rations"]
+        N4["4. Finished Goods Return<br/>Exact count of finished weapons, vessels &<br/>woven cloth checked back into palace stores"]
+
+        N1 -->|"Tax & raw wool hauled to palace"| N2
+        N2 -->|"Weighed quotas & monthly rations"| N3
+        N3 -->|"Finished gear & woven cloth"| N4
+        N4 -->|"Stores fund next year's cycle"| N1
+    end
+
+    S -->|"Written rules & clay accounts"| N2
+
+    Note["WHY THE CLAY SURVIVED: Temporary yearly ledgers meant to be recycled—<br/>preserved only because fierce palace fires accidentally baked the wet clay solid."]
+    N2 -.-> Note

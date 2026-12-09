@@ -1,0 +1,624 @@
+<svg id="fig08-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 612" width="960" height="612" role="img" aria-label="Figure 8.4: What One Bronze Age Ship Carried — The Uluburun Cargo (c. 1300 BCE). Top band shows the 15-meter Lebanese cedar merchant ship hull bound west toward the Aegean; middle band shows the proportional 10 to 1 bronze metal bar chart comparing roughly 10 tons of Cypriot copper to roughly 1 ton of tin; bottom band shows six verified non-metal cargo exhibit cards.">
+  <defs>
+    <!-- Canvas & Card Surfaces -->
+    <linearGradient id="f084-bgGrad" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#FCF9F4"/>
+      <stop offset="60%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F3ECE1"/>
+    </linearGradient>
+    <linearGradient id="f084-cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FDFBF7"/>
+    </linearGradient>
+    <linearGradient id="f084-iconStageGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF4E8"/>
+      <stop offset="100%" stop-color="#EFE5D2"/>
+    </linearGradient>
+
+    <!-- Sea & Sky Gradients (Top Band) -->
+    <linearGradient id="f084-skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5EFE3"/>
+      <stop offset="65%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#E7F0F4"/>
+    </linearGradient>
+    <linearGradient id="f084-seaTopGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3C8FB6"/>
+      <stop offset="100%" stop-color="#246B8E"/>
+    </linearGradient>
+    <linearGradient id="f084-seaDeepGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#246B8E"/>
+      <stop offset="100%" stop-color="#194E69"/>
+    </linearGradient>
+
+    <!-- Ship Cedar Hull & Sail Gradients -->
+    <linearGradient id="f084-cedarHull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A8663B"/>
+      <stop offset="45%" stop-color="#8B4F29"/>
+      <stop offset="100%" stop-color="#613318"/>
+    </linearGradient>
+    <linearGradient id="f084-cedarRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C48252"/>
+      <stop offset="50%" stop-color="#B06F42"/>
+      <stop offset="100%" stop-color="#8E532C"/>
+    </linearGradient>
+    <linearGradient id="f084-sailGrad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="55%" stop-color="#F5ECDC"/>
+      <stop offset="100%" stop-color="#E2D3B8"/>
+    </linearGradient>
+
+    <!-- Metal Bar Gradients -->
+    <linearGradient id="f084-copperBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CC6F4B"/>
+      <stop offset="50%" stop-color="#B85D3B"/>
+      <stop offset="100%" stop-color="#964729"/>
+    </linearGradient>
+    <linearGradient id="f084-tinBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3E91B8"/>
+      <stop offset="50%" stop-color="#2D7DA3"/>
+      <stop offset="100%" stop-color="#1F5E7D"/>
+    </linearGradient>
+
+    <!-- Artifact Icon Gradients -->
+    <linearGradient id="f084-clayJar" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#D98359"/>
+      <stop offset="45%" stop-color="#BC633D"/>
+      <stop offset="100%" stop-color="#8A4224"/>
+    </linearGradient>
+    <radialGradient id="f084-cobaltGlass" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#4A7FD1"/>
+      <stop offset="65%" stop-color="#1E4B94"/>
+      <stop offset="100%" stop-color="#122E5E"/>
+    </radialGradient>
+    <radialGradient id="f084-turqGlass" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#5AC4B8"/>
+      <stop offset="65%" stop-color="#23887D"/>
+      <stop offset="100%" stop-color="#155A52"/>
+    </radialGradient>
+    <radialGradient id="f084-lavGlass" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#B99AD9"/>
+      <stop offset="65%" stop-color="#7E5CA3"/>
+      <stop offset="100%" stop-color="#533970"/>
+    </radialGradient>
+    <radialGradient id="f084-amberBead" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#F7C95C"/>
+      <stop offset="55%" stop-color="#D68621"/>
+      <stop offset="100%" stop-color="#8C480C"/>
+    </radialGradient>
+    <linearGradient id="f084-ebonyLog" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A3E36"/>
+      <stop offset="50%" stop-color="#2B221D"/>
+      <stop offset="100%" stop-color="#17120F"/>
+    </linearGradient>
+    <linearGradient id="f084-ivoryGrad" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="60%" stop-color="#EFE4CC"/>
+      <stop offset="100%" stop-color="#D4C29E"/>
+    </linearGradient>
+    <radialGradient id="f084-goldScarab" cx="38%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#FBE08B"/>
+      <stop offset="55%" stop-color="#D9A34A"/>
+      <stop offset="100%" stop-color="#9B6C1D"/>
+    </radialGradient>
+    <linearGradient id="f084-bronzeBlade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2AE67"/>
+      <stop offset="50%" stop-color="#B8763B"/>
+      <stop offset="100%" stop-color="#7D4920"/>
+    </linearGradient>
+
+    <!-- Soft Shadows -->
+    <filter id="f084-cardShadow" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="2.2" flood-color="#3A281A" flood-opacity="0.07"/>
+    </filter>
+    <filter id="f084-iconShadow" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0.8" dy="1.8" stdDeviation="1.5" flood-color="#24180F" flood-opacity="0.22"/>
+    </filter>
+
+    <!-- Clip for Ship Sea Stage -->
+    <clipPath id="f084-shipStageClip">
+      <rect x="30" y="82" width="548" height="128" rx="6"/>
+    </clipPath>
+
+    <!-- Subtle Oxhide Ingot Pattern for Copper Bar -->
+    <pattern id="f084-ingotPattern" width="38" height="22" patternUnits="userSpaceOnUse">
+      <path d="M5,4 C9,5.5 15,5.5 19,4 C18,8 18,12 19,16 C15,14.5 9,14.5 5,16 C6,12 6,8 5,4 Z" fill="#FFFFFF" fill-opacity="0.09"/>
+      <path d="M24,10 C28,11.5 34,11.5 38,10 C37,14 37,18 38,22 C34,20.5 28,20.5 24,22 C25,18 25,14 24,10 Z" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <style>
+    #fig08-4 text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    #fig08-4 .title {
+      font-size: 17px;
+      font-weight: 700;
+      fill: #241D18;
+      letter-spacing: -0.2px;
+    }
+    #fig08-4 .subtitle {
+      font-size: 12.2px;
+      fill: #5E5248;
+    }
+    #fig08-4 .band-kicker {
+      font-size: 10.6px;
+      font-weight: 700;
+      fill: #5E5248;
+      letter-spacing: 0.7px;
+    }
+    #fig08-4 .card {
+      fill: url(#f084-cardGrad);
+      stroke: #D8CFC2;
+      stroke-width: 1.1;
+      filter: url(#f084-cardShadow);
+    }
+    #fig08-4 .icon-stage {
+      fill: url(#f084-iconStageGrad);
+      stroke: #E0D5C2;
+      stroke-width: 0.9;
+    }
+    #fig08-4 .spec-title {
+      font-size: 11.8px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig08-4 .spec-sub {
+      font-size: 10.8px;
+      fill: #5E5248;
+    }
+    #fig08-4 .bar-label-lg {
+      font-size: 12.5px;
+      font-weight: 700;
+      fill: #FFFFFF;
+    }
+    #fig08-4 .bar-label-sm {
+      font-size: 11.2px;
+      font-weight: 700;
+      fill: #FFFFFF;
+    }
+    #fig08-4 .scale-tick {
+      font-size: 10.5px;
+      fill: #5E5248;
+    }
+    #fig08-4 .tick-start { text-anchor: start; }
+    #fig08-4 .tick-mid { text-anchor: middle; }
+    #fig08-4 .tick-end { text-anchor: end; }
+    #fig08-4 .legend-title {
+      font-size: 12px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig08-4 .legend-sub {
+      font-size: 11px;
+      fill: #5E5248;
+    }
+    #fig08-4 .badge-text {
+      font-size: 11.2px;
+      font-weight: 700;
+      fill: #7B4B13;
+    }
+    #fig08-4 .exhibit-title {
+      font-size: 12.4px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig08-4 .exhibit-desc {
+      font-size: 11px;
+      fill: #5E5248;
+    }
+    #fig08-4 .origin-pill-text {
+      font-size: 10.5px;
+      font-weight: 700;
+      fill: #1E6A52;
+      text-anchor: middle;
+    }
+    #fig08-4 .origin-pill-blue {
+      font-size: 10.5px;
+      font-weight: 700;
+      fill: #1E5D7A;
+      text-anchor: middle;
+    }
+    #fig08-4 .ship-callout {
+      font-size: 10.8px;
+      font-weight: 700;
+      fill: #1D5B78;
+    }
+    #fig08-4 .ship-callout-sub {
+      font-size: 10.5px;
+      fill: #3E6375;
+    }
+    #fig08-4 .ship-callout-water {
+      font-size: 10.6px;
+      font-weight: 700;
+      fill: #EBF5FA;
+    }
+  </style>
+
+  <!-- Parchment Background & Frame -->
+  <rect x="0" y="0" width="960" height="612" fill="url(#f084-bgGrad)"/>
+  <rect x="6" y="6" width="948" height="600" rx="6" fill="none" stroke="#E2D9CB" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="20" y="30" class="title">Figure 8.4 · What One Bronze Age Ship Carried: The Uluburun Cargo (c. 1300 BCE)</text>
+  <text x="20" y="49" class="subtitle">A 15-meter (49-foot) Lebanese cedar hull carrying over 20 tons from at least seven cultures</text>
+  <line x1="20" y1="60" x2="940" y2="60" stroke="#D8CFC2" stroke-width="1"/>
+
+  <!-- ===================================================================== -->
+  <!-- TOP BAND: ILLUSTRATED BRONZE AGE MERCHANT SHIP PROFILE (y=72..220)    -->
+  <!-- ===================================================================== -->
+  <g id="f084-top-band">
+    <rect x="20" y="72" width="920" height="148" rx="8" class="card"/>
+
+    <!-- Left Illustrated Ship Stage (x=30..578, y=82..210) -->
+    <g clip-path="url(#f084-shipStageClip)">
+      <!-- Sky -->
+      <rect x="30" y="82" width="548" height="128" fill="url(#f084-skyGrad)"/>
+      <!-- Subtle distant Anatolian coastline hills -->
+      <path d="M30,174 Q95,158 165,166 Q245,174 315,161 Q395,148 480,162 Q535,170 578,164 L578,180 L30,180 Z" fill="#E3DACB" fill-opacity="0.65"/>
+
+      <!-- Westward heading indicator (open top-left sky, zero overlap with sail) -->
+      <g transform="translate(44, 93)">
+        <line x1="78" y1="6" x2="10" y2="6" stroke="#2D7DA3" stroke-width="1.8"/>
+        <polygon points="0,6 11,1.5 11,10.5" fill="#2D7DA3"/>
+        <text x="2" y="24" class="ship-callout">Bound west</text>
+        <text x="2" y="37" class="ship-callout-sub">toward the Aegean</text>
+      </g>
+
+      <!-- SHIP ILLUSTRATION (Shifted right +30px so left sky is wide open; bow x=152, stern x=512) -->
+      <g id="f084-ship" transform="translate(30, 3)" filter="url(#f084-iconShadow)">
+        <!-- Backstay & Forestay Rigging -->
+        <line x1="296" y1="92" x2="140" y2="147" stroke="#6E5844" stroke-width="1.1"/>
+        <line x1="296" y1="92" x2="462" y2="145" stroke="#6E5844" stroke-width="1.1"/>
+        <line x1="296" y1="100" x2="232" y2="152" stroke="#7E6753" stroke-width="0.8" stroke-dasharray="3,2"/>
+        <line x1="296" y1="100" x2="364" y2="152" stroke="#7E6753" stroke-width="0.8" stroke-dasharray="3,2"/>
+
+        <!-- Mast (Lebanese cedar timber) -->
+        <rect x="293" y="88" width="6" height="68" rx="1.5" fill="#7D4824" stroke="#4D2B13" stroke-width="0.8"/>
+
+        <!-- Upper & Lower Yardarms -->
+        <path d="M214,98 Q296,93 376,99" fill="none" stroke="#693B1D" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M218,144 Q296,141 372,144" fill="none" stroke="#693B1D" stroke-width="2.4" stroke-linecap="round"/>
+
+        <!-- Billowing Square Linen Sail (filling westward / left) -->
+        <path d="M216,99 C202,114 202,131 219,144 Q296,141 372,144 C360,130 361,114 374,99 Q296,94 216,99 Z" fill="url(#f084-sailGrad)" stroke="#B8A484" stroke-width="1"/>
+        <!-- Subtle stitched sailcloth panel seams -->
+        <path d="M244,98 C234,114 234,130 247,143" fill="none" stroke="#D5C4A6" stroke-width="0.8"/>
+        <path d="M276,97 C268,114 268,130 278,142" fill="none" stroke="#D5C4A6" stroke-width="0.8"/>
+        <path d="M312,97 C305,114 305,130 314,142" fill="none" stroke="#D5C4A6" stroke-width="0.8"/>
+        <path d="M344,98 C336,114 336,130 345,143" fill="none" stroke="#D5C4A6" stroke-width="0.8"/>
+
+        <!-- Visible Cargo Peek Inside Midships Hold -->
+        <!-- Mini Canaanite Amphorae (left of mast) -->
+        <ellipse cx="222" cy="153" rx="4.5" ry="7" fill="#C46B43" stroke="#7A3C1E" stroke-width="0.7"/>
+        <ellipse cx="233" cy="153" rx="4.5" ry="7" fill="#B85D3B" stroke="#7A3C1E" stroke-width="0.7"/>
+        <ellipse cx="244" cy="153" rx="4.5" ry="7" fill="#C9734B" stroke="#7A3C1E" stroke-width="0.7"/>
+        <!-- Mini Copper Oxhide Ingots stacked right of mast -->
+        <rect x="318" y="149" width="22" height="5" rx="1.5" fill="#B85D3B" stroke="#6E3019" stroke-width="0.7"/>
+        <rect x="320" y="145" width="20" height="4.5" rx="1.5" fill="#CC6F4B" stroke="#6E3019" stroke-width="0.7"/>
+        <rect x="345" y="149" width="22" height="5" rx="1.5" fill="#B85D3B" stroke="#6E3019" stroke-width="0.7"/>
+        <rect x="347" y="145" width="20" height="4.5" rx="1.5" fill="#CC6F4B" stroke="#6E3019" stroke-width="0.7"/>
+        <!-- Mini Tin Ingot stack -->
+        <rect x="372" y="149" width="14" height="5" rx="1.2" fill="#2D7DA3" stroke="#184C66" stroke-width="0.7"/>
+
+        <!-- Wicker/Timber Gunwale Fence Rail along midships -->
+        <path d="M188,153 L416,153 L416,159 L188,159 Z" fill="#C99A63" fill-opacity="0.7" stroke="#7A4C25" stroke-width="0.8"/>
+        <line x1="204" y1="153" x2="204" y2="159" stroke="#7A4C25" stroke-width="0.8"/>
+        <line x1="226" y1="153" x2="226" y2="159" stroke="#7A4C25" stroke-width="0.8"/>
+        <line x1="248" y1="153" x2="248" y2="159" stroke="#7A4C25" stroke-width="0.8"/>
+        <line x1="270" y1="153" x2="270" y2="159" stroke="#7A4C25" stroke-width="0.8"/>
+        <line x1="322" y1="153" x2="322" y2="159" stroke="#7A4C25" stroke-width="0.8"/>
+        <line x1="344" y1="153" x2="344" y2="159" stroke="#7A4C25" stroke-width="0.8"/>
+        <line x1="366" y1="153" x2="366" y2="159" stroke="#7A4C25" stroke-width="0.8"/>
+        <line x1="388" y1="153" x2="388" y2="159" stroke="#7A4C25" stroke-width="0.8"/>
+        <line x1="408" y1="153" x2="408" y2="159" stroke="#7A4C25" stroke-width="0.8"/>
+
+        <!-- Main Lebanese Cedar Hull Silhouette (Curved Canaanite/Levantine Merchant Hull) -->
+        <path d="M124,136 C126,144 134,151 154,155 L446,155 C466,151 476,142 480,132 L487,134 C483,153 468,171 440,178 L164,178 C138,171 122,155 118,139 Z" fill="url(#f084-cedarHull)" stroke="#4C2914" stroke-width="1.2"/>
+        <!-- Upper Cedar Gunwale Rim Highlight -->
+        <path d="M124,138 C130,148 140,154 156,156 L444,156 C462,154 474,146 481,134" fill="none" stroke="url(#f084-cedarRim)" stroke-width="2.2"/>
+        <!-- Horizontal Cedar Plank Seam Lines -->
+        <path d="M135,162 Q302,165 466,162" fill="none" stroke="#532B14" stroke-width="0.85" stroke-opacity="0.7"/>
+        <path d="M148,169 Q302,172 454,169" fill="none" stroke="#532B14" stroke-width="0.85" stroke-opacity="0.7"/>
+        <!-- Stern Steering Oar -->
+        <line x1="454" y1="154" x2="496" y2="186" stroke="#5C3218" stroke-width="3" stroke-linecap="round"/>
+        <path d="M487,178 L504,188 L498,194 L483,183 Z" fill="#7D4724" stroke="#4A2711" stroke-width="0.8"/>
+      </g>
+
+      <!-- Layered Mediterranean Water Wave Surface -->
+      <path d="M30,176 Q65,170 100,176 T170,176 T240,176 T310,176 T380,176 T450,176 T520,176 T578,176 L578,210 L30,210 Z" fill="url(#f084-seaTopGrad)"/>
+      <path d="M30,185 Q72,180 114,185 T198,185 T282,185 T366,185 T450,185 T534,185 T578,185 L578,210 L30,210 Z" fill="url(#f084-seaDeepGrad)" fill-opacity="0.85"/>
+      <!-- Crisp Foam Highlight Crest -->
+      <path d="M30,176 Q65,170 100,176 T170,176 T240,176 T310,176 T380,176 T450,176 T520,176 T578,176" fill="none" stroke="#DCEFF7" stroke-width="1.3" stroke-opacity="0.85"/>
+
+      <!-- Architectural Hull Length Dimension Bracket inside Water Band (aligned to shifted ship x=152..512) -->
+      <g id="f084-hull-dim">
+        <line x1="152" y1="184" x2="152" y2="201" stroke="#EBF5FA" stroke-width="1.1"/>
+        <line x1="512" y1="184" x2="512" y2="201" stroke="#EBF5FA" stroke-width="1.1"/>
+        <line x1="152" y1="196" x2="240" y2="196" stroke="#EBF5FA" stroke-width="1.1"/>
+        <line x1="424" y1="196" x2="512" y2="196" stroke="#EBF5FA" stroke-width="1.1"/>
+        <polygon points="152,196 159,193 159,199" fill="#EBF5FA"/>
+        <polygon points="512,196 505,193 505,199" fill="#EBF5FA"/>
+        <text x="332" y="200" class="ship-callout-water" text-anchor="middle">~15 m (~49 ft) Lebanese cedar hull</text>
+      </g>
+    </g>
+    <!-- Crisp border around ship stage -->
+    <rect x="30" y="82" width="548" height="128" rx="6" fill="none" stroke="#D5CCB9" stroke-width="1"/>
+
+    <!-- Right Structured Spec Callout Stack (x=592..928) -->
+    <g id="f084-ship-specs">
+      <!-- Spec 1: Hull & Capacity -->
+      <rect x="592" y="82" width="336" height="38" rx="6" fill="#FBF3E4" stroke="#E1CCA6" stroke-width="0.9"/>
+      <circle cx="611" cy="101" r="10" fill="#B85D3B"/>
+      <text x="611" y="105" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="629" y="98" class="spec-title">~15 m (~49 ft) Lebanese cedar hull</text>
+      <text x="629" y="113" class="spec-sub">Carried over 20 tons from at least seven cultures</text>
+
+      <!-- Spec 2: Discovery & Depth -->
+      <rect x="592" y="127" width="336" height="38" rx="6" fill="#F2F7FA" stroke="#C5DCE8" stroke-width="0.9"/>
+      <circle cx="611" cy="146" r="10" fill="#2D7DA3"/>
+      <text x="611" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="629" y="143" class="spec-title">Discovered 1982 · 44–61 m deep</text>
+      <text x="629" y="158" class="spec-sub">Resting off Uluburun, southern Turkey</text>
+
+      <!-- Spec 3: Route -->
+      <rect x="592" y="172" width="336" height="38" rx="6" fill="#F2F8F5" stroke="#C0DDD2" stroke-width="0.9"/>
+      <circle cx="611" cy="191" r="10" fill="#1E6A52"/>
+      <text x="611" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="629" y="188" class="spec-title">Bound west toward the Aegean</text>
+      <text x="629" y="203" class="spec-sub">Linking Greece, Cyprus, Egypt &amp; eastern ports</text>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- MIDDLE BAND: QUANTITATIVE 10:1 BRONZE METAL BAR CHART (y=232..374)    -->
+  <!-- ===================================================================== -->
+  <g id="f084-middle-band">
+    <rect x="20" y="232" width="920" height="142" rx="8" class="card"/>
+
+    <!-- Band Kicker & Bronze Recipe Callout Badge -->
+    <text x="36" y="255" class="band-kicker">VERIFIED METAL WEIGHTS · THE 10 : 1 BRONZE RATIO</text>
+    <rect x="462" y="240" width="462" height="24" rx="12" fill="#FBF3E4" stroke="#DFC597" stroke-width="1"/>
+    <text x="693" y="256" class="badge-text" text-anchor="middle">Bronze recipe: ~9/10 copper + ~1/10 tin — enough metal for ~11 tons of bronze</text>
+
+    <!-- Proportional Horizontal Bar (x=36..924, total width = 888px; 11 units = 80.727px each) -->
+    <!-- Copper = 10/11 = 807.3px (x=36..843.3) | Tin = 1/11 = 80.7px (x=843.3..924) -->
+    <g id="f084-metal-bar">
+      <!-- Copper Bar Segment -->
+      <path d="M41,274 L843,274 L843,310 L41,310 A5,5 0 0,1 36,305 L36,279 A5,5 0 0,1 41,274 Z" fill="url(#f084-copperBar)"/>
+      <path d="M41,274 L843,274 L843,310 L41,310 A5,5 0 0,1 36,305 L36,279 A5,5 0 0,1 41,274 Z" fill="url(#f084-ingotPattern)"/>
+
+      <!-- Crisp 1-ton unit division ticks inside Copper bar (10 equal parts) -->
+      <g stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1">
+        <line x1="116.7" y1="274" x2="116.7" y2="310"/>
+        <line x1="197.5" y1="274" x2="197.5" y2="310"/>
+        <line x1="278.2" y1="274" x2="278.2" y2="310"/>
+        <line x1="358.9" y1="274" x2="358.9" y2="310"/>
+        <line x1="439.6" y1="274" x2="439.6" y2="310"/>
+        <line x1="520.4" y1="274" x2="520.4" y2="310"/>
+        <line x1="601.1" y1="274" x2="601.1" y2="310"/>
+        <line x1="681.8" y1="274" x2="681.8" y2="310"/>
+        <line x1="762.5" y1="274" x2="762.5" y2="310"/>
+      </g>
+
+      <!-- Tin Bar Segment -->
+      <path d="M845,274 L919,274 A5,5 0 0,1 924,279 L924,305 A5,5 0 0,1 919,310 L845,310 Z" fill="url(#f084-tinBar)"/>
+
+      <!-- Crisp 2px White Divider -->
+      <rect x="842.5" y="274" width="2.5" height="36" fill="#FFFFFF"/>
+
+      <!-- Outer Subtle Stroke -->
+      <rect x="36" y="274" width="888" height="36" rx="5" fill="none" stroke="#6E442A" stroke-opacity="0.35" stroke-width="1"/>
+
+      <!-- Labels inside Bars -->
+      <text x="440" y="297" class="bar-label-lg" text-anchor="middle">COPPER  ·  ~10 tons  (10 parts · ~91%)</text>
+      <text x="884.5" y="296" class="bar-label-sm" text-anchor="middle">~1 ton</text>
+
+      <!-- Scale Ticks Below Bar (0 to 11 tons) -->
+      <g id="f084-bar-scale">
+        <line x1="36" y1="310" x2="36" y2="315" stroke="#8C7E70" stroke-width="1"/>
+        <line x1="439.6" y1="310" x2="439.6" y2="315" stroke="#8C7E70" stroke-width="1"/>
+        <line x1="843.3" y1="310" x2="843.3" y2="315" stroke="#8C7E70" stroke-width="1"/>
+        <line x1="924" y1="310" x2="924" y2="315" stroke="#8C7E70" stroke-width="1"/>
+        <text x="36" y="326" class="scale-tick tick-start">0</text>
+        <text x="439.6" y="326" class="scale-tick tick-mid">5 tons</text>
+        <text x="843.3" y="326" class="scale-tick tick-mid">10 tons</text>
+        <text x="924" y="326" class="scale-tick tick-end">11 tons</text>
+      </g>
+    </g>
+
+    <!-- Bottom Detail Legend for Copper & Tin (y=336..364) -->
+    <g id="f084-metal-legend">
+      <!-- Copper Legend (Left) -->
+      <g transform="translate(36, 337)">
+        <!-- Mini Oxhide Copper Ingot Icon -->
+        <path d="M2,3 C7,5.5 17,5.5 22,3 C20.5,8.5 20.5,13.5 22,19 C17,16.5 7,16.5 2,19 C3.5,13.5 3.5,8.5 2,3 Z" fill="#B85D3B" stroke="#75341B" stroke-width="1"/>
+        <text x="32" y="10" class="legend-title">Copper (~10 tons · 10 parts · ~91%)</text>
+        <text x="32" y="24" class="legend-sub">354 standardized oxhide ingots mined on Cyprus</text>
+      </g>
+
+      <!-- Divider -->
+      <line x1="484" y1="336" x2="484" y2="365" stroke="#E2D9CB" stroke-width="1"/>
+
+      <!-- Tin Legend (Right) -->
+      <g transform="translate(504, 337)">
+        <!-- Mini Tin Ingot Icon -->
+        <rect x="2" y="4" width="20" height="14" rx="2.5" fill="#2D7DA3" stroke="#184C66" stroke-width="1"/>
+        <line x1="6" y1="8" x2="18" y2="8" stroke="#A6D5EC" stroke-width="1.2" stroke-linecap="round"/>
+        <text x="32" y="10" class="legend-title">Tin (~1 ton · 1 part · ~9%)</text>
+        <text x="32" y="24" class="legend-sub">Hauled overland from Anatolia &amp; Central Asia</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM BAND: 6 VERIFIED ITEM-COUNT & ORIGIN EXHIBIT CARDS (2x3 GRID)  -->
+  <!-- ===================================================================== -->
+  <g id="f084-bottom-band">
+    <text x="22" y="395" class="band-kicker">VERIFIED NON-METAL CARGO · ITEM COUNTS &amp; ORIGINS</text>
+
+    <!-- ROW 1: y=404..492 (h=88) -->
+    <!-- CARD 1: ~150 Canaanite Clay Jars (x=20..318) -->
+    <g id="f084-card-1">
+      <rect x="20" y="404" width="298" height="88" rx="8" class="card"/>
+      <rect x="30" y="414" width="68" height="68" rx="6" class="icon-stage"/>
+      <!-- Tactile Icon: Canaanite Clay Amphora + Resin Droplet -->
+      <g transform="translate(30, 414)" filter="url(#f084-iconShadow)">
+        <!-- Amphora Body -->
+        <path d="M25,14 L39,14 L38,20 C44,23 48,30 46,40 C44,50 37,58 32,61 C27,58 20,50 18,40 C16,30 20,23 26,20 Z" fill="url(#f084-clayJar)" stroke="#6E3019" stroke-width="1.1"/>
+        <!-- Rim -->
+        <rect x="24" y="11" width="16" height="3.5" rx="1.5" fill="#C97049" stroke="#6E3019" stroke-width="0.9"/>
+        <!-- Twin Loop Handles -->
+        <path d="M21,25 C14,26 14,35 19,37" fill="none" stroke="#8C4223" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M43,25 C50,26 50,35 45,37" fill="none" stroke="#8C4223" stroke-width="2.4" stroke-linecap="round"/>
+        <!-- Specular Clay Highlight -->
+        <path d="M25,27 C23,34 25,44 28,50" fill="none" stroke="#F4C7A8" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.65"/>
+        <!-- Golden Fragrant Resin Drop Badge -->
+        <path d="M53,39 C53,39 58,45.5 58,49 A5,5 0 1,1 48,49 C48,45.5 53,39 53,39 Z" fill="#D9A34A" stroke="#8C5D14" stroke-width="0.9"/>
+        <circle cx="51.5" cy="48" r="1.2" fill="#FFF3CC"/>
+      </g>
+      <text x="109" y="427" class="exhibit-title">~150 Canaanite Clay Jars</text>
+      <text x="109" y="444" class="exhibit-desc">Filled mostly with fragrant</text>
+      <text x="109" y="458" class="exhibit-desc">tree resin</text>
+      <rect x="109" y="466" width="136" height="17" rx="8.5" fill="#EAF4F0"/>
+      <text x="177" y="478" class="origin-pill-text">Eastern Mediterranean</text>
+    </g>
+
+    <!-- CARD 2: ~175 Raw Colored Glass Disks (x=331..629) -->
+    <g id="f084-card-2">
+      <rect x="331" y="404" width="298" height="88" rx="8" class="card"/>
+      <rect x="341" y="414" width="68" height="68" rx="6" class="icon-stage"/>
+      <!-- Tactile Icon: 3 Bun-Shaped Colored Glass Ingot Disks -->
+      <g transform="translate(341, 414)" filter="url(#f084-iconShadow)">
+        <!-- Lavender Disk (back-right) -->
+        <ellipse cx="45" cy="28" rx="14" ry="12" fill="url(#f084-lavGlass)" stroke="#483063" stroke-width="1"/>
+        <ellipse cx="41" cy="23" rx="5" ry="2.5" fill="#FFFFFF" fill-opacity="0.38"/>
+        <!-- Turquoise Disk (mid-left) -->
+        <ellipse cx="23" cy="34" rx="14.5" ry="12.5" fill="url(#f084-turqGlass)" stroke="#124E47" stroke-width="1"/>
+        <ellipse cx="19" cy="29" rx="5.2" ry="2.6" fill="#FFFFFF" fill-opacity="0.4"/>
+        <!-- Cobalt Blue Disk (front-bottom) -->
+        <ellipse cx="37" cy="46" rx="16" ry="13.5" fill="url(#f084-cobaltGlass)" stroke="#0E264F" stroke-width="1.1"/>
+        <ellipse cx="32" cy="40" rx="6" ry="3" fill="#FFFFFF" fill-opacity="0.42"/>
+      </g>
+      <text x="420" y="427" class="exhibit-title">~175 Raw Colored Glass Disks</text>
+      <text x="420" y="444" class="exhibit-desc">Cobalt blue, turquoise &amp;</text>
+      <text x="420" y="458" class="exhibit-desc">lavender glass ingots</text>
+      <rect x="420" y="466" width="106" height="17" rx="8.5" fill="#EAF2F7"/>
+      <text x="473" y="478" class="origin-pill-blue">Raw luxury glass</text>
+    </g>
+
+    <!-- CARD 3: Baltic Amber Beads (x=642..940) -->
+    <g id="f084-card-3">
+      <rect x="642" y="404" width="298" height="88" rx="8" class="card"/>
+      <rect x="652" y="414" width="68" height="68" rx="6" class="icon-stage"/>
+      <!-- Tactile Icon: Glowing Baltic Amber Bead Necklace Arc -->
+      <g transform="translate(652, 414)" filter="url(#f084-iconShadow)">
+        <path d="M12,24 Q34,62 56,24" fill="none" stroke="#8A6C4B" stroke-width="1.4"/>
+        <circle cx="15" cy="29" r="5.5" fill="url(#f084-amberBead)" stroke="#753B08" stroke-width="0.9"/>
+        <circle cx="23" cy="39" r="6.8" fill="url(#f084-amberBead)" stroke="#753B08" stroke-width="0.9"/>
+        <circle cx="34" cy="44" r="8" fill="url(#f084-amberBead)" stroke="#753B08" stroke-width="1"/>
+        <circle cx="45" cy="39" r="6.8" fill="url(#f084-amberBead)" stroke="#753B08" stroke-width="0.9"/>
+        <circle cx="53" cy="29" r="5.5" fill="url(#f084-amberBead)" stroke="#753B08" stroke-width="0.9"/>
+        <!-- Specular Glints -->
+        <circle cx="13.5" cy="27.2" r="1.4" fill="#FFF7D6" fill-opacity="0.8"/>
+        <circle cx="21" cy="36.8" r="1.7" fill="#FFF7D6" fill-opacity="0.8"/>
+        <circle cx="31.5" cy="41.2" r="2.1" fill="#FFF7D6" fill-opacity="0.85"/>
+        <circle cx="43" cy="36.8" r="1.7" fill="#FFF7D6" fill-opacity="0.8"/>
+        <circle cx="51.5" cy="27.2" r="1.4" fill="#FFF7D6" fill-opacity="0.8"/>
+      </g>
+      <text x="731" y="427" class="exhibit-title">Baltic Amber Beads</text>
+      <text x="731" y="444" class="exhibit-desc">Traded south from</text>
+      <text x="731" y="458" class="exhibit-desc">northern Europe</text>
+      <rect x="731" y="466" width="104" height="17" rx="8.5" fill="#EAF4F0"/>
+      <text x="783" y="478" class="origin-pill-text">Northern Europe</text>
+    </g>
+
+    <!-- ROW 2: y=504..592 (h=88) -->
+    <!-- CARD 4: African Blackwood & Ivory (x=20..318) -->
+    <g id="f084-card-4">
+      <rect x="20" y="504" width="298" height="88" rx="8" class="card"/>
+      <rect x="30" y="514" width="68" height="68" rx="6" class="icon-stage"/>
+      <!-- Tactile Icon: Ebony Log, Curved Ivory Tusk & Ostrich Egg -->
+      <g transform="translate(30, 514)" filter="url(#f084-iconShadow)">
+        <!-- African Blackwood / Ebony Log -->
+        <path d="M10,36 L44,20 C47,19 50,23 48,28 L15,44 C12,45 8,40 10,36 Z" fill="url(#f084-ebonyLog)" stroke="#120E0C" stroke-width="1"/>
+        <ellipse cx="12.5" cy="40" rx="3.2" ry="4.5" transform="rotate(-24 12.5 40)" fill="#5C4C42" stroke="#1E1713" stroke-width="0.9"/>
+        <!-- Curved Ivory Tusk -->
+        <path d="M16,56 C29,56 44,47 54,31 C55,29 53,28 51,30 C41,42 29,48 16,49 Z" fill="url(#f084-ivoryGrad)" stroke="#9C8A6B" stroke-width="1"/>
+        <!-- Ostrich Eggshell -->
+        <ellipse cx="48" cy="49" rx="9" ry="11.5" fill="#FAF2E1" stroke="#B6A382" stroke-width="1"/>
+        <circle cx="45" cy="45" r="0.8" fill="#C2AE8B"/>
+        <circle cx="51" cy="47" r="0.7" fill="#C2AE8B"/>
+        <circle cx="48" cy="53" r="0.8" fill="#C2AE8B"/>
+        <ellipse cx="45" cy="44" rx="2.5" ry="4" fill="#FFFFFF" fill-opacity="0.5"/>
+      </g>
+      <text x="109" y="527" class="exhibit-title">African Blackwood &amp; Ivory</text>
+      <text x="109" y="544" class="exhibit-desc">Ebony logs, elephant &amp; hippo</text>
+      <text x="109" y="558" class="exhibit-desc">ivory, and ostrich eggshells</text>
+      <rect x="109" y="566" width="52" height="17" rx="8.5" fill="#EAF4F0"/>
+      <text x="135" y="578" class="origin-pill-text">Africa</text>
+    </g>
+
+    <!-- CARD 5: Queen Nefertiti Gold Scarab (x=331..629) -->
+    <g id="f084-card-5">
+      <rect x="331" y="504" width="298" height="88" rx="8" class="card"/>
+      <rect x="341" y="514" width="68" height="68" rx="6" class="icon-stage"/>
+      <!-- Tactile Icon: Beaten Gold Egyptian Scarab Seal -->
+      <g transform="translate(341, 514)" filter="url(#f084-iconShadow)">
+        <!-- Legs -->
+        <path d="M22,25 L14,19 M20,34 L12,34 M22,44 L15,51" fill="none" stroke="#8C6018" stroke-width="2" stroke-linecap="round"/>
+        <path d="M46,25 L54,19 M48,34 L56,34 M46,44 L53,51" fill="none" stroke="#8C6018" stroke-width="2" stroke-linecap="round"/>
+        <!-- Scarab Oval Body -->
+        <ellipse cx="34" cy="36" rx="15" ry="20" fill="url(#f084-goldScarab)" stroke="#7D5413" stroke-width="1.2"/>
+        <!-- Head / Clypeus -->
+        <path d="M24,20 C27,13 41,13 44,20" fill="#E6B65A" stroke="#7D5413" stroke-width="1.1"/>
+        <!-- Thorax & Wing Case Divider -->
+        <path d="M20,29 Q34,25 48,29" fill="none" stroke="#7D5413" stroke-width="1.1"/>
+        <line x1="34" y1="27" x2="34" y2="55" stroke="#7D5413" stroke-width="1.1"/>
+        <!-- Specular Gold Sheen -->
+        <ellipse cx="28" cy="36" rx="3.2" ry="7.5" fill="#FFF7D4" fill-opacity="0.45"/>
+      </g>
+      <text x="420" y="527" class="exhibit-title">Queen Nefertiti Gold Scarab</text>
+      <text x="420" y="544" class="exhibit-desc">Unique beetle-shaped gold</text>
+      <text x="420" y="558" class="exhibit-desc">seal bearing her name</text>
+      <rect x="420" y="566" width="52" height="17" rx="8.5" fill="#EAF4F0"/>
+      <text x="446" y="578" class="origin-pill-text">Egypt</text>
+    </g>
+
+    <!-- CARD 6: 2 Mycenaean Swords & Cups (x=642..940) -->
+    <g id="f084-card-6">
+      <rect x="642" y="504" width="298" height="88" rx="8" class="card"/>
+      <rect x="652" y="514" width="68" height="68" rx="6" class="icon-stage"/>
+      <!-- Tactile Icon: Mycenaean Bronze Sword + Footed Kylix Drinking Cup -->
+      <g transform="translate(652, 514)" filter="url(#f084-iconShadow)">
+        <!-- Mycenaean Bronze Sword (diagonal bottom-left to top-right) -->
+        <g transform="translate(27, 34) rotate(-38)">
+          <!-- Pommel & Hilt -->
+          <circle cx="0" cy="23" r="3.2" fill="#D9A34A" stroke="#6E4416" stroke-width="0.9"/>
+          <rect x="-2" y="12" width="4" height="10" fill="#7D4B22" stroke="#4D2B11" stroke-width="0.8"/>
+          <!-- Cruciform / Horned Guard -->
+          <path d="M-7,11 L7,11 L5,14 L-5,14 Z" fill="#C98A42" stroke="#6E4416" stroke-width="0.9"/>
+          <!-- Tapering Bronze Blade with Midrib -->
+          <path d="M-3.5,11 L-2,-17 L0,-23 L2,-17 L3.5,11 Z" fill="url(#f084-bronzeBlade)" stroke="#6B3B16" stroke-width="0.9"/>
+          <line x1="0" y1="10" x2="0" y2="-20" stroke="#F7DFB0" stroke-width="0.9" stroke-opacity="0.8"/>
+        </g>
+        <!-- Footed Mycenaean Kylix Cup (bottom-right) -->
+        <g transform="translate(35, 31)">
+          <path d="M4,5 L26,5 C25,13 21,17 15,18 C9,17 5,13 4,5 Z" fill="#E3C499" stroke="#7A4C28" stroke-width="1"/>
+          <!-- Painted Mycenaean Band -->
+          <line x1="5" y1="9" x2="25" y2="9" stroke="#A63D2F" stroke-width="1.3"/>
+          <!-- Handles -->
+          <path d="M5,6 C0,6 0,13 6,13" fill="none" stroke="#7A4C28" stroke-width="1.4"/>
+          <path d="M25,6 C30,6 30,13 24,13" fill="none" stroke="#7A4C28" stroke-width="1.4"/>
+          <!-- Stem & Foot -->
+          <rect x="13.5" y="18" width="3" height="9" fill="#D4B081" stroke="#7A4C28" stroke-width="0.8"/>
+          <ellipse cx="15" cy="27.5" rx="7.5" ry="2.2" fill="#C49D6C" stroke="#7A4C28" stroke-width="0.9"/>
+        </g>
+      </g>
+      <text x="731" y="527" class="exhibit-title">2 Mycenaean Swords &amp; Cups</text>
+      <text x="731" y="544" class="exhibit-desc">Evidence of Greek envoys</text>
+      <text x="731" y="558" class="exhibit-desc">sailing aboard</text>
+      <rect x="731" y="566" width="104" height="17" rx="8.5" fill="#EAF4F0"/>
+      <text x="783" y="578" class="origin-pill-text">Aegean / Greece</text>
+    </g>
+  </g>
+</svg>

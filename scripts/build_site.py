@@ -44,6 +44,7 @@ CURATED_CHAPTER_MEDIA: dict[str, tuple[str, str]] = {
     "ch03": ("diagrams/ch03-locator-map.svg", "photos/ch03-silver-debt-envelope.jpg"),
     "ch04": ("diagrams/ch04-stele-anatomy-and-scale.svg", "photos/ch04-hammurabi-shamash-relief.jpg"),
     "ch05": ("diagrams/ch05-city-grid-and-drainage.svg", "photos/ch05-great-bath-mohenjo-daro.jpg"),
+    "ch08": ("diagrams/ch08-knossos-cutaway.svg", "photos/ch08-mycenae-lion-gate.jpg"),
 }
 
 CURATED_BIG_MYSTERIES: dict[str, str] = {
@@ -66,6 +67,10 @@ CURATED_BIG_MYSTERIES: dict[str, str] = {
     "ch05": (
         "How did Indus cities house 40,000 people with straight streets, covered drains, and identical "
         "stone weights across a thousand kilometers—without royal palaces, golden tombs, or a single readable law pillar?"
+    ),
+    "ch08": (
+        "How did rocky Aegean islands build sea-trading palaces and clay-tablet bureaucracies with no great river valley—and "
+        "how did Homer's songs preserve real Bronze Age memories across four centuries without writing?"
     ),
 }
 

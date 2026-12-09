@@ -1,0 +1,382 @@
+<svg id="fig08-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660" role="img" aria-label="Figure 8.3: How a Mycenaean Bureaucracy Ran on Clay — Ranked officials, standardized base-10 ledgers, and fixed raw-material quotas">
+  <defs>
+    <!-- Canvas & Top Spectrum Bar -->
+    <linearGradient id="f083-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="55%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F4EDE0"/>
+    </linearGradient>
+    <linearGradient id="f083-top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E6A52"/>
+      <stop offset="28%" stop-color="#2D7DA3"/>
+      <stop offset="56%" stop-color="#D9A34A"/>
+      <stop offset="82%" stop-color="#B85D3B"/>
+      <stop offset="100%" stop-color="#A63D2F"/>
+    </linearGradient>
+
+    <!-- Panel & Card Gradients -->
+    <linearGradient id="f083-cmd-panel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F9F4EA"/>
+    </linearGradient>
+    <linearGradient id="f083-card-green" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F8F5"/>
+    </linearGradient>
+    <linearGradient id="f083-card-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F7FA"/>
+    </linearGradient>
+    <linearGradient id="f083-card-gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FCF5E6"/>
+    </linearGradient>
+    <linearGradient id="f083-card-terra" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FBF2EE"/>
+    </linearGradient>
+    <linearGradient id="f083-card-fire" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDF2EE"/>
+      <stop offset="50%" stop-color="#FBF3E4"/>
+      <stop offset="100%" stop-color="#FDF2EE"/>
+    </linearGradient>
+
+    <!-- Medallion Gradients -->
+    <radialGradient id="f083-med-crimson" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#C05040"/>
+      <stop offset="100%" stop-color="#8B2F22"/>
+    </radialGradient>
+    <radialGradient id="f083-med-terra" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#CF7350"/>
+      <stop offset="100%" stop-color="#8E4022"/>
+    </radialGradient>
+    <radialGradient id="f083-med-gold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E5B65E"/>
+      <stop offset="100%" stop-color="#A87422"/>
+    </radialGradient>
+    <radialGradient id="f083-med-blue" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#3C95BE"/>
+      <stop offset="100%" stop-color="#1E5B78"/>
+    </radialGradient>
+    <radialGradient id="f083-med-green" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#298769"/>
+      <stop offset="100%" stop-color="#144F3C"/>
+    </radialGradient>
+
+    <!-- Clean Rounded Card Clip Paths -->
+    <clipPath id="f083-clip-top-card">
+      <rect x="0" y="0" width="326" height="122" rx="12"/>
+    </clipPath>
+    <clipPath id="f083-clip-bot-card">
+      <rect x="0" y="0" width="326" height="138" rx="12"/>
+    </clipPath>
+    <clipPath id="f083-clip-callout">
+      <rect x="0" y="0" width="904" height="58" rx="12"/>
+    </clipPath>
+
+    <!-- Soft Drop Shadow -->
+    <filter id="f083-shadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#241D18" flood-opacity="0.08"/>
+    </filter>
+    <filter id="f083-shadow-sm" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#241D18" flood-opacity="0.07"/>
+    </filter>
+
+    <!-- Arrowhead Markers -->
+    <marker id="f083-arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7C6D60"/>
+    </marker>
+    <marker id="f083-arr-green" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1E6A52"/>
+    </marker>
+    <marker id="f083-arr-blue" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2D7DA3"/>
+    </marker>
+    <marker id="f083-arr-gold" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B57E25"/>
+    </marker>
+    <marker id="f083-arr-terra" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B85D3B"/>
+    </marker>
+  </defs>
+
+  <style>
+    #fig08-3 { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    #fig08-3 .title { font-family: Georgia, "Times New Roman", serif; font-size: 20px; font-weight: 700; fill: #241D18; }
+    #fig08-3 .subtitle { font-size: 13px; fill: #5E5248; }
+    #fig08-3 .eyebrow { font-size: 10.5px; font-weight: 700; letter-spacing: 0.9px; fill: #5E5248; }
+    #fig08-3 .rank-title { font-size: 12.2px; font-weight: 700; fill: #241D18; }
+    #fig08-3 .rank-sub { font-size: 10.6px; fill: #5E5248; }
+    #fig08-3 .node-title { font-family: Georgia, "Times New Roman", serif; font-size: 13.8px; font-weight: 700; fill: #241D18; }
+    #fig08-3 .node-body { font-size: 11.6px; fill: #3E342C; }
+    #fig08-3 .pill-text { font-size: 10.6px; font-weight: 600; fill: #241D18; text-anchor: middle; }
+    #fig08-3 .hub-title { font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; font-weight: 700; fill: #241D18; text-anchor: middle; }
+    #fig08-3 .hub-sub { font-size: 10.5px; fill: #5E5248; text-anchor: middle; }
+    #fig08-3 .callout-tag { font-size: 10.8px; font-weight: 700; letter-spacing: 0.6px; fill: #A63D2F; }
+    #fig08-3 .callout-body { font-size: 12px; fill: #241D18; }
+  </style>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="960" height="660" fill="url(#f083-bg)"/>
+  <rect x="0" y="0" width="960" height="6" fill="url(#f083-top-bar)"/>
+
+  <!-- Header -->
+  <text x="28" y="36" class="title">Figure 8.3 · How a Mycenaean Bureaucracy Ran on Clay</text>
+  <text x="28" y="56" class="subtitle">Ranked officials, standardized base-10 ledgers, and fixed raw-material quotas</text>
+  <line x1="28" y1="68" x2="932" y2="68" stroke="#D8CFC2" stroke-width="1"/>
+
+  <!-- TOP RANKED COMMAND BAR -->
+  <g filter="url(#f083-shadow-sm)">
+    <rect x="28" y="80" width="904" height="94" rx="12" fill="url(#f083-cmd-panel)" stroke="#D8CFC2" stroke-width="1.2"/>
+  </g>
+  <text x="44" y="98" class="eyebrow">PALACE CHAIN OF COMMAND · RANKED OFFICIALS</text>
+
+  <!-- Rank 1: Wanax (King) -->
+  <g transform="translate(42, 107)">
+    <rect x="0" y="0" width="174" height="56" rx="9" fill="#FFFDFB" stroke="#D9B6AF" stroke-width="1.2"/>
+    <circle cx="24" cy="28" r="15" fill="url(#f083-med-crimson)"/>
+    <path d="M 16 32 L 17.5 23 L 21.5 27 L 24 21.5 L 26.5 27 L 30.5 23 L 32 32 Z" fill="#FBF3E4"/>
+    <rect x="16" y="33" width="16" height="2" rx="1" fill="#FBF3E4"/>
+    <text x="46" y="25" class="rank-title">Wanax (King)</text>
+    <text x="46" y="42" class="rank-sub">Supreme palace ruler</text>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <line x1="220" y1="135" x2="238" y2="135" stroke="#7C6D60" stroke-width="2" marker-end="url(#f083-arr-ink)"/>
+
+  <!-- Rank 2: Second-in-Command War Leader -->
+  <g transform="translate(244, 107)">
+    <rect x="0" y="0" width="186" height="56" rx="9" fill="#FFFDFB" stroke="#DFC0B2" stroke-width="1.2"/>
+    <circle cx="24" cy="28" r="15" fill="url(#f083-med-terra)"/>
+    <path d="M 18 22 C 18 20 24 19 24 19 C 24 19 30 20 30 22 L 30 29 C 30 33 24 36.5 24 36.5 C 24 36.5 18 33 18 29 Z" fill="none" stroke="#FBF3E4" stroke-width="1.8"/>
+    <line x1="24" y1="20" x2="24" y2="35" stroke="#FBF3E4" stroke-width="1.4"/>
+    <text x="46" y="25" class="rank-title">Second-in-Command</text>
+    <text x="46" y="42" class="rank-sub">War leader</text>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <line x1="434" y1="135" x2="452" y2="135" stroke="#7C6D60" stroke-width="2" marker-end="url(#f083-arr-ink)"/>
+
+  <!-- Rank 3: District Governors -->
+  <g transform="translate(458, 107)">
+    <rect x="0" y="0" width="174" height="56" rx="9" fill="#FFFDFB" stroke="#E2CBA1" stroke-width="1.2"/>
+    <circle cx="24" cy="28" r="15" fill="url(#f083-med-gold)"/>
+    <rect x="17" y="20" width="14" height="2.4" rx="0.8" fill="#FBF3E4"/>
+    <rect x="19" y="23" width="2.4" height="10" fill="#FBF3E4"/>
+    <rect x="22.8" y="23" width="2.4" height="10" fill="#FBF3E4"/>
+    <rect x="26.6" y="23" width="2.4" height="10" fill="#FBF3E4"/>
+    <rect x="16" y="33.5" width="16" height="2.2" rx="0.8" fill="#FBF3E4"/>
+    <text x="46" y="25" class="rank-title">District Governors</text>
+    <text x="46" y="42" class="rank-sub">Local oversight</text>
+  </g>
+
+  <!-- Arrow 3->4 -->
+  <line x1="636" y1="135" x2="654" y2="135" stroke="#7C6D60" stroke-width="2" marker-end="url(#f083-arr-ink)"/>
+
+  <!-- Rank 4: Trained Linear B Scribes -->
+  <g transform="translate(660, 107)">
+    <rect x="0" y="0" width="258" height="56" rx="9" fill="#F6FBFD" stroke="#9CC3D6" stroke-width="1.4"/>
+    <circle cx="24" cy="28" r="15" fill="url(#f083-med-blue)"/>
+    <rect x="17" y="20" width="11" height="15" rx="1.8" fill="#FBF3E4"/>
+    <line x1="19.5" y1="24" x2="25.5" y2="24" stroke="#1E5B78" stroke-width="1.2"/>
+    <line x1="19.5" y1="27.5" x2="25.5" y2="27.5" stroke="#1E5B78" stroke-width="1.2"/>
+    <line x1="19.5" y1="31" x2="23.5" y2="31" stroke="#1E5B78" stroke-width="1.2"/>
+    <line x1="29" y1="22" x2="33" y2="33" stroke="#FBF3E4" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="46" y="24" class="rank-title">Trained Linear B Scribes</text>
+    <text x="46" y="41" class="rank-sub">~89 syllable signs + base-10 numbers</text>
+  </g>
+
+  <!-- Connector from Scribes down to Node 2 (clean vertical breathing room) -->
+  <line x1="789" y1="163" x2="789" y2="213" stroke="#2D7DA3" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#f083-arr-blue)"/>
+  <rect x="622" y="185" width="154" height="20" rx="10" fill="#F1F7FA" stroke="#9CC3D6" stroke-width="1.1"/>
+  <text x="699" y="198.5" class="pill-text" style="fill:#1E5B78;">Directs yearly accounts</text>
+
+  <!-- BACKGROUND CIRCULAR LOOP TRACK & CENTER RING -->
+  <rect x="176" y="280" width="608" height="222" rx="48" fill="none" stroke="#E8DFD2" stroke-width="16"/>
+  <rect x="176" y="280" width="608" height="222" rx="48" fill="none" stroke="#CFC4B4" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <!-- Subtle central cycle guide ring behind hub -->
+  <ellipse cx="480" cy="391" rx="116" ry="52" fill="none" stroke="#E5D9C5" stroke-width="1.4" stroke-dasharray="3 4"/>
+
+  <!-- CENTER HUB BADGE -->
+  <g filter="url(#f083-shadow-sm)">
+    <rect x="386" y="356" width="188" height="70" rx="14" fill="#FBF3E4" stroke="#D9A34A" stroke-width="1.5"/>
+  </g>
+  <!-- Mini Palace Columns Emblem -->
+  <g transform="translate(466, 364)">
+    <rect x="0" y="0" width="28" height="3" rx="1" fill="#B85D3B"/>
+    <rect x="3" y="4" width="3" height="10" fill="#B85D3B"/>
+    <rect x="12.5" y="4" width="3" height="10" fill="#B85D3B"/>
+    <rect x="22" y="4" width="3" height="10" fill="#B85D3B"/>
+    <rect x="-2" y="14.5" width="32" height="2.5" rx="1" fill="#B85D3B"/>
+  </g>
+  <text x="480" y="399" class="hub-title">Annual Palace Loop</text>
+  <text x="480" y="415" class="hub-sub">Tracked by written rules</text>
+
+  <!-- DIRECTIONAL FLOW ARROWS & CONCRETE PILL LABELS -->
+  <!-- 1 -> 2 (Top Horizontal, Left to Right) -->
+  <line x1="366" y1="280" x2="588" y2="280" stroke="#1E6A52" stroke-width="3.2" marker-end="url(#f083-arr-green)"/>
+  <g filter="url(#f083-shadow-sm)">
+    <rect x="400" y="261" width="154" height="36" rx="10" fill="#FFFFFF" stroke="#1E6A52" stroke-width="1.3"/>
+  </g>
+  <text x="477" y="276" class="pill-text" style="fill:#144F3C;">Tax &amp; raw wool</text>
+  <text x="477" y="290" class="pill-text" style="fill:#144F3C;">hauled to palace</text>
+
+  <!-- 2 -> 3 (Right Vertical, Top to Bottom) -->
+  <line x1="784" y1="342" x2="784" y2="429" stroke="#2D7DA3" stroke-width="3.2" marker-end="url(#f083-arr-blue)"/>
+  <g filter="url(#f083-shadow-sm)">
+    <rect x="694" y="369" width="180" height="36" rx="10" fill="#FFFFFF" stroke="#2D7DA3" stroke-width="1.3"/>
+  </g>
+  <text x="784" y="384" class="pill-text" style="fill:#1E5B78;">Weighed quotas &amp;</text>
+  <text x="784" y="398" class="pill-text" style="fill:#1E5B78;">monthly rations</text>
+
+  <!-- 3 -> 4 (Bottom Horizontal, Right to Left) -->
+  <line x1="594" y1="502" x2="372" y2="502" stroke="#B57E25" stroke-width="3.2" marker-end="url(#f083-arr-gold)"/>
+  <g filter="url(#f083-shadow-sm)">
+    <rect x="406" y="483" width="154" height="36" rx="10" fill="#FFFFFF" stroke="#B57E25" stroke-width="1.3"/>
+  </g>
+  <text x="483" y="498" class="pill-text" style="fill:#8A5D14;">Finished gear &amp;</text>
+  <text x="483" y="512" class="pill-text" style="fill:#8A5D14;">woven cloth</text>
+
+  <!-- 4 -> 1 (Left Vertical, Bottom to Top) -->
+  <line x1="176" y1="436" x2="176" y2="349" stroke="#B85D3B" stroke-width="3.2" marker-end="url(#f083-arr-terra)"/>
+  <g filter="url(#f083-shadow-sm)">
+    <rect x="86" y="369" width="180" height="36" rx="10" fill="#FFFFFF" stroke="#B85D3B" stroke-width="1.3"/>
+  </g>
+  <text x="176" y="384" class="pill-text" style="fill:#8E4022;">Stores fund next</text>
+  <text x="176" y="398" class="pill-text" style="fill:#8E4022;">year's cycle</text>
+
+  <!-- NODE 1: FLOCKS & FARMS (Top-Left) -->
+  <g transform="translate(36, 220)" filter="url(#f083-shadow)">
+    <g clip-path="url(#f083-clip-top-card)">
+      <rect x="0" y="0" width="326" height="122" fill="url(#f083-card-green)"/>
+      <rect x="0" y="0" width="326" height="6" fill="#1E6A52"/>
+    </g>
+    <rect x="0" y="0" width="326" height="122" rx="12" fill="none" stroke="#1E6A52" stroke-width="1.6"/>
+    <!-- Icon Medallion -->
+    <circle cx="34" cy="39" r="19" fill="url(#f083-med-green)"/>
+    <!-- Refined Sheep + Grain Stalk Icon -->
+    <g>
+      <!-- Fleece body -->
+      <circle cx="29" cy="39" r="5.2" fill="#FBF3E4"/>
+      <circle cx="34.5" cy="37" r="5" fill="#FBF3E4"/>
+      <circle cx="38.5" cy="40" r="4.3" fill="#FBF3E4"/>
+      <!-- Sheep head + ear + eye -->
+      <ellipse cx="23.5" cy="37.5" rx="3.3" ry="2.6" fill="#E3D7C6"/>
+      <ellipse cx="25.8" cy="35.3" rx="1.6" ry="0.9" transform="rotate(-25 25.8 35.3)" fill="#D4C5B0"/>
+      <circle cx="22.3" cy="37" r="0.7" fill="#144F3C"/>
+      <!-- Legs -->
+      <line x1="28" y1="44" x2="28" y2="48" stroke="#FBF3E4" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="33" y1="44" x2="33" y2="48" stroke="#FBF3E4" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="37.5" y1="44" x2="37.5" y2="48" stroke="#FBF3E4" stroke-width="1.6" stroke-linecap="round"/>
+      <!-- Tiny wheat stalk -->
+      <path d="M 44 46 L 44 29" stroke="#E5B65E" stroke-width="1.5" fill="none"/>
+      <ellipse cx="42" cy="32" rx="2" ry="1.1" transform="rotate(-30 42 32)" fill="#E5B65E"/>
+      <ellipse cx="46" cy="34" rx="2" ry="1.1" transform="rotate(30 46 34)" fill="#E5B65E"/>
+      <ellipse cx="42" cy="36.5" rx="2" ry="1.1" transform="rotate(-30 42 36.5)" fill="#E5B65E"/>
+    </g>
+    <text x="62" y="34" class="node-title">1. Flocks &amp; Farms</text>
+    <text x="62" y="54" class="node-body">80,000–100,000 sheep tracked at</text>
+    <text x="62" y="70" class="node-body">Knossos; grain &amp; figs collected</text>
+    <text x="62" y="86" class="node-body">as tax from surrounding districts.</text>
+    <rect x="62" y="96" width="166" height="17" rx="8.5" fill="#E3F2EC"/>
+    <text x="145" y="108" class="pill-text" style="fill:#144F3C; font-size:10.5px;">Wool + Grain + Figs Tax</text>
+  </g>
+
+  <!-- NODE 2: PALACE WEIGHING & CLAY LEDGERS (Top-Right) -->
+  <g transform="translate(598, 220)" filter="url(#f083-shadow)">
+    <g clip-path="url(#f083-clip-top-card)">
+      <rect x="0" y="0" width="326" height="122" fill="url(#f083-card-blue)"/>
+      <rect x="0" y="0" width="326" height="6" fill="#2D7DA3"/>
+    </g>
+    <rect x="0" y="0" width="326" height="122" rx="12" fill="none" stroke="#2D7DA3" stroke-width="1.6"/>
+    <!-- Icon Medallion -->
+    <circle cx="34" cy="39" r="19" fill="url(#f083-med-blue)"/>
+    <!-- Clay Tablet + Base-10 Marks Icon -->
+    <g>
+      <rect x="23" y="28" width="16" height="21" rx="2.2" fill="#FBF3E4"/>
+      <line x1="26" y1="33" x2="36" y2="33" stroke="#1E5B78" stroke-width="1.4"/>
+      <line x1="26" y1="37.5" x2="36" y2="37.5" stroke="#1E5B78" stroke-width="1.4"/>
+      <line x1="26" y1="42" x2="33" y2="42" stroke="#1E5B78" stroke-width="1.4"/>
+      <circle cx="43.5" cy="34" r="3" fill="none" stroke="#FBF3E4" stroke-width="1.4"/>
+      <line x1="41" y1="41" x2="46" y2="41" stroke="#FBF3E4" stroke-width="1.5"/>
+      <line x1="43.5" y1="44.5" x2="43.5" y2="48.5" stroke="#FBF3E4" stroke-width="1.5"/>
+    </g>
+    <text x="62" y="34" class="node-title">2. Palace Weighing &amp; Clay Ledgers</text>
+    <text x="62" y="54" class="node-body">Scribes record every jar, fleece,</text>
+    <text x="62" y="70" class="node-body">and metal bar in wet clay using</text>
+    <text x="62" y="86" class="node-body">standardized base-10 numbers.</text>
+    <rect x="62" y="96" width="176" height="17" rx="8.5" fill="#E1EFF6"/>
+    <text x="150" y="108" class="pill-text" style="fill:#1E5B78; font-size:10.5px;">Wet-Clay Linear B Accounts</text>
+  </g>
+
+  <!-- NODE 3: FIXED WORK QUOTAS & RATIONS (Bottom-Right) -->
+  <g transform="translate(598, 434)" filter="url(#f083-shadow)">
+    <g clip-path="url(#f083-clip-bot-card)">
+      <rect x="0" y="0" width="326" height="138" fill="url(#f083-card-gold)"/>
+      <rect x="0" y="0" width="326" height="6" fill="#D9A34A"/>
+    </g>
+    <rect x="0" y="0" width="326" height="138" rx="12" fill="none" stroke="#C68E2E" stroke-width="1.6"/>
+    <!-- Icon Medallion -->
+    <circle cx="34" cy="39" r="19" fill="url(#f083-med-gold)"/>
+    <!-- Refined Oxhide Ingot + Ration Bowl Icon -->
+    <g>
+      <path d="M 22 28 Q 34 31.5 46 28 Q 43.5 33 46 38 Q 34 34.5 22 38 Q 24.5 33 22 28 Z" fill="#FBF3E4"/>
+      <path d="M 25 42 L 43 42 C 42 47.5 38.5 49.5 34 49.5 C 29.5 49.5 26 47.5 25 42 Z" fill="#FBF3E4"/>
+      <circle cx="30" cy="40.5" r="1.9" fill="#FFFDF7"/>
+      <circle cx="34.5" cy="40" r="2.1" fill="#FFFDF7"/>
+      <circle cx="38.8" cy="40.7" r="1.7" fill="#FFFDF7"/>
+    </g>
+    <text x="62" y="34" class="node-title">3. Fixed Work Quotas &amp; Rations</text>
+    <text x="62" y="54" class="node-body">Unworked bronze weighed out to</text>
+    <text x="62" y="70" class="node-body">smiths; raw wool to hundreds of</text>
+    <text x="62" y="86" class="node-body">Pylos textile workers paid</text>
+    <text x="62" y="102" class="node-body">monthly grain &amp; fig rations.</text>
+    <rect x="62" y="112" width="184" height="17" rx="8.5" fill="#F7E8C8"/>
+    <text x="154" y="124" class="pill-text" style="fill:#8A5D14; font-size:10.5px;">Raw Materials Out · Rations Paid</text>
+  </g>
+
+  <!-- NODE 4: FINISHED GOODS RETURN (Bottom-Left) -->
+  <g transform="translate(36, 434)" filter="url(#f083-shadow)">
+    <g clip-path="url(#f083-clip-bot-card)">
+      <rect x="0" y="0" width="326" height="138" fill="url(#f083-card-terra)"/>
+      <rect x="0" y="0" width="326" height="6" fill="#B85D3B"/>
+    </g>
+    <rect x="0" y="0" width="326" height="138" rx="12" fill="none" stroke="#B85D3B" stroke-width="1.6"/>
+    <!-- Icon Medallion -->
+    <circle cx="34" cy="39" r="19" fill="url(#f083-med-terra)"/>
+    <!-- Tripod Vessel + Spearhead Icon -->
+    <g>
+      <path d="M 22 34 L 36 34 C 36 40 33 43 29 43 C 25 43 22 40 22 34 Z" fill="#FBF3E4"/>
+      <line x1="25" y1="42" x2="23.5" y2="48" stroke="#FBF3E4" stroke-width="1.7" stroke-linecap="round"/>
+      <line x1="29" y1="43" x2="29" y2="48.5" stroke="#FBF3E4" stroke-width="1.7" stroke-linecap="round"/>
+      <line x1="33" y1="42" x2="34.5" y2="48" stroke="#FBF3E4" stroke-width="1.7" stroke-linecap="round"/>
+      <circle cx="23" cy="32" r="2" fill="none" stroke="#FBF3E4" stroke-width="1.3"/>
+      <circle cx="35" cy="32" r="2" fill="none" stroke="#FBF3E4" stroke-width="1.3"/>
+      <path d="M 43 27 L 46 35 L 43 37 L 40 35 Z" fill="#FBF3E4"/>
+      <line x1="43" y1="37" x2="43" y2="48" stroke="#FBF3E4" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <text x="62" y="34" class="node-title">4. Finished Goods Return</text>
+    <text x="62" y="54" class="node-body">Exact count of finished weapons,</text>
+    <text x="62" y="70" class="node-body">vessels &amp; woven cloth checked</text>
+    <text x="62" y="86" class="node-body">back into palace stores against</text>
+    <text x="62" y="102" class="node-body">the original clay ledger.</text>
+    <rect x="62" y="112" width="164" height="17" rx="8.5" fill="#F5E1D8"/>
+    <text x="144" y="124" class="pill-text" style="fill:#8E4022; font-size:10.5px;">Verified Output Stored</text>
+  </g>
+
+  <!-- BOTTOM PRESERVATION CALLOUT PILL -->
+  <g transform="translate(28, 588)" filter="url(#f083-shadow-sm)">
+    <g clip-path="url(#f083-clip-callout)">
+      <rect x="0" y="0" width="904" height="58" fill="url(#f083-card-fire)"/>
+      <rect x="0" y="0" width="8" height="58" fill="#A63D2F"/>
+    </g>
+    <rect x="0" y="0" width="904" height="58" rx="12" fill="none" stroke="#D49B8E" stroke-width="1.4"/>
+    <!-- Fire Icon -->
+    <circle cx="38" cy="29" r="17" fill="#A63D2F"/>
+    <path d="M 38 17 C 42 22 45 25.5 45 30.5 C 45 35 41.8 38.5 38 38.5 C 34.2 38.5 31 35 31 30.5 C 31 27.5 32.8 25 34.5 23 C 34.2 25.5 35.5 27 36.8 26 C 36.2 22.5 37 19.5 38 17 Z" fill="#FBF3E4"/>
+    <path d="M 38 26.5 C 40 29 41.2 31 41.2 33 C 41.2 35 39.8 36.5 38 36.5 C 36.2 36.5 34.8 35 34.8 33 C 34.8 31 36 29 38 26.5 Z" fill="#D9A34A"/>
+
+    <text x="68" y="23" class="callout-tag">WHY THE CLAY SURVIVED</text>
+    <text x="68" y="42" class="callout-body">Temporary yearly ledgers meant to be recycled—preserved only because fierce palace fires accidentally baked the wet clay solid.</text>
+  </g>
+</svg>

@@ -1,0 +1,584 @@
+{
+  "chapter": "ch08",
+  "title": "Chapter 8: Labyrinths, Ships, and Heroes of Song",
+  "style": "phrase-keyed end-of-chapter notes",
+  "sections": [
+    {
+      "section": 1,
+      "heading": "1. Storehouses of the Sea: Crete and the Palace Without a Monster",
+      "notes": [
+        {
+          "phrase": "a wooden ship powered by wind and oars can glide swiftly from island to island",
+          "note": "Unlike the broad alluvial river valleys of Mesopotamia, Egypt, and the Indus, the Aegean world's steep limestone terrain made overland haulage costly while turning island-hopping sea routes into its primary transport highway.",
+          "citations": [
+            {
+              "source_id": "broodbank-2013",
+              "locator": "Aegean island geography and maritime connectivity",
+              "verified_page": false
+            },
+            {
+              "source_id": "shelmerdine-2008",
+              "locator": "Aegean Bronze Age geography and Mediterranean triad",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "spread across about twenty thousand square meters—nearly five acres, about the size of three soccer fields",
+          "note": "Sir Arthur Evans began excavating Knossos in 1900; the central-court palace complex spans roughly 20,000 square meters (~4.94 acres, or ~2.8 standard international FIFA soccer pitches).",
+          "citations": [
+            {
+              "source_id": "shelmerdine-2008",
+              "locator": "Knossos palace excavations and scale",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "eighteen long, narrow storerooms covering about thirteen hundred square meters",
+          "note": "Knossos's West Magazines (I–XVIII) run beside a ~53-meter gypsum-paved corridor (~1,300 sq m total), lined with giant ceramic storage jars (pithoi) and 93 rectangular under-floor stone cists called kaseles.",
+          "citations": [
+            {
+              "source_id": "shelmerdine-2008",
+              "locator": "Knossos West Magazines, pithoi, and kaseles",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Built on the older idea of redistribution, that central storehouse system is what historians call a **palace economy**.",
+          "note": "Minoan palaces acted as regional hubs collecting agricultural surplus (grain, olive oil, wine, wool), supporting specialized craft workshops, and exporting finished goods across the eastern Mediterranean—distinct from private merchant networks like Old Assyrian Assur–Kanesh.",
+          "citations": [
+            {
+              "source_id": "shelmerdine-2008",
+              "locator": "Minoan palace economy and redistribution",
+              "verified_page": false
+            },
+            {
+              "source_id": "broodbank-2013",
+              "locator": "Cretan palatial surplus and overseas trade",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "a high Egyptian official's tomb in southern Egypt, painted in the 1400s BCE",
+          "note": "The 18th-Dynasty Tomb of Rekhmire (TT 100) at Thebes (Luxor, Upper/southern Egypt), dating to the reigns of Thutmose III and Amenhotep II (15th century BCE), depicts Keftiu (Minoan Cretan) envoys bearing Aegean vessels and copper oxhide ingots.",
+          "citations": [
+            {
+              "source_id": "shelmerdine-2008",
+              "locator": "Keftiu depictions in the Tomb of Rekhmire (TT 100)",
+              "verified_page": false
+            },
+            {
+              "source_id": "cline-2021",
+              "locator": "Aegean–Egyptian contact and Keftiu envoys",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Archaeologists have found bronze swords, daggers, and fortified watchtowers on Crete.",
+          "note": "Modern scholarship rejects Arthur Evans's early portrait of a wholly pacifist 'Pax Minoica': Cretan sites preserve bronze weapons and coastal watchtowers, indicating defense rooted in island geography and sea power rather than giant citadel walls.",
+          "citations": [
+            {
+              "source_id": "shelmerdine-2008",
+              "locator": "reassessment of Minoan warfare and watchtowers",
+              "verified_page": false
+            },
+            {
+              "source_id": "broodbank-2013",
+              "locator": "Minoan sea power and defense",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "tree-ring and carbon-dating tests point to 1609 to 1560 BCE, while links to Egyptian records suggest 1500 to 1480 BCE",
+          "note": "The date of the catastrophic Thera (Santorini) eruption (~110 km north of Crete, burying Akrotiri) remains debated between Egyptian-linked 'Low' chronology (~1500–1480 BCE) and annual tree-ring/Bayesian radiocarbon calibration placing it in the 16th century BCE (c. 1609–1560 BCE). Knossos rebuilt and survived for generations afterward.",
+          "citations": [
+            {
+              "source_id": "pearson-et-al-2018",
+              "locator": "DOI 10.1126/sciadv.aar8241 (annual radiocarbon tree-ring calibration for Thera)",
+              "verified_page": false
+            },
+            {
+              "source_id": "manning-et-al-2020",
+              "locator": "DOI 10.1126/sciadv.aaz1096 (Mediterranean radiocarbon offsets and Thera Bayesian dating)",
+              "verified_page": false
+            },
+            {
+              "source_id": "shelmerdine-2008",
+              "locator": "Thera eruption impact and Knossos survival",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Cretan scribes had pressed an island script called Linear A into wet clay, a writing system scholars still cannot read today.",
+          "note": "Linear A (primarily c. 1800–1450 BCE) remains undeciphered because its underlying Minoan language is unknown. Around c. 1450 BCE, following widespread destructions across Crete, Linear B replaced Linear A at Knossos.",
+          "citations": [
+            {
+              "source_id": "fox-2013",
+              "locator": "Linear A undeciphered status and transition to Linear B",
+              "verified_page": false
+            },
+            {
+              "source_id": "shelmerdine-2008",
+              "locator": "c. 1450 BCE Cretan destructions and Knossos Linear B",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "heading": "2. The Codebreakers and the Accounting Kings",
+      "notes": [
+        {
+          "phrase": "In April 1939, American archaeologist Carl Blegen began digging at a Bronze Age palace at Pylos.",
+          "note": "Blegen's first day at the Palace of Nestor in Pylos (April 1939) yielded over 600 Linear B clay tablets; resumed excavations from 1952 onward brought the Pylos archive total past 1,100 tablets.",
+          "citations": [
+            {
+              "source_id": "chadwick-2014",
+              "locator": "Blegen's 1939 Pylos archive discovery",
+              "verified_page": false
+            },
+            {
+              "source_id": "fox-2013",
+              "locator": "Pylos tablets and Linear B puzzle",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Sign-hunters sorted the script into about eighty-nine syllable signs",
+          "note": "Emmett L. Bennett Jr. systematically classified Linear B's ~89 syllabic signs, commodity ideograms, and base-10 numerals, creating the clean sign list that made statistical decipherment possible.",
+          "citations": [
+            {
+              "source_id": "fox-2013",
+              "locator": "Emmett L. Bennett Jr. and the Linear B sign catalog",
+              "verified_page": false
+            },
+            {
+              "source_id": "chadwick-2014",
+              "locator": "classification of Linear B syllabary",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Alice Kober, a professor of ancient Greek and Latin at Brooklyn College in New York",
+          "note": "Using tens of thousands of hand-cut paper index cards filed in empty cigarette cartons, Alice Kober (1906–1950) discovered 'Kober's Triplets'—proving Linear B recorded an inflected language with grammatical endings without knowing a single sound value.",
+          "citations": [
+            {
+              "source_id": "fox-2013",
+              "locator": "Alice Kober's index cards and 'Kober's Triplets'",
+              "verified_page": false
+            },
+            {
+              "source_id": "chadwick-2014",
+              "locator": "Kober's structural analysis of Linear B inflections",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Plugging Ventris's sounds into the signs spelled *ti-ri-po-de*—\"two tripods\"",
+          "note": "English architect Michael Ventris announced his Greek decipherment in Work Note 20 (June 1, 1952) and collaborated with Cambridge philologist John Chadwick. In 1953, Blegen's newly cleaned Pylos tablet PY Ta 641 (National Archaeological Museum, Athens) yielded ti-ri-po-de ('two tripods') and di-pa vessels matching drawn ideograms, decisively confirming the decipherment.",
+          "citations": [
+            {
+              "source_id": "ventris-chadwick-1953",
+              "locator": "pp. 84–103 (initial proof of Greek dialect in Linear B)",
+              "verified_page": false
+            },
+            {
+              "source_id": "chadwick-2014",
+              "locator": "Work Note 20 (June 1952) and PY Ta 641 tripod proof",
+              "verified_page": false
+            },
+            {
+              "source_id": "fox-2013",
+              "locator": "Ventris, Chadwick, and Blegen's tripod tablet",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "a single horizontal stone beam weighing eighteen to twenty tons beneath two carved stone lionesses",
+          "note": "Mycenae's Lion Gate (built c. 1250 BCE) sits inside massive boulder fortifications later Greeks called 'Cyclopean' walls; its monumental stone lintel weighs roughly 18 to 20 tons beneath a triangular relief of two lionesses flanking a column.",
+          "citations": [
+            {
+              "source_id": "shelmerdine-2008",
+              "locator": "Mycenaean mainland citadels, Cyclopean masonry, and Lion Gate",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "At the top sat the king, called the *wanax*. Below him worked a second-in-command war leader",
+          "note": "Linear B tablets reveal a ranked Mycenaean administrative hierarchy headed by the wanax (wa-na-ka, supreme ruler) and lawagetas (ra-wa-ke-ta, leader of the host), supported by regional officials (ko-re-te, po-ro-ko-re-te) and specialized scribes operating the ta-ra-si-ja raw-material allotment system.",
+          "citations": [
+            {
+              "source_id": "ventris-chadwick-1973",
+              "locator": "Mycenaean palace titles (wanax, lawagetas) and ta-ra-si-ja system",
+              "verified_page": false
+            },
+            {
+              "source_id": "shelmerdine-2008",
+              "locator": "Mycenaean palatial administration and workshops",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "At Knossos, Linear B flock tablets count eighty thousand to one hundred thousand sheep",
+          "note": "Knossos Linear B tablets document ~80,000–100,000 sheep managed for wool production, while Pylos Aa/Ad/An tablets record hundreds of female textile workers and their children (many labeled from eastern Aegean sites such as Miletus and Lemnos) receiving measured monthly grain and fig rations.",
+          "citations": [
+            {
+              "source_id": "ventris-chadwick-1973",
+              "locator": "Knossos sheep flocks and Pylos Aa/Ad/An textile ration tablets",
+              "verified_page": false
+            },
+            {
+              "source_id": "shelmerdine-2008",
+              "locator": "Mycenaean textile industry and ration-fed workers",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "heading": "3. Sunken Metal and the Silent Coast",
+      "notes": [
+        {
+          "phrase": "a wrecked Bronze Age ship resting on the rocky seabed near Uluburun",
+          "note": "Discovered in 1982 at a depth of 44–61 meters off Uluburun (near Kaş, southern Turkey), the c. 1300 BCE wreck was excavated over 11 seasons by the Institute of Nautical Archaeology under George F. Bass (1984) and Cemal Pulak (1985–1994). Its cargo is displayed at the Bodrum Museum of Underwater Archaeology.",
+          "citations": [
+            {
+              "source_id": "pulak-1998",
+              "locator": "pp. 188–224 (Uluburun excavation, 15 m cedar hull, and cargo inventory)",
+              "verified_page": false
+            },
+            {
+              "source_id": "cline-2021",
+              "locator": "Uluburun shipwreck as snapshot of Late Bronze Age trade",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "three hundred fifty-four copper ingots from the island of Cyprus, weighing about ten tons in all",
+          "note": "The Uluburun hull (~15 m long, >20 tons total cargo from at least 7 cultures) held 354 Cypriot copper oxhide ingots (~10 tons) and ~1 ton of tin ingots—an exact 10:1 copper-to-tin alloy ratio for casting bronze—plus ~149–150 Canaanite amphorae (mostly terebinth resin), ~175 raw colored glass disks, Baltic amber, African blackwood, ivory, ostrich eggshells, a unique gold scarab of Queen Nefertiti, and two Mycenaean swords.",
+          "citations": [
+            {
+              "source_id": "pulak-1998",
+              "locator": "pp. 188–224 (copper, tin, amphorae, glass ingots, Nefertiti scarab, Mycenaean weapons)",
+              "verified_page": false
+            },
+            {
+              "source_id": "berger-et-al-2019",
+              "locator": "tin provenance and long-distance eastern Mediterranean bronze supply chains",
+              "verified_page": false
+            },
+            {
+              "source_id": "cline-2021",
+              "locator": "international cargo origins aboard the Uluburun ship",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "One set of ledgers opens with a stark line: \"Thus the watchers are guarding the coast.\"",
+          "note": "Pylos Linear B tablet PY An 657 (National Archaeological Museum, Athens) opens the o-ka coastal-defense series with hōs wruntoi opihala epikowoi ('Thus the watchers are guarding the coast'), listing more than 800 men across coastal sectors of Messenia.",
+          "citations": [
+            {
+              "source_id": "ventris-chadwick-1973",
+              "locator": "PY An 657 and the o-ka coastal-watcher tablets",
+              "verified_page": false
+            },
+            {
+              "source_id": "palaima-1995",
+              "locator": "pp. 623–633 (archival analysis of Pylos's final tablets)",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "It orders local officials to gather \"temple bronze\" from shrines so smiths can melt it down and forge points for spears and javelins.",
+          "note": "Pylos Linear B tablet PY Jn 829 (National Archaeological Museum, Athens) requisitions ka-ko na-wi-jo ('temple bronze') from local officials across 16 districts to forge points for spears and javelins (pa-ta-jo-i-qe).",
+          "citations": [
+            {
+              "source_id": "ventris-chadwick-1973",
+              "locator": "PY Jn 829 temple-bronze requisition",
+              "verified_page": false
+            },
+            {
+              "source_id": "palaima-1995",
+              "locator": "pp. 623–633 (PY Jn 829 in Pylos's final administrative year)",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Some coastal patrols and bronze collections may have been organized seasonal readiness rather than last-second desperation.",
+          "note": "Thomas G. Palaima (1995) re-evaluates the traditional 'state-of-emergency' reading of PY An 657, PY Jn 829, and the hastily written religious-offering tablet PY Tn 316, cautioning that some coastal watches and metal levies may represent structured administrative readiness rather than a single panicked afternoon—even though fire destroyed Pylos right afterward.",
+          "citations": [
+            {
+              "source_id": "palaima-1995",
+              "locator": "pp. 623–633 (reassessment of Pylos state-of-emergency hypothesis, including PY Tn 316)",
+              "verified_page": false
+            },
+            {
+              "source_id": "cline-2021",
+              "locator": "c. 1200 BCE Aegean palace destructions and Late Bronze Age collapse",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "heading": "4. Homer's Two Songs: The Iliad and the Odyssey",
+      "notes": [
+        {
+          "phrase": "*The Iliad* ran to 15,693 lines, and *The Odyssey* reached 12,110 lines, each later arranged into twenty-four sections called books.",
+          "note": "Both Homeric epics took monumental form around the 8th century BCE (~750–700 BCE) as Greeks adapted the Phoenician alphabet. The 'Homeric Question' debates whether a single poet, two different poets, or generations of oral bards shaped the poems.",
+          "citations": [
+            {
+              "source_id": "homer-iliad-fagles-1990",
+              "locator": "Introduction (scale of 15,693 lines across 24 books and Homeric Question)",
+              "verified_page": false
+            },
+            {
+              "source_id": "homer-odyssey-fagles-1996",
+              "locator": "Introduction (scale of 12,110 lines across 24 books)",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Singers weave together rhythmic building blocks, repeating stock phrases such as \"rosy-fingered Dawn\" or \"swift-footed Achilles,\"",
+          "note": "In the 1920s–1930s, Milman Parry and Albert B. Lord studied living South Slavic oral epic singers, demonstrating how metrical formulas and stock epithets allowed bards to compose vast poems live without relying on writing.",
+          "citations": [
+            {
+              "source_id": "lord-2000",
+              "locator": "oral-formulaic theory of epic composition",
+              "verified_page": false
+            },
+            {
+              "source_id": "cline-2013",
+              "locator": "oral transmission from Bronze Age Greece to Homer",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "In the final book, old King Priam of Troy secretly crosses enemy lines to plead with Achilles for his son's body.",
+          "note": "The Iliad opens with the quarrel between Agamemnon and Achilles in the war's final year (Book 1), follows Patroclus's death at Hector's hands (Book 16) and Achilles slaying Hector (Book 22), and culminates in Book 24 with Priam's plea to Achilles, shared grief, and Hector's funeral—ending before the Wooden Horse or the fall of Troy.",
+          "citations": [
+            {
+              "source_id": "homer-iliad-fagles-1990",
+              "locator": "Books 1, 16, 22, and 24 (wrath of Achilles, Patroclus, Hector, and Priam's plea)",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "It is inside *The Odyssey*, not *The Iliad*, that survivors and a blind court singer recall Odysseus's Wooden Horse trick",
+          "note": "Odysseus's ten-year voyage home to Ithaca (twenty years away total) includes accounts of the Wooden Horse in Books 4 (Menelaus) and 8 (blind bard Demodocus), the Cyclops Polyphemus and 'Nobody' (Outis) in Book 9, and the Sirens in Book 12.",
+          "citations": [
+            {
+              "source_id": "homer-odyssey-fagles-1996",
+              "locator": "Books 4, 8, 9, and 12 (Wooden Horse, Demodocus, Polyphemus, and the Sirens)",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Behind *The Odyssey* stood a vital social rule called *xenia*, or sacred hospitality.",
+          "note": "In Book 2 (and later Books 19 and 24), Penelope stalls over 100 suitors for three years by weaving and secretly unraveling a burial shroud for Odysseus's elderly father, Laertes. The suitors' abuse of Odysseus's household shatters xenia—the sacred Greek code of guest-friendship guarded by Zeus.",
+          "citations": [
+            {
+              "source_id": "homer-odyssey-fagles-1996",
+              "locator": "Book 2 and throughout (Penelope's shroud trick and the code of xenia)",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 5,
+      "heading": "5. Digging for Homer's Troy",
+      "notes": [
+        {
+          "phrase": "an amateur archaeologist named Frank Calvert studied Hisarlık and correctly identified the mound as Troy",
+          "note": "Frank Calvert identified Hisarlık before Heinrich Schliemann secured his 1871 Ottoman excavation permit. Schliemann's May 1873 'Priam's Treasure' came from Troy II (c. 2400–2300 BCE, >1,000 years older than Late Bronze Age Troy), and his 1876 'Mask of Agamemnon' from Grave Circle A, Shaft Grave V at Mycenae (National Archaeological Museum of Athens, NAMA 624) dates to c. 1550–1500 BCE (~300–350 years older than c. 1200 BCE).",
+          "citations": [
+            {
+              "source_id": "cline-2013",
+              "locator": "Calvert, Schliemann, Troy II 'Priam's Treasure', and NAMA 624 'Mask of Agamemnon'",
+              "verified_page": false
+            },
+            {
+              "source_id": "bryce-2006",
+              "locator": "excavation history of Hisarlık and Troy stratigraphy",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "The city layer destroyed around 1200 to 1180 BCE left grim clues behind.",
+          "note": "Archaeologists identify Late Bronze Age Troy VI (sloping limestone citadel walls and lower town) and its rebuilt successor Troy VIIa (c. 1200–1180 BCE), which shows fire destruction, arrowheads, and cramped storage jars sunk into house floors.",
+          "citations": [
+            {
+              "source_id": "bryce-2006",
+              "locator": "Troy VI and Troy VIIa archaeological evidence",
+              "verified_page": false
+            },
+            {
+              "source_id": "cline-2013",
+              "locator": "destruction evidence at Late Bronze Age Troy",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Clay royal letters and treaties from Hattusa name a real northwestern kingdom called Wilusa",
+          "note": "Hittite archives from Hattusa identify Wilusa (matching early Greek Wilios/Ilios, Troy—the root of 'The Iliad') and Ahhiyawa (Mycenaean Greeks / 'Achaeans'), notably in the 13th-century BCE Alaksandu Treaty (Hittite King Muwatalli II with Alaksandu of Wilusa) and the Tawagalawa Letter (a Hittite Great King, widely identified as Hattusili III, noting past conflict with Ahhiyawa over Wilusa).",
+          "citations": [
+            {
+              "source_id": "beckman-bryce-cline-2011",
+              "locator": "Ahhiyawa texts, Alaksandu Treaty, and Tawagalawa Letter",
+              "verified_page": false
+            },
+            {
+              "source_id": "bryce-2006",
+              "locator": "Wilusa and Hittite–Aegean relations",
+              "verified_page": false
+            },
+            {
+              "source_id": "cline-2013",
+              "locator": "historicity debate around the Trojan War",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "real helmets built from the tusks of forty to fifty wild boars",
+          "note": "In Homer's Iliad (Book 10.260–265), Meriones lends Odysseus a leather-and-felt helmet plated with rows of wild boar's tusks—a style extinct by the 8th century BCE yet verified by Mycenaean tomb finds such as the reconstructed helmet from Chamber Tomb 515 at Mycenae (National Archaeological Museum of Athens, NM 6568) and the carved ivory warrior plaque (NM 2468), while Homer also mixes in later Iron Age customs such as iron tools and cremation.",
+          "citations": [
+            {
+              "source_id": "homer-iliad-fagles-1990",
+              "locator": "Book 10, lines 260–265 (Odysseus's boar's-tusk helmet)",
+              "verified_page": false
+            },
+            {
+              "source_id": "shelmerdine-2008",
+              "locator": "Mycenaean boar's-tusk helmets (NM 6568, NM 2468)",
+              "verified_page": false
+            },
+            {
+              "source_id": "cline-2013",
+              "locator": "Bronze Age fossils vs. later customs in Homer's Iliad",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Historians still debate whether Homer's ten-year war grew from one real siege or from multiple Bronze Age raids blended into a single epic.",
+          "note": "Archaeology and Hittite archives confirm Troy/Wilusa was a real fortified city contested by Mycenaean Greeks, while leaving open whether the Iliad compresses multiple Bronze Age conflicts into one ten-year siege—and providing no historical evidence for Helen or a literal Wooden Horse.",
+          "citations": [
+            {
+              "source_id": "cline-2013",
+              "locator": "myth vs. archaeology in the Trojan War debate",
+              "verified_page": false
+            },
+            {
+              "source_id": "bryce-2006",
+              "locator": "historical assessment of Troy and the Trojan War",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "figure": "Figure 8.1",
+      "file": "diagrams/ch08-locator-map.svg",
+      "title": "The Bronze Age Aegean and Eastern Mediterranean (c. 2000–1200 BCE)",
+      "sources": [
+        "broodbank-2013",
+        "shelmerdine-2008",
+        "pulak-1998",
+        "bryce-2006",
+        "cline-2021"
+      ],
+      "note": "Two-panel Natural Earth 50m/110m geographic locator map with orthographic globe inset, continuous Nile/Delta and regional rivers, earlier-chapter continuity pins (Giza Ch. 2, Kanesh Ch. 3), and Chapter 8 hubs (Knossos, Thera, Mycenae, Pylos, Ithaca, Troy/Hisarlık, Uluburun Wreck, Cyprus, Hattusa, and Thebes in southern Egypt)."
+    },
+    {
+      "figure": "Figure 8.2",
+      "file": "diagrams/ch08-knossos-cutaway.svg",
+      "title": "Inside Knossos's Storage Engine (c. 1700–1450 BCE)",
+      "sources": [
+        "shelmerdine-2008",
+        "broodbank-2013"
+      ],
+      "note": "3/4 architectural cutaway of Knossos's West Magazines (18 storerooms covering ~1,300 sq m along a ~53-meter hallway, giant clay pithoi storage jars, and 93 under-floor stone boxes) paired with a four-step palace economy flow from Cretan villages to overseas shipping."
+    },
+    {
+      "figure": "Figure 8.3",
+      "file": "diagrams/ch08-bureaucracy-loop.svg",
+      "title": "How a Mycenaean Bureaucracy Ran on Clay",
+      "sources": [
+        "ventris-chadwick-1973",
+        "chadwick-2014",
+        "fox-2013",
+        "shelmerdine-2008"
+      ],
+      "note": "Ranked Mycenaean administrative hierarchy (wanax, second-in-command war leader, district governors, Linear B scribes using ~89 syllable signs and base-10 numbers) and closed raw-material quota and ration loop (80,000–100,000 Knossos sheep; Pylos textile workers paid monthly grain and fig rations)."
+    },
+    {
+      "figure": "Figure 8.4",
+      "file": "diagrams/ch08-uluburun-cargo.svg",
+      "title": "What One Bronze Age Ship Carried: The Uluburun Cargo (c. 1300 BCE)",
+      "sources": [
+        "pulak-1998",
+        "berger-et-al-2019",
+        "cline-2021"
+      ],
+      "note": "Illustrated profile of the ~15 m Lebanese cedar Uluburun hull (>20 tons from at least seven cultures, found 44–61 m deep off southern Turkey), exact 10:1 proportional metal bar (~10 tons Cypriot copper from 354 oxhide ingots vs. ~1 ton tin), and verified non-metal item counts (~150 Canaanite resin jars, ~175 colored raw glass disks, Baltic amber, African blackwood and ivory, Queen Nefertiti gold scarab, two Mycenaean swords and cups)."
+    },
+    {
+      "figure": "Figure 8.5",
+      "file": "diagrams/ch08-iliad-odyssey-guide.svg",
+      "title": "Two Songs, Two Ideals: The Iliad vs. The Odyssey",
+      "sources": [
+        "homer-iliad-fagles-1990",
+        "homer-odyssey-fagles-1996",
+        "lord-2000"
+      ],
+      "note": "Comparative literary field guide contrasting the oral-formulaic tradition (stock phrases and live composition across 24 books each) across Homer's Iliad (15,693 lines; Achilles, Patroclus, Hector, Priam's plea and mercy) and Odyssey (12,110 lines; Wooden Horse, Polyphemus/'Nobody', Sirens, Penelope's three-year shroud trick, and sacred hospitality/xenia)."
+    },
+    {
+      "figure": "Figure 8.6",
+      "file": "diagrams/ch08-homer-evidence-guide.svg",
+      "title": "Memory vs. Archaeology: Testing Homer Against the Ground",
+      "sources": [
+        "homer-iliad-fagles-1990",
+        "shelmerdine-2008",
+        "cline-2013",
+        "bryce-2006",
+        "beckman-bryce-cline-2011"
+      ],
+      "note": "Four-card artifact field guide testing Homeric details against archaeology: verified Mycenaean boar's-tusk helmet (tusks from 40–50 wild boars), burnt Late Bronze Age Troy (1200–1180 BCE) paired with Hattusa Hittite archives (Wilusa and Ahhiyawa), Schliemann's misdated 'Mask of Agamemnon' (1550–1500 BCE), and 'Priam's Treasure' (2400–2300 BCE)."
+    }
+  ]
+}

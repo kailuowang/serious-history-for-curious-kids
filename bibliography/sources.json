@@ -68,6 +68,24 @@
       ]
     },
     {
+      "id": "beckman-bryce-cline-2011",
+      "type": "book",
+      "authors": [
+        "Gary M. Beckman",
+        "Trevor R. Bryce",
+        "Eric H. Cline"
+      ],
+      "year": 2011,
+      "title": "The Ahhiyawa Texts",
+      "publisher": "Society of Biblical Literature",
+      "place": "Atlanta",
+      "isbn": "978-1-58983-268-8",
+      "notes": "Writings from the Ancient World, Vol. 28. Complete translations and commentary on Hittite diplomatic texts mentioning Ahhiyawa and Wilusa, including the Tawagalawa Letter.",
+      "chapters_used": [
+        "ch08"
+      ]
+    },
+    {
       "id": "berger-et-al-2019",
       "type": "article",
       "authors": [
@@ -87,7 +105,8 @@
       "pages": "e0218326",
       "doi": "10.1371/journal.pone.0218326",
       "chapters_used": [
-        "ch03"
+        "ch03",
+        "ch08"
       ]
     },
     {
@@ -128,6 +147,36 @@
       ]
     },
     {
+      "id": "broodbank-2013",
+      "type": "book",
+      "authors": [
+        "Cyprian Broodbank"
+      ],
+      "year": 2013,
+      "title": "The Making of the Middle Sea: A History of the Mediterranean from the Beginning to the Emergence of the Classical World",
+      "publisher": "Oxford University Press",
+      "place": "Oxford and New York",
+      "isbn": "978-0-19-999978-1",
+      "chapters_used": [
+        "ch08"
+      ]
+    },
+    {
+      "id": "bryce-2006",
+      "type": "book",
+      "authors": [
+        "Trevor Bryce"
+      ],
+      "year": 2006,
+      "title": "The Trojans and their Neighbours",
+      "publisher": "Routledge",
+      "place": "London and New York",
+      "isbn": "978-0-415-34955-0",
+      "chapters_used": [
+        "ch08"
+      ]
+    },
+    {
       "id": "butzer-1976",
       "type": "book",
       "authors": [
@@ -140,6 +189,22 @@
       "isbn": "978-0-226-08635-4",
       "chapters_used": [
         "ch02"
+      ]
+    },
+    {
+      "id": "chadwick-2014",
+      "type": "book",
+      "authors": [
+        "John Chadwick"
+      ],
+      "year": 2014,
+      "title": "The Decipherment of Linear B",
+      "edition": "2nd ed. (orig. 1958)",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "978-1-107-69176-6",
+      "chapters_used": [
+        "ch08"
       ]
     },
     {
@@ -174,6 +239,37 @@
       "notes": "English translation of Hammu-rabi de Babylone (2003).",
       "chapters_used": [
         "ch04"
+      ]
+    },
+    {
+      "id": "cline-2013",
+      "type": "book",
+      "authors": [
+        "Eric H. Cline"
+      ],
+      "year": 2013,
+      "title": "The Trojan War: A Very Short Introduction",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-976027-5",
+      "chapters_used": [
+        "ch08"
+      ]
+    },
+    {
+      "id": "cline-2021",
+      "type": "book",
+      "authors": [
+        "Eric H. Cline"
+      ],
+      "year": 2021,
+      "title": "1177 B.C.: The Year Civilization Collapsed",
+      "edition": "Rev. ed. (orig. 2014)",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "978-0-691-20801-5",
+      "chapters_used": [
+        "ch08"
       ]
     },
     {
@@ -284,6 +380,21 @@
       "doi": "10.11588/ejvs.2004.2.620",
       "chapters_used": [
         "ch05"
+      ]
+    },
+    {
+      "id": "fox-2013",
+      "type": "book",
+      "authors": [
+        "Margalit Fox"
+      ],
+      "year": 2013,
+      "title": "The Riddle of the Labyrinth: The Quest to Crack an Ancient Code",
+      "publisher": "Ecco Press",
+      "place": "New York",
+      "isbn": "978-0-06-222883-3",
+      "chapters_used": [
+        "ch08"
       ]
     },
     {
@@ -432,6 +543,44 @@
       "notes": "PIHANS, Vol. 36.",
       "chapters_used": [
         "ch04"
+      ]
+    },
+    {
+      "id": "homer-iliad-fagles-1990",
+      "type": "primary_text",
+      "authors": [
+        "Homer"
+      ],
+      "translators": [
+        "Robert Fagles"
+      ],
+      "year": 1990,
+      "title": "The Iliad",
+      "publisher": "Viking Penguin",
+      "place": "New York",
+      "isbn": "978-0-14-044592-3",
+      "notes": "Introduction and notes by Bernard Knox. Book 10.260–265 preserves the Bronze Age boar's-tusk helmet description.",
+      "chapters_used": [
+        "ch08"
+      ]
+    },
+    {
+      "id": "homer-odyssey-fagles-1996",
+      "type": "primary_text",
+      "authors": [
+        "Homer"
+      ],
+      "translators": [
+        "Robert Fagles"
+      ],
+      "year": 1996,
+      "title": "The Odyssey",
+      "publisher": "Viking Press",
+      "place": "New York",
+      "isbn": "978-0-670-82162-4",
+      "notes": "Introduction and notes by Bernard Knox. Paperback edition published by Penguin Classics (1997, ISBN 978-0-14-026886-7). Books 2, 4, 8, 9, and 12 preserve Penelope's weaving trick, the Wooden Horse, Polyphemus ('Nobody'), the Sirens, and the code of xenia.",
+      "chapters_used": [
+        "ch08"
       ]
     },
     {
@@ -764,6 +913,41 @@
       ]
     },
     {
+      "id": "lord-2000",
+      "type": "book",
+      "authors": [
+        "Albert B. Lord"
+      ],
+      "year": 2000,
+      "title": "The Singer of Tales",
+      "edition": "2nd ed. (40th Anniversary ed., orig. 1960)",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, MA",
+      "isbn": "978-0-674-00283-8",
+      "chapters_used": [
+        "ch08"
+      ]
+    },
+    {
+      "id": "manning-et-al-2020",
+      "type": "article",
+      "authors": [
+        "Sturt W. Manning",
+        "Bernd Kromer",
+        "Mauro Cremaschi",
+        "Michael W. Dee",
+        "Lukas Wacker",
+        "et al."
+      ],
+      "year": 2020,
+      "title": "Mediterranean radiocarbon offsets and calendar dates for prehistory",
+      "container_title": "Science Advances",
+      "doi": "10.1126/sciadv.aaz1096",
+      "chapters_used": [
+        "ch08"
+      ]
+    },
+    {
       "id": "marshall-1931",
       "type": "book",
       "editors": [
@@ -847,6 +1031,27 @@
       ]
     },
     {
+      "id": "palaima-1995",
+      "type": "chapter",
+      "authors": [
+        "Thomas G. Palaima"
+      ],
+      "year": 1995,
+      "title": "The Last Days of the Pylos Polity",
+      "container_title": "Politeia: Society and State in the Aegean Bronze Age",
+      "editors": [
+        "Robert Laffineur",
+        "Wolf-Dietrich Niemeier"
+      ],
+      "publisher": "Université de Liège",
+      "place": "Liège and Austin, TX",
+      "pages": "623–633",
+      "notes": "Aegaeum 12.",
+      "chapters_used": [
+        "ch08"
+      ]
+    },
+    {
       "id": "parpola-1994",
       "type": "book",
       "authors": [
@@ -876,6 +1081,27 @@
       "notes": "Archäologie in Iran und Turan, Band 5.",
       "chapters_used": [
         "ch03"
+      ]
+    },
+    {
+      "id": "pearson-et-al-2018",
+      "type": "article",
+      "authors": [
+        "Charlotte L. Pearson",
+        "Peter W. Brewer",
+        "David Brown",
+        "Timothy J. Heaton",
+        "Gregory W. L. Hodgins",
+        "A. J. Timothy Jull",
+        "Todd Lange",
+        "Matthew W. Salzer"
+      ],
+      "year": 2018,
+      "title": "Annual radiocarbon record indicates 16th century BCE date for the Thera eruption",
+      "container_title": "Science Advances",
+      "doi": "10.1126/sciadv.aar8241",
+      "chapters_used": [
+        "ch08"
       ]
     },
     {
@@ -998,6 +1224,23 @@
       "doi": "10.1126/sciadv.abq3766",
       "chapters_used": [
         "ch03"
+      ]
+    },
+    {
+      "id": "pulak-1998",
+      "type": "article",
+      "authors": [
+        "Cemal Pulak"
+      ],
+      "year": 1998,
+      "title": "The Uluburun Shipwreck: An Overview",
+      "container_title": "International Journal of Nautical Archaeology",
+      "volume": "27",
+      "issue": "3",
+      "pages": "188–224",
+      "doi": "10.1111/j.1095-9270.1998.tb00803.x",
+      "chapters_used": [
+        "ch08"
       ]
     },
     {
@@ -1155,6 +1398,21 @@
       ]
     },
     {
+      "id": "shelmerdine-2008",
+      "type": "book",
+      "editors": [
+        "Cynthia W. Shelmerdine"
+      ],
+      "year": 2008,
+      "title": "The Cambridge Companion to the Aegean Bronze Age",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "978-0-521-89127-1",
+      "chapters_used": [
+        "ch08"
+      ]
+    },
+    {
       "id": "stanley-et-al-2003",
       "type": "article",
       "authors": [
@@ -1308,6 +1566,40 @@
       "notes": "Orbis Biblicus et Orientalis 160/5 (Annäherungen 5).",
       "chapters_used": [
         "ch03"
+      ]
+    },
+    {
+      "id": "ventris-chadwick-1953",
+      "type": "article",
+      "authors": [
+        "Michael Ventris",
+        "John Chadwick"
+      ],
+      "year": 1953,
+      "title": "Evidence for Greek Dialect in the Mycenaean Archives",
+      "container_title": "The Journal of Hellenic Studies",
+      "volume": "73",
+      "pages": "84–103",
+      "doi": "10.2307/628239",
+      "chapters_used": [
+        "ch08"
+      ]
+    },
+    {
+      "id": "ventris-chadwick-1973",
+      "type": "book",
+      "authors": [
+        "Michael Ventris",
+        "John Chadwick"
+      ],
+      "year": 1973,
+      "title": "Documents in Mycenaean Greek",
+      "edition": "2nd ed. (orig. 1956)",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "978-0-521-09869-4",
+      "chapters_used": [
+        "ch08"
       ]
     },
     {

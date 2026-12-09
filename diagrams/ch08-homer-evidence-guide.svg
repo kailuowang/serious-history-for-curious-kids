@@ -1,0 +1,781 @@
+<svg id="fig08-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 612" width="960" height="612" role="img" aria-label="Figure 8.6: Memory vs. Archaeology: Testing Homer Against the Ground. A four-card artifact field guide comparing the Mycenaean boar's-tusk helmet, burnt Troy and Hittite clay letters, the Mask of Agamemnon, and Priam's Treasure against Bronze Age archaeology.">
+  <defs>
+    <!-- Canvas & Card Surfaces -->
+    <linearGradient id="f086-bgGrad" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#FCF9F4"/>
+      <stop offset="60%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F3ECE1"/>
+    </linearGradient>
+    <linearGradient id="f086-cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FDFBF7"/>
+    </linearGradient>
+    <linearGradient id="f086-stageGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF4EA"/>
+      <stop offset="100%" stop-color="#EFE5D4"/>
+    </linearGradient>
+
+    <!-- Verdict Badge Gradients -->
+    <linearGradient id="f086-badgeGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#257D61"/>
+      <stop offset="100%" stop-color="#185944"/>
+    </linearGradient>
+    <linearGradient id="f086-badgeBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#378EB6"/>
+      <stop offset="100%" stop-color="#24698A"/>
+    </linearGradient>
+    <linearGradient id="f086-badgeRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BD4A3A"/>
+      <stop offset="100%" stop-color="#913225"/>
+    </linearGradient>
+
+    <!-- Shadows -->
+    <filter id="f086-cardShadow" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.4" flood-color="#3A281A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="f086-objShadow" x="-14%" y="-12%" width="132%" height="132%">
+      <feDropShadow dx="1.5" dy="3.5" stdDeviation="2.8" flood-color="#24180F" flood-opacity="0.24"/>
+    </filter>
+    <filter id="f086-softShadow" x="-10%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0.8" dy="1.8" stdDeviation="1.6" flood-color="#24180F" flood-opacity="0.18"/>
+    </filter>
+    <radialGradient id="f086-groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2C1D12" stop-opacity="0.30"/>
+      <stop offset="58%" stop-color="#2C1D12" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#2C1D12" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Card 1: Boar's-Tusk Helmet Gradients -->
+    <linearGradient id="f086-leatherGrad" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#8F5E3F"/>
+      <stop offset="45%" stop-color="#6E432A"/>
+      <stop offset="100%" stop-color="#472816"/>
+    </linearGradient>
+    <linearGradient id="f086-leatherDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A2B18"/>
+      <stop offset="100%" stop-color="#2B160B"/>
+    </linearGradient>
+    <linearGradient id="f086-ivoryLight" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="50%" stop-color="#F5ECD9"/>
+      <stop offset="100%" stop-color="#DAC8A8"/>
+    </linearGradient>
+    <linearGradient id="f086-ivoryMid" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#F7EFE0"/>
+      <stop offset="55%" stop-color="#E5D6B8"/>
+      <stop offset="100%" stop-color="#C6B18C"/>
+    </linearGradient>
+    <linearGradient id="f086-ivoryShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DFCFAF"/>
+      <stop offset="100%" stop-color="#B09872"/>
+    </linearGradient>
+    <linearGradient id="f086-helmetCylShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#24160B" stop-opacity="0.18"/>
+      <stop offset="28%" stop-color="#FFFDF6" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="82%" stop-color="#24160B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#24160B" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <!-- Card 2: Troy Wall & Hittite Tablet Gradients -->
+    <linearGradient id="f086-skyWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E4DDD0"/>
+      <stop offset="100%" stop-color="#F6EFE2"/>
+    </linearGradient>
+    <linearGradient id="f086-stoneLit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFD4BF"/>
+      <stop offset="100%" stop-color="#BDAE92"/>
+    </linearGradient>
+    <linearGradient id="f086-stoneDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A69578"/>
+      <stop offset="100%" stop-color="#807158"/>
+    </linearGradient>
+    <linearGradient id="f086-sootGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1712" stop-opacity="0.78"/>
+      <stop offset="55%" stop-color="#3E2519" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#4A2E20" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="f086-smokeWisp" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#3A2D25" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3A2D25" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="f086-soilCut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBBBA0"/>
+      <stop offset="100%" stop-color="#B09E82"/>
+    </linearGradient>
+    <linearGradient id="f086-clayTab" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E1B98E"/>
+      <stop offset="52%" stop-color="#C99665"/>
+      <stop offset="100%" stop-color="#9C6C41"/>
+    </linearGradient>
+    <linearGradient id="f086-clayEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A57244"/>
+      <stop offset="100%" stop-color="#784E2A"/>
+    </linearGradient>
+    <linearGradient id="f086-jarGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#CC7A54"/>
+      <stop offset="48%" stop-color="#AE5B37"/>
+      <stop offset="100%" stop-color="#7A3B20"/>
+    </linearGradient>
+
+    <!-- Card 3: Beaten-Gold Mask Gradients -->
+    <radialGradient id="f086-goldFace" cx="42%" cy="34%" r="64%">
+      <stop offset="0%" stop-color="#FFF2BF"/>
+      <stop offset="30%" stop-color="#ECC268"/>
+      <stop offset="68%" stop-color="#C88F30"/>
+      <stop offset="100%" stop-color="#875813"/>
+    </radialGradient>
+    <linearGradient id="f086-goldRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCE498"/>
+      <stop offset="50%" stop-color="#C78E2E"/>
+      <stop offset="100%" stop-color="#7B4E10"/>
+    </linearGradient>
+    <linearGradient id="f086-goldNose" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#AA751E"/>
+      <stop offset="40%" stop-color="#FFF2C2"/>
+      <stop offset="74%" stop-color="#DFAD4C"/>
+      <stop offset="100%" stop-color="#966317"/>
+    </linearGradient>
+    <linearGradient id="f086-goldBeard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C2882A"/>
+      <stop offset="100%" stop-color="#7E4F10"/>
+    </linearGradient>
+
+    <!-- Card 4: Gold Diadem & Silver Vessels Gradients -->
+    <linearGradient id="f086-diademGold" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#C98E2E"/>
+      <stop offset="35%" stop-color="#FCE49C"/>
+      <stop offset="65%" stop-color="#DDA847"/>
+      <stop offset="100%" stop-color="#9E6A1A"/>
+    </linearGradient>
+    <linearGradient id="f086-silverBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#86909A"/>
+      <stop offset="28%" stop-color="#F7F9FB"/>
+      <stop offset="55%" stop-color="#CFD6DD"/>
+      <stop offset="82%" stop-color="#9BA5AE"/>
+      <stop offset="100%" stop-color="#69727C"/>
+    </linearGradient>
+    <linearGradient id="f086-silverInside" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#636C76"/>
+      <stop offset="100%" stop-color="#AEB7C0"/>
+    </linearGradient>
+
+    <!-- Card Clip Paths for Flush Rounded Accent Bars -->
+    <clipPath id="f086-clipCard1"><rect x="24" y="78" width="446" height="216" rx="10"/></clipPath>
+    <clipPath id="f086-clipCard2"><rect x="490" y="78" width="446" height="216" rx="10"/></clipPath>
+    <clipPath id="f086-clipCard3"><rect x="24" y="310" width="446" height="216" rx="10"/></clipPath>
+    <clipPath id="f086-clipCard4"><rect x="490" y="310" width="446" height="216" rx="10"/></clipPath>
+    <clipPath id="f086-clipFooter"><rect x="24" y="540" width="912" height="56" rx="8"/></clipPath>
+
+    <!-- Stage Clip Paths -->
+    <clipPath id="f086-clipStage1"><rect x="38" y="132" width="166" height="148" rx="8"/></clipPath>
+    <clipPath id="f086-clipStage2"><rect x="504" y="132" width="166" height="148" rx="8"/></clipPath>
+    <clipPath id="f086-clipStage3"><rect x="38" y="364" width="166" height="148" rx="8"/></clipPath>
+    <clipPath id="f086-clipStage4"><rect x="504" y="364" width="166" height="148" rx="8"/></clipPath>
+
+    <!-- Subtle Clay Grain Pattern -->
+    <pattern id="f086-clayGrain" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r="0.6" fill="#5A371A" fill-opacity="0.16"/>
+      <circle cx="8" cy="8" r="0.5" fill="#5A371A" fill-opacity="0.13"/>
+      <circle cx="10" cy="2" r="0.45" fill="#FFF3DF" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <style>
+    #fig08-6 {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    #fig08-6 .fig-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 19px;
+      font-weight: 700;
+      fill: #241D18;
+      letter-spacing: -0.2px;
+    }
+    #fig08-6 .fig-subtitle {
+      font-size: 12.2px;
+      fill: #5E5248;
+    }
+    #fig08-6 .card-box {
+      fill: url(#f086-cardGrad);
+      stroke: #D8CFC2;
+      stroke-width: 1.1;
+      filter: url(#f086-cardShadow);
+    }
+    #fig08-6 .stage-box {
+      fill: url(#f086-stageGrad);
+      stroke: #DFD5C5;
+      stroke-width: 1;
+    }
+    #fig08-6 .card-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 13.6px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig08-6 .card-kicker {
+      font-size: 10.6px;
+      fill: #5E5248;
+    }
+    #fig08-6 .badge-txt {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.45px;
+      fill: #FFFFFF;
+      text-anchor: middle;
+    }
+    #fig08-6 .body-txt {
+      font-size: 11.4px;
+      fill: #241D18;
+    }
+    #fig08-6 .body-bold {
+      font-size: 11.4px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig08-6 .check-txt {
+      font-size: 10.6px;
+      font-weight: 600;
+    }
+    #fig08-6 .stage-cap {
+      font-size: 10.5px;
+      fill: #5E5248;
+      text-anchor: middle;
+    }
+    #fig08-6 .footer-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.55px;
+      fill: #8C5B12;
+    }
+    #fig08-6 .footer-txt {
+      font-size: 11.7px;
+      fill: #241D18;
+    }
+  </style>
+
+  <!-- Canvas Background -->
+  <rect x="0.5" y="0.5" width="959" height="611" rx="8" fill="url(#f086-bgGrad)" stroke="#D8CFC2" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="26" y="33" class="fig-title">Figure 8.6 · Memory vs. Archaeology: Testing Homer Against the Ground</text>
+  <text x="26" y="53" class="fig-subtitle">How shovels and Hittite clay archives separated Bronze Age facts from wrong guesses and legend</text>
+  <line x1="26" y1="65" x2="934" y2="65" stroke="#D8CFC2" stroke-width="1"/>
+
+  <!-- ===================================================================== -->
+  <!-- CARD 1 (TOP-LEFT): MYCENAEAN BOAR'S-TUSK HELMET                       -->
+  <!-- ===================================================================== -->
+  <g id="f086-card1">
+    <rect x="24" y="78" width="446" height="216" rx="10" class="card-box"/>
+    <g clip-path="url(#f086-clipCard1)">
+      <rect x="24" y="78" width="446" height="4.5" fill="#1E6A52"/>
+    </g>
+
+    <!-- Card Header -->
+    <text x="38" y="102" class="card-title">Mycenaean Boar's-Tusk Helmet</text>
+    <text x="38" y="118" class="card-kicker">Mycenae tombs · c. 14th–13th c. BCE</text>
+
+    <!-- Verdict Badge -->
+    <rect x="330" y="92" width="126" height="22" rx="11" fill="url(#f086-badgeGreen)" filter="url(#f086-softShadow)"/>
+    <text x="393" y="106.8" class="badge-txt">VERIFIED FOSSIL</text>
+
+    <!-- Specimen Stage -->
+    <rect x="38" y="132" width="166" height="148" rx="8" class="stage-box"/>
+    <g clip-path="url(#f086-clipStage1)">
+      <!-- Ground shadow -->
+      <ellipse cx="121" cy="252" rx="54" ry="9.5" fill="url(#f086-groundShadow)"/>
+
+      <!-- Helmet Illustration -->
+      <g filter="url(#f086-objShadow)">
+        <!-- Hollow dark interior behind cheek-guards (gives 3D depth) -->
+        <path d="M 76 222 C 88 232 154 232 166 222 L 160 245 C 142 249 100 249 82 245 Z" fill="url(#f086-leatherDark)"/>
+        <!-- Subtle hanging chinstrap loop -->
+        <path d="M 88 244 Q 121 255 154 244" fill="none" stroke="#5A351E" stroke-width="2" stroke-linecap="round"/>
+
+        <!-- Left & Right Cheek-guards with curved tusk plates -->
+        <path d="M 76 221 C 72 232 76 244 85 247 C 92 249 98 242 97 228 L 94 221 Z" fill="url(#f086-leatherGrad)" stroke="#3F2414" stroke-width="1"/>
+        <path d="M 80 227 Q 85 234 83 243" fill="none" stroke="#F4EBD7" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M 87 227 Q 92 234 90 243" fill="none" stroke="#E5D6B8" stroke-width="3.2" stroke-linecap="round"/>
+
+        <path d="M 166 221 C 170 232 166 244 157 247 C 150 249 144 242 145 228 L 148 221 Z" fill="url(#f086-leatherGrad)" stroke="#3B2112" stroke-width="1"/>
+        <path d="M 155 227 Q 151 234 153 243" fill="none" stroke="#DFCFAF" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M 161 227 Q 157 234 159 243" fill="none" stroke="#C6B18C" stroke-width="3.2" stroke-linecap="round"/>
+
+        <!-- Main Conical Leather Cap -->
+        <path d="M 121 150 C 102 152 84 175 74 222 C 92 229 150 229 168 222 C 158 175 140 152 121 150 Z" fill="url(#f086-leatherGrad)" stroke="#3E2313" stroke-width="1.1"/>
+
+        <!-- Crest-holder Knob on Top -->
+        <path d="M 115 151 L 117 142 C 119 140 123 140 125 142 L 127 151 Z" fill="url(#f086-leatherDark)" stroke="#3B2112" stroke-width="0.9"/>
+        <ellipse cx="121" cy="142" rx="6.5" ry="2.5" fill="#9E6A49" stroke="#3B2112" stroke-width="0.8"/>
+
+        <!-- Row 1 (Top row of curved ivory boar's tusks, curving right) -->
+        <g stroke="#7A6547" stroke-width="0.65">
+          <path d="M 103 161 Q 108 165 105 173 L 111 173 Q 114 165 109 160 Z" fill="url(#f086-ivoryLight)"/>
+          <path d="M 111 159 Q 116 164 113 173 L 119 173 Q 122 164 117 158 Z" fill="url(#f086-ivoryLight)"/>
+          <path d="M 119 158 Q 124 164 121 173 L 127 173 Q 130 164 125 158 Z" fill="url(#f086-ivoryMid)"/>
+          <path d="M 127 159 Q 132 164 129 173 L 135 173 Q 138 164 133 160 Z" fill="url(#f086-ivoryMid)"/>
+          <path d="M 134 161 Q 139 165 136 173 L 141 173 Q 144 166 139 161 Z" fill="url(#f086-ivoryShade)"/>
+        </g>
+        <!-- Leather binding band 1 + fine stitches -->
+        <path d="M 97 173 Q 121 177 145 173" fill="none" stroke="#53311C" stroke-width="2.4"/>
+        <path d="M 99 173 Q 121 177 143 173" fill="none" stroke="#C8A582" stroke-width="0.7" stroke-dasharray="1.8 2.5" opacity="0.65"/>
+
+        <!-- Row 2 (Curving left — alternating chevron rhythm) -->
+        <g stroke="#7A6547" stroke-width="0.65">
+          <path d="M 95 175 Q 91 182 94 190 L 101 190 Q 98 182 102 175 Z" fill="url(#f086-ivoryLight)"/>
+          <path d="M 103 176 Q 99 183 102 191 L 109 191 Q 106 183 110 176 Z" fill="url(#f086-ivoryLight)"/>
+          <path d="M 111 176 Q 107 183 110 191 L 117 191 Q 114 183 118 176 Z" fill="url(#f086-ivoryLight)"/>
+          <path d="M 119 176 Q 115 183 118 191 L 125 191 Q 122 183 126 176 Z" fill="url(#f086-ivoryMid)"/>
+          <path d="M 127 176 Q 123 183 126 191 L 133 191 Q 130 183 134 176 Z" fill="url(#f086-ivoryMid)"/>
+          <path d="M 135 176 Q 131 183 134 191 L 141 190 Q 138 183 142 175 Z" fill="url(#f086-ivoryShade)"/>
+          <path d="M 143 175 Q 139 182 142 190 L 148 189 Q 146 182 149 175 Z" fill="url(#f086-ivoryShade)"/>
+        </g>
+        <!-- Leather binding band 2 + stitches -->
+        <path d="M 88 190 Q 121 195 154 190" fill="none" stroke="#53311C" stroke-width="2.5"/>
+        <path d="M 90 190 Q 121 195 152 190" fill="none" stroke="#C8A582" stroke-width="0.7" stroke-dasharray="1.8 2.5" opacity="0.65"/>
+
+        <!-- Row 3 (Curving right) -->
+        <g stroke="#7A6547" stroke-width="0.65">
+          <path d="M 86 192 Q 91 199 88 207 L 95 207 Q 98 199 93 192 Z" fill="url(#f086-ivoryLight)"/>
+          <path d="M 95 193 Q 100 200 97 208 L 104 208 Q 107 200 102 193 Z" fill="url(#f086-ivoryLight)"/>
+          <path d="M 104 193 Q 109 200 106 208 L 113 208 Q 116 200 111 193 Z" fill="url(#f086-ivoryLight)"/>
+          <path d="M 113 194 Q 118 200 115 208 L 122 208 Q 125 200 120 194 Z" fill="url(#f086-ivoryMid)"/>
+          <path d="M 122 194 Q 127 200 124 208 L 131 208 Q 134 200 129 194 Z" fill="url(#f086-ivoryMid)"/>
+          <path d="M 131 193 Q 136 200 133 208 L 140 208 Q 143 200 138 193 Z" fill="url(#f086-ivoryMid)"/>
+          <path d="M 140 193 Q 145 200 142 208 L 149 207 Q 152 200 147 193 Z" fill="url(#f086-ivoryShade)"/>
+          <path d="M 149 192 Q 154 199 151 206 L 157 206 Q 159 199 155 192 Z" fill="url(#f086-ivoryShade)"/>
+        </g>
+        <!-- Leather binding band 3 + stitches -->
+        <path d="M 80 207 Q 121 213 162 207" fill="none" stroke="#53311C" stroke-width="2.5"/>
+        <path d="M 82 207 Q 121 213 160 207" fill="none" stroke="#C8A582" stroke-width="0.7" stroke-dasharray="1.8 2.5" opacity="0.65"/>
+
+        <!-- Row 4 (Bottom wide row, curving left) -->
+        <g stroke="#7A6547" stroke-width="0.65">
+          <path d="M 79 209 Q 75 215 78 222 L 85 223 Q 82 216 86 209 Z" fill="url(#f086-ivoryLight)"/>
+          <path d="M 88 210 Q 84 217 87 224 L 94 224 Q 91 217 95 210 Z" fill="url(#f086-ivoryLight)"/>
+          <path d="M 97 211 Q 93 218 96 225 L 103 225 Q 100 218 104 211 Z" fill="url(#f086-ivoryLight)"/>
+          <path d="M 106 211 Q 102 218 105 225 L 112 225 Q 109 218 113 211 Z" fill="url(#f086-ivoryMid)"/>
+          <path d="M 115 211 Q 111 218 114 225 L 121 225 Q 118 218 122 211 Z" fill="url(#f086-ivoryMid)"/>
+          <path d="M 124 211 Q 120 218 123 225 L 130 225 Q 127 218 131 211 Z" fill="url(#f086-ivoryMid)"/>
+          <path d="M 133 211 Q 129 218 132 225 L 139 225 Q 136 218 140 211 Z" fill="url(#f086-ivoryMid)"/>
+          <path d="M 142 210 Q 138 217 141 224 L 148 224 Q 145 217 149 210 Z" fill="url(#f086-ivoryShade)"/>
+          <path d="M 151 209 Q 147 216 150 223 L 157 223 Q 154 216 158 209 Z" fill="url(#f086-ivoryShade)"/>
+          <path d="M 159 208 Q 156 215 159 222 L 165 221 Q 163 215 165 208 Z" fill="url(#f086-ivoryShade)"/>
+        </g>
+
+        <!-- 3D Cylindrical Shading Overlay across the Conical Cap -->
+        <path d="M 121 150 C 102 152 84 175 74 222 C 92 229 150 229 168 222 C 158 175 140 152 121 150 Z" fill="url(#f086-helmetCylShade)"/>
+
+        <!-- Bottom leather trim rim -->
+        <path d="M 74 222 Q 121 230 168 222" fill="none" stroke="#4D2C18" stroke-width="3.2" stroke-linecap="round"/>
+      </g>
+
+      <!-- Stage micro-caption -->
+      <text x="121" y="271" class="stage-cap">Tusks from 40–50 wild boars</text>
+    </g>
+
+    <!-- Evidence Text -->
+    <text x="218" y="152" class="body-txt"><tspan font-style="italic">The Iliad</tspan> describes Odysseus's</text>
+    <text x="218" y="168" class="body-txt">boar's-tusk helmet—obsolete by</text>
+    <text x="218" y="184" class="body-txt">750–700 BCE, yet matching real</text>
+    <text x="218" y="200" class="body-txt">Mycenaean tomb helmets built</text>
+    <text x="218" y="216" class="body-txt">from <tspan class="body-bold">40 to 50 wild boars</tspan>.</text>
+
+    <!-- Verdict Micro-Callout -->
+    <rect x="218" y="246" width="238" height="34" rx="5" fill="#EDF6F2" stroke="#C5DFD3" stroke-width="0.9"/>
+    <rect x="218" y="246" width="4" height="34" rx="2" fill="#1E6A52"/>
+    <text x="230" y="261" class="check-txt" fill="#185944">Bronze Age gear preserved in song</text>
+    <text x="230" y="274" class="card-kicker">Gone centuries before Homer's era</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CARD 2 (TOP-RIGHT): BURNT TROY & HITTITE CLAY LETTERS                 -->
+  <!-- ===================================================================== -->
+  <g id="f086-card2">
+    <rect x="490" y="78" width="446" height="216" rx="10" class="card-box"/>
+    <g clip-path="url(#f086-clipCard2)">
+      <rect x="490" y="78" width="446" height="4.5" fill="#2D7DA3"/>
+    </g>
+
+    <!-- Card Header -->
+    <text x="504" y="102" class="card-title">Burnt Troy &amp; Hittite Letters</text>
+    <text x="504" y="118" class="card-kicker">Hisarlık (NW Turkey) &amp; Hattusa · 1200–1180 BCE</text>
+
+    <!-- Verdict Badge -->
+    <rect x="786" y="92" width="136" height="22" rx="11" fill="url(#f086-badgeBlue)" filter="url(#f086-softShadow)"/>
+    <text x="854" y="106.8" class="badge-txt">REAL CITY &amp; CLASH</text>
+
+    <!-- Specimen Stage -->
+    <rect x="504" y="132" width="166" height="148" rx="8" class="stage-box"/>
+    <g clip-path="url(#f086-clipStage2)">
+      <!-- Subtle sky backdrop inside stage -->
+      <rect x="504" y="132" width="166" height="90" fill="url(#f086-skyWarm)"/>
+
+      <!-- Subtle rising smoke wisps behind burnt wall -->
+      <path d="M 526 165 Q 521 150 532 138 Q 538 148 534 165 Z" fill="url(#f086-smokeWisp)"/>
+      <path d="M 568 165 Q 562 146 575 135 Q 584 148 577 165 Z" fill="url(#f086-smokeWisp)"/>
+
+      <!-- Sloping Limestone Fortress Wall (Upper Left / Background) -->
+      <g filter="url(#f086-softShadow)">
+        <!-- Upper citadel mudbrick/stone parapet -->
+        <polygon points="510,152 595,152 603,165 510,165" fill="#C9BA9E" stroke="#85755C" stroke-width="0.8"/>
+        <!-- Main battered sloping limestone wall -->
+        <polygon points="510,165 603,165 617,222 510,222" fill="url(#f086-stoneLit)" stroke="#7B6C53" stroke-width="1"/>
+        <!-- Side angled bastion face -->
+        <polygon points="603,165 628,172 639,222 617,222" fill="url(#f086-stoneDark)" stroke="#6C5D46" stroke-width="0.9"/>
+
+        <!-- Ashlar stone courses (sloping wall lines) -->
+        <g stroke="#8E7E63" stroke-width="0.7" opacity="0.85">
+          <line x1="510" y1="177" x2="606" y2="177"/>
+          <line x1="510" y1="189" x2="609" y2="189"/>
+          <line x1="510" y1="201" x2="612" y2="201"/>
+          <line x1="510" y1="212" x2="615" y2="212"/>
+          <!-- Vertical stone joints -->
+          <line x1="533" y1="165" x2="535" y2="177"/>
+          <line x1="559" y1="165" x2="561" y2="177"/>
+          <line x1="585" y1="165" x2="587" y2="177"/>
+          <line x1="523" y1="177" x2="525" y2="189"/>
+          <line x1="547" y1="177" x2="549" y2="189"/>
+          <line x1="573" y1="177" x2="576" y2="189"/>
+          <line x1="597" y1="177" x2="600" y2="189"/>
+          <line x1="535" y1="189" x2="537" y2="201"/>
+          <line x1="563" y1="189" x2="565" y2="201"/>
+          <line x1="589" y1="189" x2="591" y2="201"/>
+          <line x1="525" y1="201" x2="527" y2="212"/>
+          <line x1="551" y1="201" x2="554" y2="212"/>
+          <line x1="579" y1="201" x2="582" y2="212"/>
+        </g>
+
+        <!-- Fire-blackened burn layer across wall -->
+        <path d="M 510 165 Q 540 176 563 168 Q 587 180 603 165 L 608 193 Q 576 198 548 191 Q 528 197 510 189 Z" fill="url(#f086-sootGrad)"/>
+        <!-- Subtle charred ash top edge -->
+        <path d="M 512 165 Q 535 162 555 165 Q 578 161 602 165" fill="none" stroke="#362116" stroke-width="1.6" opacity="0.8"/>
+      </g>
+
+      <!-- Packed-Earth Floor Cutaway + Sunk Storage Jar & Arrowhead (Bottom Left) -->
+      <rect x="504" y="222" width="166" height="36" fill="url(#f086-soilCut)"/>
+      <line x1="504" y1="222" x2="670" y2="222" stroke="#8C7B63" stroke-width="1.2"/>
+      <!-- Subtle soil cutaway pit around the sunken jar -->
+      <path d="M 518 222 C 516 233 517 251 531 254 C 545 251 546 233 544 222 Z" fill="#9A886E" opacity="0.55"/>
+      <!-- Sunk storage jar (pithos) embedded below floor line -->
+      <g>
+        <path d="M 526 220 L 524 225 C 519 231 520 247 531 251 C 542 247 543 231 538 225 L 536 220 Z" fill="url(#f086-jarGrad)" stroke="#622E17" stroke-width="0.9"/>
+        <ellipse cx="531" cy="220" rx="6.5" ry="2.2" fill="#8B4526" stroke="#5A2812" stroke-width="0.8"/>
+        <!-- Subtle highlight on jar belly -->
+        <path d="M 525 229 C 523 235 524 242 527 246" fill="none" stroke="#E5A07D" stroke-width="1" opacity="0.55" stroke-linecap="round"/>
+      </g>
+      <!-- Bronze arrowhead resting in the destruction layer -->
+      <g transform="translate(553,238) rotate(-24)">
+        <polygon points="0,0 13,-4 10,0 13,4" fill="#6F5338" stroke="#3E2B1A" stroke-width="0.7"/>
+        <line x1="10" y1="0" x2="18" y2="0" stroke="#5A422B" stroke-width="1.3"/>
+      </g>
+
+      <!-- Incised Hittite Clay Tablet (Foreground Right) -->
+      <g filter="url(#f086-objShadow)">
+        <!-- Tablet 3D side thickness -->
+        <path d="M 588 184 L 656 184 Q 663 184 663 191 L 663 249 Q 663 257 655 257 L 589 257 Q 581 257 581 249 L 581 191 Q 581 184 588 184 Z" fill="url(#f086-clayEdge)"/>
+        <!-- Tablet front pillowed face -->
+        <path d="M 586 181 L 652 181 Q 659 181 659 188 L 659 245 Q 659 253 651 253 L 587 253 Q 579 253 579 245 L 579 188 Q 579 181 586 181 Z" fill="url(#f086-clayTab)" stroke="#7D522D" stroke-width="1"/>
+        <path d="M 586 181 L 652 181 Q 659 181 659 188 L 659 245 Q 659 253 651 253 L 587 253 Q 579 253 579 245 L 579 188 Q 579 181 586 181 Z" fill="url(#f086-clayGrain)"/>
+
+        <!-- Ruled lines & Hittite cuneiform wedges -->
+        <g stroke="#6E4422" stroke-width="0.7" opacity="0.78">
+          <line x1="585" y1="194" x2="653" y2="194"/>
+          <line x1="585" y1="208" x2="653" y2="208"/>
+          <line x1="585" y1="222" x2="653" y2="222"/>
+          <line x1="585" y1="236" x2="653" y2="236"/>
+        </g>
+        <!-- Crisp stylized cuneiform strokes -->
+        <g fill="#573316" opacity="0.88">
+          <polygon points="588,187 596,189 588,191"/>
+          <polygon points="599,186 601,192 597,188"/>
+          <polygon points="605,187 614,189 605,191"/>
+          <polygon points="618,186 620,192 616,187"/>
+          <polygon points="623,187 632,189 623,191"/>
+          <polygon points="636,187 645,189 636,191"/>
+
+          <polygon points="589,200 598,202 589,204"/>
+          <polygon points="602,199 605,205 600,201"/>
+          <polygon points="609,200 617,202 609,204"/>
+          <polygon points="621,200 629,202 621,204"/>
+          <polygon points="633,199 635,205 631,200"/>
+          <polygon points="639,200 648,202 639,204"/>
+
+          <polygon points="588,214 595,216 588,218"/>
+          <polygon points="598,214 606,216 598,218"/>
+          <polygon points="610,213 612,219 608,214"/>
+          <polygon points="616,214 626,216 616,218"/>
+          <polygon points="630,214 638,216 630,218"/>
+          <polygon points="642,213 644,219 640,214"/>
+
+          <polygon points="589,228 597,230 589,232"/>
+          <polygon points="601,227 603,233 599,228"/>
+          <polygon points="607,228 616,230 607,232"/>
+          <polygon points="621,228 630,230 621,232"/>
+          <polygon points="634,228 643,230 634,232"/>
+
+          <polygon points="590,241 598,243 590,245"/>
+          <polygon points="603,241 612,243 603,245"/>
+          <polygon points="616,240 618,246 614,241"/>
+          <polygon points="624,241 634,243 624,245"/>
+        </g>
+      </g>
+
+      <!-- Stage micro-caption -->
+      <rect x="504" y="258" width="166" height="22" fill="#EFE5D4" opacity="0.94"/>
+      <text x="587" y="272" class="stage-cap">Sloping wall · Clay archive</text>
+    </g>
+
+    <!-- Evidence Text -->
+    <text x="684" y="148" class="body-txt">Hisarlık's <tspan class="body-bold">1200–1180 BCE</tspan> layer</text>
+    <text x="684" y="164" class="body-txt">shows fire, arrowheads, and sunk</text>
+    <text x="684" y="180" class="body-txt">storage jars; Hattusa archives name</text>
+    <text x="684" y="196" class="body-txt"><tspan class="body-bold">Wilusa</tspan> (Ilios/Troy) and <tspan class="body-bold">Ahhiyawa</tspan></text>
+    <text x="684" y="212" class="body-txt">(Achaeans). Zero proof of Helen</text>
+    <text x="684" y="228" class="body-txt">or a Wooden Horse.</text>
+
+    <!-- Verdict Micro-Callout -->
+    <rect x="684" y="246" width="238" height="34" rx="5" fill="#EDF5F9" stroke="#C0D9E6" stroke-width="0.9"/>
+    <rect x="684" y="246" width="4" height="34" rx="2" fill="#2D7DA3"/>
+    <text x="696" y="261" class="check-txt" fill="#1F5D7A">Real fortress &amp; Greek–Anatolian clash</text>
+    <text x="696" y="274" class="card-kicker">Epic gods, Helen &amp; horse remain legend</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CARD 3 (BOTTOM-LEFT): "MASK OF AGAMEMNON"                             -->
+  <!-- ===================================================================== -->
+  <g id="f086-card3">
+    <rect x="24" y="310" width="446" height="216" rx="10" class="card-box"/>
+    <g clip-path="url(#f086-clipCard3)">
+      <rect x="24" y="310" width="446" height="4.5" fill="#A63D2F"/>
+    </g>
+
+    <!-- Card Header -->
+    <text x="38" y="334" class="card-title">"Mask of Agamemnon"</text>
+    <text x="38" y="350" class="card-kicker">Mycenae royal grave · c. 1550–1500 BCE</text>
+
+    <!-- Verdict Badge -->
+    <rect x="300" y="324" width="156" height="22" rx="11" fill="url(#f086-badgeRed)" filter="url(#f086-softShadow)"/>
+    <text x="378" y="338.8" class="badge-txt">300–350 YRS TOO EARLY</text>
+
+    <!-- Specimen Stage -->
+    <rect x="38" y="364" width="166" height="148" rx="8" class="stage-box"/>
+    <g clip-path="url(#f086-clipStage3)">
+      <!-- Ground shadow -->
+      <ellipse cx="121" cy="489" rx="45" ry="8" fill="url(#f086-groundShadow)"/>
+
+      <!-- Beaten-Gold Mycenaean Burial Mask -->
+      <g filter="url(#f086-objShadow)">
+        <!-- Left & Right Stylized Gold Ears -->
+        <path d="M 78 417 C 69 415 67 430 71 440 C 74 446 79 444 81 438 Z" fill="url(#f086-goldRim)" stroke="#7A4F10" stroke-width="1"/>
+        <path d="M 74 423 C 71 426 72 434 76 436" fill="none" stroke="#6E460D" stroke-width="1"/>
+        <circle cx="76" cy="442" r="1.4" fill="#4E3108"/>
+
+        <path d="M 164 417 C 173 415 175 430 171 440 C 168 446 163 444 161 438 Z" fill="url(#f086-goldRim)" stroke="#7A4F10" stroke-width="1"/>
+        <path d="M 168 423 C 171 426 170 434 166 436" fill="none" stroke="#6E460D" stroke-width="1"/>
+        <circle cx="166" cy="442" r="1.4" fill="#4E3108"/>
+
+        <!-- Outer Hammered Gold Face Sheet (slightly broader royal jaw) -->
+        <path d="M 121 375 C 147 375 165 393 165 422 C 165 453 149 480 121 483 C 93 480 77 453 77 422 C 77 393 95 375 121 375 Z" fill="url(#f086-goldFace)" stroke="#7D5011" stroke-width="1.2"/>
+
+        <!-- Subtle cheekbone & forehead specular highlights -->
+        <ellipse cx="101" cy="432" rx="10" ry="6" fill="#FFF3C6" opacity="0.22"/>
+        <ellipse cx="141" cy="432" rx="10" ry="6" fill="#FFF3C6" opacity="0.16"/>
+
+        <!-- Sculpted Repousse Eyebrow Ridge with fine incised chevron strokes -->
+        <path d="M 88 407 Q 104 397 119 406 Q 138 397 154 407" fill="none" stroke="#7A4E10" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M 89 405 Q 104 395 119 404 Q 138 395 153 405" fill="none" stroke="#FFF3C6" stroke-width="1" stroke-linecap="round" opacity="0.78"/>
+
+        <!-- Closed Almond Eyes with embossed lids -->
+        <g>
+          <path d="M 91 418 Q 103 410 115 418 Q 103 426 91 418 Z" fill="#D59D3B" stroke="#754A0E" stroke-width="0.95"/>
+          <line x1="92" y1="418" x2="114" y2="418" stroke="#573508" stroke-width="1.25"/>
+          <path d="M 127 418 Q 139 410 151 418 Q 139 426 127 418 Z" fill="#C99132" stroke="#754A0E" stroke-width="0.95"/>
+          <line x1="128" y1="418" x2="150" y2="418" stroke="#573508" stroke-width="1.25"/>
+        </g>
+
+        <!-- Sculpted Straight Nose Bridge -->
+        <path d="M 117 406 L 114 437 Q 121 441 128 437 L 125 406 Z" fill="url(#f086-goldNose)" stroke="#8A5A14" stroke-width="0.8"/>
+
+        <!-- Sideburns & Full Repousse Beard framing jaw -->
+        <path d="M 85 436 C 85 462 101 479 121 482 C 141 479 157 462 157 436 C 151 452 138 460 121 461 C 104 460 91 452 85 436 Z" fill="url(#f086-goldBeard)" opacity="0.52"/>
+        <!-- Fine incised beard & sideburn hair lines -->
+        <g stroke="#6B420A" stroke-width="0.7" opacity="0.65">
+          <line x1="89" y1="444" x2="94" y2="462"/>
+          <line x1="95" y1="452" x2="100" y2="469"/>
+          <line x1="102" y1="458" x2="106" y2="474"/>
+          <line x1="109" y1="461" x2="112" y2="477"/>
+          <line x1="115" y1="463" x2="117" y2="479"/>
+          <line x1="121" y1="464" x2="121" y2="480"/>
+          <line x1="127" y1="463" x2="125" y2="479"/>
+          <line x1="133" y1="461" x2="130" y2="477"/>
+          <line x1="140" y1="458" x2="136" y2="474"/>
+          <line x1="147" y1="452" x2="142" y2="469"/>
+          <line x1="153" y1="444" x2="148" y2="462"/>
+        </g>
+
+        <!-- Curled Mustache (iconic Mycenaean handlebar curl) -->
+        <path d="M 121 446 C 113 443 103 448 97 447 C 92 446 91 441 95 439" fill="none" stroke="#70450B" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M 121 446 C 129 443 139 448 145 447 C 150 446 151 441 147 439" fill="none" stroke="#70450B" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M 121 445 C 113 442 103 447 97 446 C 93 445 92 441 95 439" fill="none" stroke="#F8DC8C" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M 121 445 C 129 442 139 447 145 446 C 149 445 150 441 147 439" fill="none" stroke="#F8DC8C" stroke-width="1.2" stroke-linecap="round"/>
+
+        <!-- Thin Closed Mouth -->
+        <path d="M 108 454 Q 121 457 134 454" fill="none" stroke="#5B3808" stroke-width="1.4" stroke-linecap="round"/>
+      </g>
+
+      <!-- Stage micro-caption -->
+      <text x="121" y="503" class="stage-cap">Beaten-gold burial mask</text>
+    </g>
+
+    <!-- Evidence Text -->
+    <text x="218" y="384" class="body-txt">Dug up at Mycenae by Heinrich</text>
+    <text x="218" y="400" class="body-txt">Schliemann (1876), but dated to</text>
+    <text x="218" y="416" class="body-txt"><tspan class="body-bold">1550–1500 BCE</tspan>—300 to 350 years</text>
+    <text x="218" y="432" class="body-txt">older than any war around</text>
+    <text x="218" y="448" class="body-txt">1200 BCE.</text>
+
+    <!-- Verdict Micro-Callout -->
+    <rect x="218" y="478" width="238" height="34" rx="5" fill="#FBF0EE" stroke="#E5C2BC" stroke-width="0.9"/>
+    <rect x="218" y="478" width="4" height="34" rx="2" fill="#A63D2F"/>
+    <text x="230" y="493" class="check-txt" fill="#8C2E22">Wrong century for Homer's king</text>
+    <text x="230" y="506" class="card-kicker">Early Mycenaean burial, not Agamemnon</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CARD 4 (BOTTOM-RIGHT): "PRIAM'S TREASURE"                             -->
+  <!-- ===================================================================== -->
+  <g id="f086-card4">
+    <rect x="490" y="310" width="446" height="216" rx="10" class="card-box"/>
+    <g clip-path="url(#f086-clipCard4)">
+      <rect x="490" y="310" width="446" height="4.5" fill="#A63D2F"/>
+    </g>
+
+    <!-- Card Header -->
+    <text x="504" y="334" class="card-title">"Priam's Treasure"</text>
+    <text x="504" y="350" class="card-kicker">Hisarlık deep layer · c. 2400–2300 BCE</text>
+
+    <!-- Verdict Badge -->
+    <rect x="782" y="324" width="140" height="22" rx="11" fill="url(#f086-badgeRed)" filter="url(#f086-softShadow)"/>
+    <text x="852" y="338.8" class="badge-txt">1,000+ YRS TOO OLD</text>
+
+    <!-- Specimen Stage -->
+    <rect x="504" y="364" width="166" height="148" rx="8" class="stage-box"/>
+    <g clip-path="url(#f086-clipStage4)">
+      <!-- Ground shadows -->
+      <ellipse cx="551" cy="482" rx="34" ry="8" fill="url(#f086-groundShadow)"/>
+      <ellipse cx="627" cy="481" rx="30" ry="8" fill="url(#f086-groundShadow)"/>
+
+      <!-- Silver Two-Handled Vessel (Back-Right, cleanly separated from diadem) -->
+      <g filter="url(#f086-objShadow)">
+        <!-- Left & right curved silver handles -->
+        <path d="M 608 426 C 596 424 594 450 606 456" fill="none" stroke="#85909A" stroke-width="3" stroke-linecap="round"/>
+        <path d="M 646 426 C 658 424 660 450 648 456" fill="none" stroke="#75808A" stroke-width="3" stroke-linecap="round"/>
+        <!-- Silver jar body -->
+        <path d="M 608 416 L 646 416 L 643 432 C 650 446 647 466 637 477 L 617 477 C 607 466 604 446 611 432 Z" fill="url(#f086-silverBody)" stroke="#5F6872" stroke-width="1"/>
+        <!-- Rim & mouth -->
+        <ellipse cx="627" cy="416" rx="19" ry="5.2" fill="url(#f086-silverInside)" stroke="#5F6872" stroke-width="0.9"/>
+        <!-- Base foot -->
+        <ellipse cx="627" cy="477" rx="12" ry="3" fill="#8C96A0" stroke="#5F6872" stroke-width="0.8"/>
+      </g>
+
+      <!-- Smaller Silver Beaker (Mid-Right Foreground) -->
+      <g filter="url(#f086-softShadow)">
+        <path d="M 636 452 L 660 452 L 656 479 C 654 482 642 482 640 479 Z" fill="url(#f086-silverBody)" stroke="#5F6872" stroke-width="0.9"/>
+        <ellipse cx="648" cy="452" rx="12" ry="3.2" fill="url(#f086-silverInside)" stroke="#5F6872" stroke-width="0.8"/>
+      </g>
+
+      <!-- Early Bronze Age Gold Diadem (Left / Foreground Hero) -->
+      <g filter="url(#f086-objShadow)">
+        <!-- Woven Gold Headband Arc -->
+        <path d="M 514 404 Q 551 385 588 404 L 586 412 Q 551 394 516 412 Z" fill="url(#f086-diademGold)" stroke="#7D5011" stroke-width="0.95"/>
+        <!-- Fine chain-link texture on headband -->
+        <path d="M 518 407 Q 551 390 584 407" fill="none" stroke="#FFF1BE" stroke-width="1" stroke-dasharray="2.5 2"/>
+
+        <!-- Long outer temple tassel chains (Left) -->
+        <g stroke="#B88226" stroke-width="1.1">
+          <line x1="518" y1="411" x2="515" y2="467"/>
+          <line x1="523" y1="409" x2="521" y2="464"/>
+          <line x1="528" y1="407" x2="527" y2="458"/>
+        </g>
+        <!-- Shorter center forehead fringe chains -->
+        <g stroke="#C89132" stroke-width="1">
+          <line x1="534" y1="405" x2="534" y2="439"/>
+          <line x1="539.5" y1="403" x2="539.5" y2="436"/>
+          <line x1="545" y1="401" x2="545" y2="434"/>
+          <line x1="551" y1="400" x2="551" y2="433"/>
+          <line x1="557" y1="401" x2="557" y2="434"/>
+          <line x1="562.5" y1="403" x2="562.5" y2="436"/>
+          <line x1="568" y1="405" x2="568" y2="439"/>
+        </g>
+        <!-- Long outer temple tassel chains (Right) -->
+        <g stroke="#B88226" stroke-width="1.1">
+          <line x1="574" y1="407" x2="575" y2="458"/>
+          <line x1="579" y1="409" x2="581" y2="464"/>
+          <line x1="584" y1="411" x2="587" y2="467"/>
+        </g>
+
+        <!-- Hammered Gold Leaf Pendants along chains -->
+        <g fill="url(#f086-diademGold)" stroke="#8A5A14" stroke-width="0.5">
+          <!-- Mid-row small gold leaves -->
+          <ellipse cx="517" cy="430" rx="2" ry="3.1"/>
+          <ellipse cx="522" cy="428" rx="2" ry="3.1"/>
+          <ellipse cx="528" cy="426" rx="2" ry="3.1"/>
+          <ellipse cx="534" cy="421" rx="1.9" ry="2.9"/>
+          <ellipse cx="539.5" cy="419" rx="1.9" ry="2.9"/>
+          <ellipse cx="545" cy="418" rx="1.9" ry="2.9"/>
+          <ellipse cx="551" cy="417" rx="1.9" ry="2.9"/>
+          <ellipse cx="557" cy="418" rx="1.9" ry="2.9"/>
+          <ellipse cx="562.5" cy="419" rx="1.9" ry="2.9"/>
+          <ellipse cx="568" cy="421" rx="1.9" ry="2.9"/>
+          <ellipse cx="574" cy="426" rx="2" ry="3.1"/>
+          <ellipse cx="580" cy="428" rx="2" ry="3.1"/>
+          <ellipse cx="585" cy="430" rx="2" ry="3.1"/>
+
+          <!-- Bottom finial pendants (teardrop/idol leaf shapes) -->
+          <path d="M 515 467 L 512 476 Q 515 480 518 476 Z"/>
+          <path d="M 521 464 L 518 473 Q 521 477 524 473 Z"/>
+          <path d="M 527 458 L 524 466 Q 527 470 530 466 Z"/>
+          <path d="M 534 439 L 531.5 446 Q 534 449 536.5 446 Z"/>
+          <path d="M 539.5 436 L 537 443 Q 539.5 446 542 443 Z"/>
+          <path d="M 545 434 L 542.5 441 Q 545 444 547.5 441 Z"/>
+          <path d="M 551 433 L 548.5 440 Q 551 443 553.5 440 Z"/>
+          <path d="M 557 434 L 554.5 441 Q 557 444 559.5 441 Z"/>
+          <path d="M 562.5 436 L 560 443 Q 562.5 446 565 443 Z"/>
+          <path d="M 568 439 L 565.5 446 Q 568 449 570.5 446 Z"/>
+          <path d="M 575 458 L 572 466 Q 575 470 578 466 Z"/>
+          <path d="M 581 464 L 578 473 Q 581 477 584 473 Z"/>
+          <path d="M 587 467 L 584 476 Q 587 480 590 476 Z"/>
+        </g>
+      </g>
+
+      <!-- Stage micro-caption -->
+      <text x="587" y="503" class="stage-cap">Gold diadem &amp; silver vessels</text>
+    </g>
+
+    <!-- Evidence Text -->
+    <text x="684" y="384" class="body-txt">Dug up at Hisarlık by Schliemann</text>
+    <text x="684" y="400" class="body-txt">(1873), but dated to <tspan class="body-bold">2400–2300 BCE</tspan>—</text>
+    <text x="684" y="416" class="body-txt">more than 1,000 years older than</text>
+    <text x="684" y="432" class="body-txt">the walled city of around 1200 BCE.</text>
+
+    <!-- Verdict Micro-Callout -->
+    <rect x="684" y="478" width="238" height="34" rx="5" fill="#FBF0EE" stroke="#E5C2BC" stroke-width="0.9"/>
+    <rect x="684" y="478" width="4" height="34" rx="2" fill="#A63D2F"/>
+    <text x="696" y="493" class="check-txt" fill="#8C2E22">Dug too deep into an earlier city</text>
+    <text x="696" y="506" class="card-kicker">Over 1,000 years before 1200 BCE</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM SCOPE-HUMILITY BAR                                             -->
+  <!-- ===================================================================== -->
+  <g id="f086-footer">
+    <rect x="24" y="540" width="912" height="56" rx="8" fill="#FBF3E4" stroke="#D8CFC2" stroke-width="1"/>
+    <g clip-path="url(#f086-clipFooter)">
+      <rect x="24" y="540" width="5" height="56" fill="#D9A34A"/>
+    </g>
+    <text x="42" y="558" class="footer-kicker">WHAT ARCHAEOLOGY CAN AND CANNOT PROVE</text>
+    <text x="42" y="575" class="footer-txt">Oral songs preserve real Bronze Age fossils while mixing in later customs (iron tools, funeral pyres)—</text>
+    <text x="42" y="590" class="footer-txt">and scholars still debate whether one siege or multiple raids shaped the epic.</text>
+  </g>
+</svg>

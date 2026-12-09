@@ -1,0 +1,512 @@
+<svg id="fig08-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 585" role="img" aria-label="Figure 8.2: Inside Knossos's Storage Engine (c. 1700–1450 BCE), a three-quarter architectural cutaway of Knossos's west wing showing the 53-meter stone-paved hallway with scale workers, 18 long narrow storerooms lined with giant clay pithoi jars, sliced stone floor slabs revealing 93 under-floor stone boxes, and a 4-step palace economy flow ribbon.">
+  <style>
+    #fig08-2 .title { font-family: Georgia, "Times New Roman", serif; font-size: 17.5px; font-weight: 700; fill: #241D18; }
+    #fig08-2 .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11.6px; fill: #5E5248; }
+    #fig08-2 .pill-title { font-family: Georgia, "Times New Roman", serif; font-size: 11.0px; font-weight: 700; fill: #241D18; }
+    #fig08-2 .pill-sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; fill: #5E5248; }
+    #fig08-2 .card-title { font-family: Georgia, "Times New Roman", serif; font-size: 11.3px; font-weight: 700; fill: #241D18; }
+    #fig08-2 .card-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; fill: #4A4038; }
+    #fig08-2 .card-italic { font-family: Georgia, "Times New Roman", serif; font-size: 11.3px; font-weight: 700; font-style: italic; fill: #241D18; }
+    #fig08-2 .badge-num { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; }
+    #fig08-2 .dim-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #1D5E7E; }
+    #fig08-2 .cont-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; font-style: italic; font-weight: 600; fill: #5E5248; }
+    #fig08-2 .scale-note { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; fill: #5E5248; }
+    #fig08-2 .ribbon-kicker { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #8F4327; letter-spacing: 0.7px; }
+    #fig08-2 .step-title { font-family: Georgia, "Times New Roman", serif; font-size: 10.6px; font-weight: 700; fill: #241D18; }
+    #fig08-2 .step-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; fill: #4A4038; }
+  </style>
+
+  <defs>
+    <linearGradient id="f082-bgGrad" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#FCF9F4"/>
+      <stop offset="65%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F4EDE2"/>
+    </linearGradient>
+    <linearGradient id="f082-stageGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="72%" stop-color="#F3EBDD"/>
+      <stop offset="100%" stop-color="#EAE0CE"/>
+    </linearGradient>
+    <linearGradient id="f082-cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FCF9F4"/>
+    </linearGradient>
+    <linearGradient id="f082-ribbonGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDF7EC"/>
+      <stop offset="100%" stop-color="#F7ECDA"/>
+    </linearGradient>
+    <linearGradient id="f082-earthLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BCA180"/>
+      <stop offset="50%" stop-color="#9E805E"/>
+      <stop offset="100%" stop-color="#7F6346"/>
+    </linearGradient>
+    <linearGradient id="f082-earthRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A68B6B"/>
+      <stop offset="50%" stop-color="#896D4F"/>
+      <stop offset="100%" stop-color="#6B523A"/>
+    </linearGradient>
+    <linearGradient id="f082-roomFloor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDE3D1"/>
+      <stop offset="100%" stop-color="#DFD2BC"/>
+    </linearGradient>
+    <linearGradient id="f082-hallFloor" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#E8DEC9"/>
+      <stop offset="100%" stop-color="#D7C9B0"/>
+    </linearGradient>
+    <linearGradient id="f082-pithosBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B3D22"/>
+      <stop offset="32%" stop-color="#DE8A62"/>
+      <stop offset="68%" stop-color="#BA5E3B"/>
+      <stop offset="100%" stop-color="#763119"/>
+    </linearGradient>
+    <linearGradient id="f082-minoanCol" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7D291E"/>
+      <stop offset="38%" stop-color="#C44E3D"/>
+      <stop offset="75%" stop-color="#A63D2F"/>
+      <stop offset="100%" stop-color="#6B2118"/>
+    </linearGradient>
+
+    <filter id="f082-cardShadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2.0" flood-color="#241D18" flood-opacity="0.08"/>
+    </filter>
+
+    <marker id="f082-arrowStart" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 9 1.5 L 1.5 5 L 9 8.5 Z" fill="#2D7DA3"/>
+    </marker>
+    <marker id="f082-arrowEnd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#2D7DA3"/>
+    </marker>
+    <marker id="f082-flowArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#B85D3B"/>
+    </marker>
+
+    <!-- Reusable 3D-shaded Minoan Pithos (giant clay storage jar) -->
+    <g id="f082-pithos">
+      <ellipse cx="1.2" cy="0.6" rx="6.6" ry="3.2" fill="#3D2C1E" opacity="0.24"/>
+      <path d="M -3.8,-0.5 C -6.8,-4.5 -7.4,-11.5 -5.4,-16.5 L -4.2,-18.8 L 4.2,-18.8 L 5.4,-16.5 C 7.4,-11.5 6.8,-4.5 3.8,-0.5 C 2.2,1.2 -2.2,1.2 -3.8,-0.5 Z" fill="url(#f082-pithosBody)" stroke="#5E2916" stroke-width="0.75"/>
+      <path d="M -6.1,-6.0 Q 0,-3.6 6.1,-6.0" fill="none" stroke="#E9A886" stroke-width="0.9" opacity="0.85"/>
+      <path d="M -6.5,-10.5 Q 0,-8.1 6.5,-10.5" fill="none" stroke="#E9A886" stroke-width="0.9" opacity="0.85"/>
+      <path d="M -5.8,-14.8 Q 0,-12.6 5.8,-14.8" fill="none" stroke="#E9A886" stroke-width="0.85" opacity="0.85"/>
+      <path d="M -5.3,-15.8 C -7.4,-15.5 -7.4,-12.8 -5.8,-12.6" fill="none" stroke="#763119" stroke-width="1.0"/>
+      <path d="M 5.3,-15.8 C 7.4,-15.5 7.4,-12.8 5.8,-12.6" fill="none" stroke="#5E2916" stroke-width="1.0"/>
+      <ellipse cx="0" cy="-19.0" rx="5.0" ry="2.1" fill="#D47D56" stroke="#5E2916" stroke-width="0.75"/>
+      <ellipse cx="0" cy="-19.0" rx="3.4" ry="1.25" fill="#3D1C10"/>
+    </g>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="960" height="585" fill="url(#f082-bgGrad)"/>
+
+  <!-- Header -->
+  <text x="24" y="30" class="title">Figure 8.2 · Inside Knossos's Storage Engine (c. 1700–1450 BCE)</text>
+  <text x="24" y="49" class="subtitle">No dungeon or Minotaur—just eighteen storerooms running a palace economy</text>
+
+  <!-- Top-Right Palace Footprint Pill -->
+  <rect x="706" y="14" width="230" height="40" rx="7" fill="#FBF3E4" stroke="#D8CFC2" stroke-width="1"/>
+  <text x="718" y="30" class="pill-title">Palace footprint: ~20,000 sq m</text>
+  <text x="718" y="45" class="pill-sub">Nearly 5 acres · about 3 soccer fields</text>
+
+  <line x1="24" y1="62" x2="936" y2="62" stroke="#D8CFC2" stroke-width="1"/>
+
+  <!-- Main Architectural Cutaway Stage -->
+  <rect x="24" y="72" width="912" height="376" rx="10" fill="url(#f082-stageGrad)" stroke="#D8CFC2" stroke-width="1"/>
+
+  <!-- 3/4 David Macaulay Cutaway Geometry -->
+  <g id="f082-cutaway-scene">
+    <!-- 1. Subfloor & Bedrock Cutaway Block -->
+    <polygon points="506.3,426.5 299.6,325.7 299.6,299.7 506.3,400.5" fill="url(#f082-earthLeft)" stroke="#4A3D33" stroke-width="1"/>
+    <polygon points="506.3,426.5 735.5,314.8 735.5,288.8 506.3,400.5" fill="url(#f082-earthRight)" stroke="#4A3D33" stroke-width="1"/>
+    <polygon points="506.3,407.5 299.6,306.7 299.6,299.7 506.3,400.5" fill="#CFC2AE" stroke="#5E5248" stroke-width="0.7"/>
+    <polygon points="506.3,407.5 735.5,295.8 735.5,288.8 506.3,400.5" fill="#B8A993" stroke="#5E5248" stroke-width="0.7"/>
+    <line x1="506.3" y1="413.5" x2="299.6" y2="312.7" stroke="#6E553D" stroke-width="0.6" stroke-dasharray="8 5" opacity="0.45"/>
+    <line x1="506.3" y1="413.5" x2="735.5" y2="301.8" stroke="#594330" stroke-width="0.6" stroke-dasharray="7 5" opacity="0.45"/>
+    <line x1="506.3" y1="420.5" x2="299.6" y2="319.7" stroke="#6E553D" stroke-width="0.6" stroke-dasharray="8 5" opacity="0.45"/>
+    <line x1="506.3" y1="420.5" x2="735.5" y2="308.8" stroke="#594330" stroke-width="0.6" stroke-dasharray="7 5" opacity="0.45"/>
+    <!-- 2. Gypsum Stone Floor & Paving -->
+    <polygon points="456.0,376.0 685.2,264.2 528.8,187.9 299.6,299.7" fill="url(#f082-roomFloor)" stroke="#5E5248" stroke-width="0.8"/>
+    <polygon points="506.3,400.5 735.5,288.8 685.2,264.2 456.0,376.0" fill="url(#f082-hallFloor)" stroke="#5E5248" stroke-width="0.9"/>
+    <line x1="522.5" y1="392.7" x2="472.2" y2="368.1" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="538.7" y1="384.8" x2="488.4" y2="360.2" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="554.9" y1="376.9" x2="504.5" y2="352.3" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="571.0" y1="369.0" x2="520.7" y2="344.4" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="587.2" y1="361.1" x2="536.9" y2="336.5" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="603.4" y1="353.2" x2="553.1" y2="328.7" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="619.6" y1="345.3" x2="569.2" y2="320.8" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="635.8" y1="337.4" x2="585.4" y2="312.9" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="651.9" y1="329.5" x2="601.6" y2="305.0" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="668.1" y1="321.6" x2="617.8" y2="297.1" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="684.3" y1="313.8" x2="634.0" y2="289.2" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="700.5" y1="305.9" x2="650.1" y2="281.3" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="716.7" y1="298.0" x2="666.3" y2="273.4" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="732.8" y1="290.1" x2="682.5" y2="265.5" stroke="#B8A994" stroke-width="0.65" opacity="0.72"/>
+    <line x1="493.7" y1="394.4" x2="722.9" y2="282.6" stroke="#B8A994" stroke-width="0.6" opacity="0.62"/>
+    <line x1="481.2" y1="388.3" x2="710.4" y2="276.5" stroke="#B8A994" stroke-width="0.6" opacity="0.62"/>
+    <line x1="468.6" y1="382.1" x2="697.8" y2="270.4" stroke="#B8A994" stroke-width="0.6" opacity="0.62"/>
+    <!-- 3. Under-Floor Stone Boxes (Sliced Hallway Floor Slabs) -->
+    <polygon points="505.4,391.3 581.8,354.1 554.9,340.9 478.5,378.2" fill="#D7C8B0" stroke="#7A6B5A" stroke-width="0.85" stroke-dasharray="3 2"/>
+    <polygon points="505.4,387.8 523.4,379.1 503.6,369.4 485.7,378.2" fill="#4A3E33" stroke="#3D3127" stroke-width="0.95"/>
+<polygon points="523.4,379.1 503.6,369.4 503.6,379.9 523.4,389.6" fill="#968572" stroke="#4A3D33" stroke-width="0.6"/>
+<polygon points="485.7,378.2 503.6,369.4 503.6,379.9 485.7,388.7" fill="#736352" stroke="#4A3D33" stroke-width="0.6"/>
+<polygon points="505.4,398.3 523.4,389.6 503.6,379.9 485.7,388.7" fill="#4A3E33"/>
+<ellipse cx="504.4" cy="386.9" rx="3.4" ry="2.1" fill="#C9784F" stroke="#5A301B" stroke-width="0.55"/>
+<ellipse cx="510.6" cy="385.1" rx="3.1" ry="2.0" fill="#D9A34A" stroke="#6E4E1B" stroke-width="0.55"/>
+<polygon points="505.4,387.8 523.4,379.1 503.6,369.4 485.7,378.2" fill="none" stroke="#3D3127" stroke-width="0.95"/>
+    <polygon points="530.6,375.6 548.6,366.8 528.8,357.2 510.8,365.9" fill="#4A3E33" stroke="#3D3127" stroke-width="0.95"/>
+<polygon points="548.6,366.8 528.8,357.2 528.8,367.7 548.6,377.3" fill="#968572" stroke="#4A3D33" stroke-width="0.6"/>
+<polygon points="510.8,365.9 528.8,357.2 528.8,367.7 510.8,376.4" fill="#736352" stroke="#4A3D33" stroke-width="0.6"/>
+<polygon points="530.6,386.1 548.6,377.3 528.8,367.7 510.8,376.4" fill="#4A3E33"/>
+<ellipse cx="530.5" cy="374.1" rx="3.4" ry="2.1" fill="#C9784F" stroke="#5A301B" stroke-width="0.55"/>
+<ellipse cx="536.7" cy="372.3" rx="3.1" ry="2.0" fill="#D9A34A" stroke="#6E4E1B" stroke-width="0.55"/>
+<polygon points="530.6,375.6 548.6,366.8 528.8,357.2 510.8,365.9" fill="none" stroke="#3D3127" stroke-width="0.95"/>
+    <polygon points="555.8,363.3 573.7,354.5 554.0,344.9 536.0,353.6" fill="#4A3E33" stroke="#3D3127" stroke-width="0.95"/>
+<polygon points="573.7,354.5 554.0,344.9 554.0,355.4 573.7,365.0" fill="#968572" stroke="#4A3D33" stroke-width="0.6"/>
+<polygon points="536.0,353.6 554.0,344.9 554.0,355.4 536.0,364.1" fill="#736352" stroke="#4A3D33" stroke-width="0.6"/>
+<polygon points="555.8,373.8 573.7,365.0 554.0,355.4 536.0,364.1" fill="#4A3E33"/>
+<ellipse cx="556.7" cy="361.4" rx="3.4" ry="2.1" fill="#C9784F" stroke="#5A301B" stroke-width="0.55"/>
+<ellipse cx="562.9" cy="359.6" rx="3.1" ry="2.0" fill="#D9A34A" stroke="#6E4E1B" stroke-width="0.55"/>
+<polygon points="555.8,363.3 573.7,354.5 554.0,344.9 536.0,353.6" fill="none" stroke="#3D3127" stroke-width="0.95"/>
+    <polygon points="514.4,394.0 506.3,390.0 506.3,386.2 514.4,390.2" fill="#D7C9B2" stroke="#5E5248" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="514.4,394.0 533.3,384.8 533.3,381.0 514.4,390.2" fill="#BCAE96" stroke="#5E5248" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="514.4,390.2 533.3,381.0 525.2,377.0 506.3,386.2" fill="#EFE5D2" stroke="#5E5248" stroke-width="0.8" stroke-linejoin="round"/>
+    <!-- 4. Outer West Palace Wall & Upper-Story Minoan Terrace -->
+    <polygon points="310.4,305.0 299.6,299.7 299.6,243.7 310.4,249.0" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.95" stroke-linejoin="round"/>
+<polygon points="310.4,305.0 539.6,193.2 539.6,137.2 310.4,249.0" fill="#C4B59E" stroke="#4A3D33" stroke-width="0.95" stroke-linejoin="round"/>
+<polygon points="310.4,249.0 539.6,137.2 528.8,131.9 299.6,243.7" fill="#EFE7D8" stroke="#4A3D33" stroke-width="0.95" stroke-linejoin="round"/>
+    <line x1="310.4" y1="291.0" x2="539.6" y2="179.2" stroke="#9E8E78" stroke-width="0.6" opacity="0.65"/>
+    <line x1="310.4" y1="277.0" x2="539.6" y2="165.2" stroke="#9E8E78" stroke-width="0.6" opacity="0.65"/>
+    <line x1="310.4" y1="263.0" x2="539.6" y2="151.2" stroke="#9E8E78" stroke-width="0.6" opacity="0.65"/>
+    <line x1="332.0" y1="266.5" x2="332.0" y2="252.5" stroke="#9E8E78" stroke-width="0.55" opacity="0.55"/>
+    <line x1="357.1" y1="254.2" x2="357.1" y2="240.2" stroke="#9E8E78" stroke-width="0.55" opacity="0.55"/>
+    <line x1="382.3" y1="241.9" x2="382.3" y2="227.9" stroke="#9E8E78" stroke-width="0.55" opacity="0.55"/>
+    <line x1="407.5" y1="229.6" x2="407.5" y2="215.6" stroke="#9E8E78" stroke-width="0.55" opacity="0.55"/>
+    <line x1="432.6" y1="217.4" x2="432.6" y2="203.4" stroke="#9E8E78" stroke-width="0.55" opacity="0.55"/>
+    <line x1="457.8" y1="205.1" x2="457.8" y2="191.1" stroke="#9E8E78" stroke-width="0.55" opacity="0.55"/>
+    <line x1="483.0" y1="192.8" x2="483.0" y2="178.8" stroke="#9E8E78" stroke-width="0.55" opacity="0.55"/>
+    <line x1="508.1" y1="180.5" x2="508.1" y2="166.5" stroke="#9E8E78" stroke-width="0.55" opacity="0.55"/>
+    <line x1="533.3" y1="168.3" x2="533.3" y2="154.3" stroke="#9E8E78" stroke-width="0.55" opacity="0.55"/>
+    <polygon points="311.3,252.4 298.7,246.3 298.7,242.3 311.3,248.4" fill="#735035" stroke="#3D291A" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="311.3,252.4 540.5,140.6 540.5,136.6 311.3,248.4" fill="#5C3E27" stroke="#3D291A" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="311.3,248.4 540.5,136.6 527.9,130.5 298.7,242.3" fill="#8C6445" stroke="#3D291A" stroke-width="0.7" stroke-linejoin="round"/>
+    <polygon points="400.3,214.7 378.7,204.1 378.7,199.1 400.3,209.7" fill="#D7C9B3" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="400.3,214.7 550.4,141.5 550.4,136.5 400.3,209.7" fill="#BFB098" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="400.3,209.7 550.4,136.5 528.8,125.9 378.7,199.1" fill="#EAE0CE" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="384.1,201.8 378.7,199.1 378.7,166.1 384.1,168.8" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="384.1,201.8 534.2,128.6 534.2,95.6 384.1,168.8" fill="#C7B8A1" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="384.1,168.8 534.2,95.6 528.8,92.9 378.7,166.1" fill="#F3ECE0" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <ellipse cx="412.9" cy="198.3" rx="5.0" ry="2.5" fill="#C9BBA4" stroke="#4A3D33" stroke-width="0.7"/>
+    <polygon points="410.2,198.3 415.6,198.3 416.9,171.3 408.9,171.3" fill="url(#f082-minoanCol)" stroke="#5E2018" stroke-width="0.75"/>
+    <ellipse cx="412.9" cy="169.8" rx="6.0" ry="2.7" fill="#3D3128" stroke="#241D18" stroke-width="0.7"/>
+    <rect x="406.7" y="166.3" width="12.4" height="3.1" rx="1" fill="#4A3C31" stroke="#241D18" stroke-width="0.65"/>
+    <ellipse cx="457.8" cy="176.4" rx="5.0" ry="2.5" fill="#C9BBA4" stroke="#4A3D33" stroke-width="0.7"/>
+    <polygon points="455.1,176.4 460.5,176.4 461.8,149.4 453.8,149.4" fill="url(#f082-minoanCol)" stroke="#5E2018" stroke-width="0.75"/>
+    <ellipse cx="457.8" cy="147.9" rx="6.0" ry="2.7" fill="#3D3128" stroke="#241D18" stroke-width="0.7"/>
+    <rect x="451.6" y="144.4" width="12.4" height="3.1" rx="1" fill="#4A3C31" stroke="#241D18" stroke-width="0.65"/>
+    <ellipse cx="502.7" cy="154.4" rx="5.0" ry="2.5" fill="#C9BBA4" stroke="#4A3D33" stroke-width="0.7"/>
+    <polygon points="500.0,154.4 505.4,154.4 506.7,127.4 498.7,127.4" fill="url(#f082-minoanCol)" stroke="#5E2018" stroke-width="0.75"/>
+    <ellipse cx="502.7" cy="125.9" rx="6.0" ry="2.7" fill="#3D3128" stroke="#241D18" stroke-width="0.7"/>
+    <rect x="496.5" y="122.4" width="12.4" height="3.1" rx="1" fill="#4A3C31" stroke="#241D18" stroke-width="0.65"/>
+    <ellipse cx="535.1" cy="138.7" rx="5.0" ry="2.5" fill="#C9BBA4" stroke="#4A3D33" stroke-width="0.7"/>
+    <polygon points="532.4,138.7 537.8,138.7 539.1,111.7 531.1,111.7" fill="url(#f082-minoanCol)" stroke="#5E2018" stroke-width="0.75"/>
+    <ellipse cx="535.1" cy="110.2" rx="6.0" ry="2.7" fill="#3D3128" stroke="#241D18" stroke-width="0.7"/>
+    <rect x="528.9" y="106.7" width="12.4" height="3.1" rx="1" fill="#4A3C31" stroke="#241D18" stroke-width="0.65"/>
+    <polygon points="400.3,178.7 378.7,168.1 378.7,163.1 400.3,173.7" fill="#8A5E3E" stroke="#3D291A" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="400.3,178.7 550.4,105.5 550.4,100.5 400.3,173.7" fill="#6E482E" stroke="#3D291A" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="400.3,173.7 550.4,100.5 528.8,89.9 378.7,163.1" fill="#F5EFE4" stroke="#3D291A" stroke-width="0.85" stroke-linejoin="round"/>
+    <!-- 5. Back Wall & Continuation to 18 Storerooms -->
+    <polygon points="678.9,267.3 533.3,196.3 533.3,152.3 678.9,223.3" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="678.9,267.3 685.2,264.2 685.2,220.2 678.9,223.3" fill="#C4B59E" stroke="#4A3D33" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="678.9,223.3 685.2,220.2 539.6,149.2 533.3,152.3" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.9" stroke-linejoin="round"/>
+    <line x1="732.8" y1="284.8" x2="756.2" y2="273.4" stroke="#8C7E6E" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.75"/>
+    <line x1="687.9" y1="262.9" x2="711.3" y2="251.5" stroke="#8C7E6E" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.75"/>
+    <line x1="614.2" y1="227.0" x2="637.6" y2="215.6" stroke="#8C7E6E" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.75"/>
+    <line x1="542.3" y1="191.9" x2="565.7" y2="180.5" stroke="#8C7E6E" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.75"/>
+    <!-- 6. Storerooms 5 to 1 with Giant Clay Pithoi -->
+    <use href="#f082-pithos" transform="translate(538.2,209.6) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(561.6,221.0) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(585.0,232.4) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(608.3,243.8) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(631.7,255.2) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(510.6,223.1) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(534.0,234.5) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(557.4,245.9) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(580.8,257.3) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(604.1,268.7) scale(0.92)"/>
+    <polygon points="634.0,289.2 626.8,285.7 626.8,245.7 634.0,249.2" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="634.0,289.2 645.6,283.5 645.6,243.5 634.0,249.2" fill="#C2B29B" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="634.0,249.2 645.6,243.5 638.5,240.0 626.8,245.7" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="663.6,274.7 656.4,271.2 656.4,231.2 663.6,234.7" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="663.6,274.7 678.9,267.3 678.9,227.3 663.6,234.7" fill="#C2B29B" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="663.6,234.7 678.9,227.3 671.7,223.8 656.4,231.2" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="645.6,283.5 638.5,280.0 638.5,278.0 645.6,281.5" fill="#C9BBA4" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="645.6,283.5 663.6,274.7 663.6,272.7 645.6,281.5" fill="#B5A58E" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="645.6,281.5 663.6,272.7 656.4,269.2 638.5,278.0" fill="#DED2BE" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="621.4,288.3 483.0,220.8 483.0,183.8 621.4,251.3" fill="#E2D7C4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="621.4,288.3 626.8,285.7 626.8,248.7 621.4,251.3" fill="#C4B59E" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="621.4,251.3 626.8,248.7 488.4,181.2 483.0,183.8" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <line x1="621.4" y1="269.8" x2="483.0" y2="202.3" stroke="#B3A38D" stroke-width="0.55" opacity="0.6"/>
+    <use href="#f082-pithos" transform="translate(493.3,231.6) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(516.7,243.0) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(540.0,254.4) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(563.4,265.7) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(586.8,277.1) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(467.5,244.1) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(490.9,255.5) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(514.2,266.9) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(537.6,278.3) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(561.0,289.7) scale(0.92)"/>
+    <polygon points="590.8,310.2 583.6,306.7 583.6,269.7 590.8,273.2" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="590.8,310.2 602.5,304.5 602.5,267.5 590.8,273.2" fill="#C2B29B" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="590.8,273.2 602.5,267.5 595.3,264.0 583.6,269.7" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="618.7,296.7 611.5,293.1 611.5,256.1 618.7,259.7" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="618.7,296.7 634.0,289.2 634.0,252.2 618.7,259.7" fill="#C2B29B" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="618.7,259.7 634.0,252.2 626.8,248.7 611.5,256.1" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="602.5,304.5 595.3,301.0 595.3,299.0 602.5,302.5" fill="#C9BBA4" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="602.5,304.5 618.7,296.7 618.7,294.7 602.5,302.5" fill="#B5A58E" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="602.5,302.5 618.7,294.7 611.5,291.1 595.3,299.0" fill="#DED2BE" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="578.2,309.4 439.8,241.9 439.8,207.9 578.2,275.4" fill="#E2D7C4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="578.2,309.4 583.6,306.7 583.6,272.7 578.2,275.4" fill="#C4B59E" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="578.2,275.4 583.6,272.7 445.2,205.2 439.8,207.9" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <line x1="578.2" y1="292.4" x2="439.8" y2="224.9" stroke="#B3A38D" stroke-width="0.55" opacity="0.6"/>
+    <use href="#f082-pithos" transform="translate(450.2,252.6) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(473.5,264.0) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(496.9,275.4) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(520.3,286.8) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(543.6,298.2) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(424.4,265.2) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(447.7,276.6) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(471.1,288.0) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(494.5,299.4) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(517.8,310.8) scale(0.92)"/>
+    <polygon points="547.7,331.3 540.5,327.8 540.5,293.8 547.7,297.3" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="547.7,331.3 559.4,325.6 559.4,291.6 547.7,297.3" fill="#C2B29B" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="547.7,297.3 559.4,291.6 552.2,288.1 540.5,293.8" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="575.5,317.7 568.3,314.2 568.3,280.2 575.5,283.7" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="575.5,317.7 590.8,310.2 590.8,276.2 575.5,283.7" fill="#C2B29B" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="575.5,283.7 590.8,276.2 583.6,272.7 568.3,280.2" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="559.4,325.6 552.2,322.1 552.2,320.1 559.4,323.6" fill="#C9BBA4" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="559.4,325.6 575.5,317.7 575.5,315.7 559.4,323.6" fill="#B5A58E" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="559.4,323.6 575.5,315.7 568.3,312.2 552.2,320.1" fill="#DED2BE" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="535.1,330.4 396.7,262.9 396.7,231.9 535.1,299.4" fill="#E2D7C4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="535.1,330.4 540.5,327.8 540.5,296.8 535.1,299.4" fill="#C4B59E" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="535.1,299.4 540.5,296.8 402.1,229.3 396.7,231.9" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <line x1="535.1" y1="314.9" x2="396.7" y2="247.4" stroke="#B3A38D" stroke-width="0.55" opacity="0.6"/>
+    <use href="#f082-pithos" transform="translate(407.0,273.6) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(430.4,285.0) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(453.8,296.4) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(477.1,307.8) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(500.5,319.2) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(381.2,286.2) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(404.6,297.6) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(428.0,309.0) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(451.3,320.4) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(474.7,331.8) scale(0.92)"/>
+    <polygon points="504.5,352.3 497.3,348.8 497.3,317.8 504.5,321.3" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="504.5,352.3 516.2,346.6 516.2,315.6 504.5,321.3" fill="#C2B29B" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="504.5,321.3 516.2,315.6 509.0,312.1 497.3,317.8" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="532.4,338.7 525.2,335.2 525.2,304.2 532.4,307.7" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="532.4,338.7 547.7,331.3 547.7,300.3 532.4,307.7" fill="#C2B29B" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="532.4,307.7 547.7,300.3 540.5,296.8 525.2,304.2" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="516.2,346.6 509.0,343.1 509.0,341.1 516.2,344.6" fill="#C9BBA4" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="516.2,346.6 532.4,338.7 532.4,336.7 516.2,344.6" fill="#B5A58E" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="516.2,344.6 532.4,336.7 525.2,333.2 509.0,341.1" fill="#DED2BE" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="492.0,351.5 353.5,283.9 353.5,255.9 492.0,323.5" fill="#E2D7C4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="492.0,351.5 497.3,348.8 497.3,320.8 492.0,323.5" fill="#C4B59E" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="492.0,323.5 497.3,320.8 358.9,253.3 353.5,255.9" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <line x1="492.0" y1="337.5" x2="353.5" y2="269.9" stroke="#B3A38D" stroke-width="0.55" opacity="0.6"/>
+    <use href="#f082-pithos" transform="translate(363.9,294.7) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(387.2,306.1) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(410.6,317.5) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(434.0,328.9) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(457.3,340.3) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(338.1,307.3) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(361.4,318.7) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(384.8,330.1) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(408.2,341.5) scale(0.92)"/>
+    <use href="#f082-pithos" transform="translate(431.6,352.9) scale(0.92)"/>
+    <polygon points="461.4,373.4 454.2,369.9 454.2,341.9 461.4,345.4" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="461.4,373.4 473.1,367.7 473.1,339.7 461.4,345.4" fill="#C2B29B" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="461.4,345.4 473.1,339.7 465.9,336.2 454.2,341.9" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="489.3,359.8 482.1,356.3 482.1,328.3 489.3,331.8" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="489.3,359.8 504.5,352.3 504.5,324.3 489.3,331.8" fill="#C2B29B" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="489.3,331.8 504.5,324.3 497.3,320.8 482.1,328.3" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="473.1,367.7 465.9,364.2 465.9,362.2 473.1,365.7" fill="#C9BBA4" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="473.1,367.7 489.3,359.8 489.3,357.8 473.1,365.7" fill="#B5A58E" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="473.1,365.7 489.3,357.8 482.1,354.3 465.9,362.2" fill="#DED2BE" stroke="#6E5F50" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="456.0,376.0 310.4,305.0 310.4,293.0 456.0,364.0" fill="#DFD4C0" stroke="#4A3D33" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="456.0,376.0 461.4,373.4 461.4,361.4 456.0,364.0" fill="#C4B59E" stroke="#4A3D33" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="456.0,364.0 461.4,361.4 315.8,290.4 310.4,293.0" fill="#F5EFE4" stroke="#4A3D33" stroke-width="0.9" stroke-linejoin="round"/>
+    <!-- 7. Human Scale Figures in the Hallway -->
+    <g transform="translate(669.9,291.0)">
+  <ellipse cx="0" cy="0.5" rx="5.5" ry="2.2" fill="#5E5248" opacity="0.28"/>
+  <path d="M-2,0 L-1.5,-9 L-3.2,-14 L-1,-18 L2,-18 L3.5,-13 L2,-9 L2.5,0 Z" fill="#2E241D"/>
+  <path d="M-2.2,-10 L2.4,-10 L2.8,-5 L-2.6,-5 Z" fill="#D9A34A"/>
+  <circle cx="0.5" cy="-21" r="2.7" fill="#2E241D"/>
+  <path d="M-2,-15 L-6.5,-13" stroke="#2E241D" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+    <g transform="translate(624.1,315.9)">
+  <ellipse cx="0" cy="0.5" rx="5.8" ry="2.4" fill="#5E5248" opacity="0.30"/>
+  <path d="M-2.2,0 L-1.8,-9.5 L-3.4,-15 L-1.2,-19 L1.8,-19 L3.6,-14 L2.2,-9.5 L2.6,0 Z" fill="#241D18"/>
+  <path d="M-2.4,-10.5 L2.5,-10.5 L3.0,-4.5 L-2.8,-4.5 Z" fill="#2D7DA3"/>
+  <circle cx="0.3" cy="-22" r="2.8" fill="#241D18"/>
+  <path d="M-2,-16 L-6.5,-13.5" stroke="#241D18" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="-9.5" y="-16.5" width="4.5" height="5.5" rx="0.7" fill="#D9A34A" stroke="#4A3D33" stroke-width="0.6" transform="rotate(-12 -7 -14)"/>
+</g>
+    <g transform="translate(584.5,338.7)">
+  <ellipse cx="0" cy="0.5" rx="6.2" ry="2.5" fill="#5E5248" opacity="0.30"/>
+  <path d="M-3.5,0 L-1.2,-9.5 L-3.2,-15.5 L-1,-19.5 L2,-19.5 L3.8,-14.5 L2.0,-9.5 L4.2,0 L1.8,0 L0.2,-7.5 L-1.2,0 Z" fill="#241D18"/>
+  <path d="M-2.2,-10.5 L2.6,-10.5 L3.0,-5.5 L-2.6,-5.5 Z" fill="#B85D3B"/>
+  <circle cx="0.6" cy="-22.5" r="2.9" fill="#241D18"/>
+  <path d="M2,-17 L5.5,-21" stroke="#241D18" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="6.2" cy="-23.5" rx="3.3" ry="4.8" fill="#C96D47" stroke="#5A2A16" stroke-width="0.7" transform="rotate(22 6.2 -23.5)"/>
+</g>
+    <!-- 8. Hallway Open Continuation Dimension Arrow -->
+    <line x1="522.5" y1="394.4" x2="536.0" y2="401.0" stroke="#2D7DA3" stroke-width="1.0" opacity="0.75"/>
+    <line x1="531.5" y1="398.8" x2="740.0" y2="297.1" stroke="#2D7DA3" stroke-width="1.6" marker-start="url(#f082-arrowStart)"/>
+    <line x1="740.0" y1="297.1" x2="781.4" y2="276.9" stroke="#2D7DA3" stroke-width="1.6" stroke-dasharray="5 3.5" marker-end="url(#f082-arrowEnd)"/>
+    <g transform="translate(684.3,336.5) rotate(-26)">
+      <rect x="-132" y="-10" width="264" height="18" rx="4" fill="#FAF6EE" fill-opacity="0.96" stroke="#2D7DA3" stroke-width="0.8"/>
+      <text x="0" y="3" text-anchor="middle" class="dim-label">Hallway extends ~53 m total (~half a soccer field)</text>
+    </g>
+    <text x="704.1" y="228.5" class="cont-label">...to 18 storerooms</text>
+  </g>
+
+  <!-- Callout Leader Lines (Cleanly Routed, Zero Crossings) -->
+  <g id="f082-leaders" fill="none" stroke="#5E5248" stroke-width="1.15">
+    <!-- Leader 1: 18 Storerooms -->
+    <polyline points="274,158 312,158 418.3,269.0"/>
+    <circle cx="418.3" cy="269.0" r="3.3" fill="#B85D3B" stroke="#FFFFFF" stroke-width="1.1"/>
+
+    <!-- Leader 2: Giant Pithoi (directly to unobstructed front-row pithos in Room 1) -->
+    <polyline points="274,308 318,308 361.4,309.7"/>
+    <circle cx="361.4" cy="309.7" r="3.3" fill="#B85D3B" stroke="#FFFFFF" stroke-width="1.1"/>
+
+    <!-- Leader 3: Hallway -->
+    <polyline points="722,138 666,138 655.5,304.0"/>
+    <circle cx="655.5" cy="304.0" r="3.3" fill="#2D7DA3" stroke="#FFFFFF" stroke-width="1.1"/>
+
+    <!-- Leader 4: 93 Under-Floor Stone Boxes (routed cleanly BELOW & LEFT of the blue dimension arrow — zero crossing) -->
+    <polyline points="692,430 504.5,430 504.5,381.6"/>
+    <circle cx="504.5" cy="381.6" r="3.3" fill="#1E6A52" stroke="#FFFFFF" stroke-width="1.1"/>
+  </g>
+
+  <!-- Callout Cards -->
+  <!-- Card 1: Top-Left (18 Storerooms) -->
+  <g filter="url(#f082-cardShadow)">
+    <rect x="36" y="92" width="238" height="82" rx="8" fill="url(#f082-cardGrad)" stroke="#D8CFC2" stroke-width="1"/>
+    <circle cx="53" cy="111" r="9.5" fill="#B85D3B"/>
+    <text x="53" y="115" class="badge-num">1</text>
+    <text x="69" y="115" class="card-title">18 Long, Narrow Storerooms</text>
+    <text x="46" y="134" class="card-body">18 storerooms · ~1,300 sq m total</text>
+    <text x="46" y="149" class="card-body">Built along the west wing of Knossos's</text>
+    <text x="46" y="164" class="card-body">~20,000 sq m multi-story stone palace.</text>
+  </g>
+
+  <!-- Card 2: Bottom-Left (Giant Clay Jars / Pithoi) -->
+  <g filter="url(#f082-cardShadow)">
+    <rect x="36" y="270" width="238" height="82" rx="8" fill="url(#f082-cardGrad)" stroke="#D8CFC2" stroke-width="1"/>
+    <circle cx="53" cy="289" r="9.5" fill="#B85D3B"/>
+    <text x="53" y="293" class="badge-num">2</text>
+    <text x="69" y="293" class="card-title">Giant Clay Jars (<tspan class="card-italic">pithoi</tspan>)</text>
+    <text x="46" y="312" class="card-body">Holding hundreds of liters of olive oil,</text>
+    <text x="46" y="327" class="card-body">wine, or grain—lined in neat rows</text>
+    <text x="46" y="342" class="card-body">along both walls of each storeroom.</text>
+  </g>
+
+  <!-- Card 3: Top-Right (~53 m Stone-Paved Hallway) -->
+  <g filter="url(#f082-cardShadow)">
+    <rect x="722" y="92" width="202" height="82" rx="8" fill="url(#f082-cardGrad)" stroke="#D8CFC2" stroke-width="1"/>
+    <circle cx="739" cy="111" r="9.5" fill="#2D7DA3"/>
+    <text x="739" y="115" class="badge-num">3</text>
+    <text x="755" y="115" class="card-title">~53 m Stone Hallway</text>
+    <text x="732" y="134" class="card-body">About half a soccer field long.</text>
+    <text x="732" y="149" class="card-body">Workers and scribes moved goods</text>
+    <text x="732" y="164" class="card-body">from all 18 rooms down one axis.</text>
+  </g>
+
+  <!-- Card 4: Bottom-Right (93 Under-Floor Stone Boxes) -->
+  <g filter="url(#f082-cardShadow)">
+    <rect x="692" y="366" width="232" height="72" rx="8" fill="url(#f082-cardGrad)" stroke="#D8CFC2" stroke-width="1"/>
+    <circle cx="709" cy="385" r="9.5" fill="#1E6A52"/>
+    <text x="709" y="389" class="badge-num">4</text>
+    <text x="725" y="389" class="card-title">93 Under-Floor Stone Boxes</text>
+    <text x="702" y="408" class="card-body">Rectangular stone boxes beneath</text>
+    <text x="702" y="423" class="card-body">floor slabs guarding extra goods.</text>
+  </g>
+
+  <!-- Scale Note Bottom-Left of Stage -->
+  <rect x="36" y="412" width="322" height="24" rx="5" fill="#FBF8F3" fill-opacity="0.90" stroke="#D8CFC2" stroke-width="0.8"/>
+  <text x="46" y="428" class="scale-note">Cutaway shows 5 of 18 west-wing rooms · Figures shown to scale</text>
+
+  <!-- Bottom 4-Step Palace Economy Flow Ribbon -->
+  <rect x="24" y="458" width="912" height="114" rx="10" fill="url(#f082-ribbonGrad)" stroke="#D8CFC2" stroke-width="1"/>
+  <text x="38" y="477" class="ribbon-kicker">HOW KNOSSOS'S PALACE ECONOMY WORKED</text>
+
+  <!-- Step 1: Cretan Villages -->
+  <g filter="url(#f082-cardShadow)">
+    <rect x="38" y="486" width="202" height="74" rx="8" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1"/>
+    <circle cx="55" cy="505" r="9.0" fill="#1E6A52"/>
+    <text x="55" y="509" class="badge-num">1</text>
+    <g transform="translate(222,506)">
+      <path d="M-7,7 Q0,0 7,-7" fill="none" stroke="#1E6A52" stroke-width="1.5" stroke-linecap="round"/>
+      <ellipse cx="-2" cy="-2" rx="4.0" ry="2.0" fill="#1E6A52" transform="rotate(-35 -2 -2)"/>
+      <ellipse cx="4" cy="2" rx="4.0" ry="2.0" fill="#D9A34A" transform="rotate(-15 4 2)"/>
+      <circle cx="3" cy="-5" r="2.0" fill="#1E6A52"/>
+    </g>
+    <text x="69" y="509" class="step-title">Cretan Villages</text>
+    <text x="48" y="529" class="step-body">Grain, olives, grapes, and wool</text>
+    <text x="48" y="545" class="step-body">gathered as island surplus</text>
+  </g>
+
+  <line x1="242" y1="523" x2="262" y2="523" stroke="#B85D3B" stroke-width="2" marker-end="url(#f082-flowArrow)"/>
+
+  <!-- Step 2: Central Storerooms -->
+  <g filter="url(#f082-cardShadow)">
+    <rect x="266" y="486" width="202" height="74" rx="8" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1"/>
+    <circle cx="283" cy="505" r="9.0" fill="#B85D3B"/>
+    <text x="283" y="509" class="badge-num">2</text>
+    <g transform="translate(451,513) scale(0.70)">
+      <path d="M-4,0 C-7,-4 -7,-11 -5,-16 L-4,-18 L4,-18 L5,-16 C7,-11 7,-4 4,0 Z" fill="#B85D3B" stroke="#5E2916" stroke-width="1"/>
+      <path d="M-6,-7 Q0,-5 6,-7" fill="none" stroke="#FBF3E4" stroke-width="1.2"/>
+      <ellipse cx="0" cy="-18.5" rx="4.6" ry="1.8" fill="#D9A34A" stroke="#5E2916" stroke-width="0.9"/>
+    </g>
+    <text x="297" y="509" class="step-title">Central Storerooms</text>
+    <text x="276" y="529" class="step-body">Knossos West Wing warehouses</text>
+    <text x="276" y="545" class="step-body">store goods in jars &amp; floor boxes</text>
+  </g>
+
+  <line x1="470" y1="523" x2="490" y2="523" stroke="#B85D3B" stroke-width="2" marker-end="url(#f082-flowArrow)"/>
+
+  <!-- Step 3: Full-Time Craftworkers -->
+  <g filter="url(#f082-cardShadow)">
+    <rect x="494" y="486" width="202" height="74" rx="8" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1"/>
+    <circle cx="511" cy="505" r="9.0" fill="#D9A34A"/>
+    <text x="511" y="509" class="badge-num">3</text>
+    <g transform="translate(681,506) scale(0.88)">
+      <path d="M-6,6 C-8,1 -7,-4 -3,-7 L-3,-9 L3,-9 L3,-7 C7,-4 8,1 6,6 Z" fill="#D9A34A" stroke="#7A5618" stroke-width="0.95"/>
+      <path d="M-6,1 Q0,3 6,1" fill="none" stroke="#FFFFFF" stroke-width="1.15"/>
+      <path d="M-5,-5 C-9,-5 -9,-1 -6,0" fill="none" stroke="#7A5618" stroke-width="1.0"/>
+      <path d="M5,-5 C9,-5 9,-1 6,0" fill="none" stroke="#7A5618" stroke-width="1.0"/>
+    </g>
+    <text x="525" y="509" class="step-title">Full-Time Craftworkers</text>
+    <text x="504" y="529" class="step-body">Fed by palace stores to make</text>
+    <text x="504" y="545" class="step-body">pottery, cloth, and scented oil</text>
+  </g>
+
+  <line x1="698" y1="523" x2="718" y2="523" stroke="#B85D3B" stroke-width="2" marker-end="url(#f082-flowArrow)"/>
+
+  <!-- Step 4: Wooden Ships Overseas -->
+  <g filter="url(#f082-cardShadow)">
+    <rect x="722" y="486" width="202" height="74" rx="8" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1"/>
+    <circle cx="739" cy="505" r="9.0" fill="#2D7DA3"/>
+    <text x="739" y="509" class="badge-num">4</text>
+    <g transform="translate(907,507) scale(0.85)">
+      <path d="M-11,2 Q0,8 11,1 L8,6 Q0,9 -8,6 Z" fill="#8A5E3E" stroke="#4A301D" stroke-width="0.85"/>
+      <line x1="0" y1="3" x2="0" y2="-10" stroke="#4A301D" stroke-width="1.25"/>
+      <path d="M-7,-8 Q0,-10 7,-8 Q5,-2 7,0 Q0,-2 -7,0 Q-5,-2 -7,-8 Z" fill="#FBF3E4" stroke="#2D7DA3" stroke-width="0.95"/>
+      <path d="M-11,8 Q-5,6 0,8 Q5,10 11,8" fill="none" stroke="#2D7DA3" stroke-width="1.15"/>
+    </g>
+    <text x="753" y="509" class="step-title">Wooden Ships Overseas</text>
+    <text x="732" y="529" class="step-body">Extra goods traded across sea to</text>
+    <text x="732" y="545" class="step-body">Egypt &amp; Eastern Mediterranean</text>
+  </g>
+</svg>
