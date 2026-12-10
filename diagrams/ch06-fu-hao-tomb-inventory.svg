@@ -1,0 +1,522 @@
+<svg id="fig06-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-label="Figure 6.4: Inside Lady Fu Hao's Unlooted Tomb — Data chart of 1,928 cataloged burial objects, ~6,900 cowrie shells, bronze owl wine vessel, and heavy bronze battle-axe">
+  <defs>
+    <!-- Parchment & card subtle gradients -->
+    <linearGradient id="f064-parchment" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F5EFE4"/>
+    </linearGradient>
+    <linearGradient id="f064-callout-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF6E8"/>
+      <stop offset="100%" stop-color="#F6E8CE"/>
+    </linearGradient>
+
+    <!-- Bar subtle sheen gradients -->
+    <linearGradient id="f064-bar-jade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#195945"/>
+      <stop offset="100%" stop-color="#247B5F"/>
+    </linearGradient>
+    <linearGradient id="f064-bar-bone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#CC9338"/>
+      <stop offset="100%" stop-color="#E2AE55"/>
+    </linearGradient>
+    <linearGradient id="f064-bar-bronze" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A44F30"/>
+      <stop offset="100%" stop-color="#C86A47"/>
+    </linearGradient>
+    <linearGradient id="f064-bar-stone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#52473E"/>
+      <stop offset="100%" stop-color="#6D5F54"/>
+    </linearGradient>
+    <linearGradient id="f064-bar-other" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7D705E"/>
+      <stop offset="100%" stop-color="#9A8C79"/>
+    </linearGradient>
+    <linearGradient id="f064-bar-pottery" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8A5E41"/>
+      <stop offset="100%" stop-color="#A97857"/>
+    </linearGradient>
+    <linearGradient id="f064-bar-ivory" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B8996C"/>
+      <stop offset="100%" stop-color="#D1B58B"/>
+    </linearGradient>
+
+    <!-- Cowrie shell glossy porcelain gradient -->
+    <radialGradient id="f064-cowrie-shell" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="38%" stop-color="#FAF2E1"/>
+      <stop offset="76%" stop-color="#DFC9A3"/>
+      <stop offset="100%" stop-color="#B4986E"/>
+    </radialGradient>
+
+    <!-- Bronze Owl Vessel 3D Patina Gradients -->
+    <radialGradient id="f064-owl-body" cx="34%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#A5936F"/>
+      <stop offset="22%" stop-color="#75846D"/>
+      <stop offset="56%" stop-color="#4A6355"/>
+      <stop offset="86%" stop-color="#2E3D34"/>
+      <stop offset="100%" stop-color="#1E2722"/>
+    </radialGradient>
+    <linearGradient id="f064-owl-wing" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#938664"/>
+      <stop offset="38%" stop-color="#58715F"/>
+      <stop offset="78%" stop-color="#394C41"/>
+      <stop offset="100%" stop-color="#25312A"/>
+    </linearGradient>
+    <linearGradient id="f064-owl-head" x1="0.18" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#A9946E"/>
+      <stop offset="35%" stop-color="#6A7F6B"/>
+      <stop offset="78%" stop-color="#3E5146"/>
+      <stop offset="100%" stop-color="#29352E"/>
+    </linearGradient>
+    <linearGradient id="f064-owl-beak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C9AB78"/>
+      <stop offset="48%" stop-color="#8A714D"/>
+      <stop offset="100%" stop-color="#463725"/>
+    </linearGradient>
+    <linearGradient id="f064-owl-leg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#313E36"/>
+      <stop offset="38%" stop-color="#7D8A72"/>
+      <stop offset="72%" stop-color="#4D5F53"/>
+      <stop offset="100%" stop-color="#242E28"/>
+    </linearGradient>
+    <radialGradient id="f064-verdigris" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5F9A82" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#5F9A82" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Heavy Bronze Battle-Axe 3D Gradients -->
+    <linearGradient id="f064-axe-blade" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#988464"/>
+      <stop offset="28%" stop-color="#637764"/>
+      <stop offset="65%" stop-color="#43574A"/>
+      <stop offset="100%" stop-color="#28342C"/>
+    </linearGradient>
+    <linearGradient id="f064-axe-relief" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#313F36"/>
+      <stop offset="50%" stop-color="#3D4F44"/>
+      <stop offset="100%" stop-color="#28342C"/>
+    </linearGradient>
+    <linearGradient id="f064-axe-edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6B5940"/>
+      <stop offset="26%" stop-color="#C7A97A"/>
+      <stop offset="50%" stop-color="#E7D1A7"/>
+      <stop offset="76%" stop-color="#A6895F"/>
+      <stop offset="100%" stop-color="#564531"/>
+    </linearGradient>
+    <linearGradient id="f064-axe-tang" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#564734"/>
+      <stop offset="42%" stop-color="#927E60"/>
+      <stop offset="100%" stop-color="#413527"/>
+    </linearGradient>
+    <linearGradient id="f064-wood-ghost" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C7B69D" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#C7B69D" stop-opacity="0.34"/>
+      <stop offset="78%" stop-color="#C7B69D" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#C7B69D" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft drop shadow for artifacts -->
+    <filter id="f064-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="1.5" dy="3" stdDeviation="2.4" flood-color="#241D18" flood-opacity="0.18"/>
+    </filter>
+    <radialGradient id="f064-ground-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#241D18" stop-opacity="0.25"/>
+      <stop offset="70%" stop-color="#241D18" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#241D18" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    #fig06-4 .title { font-family: Georgia, "Times New Roman", serif; font-size: 17px; font-weight: 700; fill: #241D18; }
+    #fig06-4 .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #5E5248; }
+    #fig06-4 .panel-head { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.7px; fill: #5E5248; }
+    #fig06-4 .tag-jade { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.7px; fill: #1E6A52; }
+    #fig06-4 .tag-bronze { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.7px; fill: #B85D3B; }
+    #fig06-4 .bar-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #241D18; }
+    #fig06-4 .bar-sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; fill: #5E5248; }
+    #fig06-4 .bar-val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #241D18; }
+    #fig06-4 .axis-tick { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; fill: #6B5E53; }
+    #fig06-4 .total-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #241D18; }
+    #fig06-4 .total-val { font-family: Georgia, "Times New Roman", serif; font-size: 15px; font-weight: 700; fill: #241D18; }
+    #fig06-4 .callout-title { font-family: Georgia, "Times New Roman", serif; font-size: 14px; font-weight: 700; fill: #241D18; }
+    #fig06-4 .callout-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #463C34; }
+    #fig06-4 .callout-note { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; font-style: italic; fill: #6B5E53; }
+    #fig06-4 .art-title { font-family: Georgia, "Times New Roman", serif; font-size: 14px; font-weight: 700; fill: #241D18; }
+    #fig06-4 .art-spec { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #241D18; }
+    #fig06-4 .art-desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; fill: #5E5248; }
+    #fig06-4 .scale-lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; fill: #6B5E53; }
+  </style>
+
+  <!-- Outer Parchment Canvas -->
+  <rect x="0" y="0" width="960" height="520" fill="url(#f064-parchment)"/>
+  <rect x="8" y="8" width="944" height="504" rx="8" fill="none" stroke="#D8CFC2" stroke-width="1.2"/>
+
+  <!-- Header Band -->
+  <rect x="24" y="20" width="4" height="36" rx="2" fill="#B85D3B"/>
+  <text x="36" y="36" class="title">Figure 6.4 · Inside Lady Fu Hao's Unlooted Tomb (Excavated 1976 at Anyang)</text>
+  <text x="36" y="54" class="subtitle">1,928 cataloged burial objects + ~6,900 cowrie shells · Only untouched Shang royal grave ever found</text>
+  <line x1="24" y1="66" x2="936" y2="66" stroke="#D8CFC2" stroke-width="1"/>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT PANEL: RECONCILED HORIZONTAL BAR CHART (540px wide)              -->
+  <!-- ===================================================================== -->
+  <g id="f064-left-chart">
+    <rect x="24" y="76" width="540" height="332" rx="6" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1.1"/>
+
+    <!-- Card Header -->
+    <text x="38" y="96" class="panel-head">CATALOGED BURIAL OBJECTS BY MATERIAL</text>
+    <text x="550" y="96" text-anchor="end" class="axis-tick">Number of items</text>
+    <line x1="38" y1="104" x2="550" y2="104" stroke="#EBE4D9" stroke-width="1"/>
+
+    <!-- Vertical Gridlines (0 to 800 at x=226..506, scale = 0.35 px/item) -->
+    <g stroke="#EFEAE1" stroke-width="1">
+      <line x1="226" y1="112" x2="226" y2="345" stroke="#D8CFC2" stroke-width="1.2"/>
+      <line x1="296" y1="112" x2="296" y2="345" stroke-dasharray="3,3"/>
+      <line x1="366" y1="112" x2="366" y2="345" stroke-dasharray="3,3"/>
+      <line x1="436" y1="112" x2="436" y2="345" stroke-dasharray="3,3"/>
+      <line x1="506" y1="112" x2="506" y2="345" stroke-dasharray="3,3"/>
+    </g>
+
+    <!-- Row 1: Carved Jades — 755 (w = 755 * 0.35 = 264.25) -->
+    <text x="38" y="131" class="bar-label">Carved Jades</text>
+    <rect x="226" y="117" width="264.3" height="20" rx="2.5" fill="url(#f064-bar-jade)"/>
+    <text x="498" y="131" class="bar-val">755</text>
+
+    <!-- Row 2: Bone Objects (mostly hairpins) — 564 (w = 564 * 0.35 = 197.4) -->
+    <text x="38" y="157" class="bar-label">Bone Objects</text>
+    <text x="38" y="170" class="bar-sub">(mostly hairpins)</text>
+    <rect x="226" y="150" width="197.4" height="20" rx="2.5" fill="url(#f064-bar-bone)"/>
+    <text x="431" y="164" class="bar-val">564</text>
+
+    <!-- Row 3: Bronze Objects (~1.6 metric tons) — 468 (w = 468 * 0.35 = 163.8) -->
+    <text x="38" y="195" class="bar-label">Bronze Objects</text>
+    <text x="38" y="208" class="bar-sub">(~1.6 metric tons)</text>
+    <rect x="226" y="187" width="163.8" height="20" rx="2.5" fill="url(#f064-bar-bronze)"/>
+    <text x="398" y="201" class="bar-val">468</text>
+    <!-- Inline breakdown note for Bronze Objects -->
+    <circle cx="231" cy="218" r="2.5" fill="#B85D3B"/>
+    <text x="238" y="222" class="bar-sub">~200 ritual vessels · 130 weapons</text>
+
+    <!-- Row 4: Stone Objects — 63 (w = 63 * 0.35 = 22.05) -->
+    <text x="38" y="247" class="bar-label">Stone Objects</text>
+    <rect x="226" y="234" width="22.1" height="18" rx="2" fill="url(#f064-bar-stone)"/>
+    <text x="255" y="247" class="bar-val">63</text>
+
+    <!-- Row 5: Other Cataloged Items — 62 (w = 62 * 0.35 = 21.7) -->
+    <text x="38" y="274" class="bar-label">Other Cataloged Items</text>
+    <rect x="226" y="261" width="21.7" height="18" rx="2" fill="url(#f064-bar-other)"/>
+    <text x="255" y="274" class="bar-val">62</text>
+
+    <!-- Row 6: Pottery Vessels — 11 (w = 11 * 0.35 = 3.85 -> 4.5 min visible) -->
+    <text x="38" y="301" class="bar-label">Pottery Vessels</text>
+    <rect x="226" y="288" width="4.5" height="18" rx="1.5" fill="url(#f064-bar-pottery)"/>
+    <text x="238" y="301" class="bar-val">11</text>
+
+    <!-- Row 7: Carved Ivory — 5 (w = 5 * 0.35 = 1.75 -> 2.8 min visible) -->
+    <text x="38" y="328" class="bar-label">Carved Ivory</text>
+    <rect x="226" y="315" width="2.8" height="18" rx="1" fill="url(#f064-bar-ivory)"/>
+    <text x="236" y="328" class="bar-val">5</text>
+
+    <!-- X-Axis Ticks -->
+    <text x="226" y="359" text-anchor="middle" class="axis-tick">0</text>
+    <text x="296" y="359" text-anchor="middle" class="axis-tick">200</text>
+    <text x="366" y="359" text-anchor="middle" class="axis-tick">400</text>
+    <text x="436" y="359" text-anchor="middle" class="axis-tick">600</text>
+    <text x="506" y="359" text-anchor="middle" class="axis-tick">800</text>
+
+    <!-- Reconciled Total Footer Band (Economist-style double rule accent) -->
+    <path d="M 25 371 L 563 371 L 563 402 Q 563 407 558 407 L 30 407 Q 25 407 25 402 Z" fill="#F7F2EA"/>
+    <line x1="25" y1="371" x2="563" y2="371" stroke="#241D18" stroke-width="1.3" opacity="0.65"/>
+    <text x="38" y="394" class="total-label">Total Cataloged Objects</text>
+    <text x="550" y="394" text-anchor="end" class="total-val">1,928</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT BOTTOM: SEPARATED COWRIE SHELL WEALTH CALLOUT BOX                -->
+  <!-- ===================================================================== -->
+  <g id="f064-cowrie-callout">
+    <rect x="24" y="418" width="540" height="86" rx="6" fill="url(#f064-callout-bg)" stroke="#D9A34A" stroke-width="1.3"/>
+
+    <!-- Illustrated String of Glossy Cowrie Shells (left side x=34..206) -->
+    <g id="f064-cowrie-art" transform="translate(36, 424)">
+      <!-- Subtle oval base shadow -->
+      <ellipse cx="85" cy="54" rx="78" ry="12" fill="url(#f064-ground-shadow)"/>
+      <!-- Twisted hemp cord -->
+      <path d="M 4 36 C 34 22, 66 44, 98 38 C 126 32, 146 24, 168 34" fill="none" stroke="#85653F" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M 4 36 C 34 22, 66 44, 98 38 C 126 32, 146 24, 168 34" fill="none" stroke="#BFA072" stroke-width="1.1" stroke-dasharray="3.5,2.5" stroke-linecap="round"/>
+
+      <!-- Cowrie 1 -->
+      <g transform="translate(26, 30) rotate(-14)" filter="url(#f064-shadow)">
+        <ellipse cx="0" cy="0" rx="12" ry="16" fill="url(#f064-cowrie-shell)" stroke="#9D835C" stroke-width="0.9"/>
+        <path d="M 0 -12 C -2 -4, -2 4, 0 12 C 2 4, 2 -4, 0 -12 Z" fill="#523E2B"/>
+        <g stroke="#8F7552" stroke-width="0.75">
+          <line x1="-5" y1="-7" x2="-1.5" y2="-7"/><line x1="1.5" y1="-7" x2="5" y2="-7"/>
+          <line x1="-5.5" y1="-3.5" x2="-1.5" y2="-3.5"/><line x1="1.5" y1="-3.5" x2="5.5" y2="-3.5"/>
+          <line x1="-5.5" y1="0" x2="-1.5" y2="0"/><line x1="1.5" y1="0" x2="5.5" y2="0"/>
+          <line x1="-5.5" y1="3.5" x2="-1.5" y2="3.5"/><line x1="1.5" y1="3.5" x2="5.5" y2="3.5"/>
+          <line x1="-5" y1="7" x2="-1.5" y2="7"/><line x1="1.5" y1="7" x2="5" y2="7"/>
+        </g>
+        <ellipse cx="-4.8" cy="-5" rx="2.6" ry="5.5" fill="#FFFFFF" opacity="0.65"/>
+      </g>
+
+      <!-- Cowrie 2 -->
+      <g transform="translate(56, 35) rotate(8)" filter="url(#f064-shadow)">
+        <ellipse cx="0" cy="0" rx="12.5" ry="16.5" fill="url(#f064-cowrie-shell)" stroke="#9D835C" stroke-width="0.9"/>
+        <path d="M 0 -12.5 C -2.2 -4, -2.2 4, 0 12.5 C 2.2 4, 2.2 -4, 0 -12.5 Z" fill="#523E2B"/>
+        <g stroke="#8F7552" stroke-width="0.75">
+          <line x1="-5" y1="-7.5" x2="-1.5" y2="-7.5"/><line x1="1.5" y1="-7.5" x2="5" y2="-7.5"/>
+          <line x1="-5.8" y1="-3.8" x2="-1.5" y2="-3.8"/><line x1="1.5" y1="-3.8" x2="5.8" y2="-3.8"/>
+          <line x1="-5.8" y1="0" x2="-1.5" y2="0"/><line x1="1.5" y1="0" x2="5.8" y2="0"/>
+          <line x1="-5.8" y1="3.8" x2="-1.5" y2="3.8"/><line x1="1.5" y1="3.8" x2="5.8" y2="3.8"/>
+          <line x1="-5" y1="7.5" x2="-1.5" y2="7.5"/><line x1="1.5" y1="7.5" x2="5" y2="7.5"/>
+        </g>
+        <ellipse cx="-4.8" cy="-5.5" rx="2.6" ry="5.5" fill="#FFFFFF" opacity="0.68"/>
+      </g>
+
+      <!-- Cowrie 3 (back/dome view with ground perforation & cord knot) -->
+      <g transform="translate(87, 38) rotate(-6)" filter="url(#f064-shadow)">
+        <ellipse cx="0" cy="0" rx="12.2" ry="16.2" fill="url(#f064-cowrie-shell)" stroke="#9D835C" stroke-width="0.9"/>
+        <!-- Subtle glossy dorsal dome ridge & amber rim tint -->
+        <ellipse cx="0" cy="0" rx="8.5" ry="12.5" fill="none" stroke="#D8BE94" stroke-width="1" opacity="0.65"/>
+        <ellipse cx="-3.5" cy="-5" rx="3.8" ry="6.2" fill="#FFFFFF" opacity="0.78"/>
+        <!-- Ground perforation hole with cord passing through -->
+        <circle cx="0" cy="1" r="2.2" fill="#5A4531"/>
+        <path d="M -11 0 Q -4 2.5 0 1 Q 4 2.5 11 0" fill="none" stroke="#85653F" stroke-width="1.9" stroke-linecap="round"/>
+      </g>
+
+      <!-- Cowrie 4 -->
+      <g transform="translate(118, 33) rotate(12)" filter="url(#f064-shadow)">
+        <ellipse cx="0" cy="0" rx="12.5" ry="16.5" fill="url(#f064-cowrie-shell)" stroke="#9D835C" stroke-width="0.9"/>
+        <path d="M 0 -12.5 C -2.2 -4, -2.2 4, 0 12.5 C 2.2 4, 2.2 -4, 0 -12.5 Z" fill="#523E2B"/>
+        <g stroke="#8F7552" stroke-width="0.75">
+          <line x1="-5" y1="-7.5" x2="-1.5" y2="-7.5"/><line x1="1.5" y1="-7.5" x2="5" y2="-7.5"/>
+          <line x1="-5.8" y1="-3.8" x2="-1.5" y2="-3.8"/><line x1="1.5" y1="-3.8" x2="5.8" y2="-3.8"/>
+          <line x1="-5.8" y1="0" x2="-1.5" y2="0"/><line x1="1.5" y1="0" x2="5.8" y2="0"/>
+          <line x1="-5.8" y1="3.8" x2="-1.5" y2="3.8"/><line x1="1.5" y1="3.8" x2="5.8" y2="3.8"/>
+          <line x1="-5" y1="7.5" x2="-1.5" y2="7.5"/><line x1="1.5" y1="7.5" x2="5" y2="7.5"/>
+        </g>
+        <ellipse cx="-4.8" cy="-5.5" rx="2.6" ry="5.5" fill="#FFFFFF" opacity="0.65"/>
+      </g>
+
+      <!-- Cowrie 5 -->
+      <g transform="translate(148, 31) rotate(-10)" filter="url(#f064-shadow)">
+        <ellipse cx="0" cy="0" rx="11.5" ry="15.5" fill="url(#f064-cowrie-shell)" stroke="#9D835C" stroke-width="0.9"/>
+        <path d="M 0 -11.5 C -2 -4, -2 4, 0 11.5 C 2 4, 2 -4, 0 -11.5 Z" fill="#523E2B"/>
+        <g stroke="#8F7552" stroke-width="0.75">
+          <line x1="-4.8" y1="-6.8" x2="-1.5" y2="-6.8"/><line x1="1.5" y1="-6.8" x2="4.8" y2="-6.8"/>
+          <line x1="-5.2" y1="-3.4" x2="-1.5" y2="-3.4"/><line x1="1.5" y1="-3.4" x2="5.2" y2="-3.4"/>
+          <line x1="-5.2" y1="0" x2="-1.5" y2="0"/><line x1="1.5" y1="0" x2="5.2" y2="0"/>
+          <line x1="-5.2" y1="3.4" x2="-1.5" y2="3.4"/><line x1="1.5" y1="3.4" x2="5.2" y2="3.4"/>
+          <line x1="-4.8" y1="6.8" x2="-1.5" y2="6.8"/><line x1="1.5" y1="6.8" x2="4.8" y2="6.8"/>
+        </g>
+        <ellipse cx="-4.2" cy="-5" rx="2.3" ry="4.8" fill="#FFFFFF" opacity="0.62"/>
+      </g>
+    </g>
+
+    <!-- Callout Text (right side x=218..552) -->
+    <text x="218" y="444" class="callout-title">Plus ~6,900 Cowrie Shells</text>
+    <text x="218" y="464" class="callout-body">Imported southern sea shells awarded as badges of royal favor</text>
+    <text x="218" y="483" class="callout-note">Counted separately from the 1,928 cataloged objects above</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT PANEL TOP CARD: BRONZE OWL WINE VESSEL                          -->
+  <!-- ===================================================================== -->
+  <g id="f064-owl-card">
+    <rect x="580" y="76" width="356" height="208" rx="6" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1.1"/>
+    <text x="594" y="96" class="tag-jade">RITUAL FEASTING</text>
+    <line x1="594" y1="104" x2="922" y2="104" stroke="#EBE4D9" stroke-width="1"/>
+
+    <!-- 3D Bronze Owl Wine Vessel (Fu Hao Owl Zun) -->
+    <g id="f064-owl-art" transform="translate(612, 108)">
+      <!-- Ground Shadow -->
+      <ellipse cx="60" cy="156" rx="46" ry="9" fill="url(#f064-ground-shadow)"/>
+
+      <!-- Back Tail Support (tripod 3rd leg with ribbed feathers) -->
+      <path d="M 84 112 L 106 149 L 87 154 L 70 124 Z" fill="#2D3A32" stroke="#1E2621" stroke-width="1"/>
+      <path d="M 85 117 L 99 148 M 80 121 L 93 151 M 75 124 L 88 152" stroke="#6E8271" stroke-width="0.9" opacity="0.75"/>
+      <path d="M 84 146 L 101 142" stroke="#9B8A69" stroke-width="0.8" opacity="0.6"/>
+
+      <!-- Left & Right Stout Pillar Legs with Subtle Toe Divisions & Ankle Bands -->
+      <path d="M 38 118 L 35 150 Q 43 156 52 151 L 53 121 Z" fill="url(#f064-owl-leg)" stroke="#212A24" stroke-width="1"/>
+      <path d="M 62 121 L 63 152 Q 71 157 80 152 L 77 119 Z" fill="url(#f064-owl-leg)" stroke="#212A24" stroke-width="1"/>
+      <!-- Sculpted bronze band & claw lines on feet -->
+      <path d="M 37 132 Q 44 135 52 132 M 36 145 Q 44 148 52 145" fill="none" stroke="#B6A178" stroke-width="0.95" opacity="0.7"/>
+      <path d="M 63 133 Q 71 136 78 133 M 63 146 Q 71 149 79 146" fill="none" stroke="#B6A178" stroke-width="0.95" opacity="0.7"/>
+      <line x1="41" y1="148" x2="41" y2="153" stroke="#1E2621" stroke-width="0.9"/>
+      <line x1="46" y1="149" x2="46" y2="153" stroke="#1E2621" stroke-width="0.9"/>
+      <line x1="69" y1="149" x2="69" y2="154" stroke="#1E2621" stroke-width="0.9"/>
+      <line x1="74" y1="149" x2="74" y2="154" stroke="#1E2621" stroke-width="0.9"/>
+
+      <!-- Cast Bronze Handle Behind Neck/Back with Animal-Head Top Finial -->
+      <path d="M 84 58 C 107 55, 113 82, 96 105" fill="none" stroke="#415247" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M 84 58 C 105 56, 111 81, 95 104" fill="none" stroke="#9C8F70" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+      <circle cx="94" cy="60" r="3" fill="#7D866C" stroke="#253029" stroke-width="0.8"/>
+
+      <!-- Plump Sculpted Owl Body -->
+      <path d="M 30 58 C 18 80, 20 114, 38 128 C 54 139, 80 137, 92 119 C 102 101, 98 74, 84 56 Z" fill="url(#f064-owl-body)" stroke="#212A24" stroke-width="1.15" filter="url(#f064-shadow)"/>
+      <!-- Subtle verdigris patina glow on chest & lower belly -->
+      <ellipse cx="46" cy="96" rx="22" ry="26" fill="url(#f064-verdigris)"/>
+
+      <!-- Collar Flange / Neck Seam Separating Head & Body -->
+      <path d="M 30 60 Q 56 71 84 58" fill="none" stroke="#212A24" stroke-width="1.6"/>
+      <path d="M 31 62 Q 56 73 83 60" fill="none" stroke="#BDA67C" stroke-width="1.1" opacity="0.8"/>
+      <!-- Incised leiwen fretwork ticks along collar -->
+      <path d="M 38 66 L 38 70 M 46 68 L 46 72 M 54 69 L 54 73 M 62 69 L 62 73 M 70 67 L 70 71 M 77 64 L 77 68" stroke="#9E8C6B" stroke-width="0.8" opacity="0.7"/>
+
+      <!-- Raised Folded Wing with Coiled Serpent / Cloud-Scroll Motif -->
+      <path d="M 51 73 C 74 69, 93 83, 91 105 C 89 121, 71 127, 55 119 C 43 111, 43 85, 51 73 Z" fill="url(#f064-owl-wing)" stroke="#232D27" stroke-width="1.1"/>
+      <!-- Inner double-ridge coiled cloud scroll -->
+      <path d="M 65 86 C 78 83, 85 94, 78 105 C 72 113, 59 111, 56 102 C 54 95, 61 89, 68 92 C 74 94, 73 102, 67 103 C 63 103, 61 99, 64 96" fill="none" stroke="#C5AE82" stroke-width="1.45" stroke-linecap="round" opacity="0.88"/>
+      <path d="M 65 86 C 78 83, 85 94, 78 105" fill="none" stroke="#26312A" stroke-width="0.6" transform="translate(0,1.6)"/>
+      <!-- Wing feather scale arcs along bottom rim -->
+      <path d="M 52 111 Q 59 117 66 114 Q 73 119 80 115 Q 86 115 88 109" fill="none" stroke="#AD9973" stroke-width="1.1" opacity="0.82"/>
+      <path d="M 56 117 Q 64 122 72 119 Q 80 122 86 115" fill="none" stroke="#8C7E60" stroke-width="0.9" opacity="0.7"/>
+
+      <!-- Stylized Cicada Motif on Chest -->
+      <g transform="translate(34, 90)" opacity="0.9">
+        <path d="M 0 -11 C 6.5 -9, 8.5 3, 0 18 C -8.5 3, -6.5 -9, 0 -11 Z" fill="#3B4F43" stroke="#C2AB80" stroke-width="1.15"/>
+        <line x1="0" y1="-9" x2="0" y2="15" stroke="#C2AB80" stroke-width="0.9"/>
+        <path d="M -4.5 -2 L 4.5 -2 M -4 3 L 4 3 M -3 8 L 3 8 M -2 12 L 2 12" stroke="#C2AB80" stroke-width="0.85"/>
+        <!-- Cicada eyes -->
+        <circle cx="-3" cy="-7" r="1" fill="#D5BE93"/>
+        <circle cx="3" cy="-7" r="1" fill="#D5BE93"/>
+      </g>
+
+      <!-- Upright Owl Head & Hinged Crown Lid -->
+      <path d="M 27 32 C 27 18, 43 14, 61 16 C 77 18, 86 30, 84 52 C 82 62, 64 68, 46 66 C 31 64, 25 50, 27 32 Z" fill="url(#f064-owl-head)" stroke="#212A24" stroke-width="1.15"/>
+
+      <!-- Pointed Ear Tufts / Horns with Inner Ridge -->
+      <path d="M 31 24 L 20 5 L 43 17 Z" fill="url(#f064-owl-head)" stroke="#212A24" stroke-width="1"/>
+      <path d="M 25 11 L 34 21" stroke="#BDA67C" stroke-width="0.9" opacity="0.75"/>
+      <path d="M 67 18 L 80 3 L 81 26 Z" fill="url(#f064-owl-head)" stroke="#212A24" stroke-width="1"/>
+      <path d="M 77 9 L 73 21" stroke="#BDA67C" stroke-width="0.9" opacity="0.75"/>
+
+      <!-- Tiny Standing Bird Finial on Lid -->
+      <path d="M 52 15 C 52 8, 58 5, 64 8 L 62 15 Z" fill="#9A8865" stroke="#263029" stroke-width="0.9"/>
+      <circle cx="60" cy="8.5" r="0.9" fill="#232B26"/>
+
+      <!-- Sculpted Shang Brow Ridges Sweeping from Beak to Ear Horns -->
+      <path d="M 46 42 C 42 30, 34 26, 26 24" fill="none" stroke="#C8B287" stroke-width="1.6" stroke-linecap="round" opacity="0.88"/>
+      <path d="M 51 42 C 56 30, 66 26, 77 24" fill="none" stroke="#C8B287" stroke-width="1.6" stroke-linecap="round" opacity="0.88"/>
+
+      <!-- Large Sculpted Owl Eyes (concentric raised bronze rings) -->
+      <circle cx="37" cy="40" r="8.2" fill="#3D4F44" stroke="#C4AE84" stroke-width="1.5"/>
+      <circle cx="37" cy="40" r="5.5" fill="none" stroke="#8C9980" stroke-width="0.8"/>
+      <circle cx="37" cy="40" r="3.2" fill="#1F2722" stroke="#D1BA8E" stroke-width="0.9"/>
+      <circle cx="35.6" cy="38.6" r="1.1" fill="#F6ECD6"/>
+
+      <circle cx="61" cy="41" r="8.6" fill="#3D4F44" stroke="#C4AE84" stroke-width="1.5"/>
+      <circle cx="61" cy="41" r="5.8" fill="none" stroke="#8C9980" stroke-width="0.8"/>
+      <circle cx="61" cy="41" r="3.4" fill="#1F2722" stroke="#D1BA8E" stroke-width="0.9"/>
+      <circle cx="59.5" cy="39.5" r="1.2" fill="#F6ECD6"/>
+
+      <!-- Strong Curved Bronze Beak -->
+      <path d="M 45 43 L 52 43 L 49 60 L 43 55 Z" fill="url(#f064-owl-beak)" stroke="#212A24" stroke-width="0.95"/>
+      <path d="M 47.5 44 L 47.5 57" stroke="#EBDCBB" stroke-width="0.95" opacity="0.75"/>
+
+      <!-- Labeled Vertical Height Scale Bar (left of owl) -->
+      <g transform="translate(-14, 5)">
+        <line x1="8" y1="0" x2="8" y2="149" stroke="#8C7E6B" stroke-width="1"/>
+        <line x1="4" y1="0" x2="12" y2="0" stroke="#8C7E6B" stroke-width="1"/>
+        <line x1="4" y1="149" x2="12" y2="149" stroke="#8C7E6B" stroke-width="1"/>
+        <rect x="-4" y="54" width="24" height="40" fill="#FFFFFF"/>
+        <text x="8" y="75" text-anchor="middle" class="scale-lbl" transform="rotate(-90, 8, 75)">46.3 cm</text>
+      </g>
+    </g>
+
+    <!-- Owl Vessel Text Specs (right column x=742..924) -->
+    <text x="742" y="128" class="art-title">Bronze Owl</text>
+    <text x="742" y="146" class="art-title">Wine Vessel</text>
+
+    <text x="742" y="170" class="art-spec">46.3 cm (~18 in) tall</text>
+    <text x="742" y="187" class="art-spec">~16 kg (~35 lbs)</text>
+
+    <line x1="742" y1="199" x2="918" y2="199" stroke="#EBE4D9" stroke-width="1"/>
+
+    <text x="742" y="217" class="art-desc">Inscribed "Fu Hao" inside</text>
+    <text x="742" y="233" class="art-desc">the cast bronze vessel</text>
+    <text x="742" y="253" class="art-desc">Piece-mold bronze with</text>
+    <text x="742" y="269" class="art-desc">cicada &amp; cloud ornament</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT PANEL BOTTOM CARD: HEAVY BRONZE BATTLE-AXE                      -->
+  <!-- ===================================================================== -->
+  <g id="f064-axe-card">
+    <rect x="580" y="296" width="356" height="208" rx="6" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1.1"/>
+    <text x="594" y="316" class="tag-bronze">MILITARY COMMAND</text>
+    <line x1="594" y1="324" x2="922" y2="324" stroke="#EBE4D9" stroke-width="1"/>
+
+    <!-- 3D Heavy Bronze Battle-Axe (Yue) -->
+    <g id="f064-axe-art" transform="translate(598, 330)">
+      <!-- Ground shadow -->
+      <ellipse cx="66" cy="158" rx="52" ry="8" fill="url(#f064-ground-shadow)"/>
+
+      <!-- Subtle faded ghost of wooden shaft behind the tang -->
+      <rect x="6" y="21" width="120" height="12" rx="5" fill="url(#f064-wood-ghost)"/>
+
+      <!-- Upper Hafting Tang (Nei) -->
+      <rect x="50" y="6" width="32" height="32" rx="2" fill="url(#f064-axe-tang)" stroke="#212A24" stroke-width="1.15"/>
+      <!-- Recessed inner border on tang -->
+      <rect x="53" y="9" width="26" height="26" rx="1" fill="none" stroke="#B69F78" stroke-width="0.7" opacity="0.55"/>
+      <!-- Tang circular hafting hole -->
+      <circle cx="66" cy="21" r="4.6" fill="#FBF8F3" stroke="#362E24" stroke-width="1.1"/>
+
+      <!-- Main Flared Bronze Axe Blade -->
+      <path d="M 32 36 L 100 36 C 104 72, 112 108, 118 138 Q 66 154 14 138 C 20 108, 28 72, 32 36 Z" fill="url(#f064-axe-blade)" stroke="#212A24" stroke-width="1.2" filter="url(#f064-shadow)"/>
+      <!-- Subtle verdigris sheen across upper blade -->
+      <ellipse cx="52" cy="82" rx="28" ry="26" fill="url(#f064-verdigris)"/>
+
+      <!-- Raised Cast Shoulder Rim & 6 Rectangular Lashing Slots -->
+      <line x1="33" y1="56" x2="99" y2="56" stroke="#B59F78" stroke-width="1" opacity="0.65"/>
+      <g fill="#FBF8F3" stroke="#28322B" stroke-width="0.95">
+        <rect x="37" y="42" width="5" height="10" rx="1"/>
+        <rect x="46" y="42" width="5" height="10" rx="1"/>
+        <rect x="55" y="42" width="5" height="10" rx="1"/>
+        <rect x="72" y="42" width="5" height="10" rx="1"/>
+        <rect x="81" y="42" width="5" height="10" rx="1"/>
+        <rect x="90" y="42" width="5" height="10" rx="1"/>
+      </g>
+
+      <!-- Sculpted Relief Panel: Classic Shang Twin-Tiger / Spirit-Mask Band -->
+      <path d="M 32 62 L 100 62 L 103 106 L 29 106 Z" fill="url(#f064-axe-relief)" stroke="#B6A077" stroke-width="1.05" opacity="0.94"/>
+      <!-- Top & bottom leiwen scroll borders -->
+      <path d="M 35 66 L 97 66 M 33 102 L 99 102" stroke="#8C8064" stroke-width="0.8" stroke-dasharray="4,2"/>
+      <!-- Central raised nose-flange ridge & crown -->
+      <path d="M 66 67 L 66 100" stroke="#D1BA8E" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 58 72 Q 66 67 74 72" fill="none" stroke="#C5AE82" stroke-width="1.2"/>
+      <!-- Left fierce tiger / spirit-mask curl & eye -->
+      <path d="M 37 74 C 44 69, 55 71, 59 79 C 60 87, 51 95, 41 93 C 36 91, 35 84, 40 82" fill="none" stroke="#CEB78B" stroke-width="1.35" stroke-linecap="round"/>
+      <ellipse cx="48" cy="82" rx="4.2" ry="3.2" fill="#E0CA9E" stroke="#232C26" stroke-width="0.85"/>
+      <circle cx="48" cy="82" r="1.4" fill="#232C26"/>
+      <!-- Right fierce tiger / spirit-mask curl & eye -->
+      <path d="M 95 74 C 88 69, 77 71, 73 79 C 72 87, 81 95, 91 93 C 96 91, 97 84, 92 82" fill="none" stroke="#CEB78B" stroke-width="1.35" stroke-linecap="round"/>
+      <ellipse cx="84" cy="82" rx="4.2" ry="3.2" fill="#E0CA9E" stroke="#232C26" stroke-width="0.85"/>
+      <circle cx="84" cy="82" r="1.4" fill="#232C26"/>
+      <!-- Lower jaws / fangs flanking center -->
+      <path d="M 55 96 Q 60 92 64 97 M 77 96 Q 72 92 68 97" fill="none" stroke="#BFA87E" stroke-width="1.1"/>
+
+      <!-- Polished Metallic Beveled Cutting Edge -->
+      <path d="M 18 122 Q 66 138 114 122 L 118 138 Q 66 154 14 138 Z" fill="url(#f064-axe-edge)" stroke="#262F28" stroke-width="1.05"/>
+      <!-- Inner bevel facet line -->
+      <path d="M 19 125 Q 66 141 113 125" fill="none" stroke="#463826" stroke-width="0.9" opacity="0.65"/>
+      <!-- Specular edge glint -->
+      <path d="M 22 136 Q 66 150 110 136" fill="none" stroke="#FAF1DD" stroke-width="1.3" opacity="0.78"/>
+    </g>
+
+    <!-- Battle-Axe Text Specs (right column x=742..924) -->
+    <text x="742" y="346" class="art-title">Heavy Bronze</text>
+    <text x="742" y="364" class="art-title">Battle-Axe</text>
+
+    <text x="742" y="386" class="art-spec">~9 kg (~20 lbs)</text>
+    <text x="742" y="403" class="art-desc">Symbol of military command</text>
+
+    <!-- Oracle-Bone Army Callout Mini-Box -->
+    <rect x="740" y="416" width="184" height="76" rx="4" fill="#FBF3E4" stroke="#E2CDA8" stroke-width="1"/>
+    <text x="750" y="434" class="art-desc">Oracle bones record a</text>
+    <text x="750" y="450" class="art-desc">proposed force of <tspan font-weight="700" fill="#241D18">3,000</tspan></text>
+    <text x="750" y="466" class="art-desc">of her troops + <tspan font-weight="700" fill="#241D18">10,000</tspan></text>
+    <text x="750" y="482" class="art-desc">royal soldiers</text>
+  </g>
+</svg>

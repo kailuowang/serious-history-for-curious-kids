@@ -1,0 +1,630 @@
+<svg id="fig06-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Figure 6.2: Reading the Cracks — How Shang Oracle Bones Worked. Left panel shows the back of a turtle belly shell with bored oval hollows and a glowing hot poker. Right panel shows the front of the shell with a sharp T-shaped crack and King Wu Ding's four-part childbirth inscription. Bottom strip highlights two verified Shang signs: bu (to ask the spirits) and ce (bound bamboo books).">
+  <defs>
+    <!-- Parchment Canvas & Card Surfaces -->
+    <linearGradient id="f062-bgGrad" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#FCF9F4"/>
+      <stop offset="65%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F3ECE1"/>
+    </linearGradient>
+    <linearGradient id="f062-cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FDFBF7"/>
+    </linearGradient>
+    <linearGradient id="f062-stageGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF5EC"/>
+      <stop offset="100%" stop-color="#F1E7D7"/>
+    </linearGradient>
+
+    <!-- Panel Header Badges -->
+    <radialGradient id="f062-badgeTerra" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D17450"/>
+      <stop offset="65%" stop-color="#B85D3B"/>
+      <stop offset="100%" stop-color="#8A4024"/>
+    </radialGradient>
+    <radialGradient id="f062-badgeJade" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#2E8C6E"/>
+      <stop offset="65%" stop-color="#1E6A52"/>
+      <stop offset="100%" stop-color="#134A38"/>
+    </radialGradient>
+
+    <!-- Turtle Plastron (Back — Slightly Matte Recessed Bone) -->
+    <linearGradient id="f062-boneBackRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C9AF82"/>
+      <stop offset="50%" stop-color="#AF9163"/>
+      <stop offset="100%" stop-color="#8C6F45"/>
+    </linearGradient>
+    <radialGradient id="f062-boneBackSurf" cx="42%" cy="34%" r="72%">
+      <stop offset="0%" stop-color="#F2E4C8"/>
+      <stop offset="55%" stop-color="#E3CCA5"/>
+      <stop offset="88%" stop-color="#CEB284"/>
+      <stop offset="100%" stop-color="#BC9D6E"/>
+    </radialGradient>
+
+    <!-- Turtle Plastron (Front — Polished Warm Ivory-Ochre Bone) -->
+    <linearGradient id="f062-boneFrontRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D1B789"/>
+      <stop offset="55%" stop-color="#B89969"/>
+      <stop offset="100%" stop-color="#927449"/>
+    </linearGradient>
+    <radialGradient id="f062-boneFrontSurf" cx="38%" cy="30%" r="74%">
+      <stop offset="0%" stop-color="#FAF2E1"/>
+      <stop offset="48%" stop-color="#EEDCC0"/>
+      <stop offset="84%" stop-color="#DAC096"/>
+      <stop offset="100%" stop-color="#C7A87A"/>
+    </radialGradient>
+
+    <!-- Bored Oval Hollow Recessed Shading -->
+    <radialGradient id="f062-hollowGrad" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#6B4A2C"/>
+      <stop offset="60%" stop-color="#8C6540"/>
+      <stop offset="100%" stop-color="#B0895E"/>
+    </radialGradient>
+
+    <!-- Active Scorched Hollow & Radiant Heat Glow -->
+    <radialGradient id="f062-heatHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF2A6" stop-opacity="0.95"/>
+      <stop offset="32%" stop-color="#FF7F24" stop-opacity="0.72"/>
+      <stop offset="68%" stop-color="#C93B1D" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C93B1D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="f062-pokerShaft" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#FFF0A8"/>
+      <stop offset="16%" stop-color="#FF6B1A"/>
+      <stop offset="36%" stop-color="#8F3420"/>
+      <stop offset="62%" stop-color="#53463E"/>
+      <stop offset="100%" stop-color="#352C26"/>
+    </linearGradient>
+    <linearGradient id="f062-pokerHandle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8B5A38"/>
+      <stop offset="50%" stop-color="#684126"/>
+      <stop offset="100%" stop-color="#4A2D19"/>
+    </linearGradient>
+
+    <!-- Bamboo Strip Gradient for Ce Glyph -->
+    <linearGradient id="f062-bambooGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E7CE98"/>
+      <stop offset="50%" stop-color="#F6E6BF"/>
+      <stop offset="100%" stop-color="#C9A86A"/>
+    </linearGradient>
+
+    <!-- Grounded Museum Shadows -->
+    <radialGradient id="f062-groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2C1D12" stop-opacity="0.26"/>
+      <stop offset="62%" stop-color="#2C1D12" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#2C1D12" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="f062-cardShadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.2" flood-color="#3A281A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="f062-objShadow" x="-14%" y="-14%" width="130%" height="134%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3.2" flood-color="#24180F" flood-opacity="0.24"/>
+    </filter>
+    <filter id="f062-glowBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+
+    <!-- Reusable Plastron Silhouette Path (Centered at 0,0; width ~152, height ~186) -->
+    <!-- Anatomically modeled on Shang Mauremys turtle plastron: narrow rounded top lobe, wide flared sawn side bridges, tapered bottom lobe with shallow V-notch -->
+    <path id="f062-plastronShape" d="
+      M 0,-91
+      C 12,-91 25,-87 33,-79
+      C 40,-72 44,-60 46,-46
+      C 53,-41 64,-35 73,-27
+      C 76,-22 76,-12 74,-2
+      C 72,8 73,18 69,27
+      C 62,36 52,41 46,47
+      C 44,62 39,76 30,85
+      C 23,91 12,92 4,87
+      L 0,83
+      L -4,87
+      C -12,92 -23,91 -30,85
+      C -39,76 -44,62 -46,47
+      C -52,41 -62,36 -69,27
+      C -73,18 -72,8 -74,-2
+      C -76,-12 -76,-22 -73,-27
+      C -64,-35 -53,-41 -46,-46
+      C -44,-60 -40,-72 -33,-79
+      C -25,-87 -12,-91 0,-91 Z"/>
+
+    <!-- Arrowhead Markers -->
+    <marker id="f062-arrowInk" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 2 L 8 5 L 1 8 z" fill="#5E5248"/>
+    </marker>
+    <marker id="f062-arrowCrimson" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 2 L 8 5 L 1 8 z" fill="#A63D2F"/>
+    </marker>
+    <marker id="f062-arrowTerra" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 2 L 8 5 L 1 8 z" fill="#B85D3B"/>
+    </marker>
+  </defs>
+
+  <style>
+    #fig06-2 text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+      fill: #241D18;
+    }
+    #fig06-2 .title {
+      font-size: 18.5px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      fill: #241D18;
+    }
+    #fig06-2 .subtitle {
+      font-size: 11.8px;
+      font-weight: 500;
+      fill: #5E5248;
+    }
+    #fig06-2 .panelHead {
+      font-size: 11.2px;
+      font-weight: 700;
+      letter-spacing: 0.45px;
+      fill: #241D18;
+    }
+    #fig06-2 .badgeText {
+      font-size: 11px;
+      font-weight: 700;
+      fill: #FFFFFF;
+      text-anchor: middle;
+    }
+    #fig06-2 .stepTitle {
+      font-size: 10.8px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig06-2 .stepBody {
+      font-size: 10.6px;
+      font-weight: 400;
+      fill: #5E5248;
+    }
+    #fig06-2 .cardLabel {
+      font-size: 11.2px;
+      font-weight: 700;
+      letter-spacing: 0.15px;
+    }
+    #fig06-2 .cardQuote {
+      font-size: 11.4px;
+      font-weight: 500;
+      fill: #241D18;
+    }
+    #fig06-2 .cardMeta {
+      font-size: 10.6px;
+      font-weight: 400;
+      fill: #5E5248;
+    }
+    #fig06-2 .eyebrow {
+      font-size: 10.8px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      fill: #5E5248;
+    }
+    #fig06-2 .clueTitle {
+      font-size: 12.6px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig06-2 .clueBody {
+      font-size: 11px;
+      font-weight: 400;
+      fill: #241D18;
+    }
+    #fig06-2 .clueMuted {
+      font-size: 10.5px;
+      font-weight: 500;
+      fill: #5E5248;
+    }
+    #fig06-2 .microNote {
+      font-size: 10.5px;
+      font-weight: 600;
+      fill: #5E5248;
+    }
+  </style>
+
+  <!-- Parchment Background -->
+  <rect x="0" y="0" width="960" height="540" fill="url(#f062-bgGrad)"/>
+
+  <!-- Header Band -->
+  <text x="24" y="28" class="title">Figure 6.2 · Reading the Cracks: How Shang Oracle Bones Worked</text>
+  <text x="24" y="46" class="subtitle">Turtle belly shells and ox shoulder blades · Anyang, c. 1250 BCE</text>
+  <line x1="20" y1="56" x2="940" y2="56" stroke="#D8CFC2" stroke-width="1.2"/>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT PANEL A: BACK OF TURTLE BELLY SHELL (MAKING THE CRACK)           -->
+  <!-- ===================================================================== -->
+  <g id="f062-panelA">
+    <rect x="20" y="66" width="310" height="328" rx="9" fill="url(#f062-cardGrad)" stroke="#D8CFC2" stroke-width="1.2" filter="url(#f062-cardShadow)"/>
+    <!-- Panel A Header -->
+    <path d="M 20,75 Q 20,66 29,66 L 321,66 Q 330,66 330,75 L 330,96 L 20,96 Z" fill="#FBF3E4"/>
+    <line x1="20" y1="96" x2="330" y2="96" stroke="#D8CFC2" stroke-width="1"/>
+    <circle cx="38" cy="81" r="9.5" fill="url(#f062-badgeTerra)"/>
+    <text x="38" y="85" class="badgeText">A</text>
+    <text x="55" y="85" class="panelHead">BACK OF SHELL · MAKING THE CRACK</text>
+
+    <!-- Stage Mat -->
+    <rect x="30" y="104" width="290" height="196" rx="6" fill="url(#f062-stageGrad)" stroke="#E4DAC9" stroke-width="1"/>
+
+    <!-- Grounded Museum Shadow under Back Plastron -->
+    <ellipse cx="148" cy="285" rx="68" ry="11" fill="url(#f062-groundShadow)"/>
+
+    <!-- Back of Turtle Plastron (Centered at 146, 200; scaled 0.92) -->
+    <g transform="translate(146, 200) scale(0.92)" filter="url(#f062-objShadow)">
+      <!-- 3D Beveled Outer Rim -->
+      <use href="#f062-plastronShape" transform="translate(2.2, 2.8)" fill="url(#f062-boneBackRim)"/>
+      <!-- Main Reverse Bone Surface -->
+      <use href="#f062-plastronShape" fill="url(#f062-boneBackSurf)" stroke="#9C8056" stroke-width="1.3"/>
+      <!-- Subtle Recessed Inner Margin Highlight -->
+      <use href="#f062-plastronShape" transform="scale(0.955)" fill="none" stroke="#F8EED8" stroke-opacity="0.55" stroke-width="1"/>
+
+      <!-- Subtle Bone Patina Mottling -->
+      <ellipse cx="-24" cy="-58" rx="14" ry="8" fill="#B89664" fill-opacity="0.14"/>
+      <ellipse cx="26" cy="52" rx="16" ry="9" fill="#9E7C4E" fill-opacity="0.14"/>
+      <ellipse cx="-38" cy="14" rx="12" ry="16" fill="#FAF0DA" fill-opacity="0.22"/>
+
+      <!-- Natural Anatomical Plate Sutures (Midline + Transverse Scute Seams) -->
+      <g stroke="#9F8156" stroke-width="1" stroke-opacity="0.65" fill="none" stroke-linecap="round">
+        <!-- Central Midline Suture -->
+        <path d="M 0,-90 Q 1.5,-65 -0.8,-42 Q 1.2,-15 -0.6,15 Q 1.4,48 0,83"/>
+        <!-- Upper Transverse Suture -->
+        <path d="M -42,-48 Q -22,-43 0,-46 Q 22,-43 42,-48"/>
+        <!-- Middle Transverse Suture -->
+        <path d="M -71,-4 Q -36,3 0,-2 Q 36,3 71,-4"/>
+        <!-- Lower Transverse Suture -->
+        <path d="M -45,45 Q -22,40 0,43 Q 22,40 45,45"/>
+      </g>
+
+      <!-- Subtle Sawtooth Bridge Texture on Left & Right Wings -->
+      <g stroke="#8E7047" stroke-width="0.9" stroke-opacity="0.45" fill="none">
+        <path d="M -71,-22 L -66,-18 L -72,-12 L -67,-6 L -71,2 L -66,8 L -70,15"/>
+        <path d="M 71,-22 L 66,-18 L 72,-12 L 67,-6 L 71,2 L 66,8 L 70,15"/>
+      </g>
+
+      <!-- Neat Symmetrical Rows of Bored Oval Hollows (Zao & Zuan) -->
+      <!-- Left Half: Column 1 (outer) and Column 2 (inner) -->
+      <g>
+        <!-- Left Outer Column -->
+        <g transform="translate(-33, -24)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+        <g transform="translate(-33, 6)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+        <g transform="translate(-33, 36)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+
+        <!-- Left Inner Column -->
+        <g transform="translate(-15, -56)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+        <g transform="translate(-15, -24)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+        <g transform="translate(-15, 6)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+        <g transform="translate(-15, 36)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+        <g transform="translate(-15, 64)"><ellipse rx="4.2" ry="8.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="3.8" cy="0" r="2.1" fill="#6B4A2C"/></g>
+
+        <!-- Right Inner Column -->
+        <g transform="translate(15, -56)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="-3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+        <g transform="translate(15, -24)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="-3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+        <g transform="translate(15, 6)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="-3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+        <g transform="translate(15, 36)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="-3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+        <g transform="translate(15, 64)"><ellipse rx="4.2" ry="8.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="-3.8" cy="0" r="2.1" fill="#6B4A2C"/></g>
+
+        <!-- Right Outer Column (Middle Hollow is ACTIVE & SCORCHED!) -->
+        <g transform="translate(33, -24)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="-3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+        <g transform="translate(33, 36)"><ellipse rx="4.2" ry="9.5" fill="url(#f062-hollowGrad)" stroke="#F3E6CC" stroke-width="0.7"/><circle cx="-3.8" cy="0" r="2.2" fill="#6B4A2C"/></g>
+
+        <!-- Active Heated Hollow at (33, 6) -->
+        <g transform="translate(33, 6)">
+          <!-- Scorched char ring -->
+          <ellipse rx="8.5" ry="14" fill="#4A2714" fill-opacity="0.35"/>
+          <ellipse rx="4.8" ry="10.2" fill="#3B1D0E" stroke="#E8A255" stroke-width="0.8"/>
+          <!-- Glowing radiant heat halo -->
+          <circle cx="0" cy="0" r="22" fill="url(#f062-heatHalo)"/>
+          <circle cx="0" cy="0" r="5.5" fill="#FFF4B8" filter="url(#f062-glowBlur)"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Glowing Hot Poker Pressing into Active Hollow (Tip at 176.4, 205.5) -->
+    <g id="f062-poker">
+      <!-- Subtle shadow of poker on stage -->
+      <path d="M 182,213 L 306,262 L 309,257 L 184,209 Z" fill="#2C1D12" fill-opacity="0.14"/>
+      <!-- Metal/Charcoal Heated Rod -->
+      <path d="M 176,205 L 254,234 L 251,241 L 174,210 Z" fill="url(#f062-pokerShaft)" stroke="#3B2518" stroke-width="0.7"/>
+      <!-- Incandescent Tip -->
+      <ellipse cx="176.5" cy="206.5" rx="4.2" ry="3.2" transform="rotate(21 176.5 206.5)" fill="#FFF6C4"/>
+      <!-- Wrapped Wooden Handle -->
+      <path d="M 252,231 L 308,252 C 312,254 313,258 311,262 C 309,266 305,267 301,265 L 247,244 Z" fill="url(#f062-pokerHandle)" stroke="#382012" stroke-width="0.9"/>
+      <!-- Cord Binding Rings on Handle -->
+      <g stroke="#C7A270" stroke-width="1.4" stroke-linecap="round">
+        <line x1="256" y1="233" x2="251" y2="245"/>
+        <line x1="261" y1="235" x2="256" y2="247"/>
+        <line x1="266" y1="237" x2="261" y2="249"/>
+      </g>
+      <!-- Tiny Heat Shimmer / Rising Sparks -->
+      <g stroke="#D9531E" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.8">
+        <path d="M 172,188 Q 169,181 173,174"/>
+        <path d="M 181,185 Q 184,178 180,171"/>
+      </g>
+      <circle cx="168" cy="193" r="1.4" fill="#FF8C24"/>
+      <circle cx="186" cy="190" r="1.2" fill="#FFB347"/>
+    </g>
+
+    <!-- Numbered Museum Callout Pins on Stage A (Matched to Step 1 & Step 2 below) -->
+    <!-- Pin 1: Oval Hollows -->
+    <g>
+      <polyline points="113,178 68,178 68,152" fill="none" stroke="#5E5248" stroke-width="1.3"/>
+      <circle cx="113" cy="178" r="3" fill="#241D18" stroke="#FFFFFF" stroke-width="1"/>
+      <circle cx="68" cy="143" r="10" fill="#5E5248" stroke="#FFFFFF" stroke-width="1.4"/>
+      <text x="68" y="147" class="badgeText">1</text>
+      <text x="68" y="128" class="microNote" text-anchor="middle">Oval hollows</text>
+    </g>
+
+    <!-- Pin 2: Glowing Hot Poker -->
+    <g>
+      <polyline points="183,214 218,266 244,266" fill="none" stroke="#A63D2F" stroke-width="1.3"/>
+      <circle cx="183" cy="214" r="3" fill="#A63D2F" stroke="#FFFFFF" stroke-width="1"/>
+      <circle cx="253" cy="266" r="10" fill="#A63D2F" stroke="#FFFFFF" stroke-width="1.4"/>
+      <text x="253" y="270" class="badgeText">2</text>
+      <text x="253" y="288" class="microNote" text-anchor="middle" style="fill:#A63D2F;">Hot poker</text>
+    </g>
+
+    <!-- Step 1 Callout Card -->
+    <rect x="30" y="308" width="290" height="36" rx="6" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1"/>
+    <circle cx="46" cy="326" r="9" fill="#5E5248"/>
+    <text x="46" y="330" class="badgeText">1</text>
+    <text x="62" y="323" class="stepTitle">Scrape smooth &amp; bore oval hollows</text>
+    <text x="62" y="337" class="stepBody">Thin spots on the back guide where heat cracks.</text>
+
+    <!-- Step 2 Callout Card -->
+    <rect x="30" y="350" width="290" height="36" rx="6" fill="#FBF3E4" stroke="#E0C3A4" stroke-width="1"/>
+    <circle cx="46" cy="368" r="9" fill="#A63D2F"/>
+    <text x="46" y="372" class="badgeText">2</text>
+    <text x="62" y="365" class="stepTitle">Press hot poker until front snaps ("bu")</text>
+    <text x="62" y="379" class="stepBody">Heat races through to split a sharp T-shape on front.</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- FLIP TRANSITION CONNECTOR BETWEEN PANEL A & PANEL B                   -->
+  <!-- ===================================================================== -->
+  <g id="f062-flipBadge" transform="translate(342, 198)">
+    <circle cx="0" cy="0" r="14" fill="#FFFFFF" stroke="#B85D3B" stroke-width="1.5" filter="url(#f062-cardShadow)"/>
+    <path d="M -6,-3 C -2,-9 5,-7 7,-1" fill="none" stroke="#B85D3B" stroke-width="1.8" stroke-linecap="round" marker-end="url(#f062-arrowTerra)"/>
+    <path d="M 6,4 C 2,9 -5,7 -7,2" fill="none" stroke="#B85D3B" stroke-width="1.4" stroke-linecap="round" opacity="0.55"/>
+    <rect x="-17" y="18" width="34" height="16" rx="4" fill="#FBF3E4" stroke="#D8CFC2" stroke-width="0.9"/>
+    <text x="0" y="29.5" class="microNote" text-anchor="middle" style="fill:#B85D3B;">FLIP</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CENTER/RIGHT PANEL B: FRONT OF SHELL & FOUR-PART INSCRIPTION          -->
+  <!-- ===================================================================== -->
+  <g id="f062-panelB">
+    <rect x="354" y="66" width="586" height="328" rx="9" fill="url(#f062-cardGrad)" stroke="#D8CFC2" stroke-width="1.2" filter="url(#f062-cardShadow)"/>
+    <!-- Panel B Header -->
+    <path d="M 354,75 Q 354,66 363,66 L 931,66 Q 940,66 940,75 L 940,96 L 354,96 Z" fill="#FBF3E4"/>
+    <line x1="354" y1="96" x2="940" y2="96" stroke="#D8CFC2" stroke-width="1"/>
+    <circle cx="372" cy="81" r="9.5" fill="url(#f062-badgeJade)"/>
+    <text x="372" y="85" class="badgeText">B</text>
+    <text x="389" y="85" class="panelHead">FRONT OF SHELL · KING WU DING'S FOUR-PART INSCRIPTION</text>
+
+    <!-- Front Shell Stage Mat -->
+    <rect x="364" y="104" width="186" height="226" rx="6" fill="url(#f062-stageGrad)" stroke="#E4DAC9" stroke-width="1"/>
+
+    <!-- Grounded Museum Shadow under Front Plastron -->
+    <ellipse cx="462" cy="312" rx="70" ry="11" fill="url(#f062-groundShadow)"/>
+
+    <!-- Front of Turtle Plastron (Centered at 462, 214; scaled 1.0) -->
+    <g transform="translate(462, 214)" filter="url(#f062-objShadow)">
+      <!-- 3D Beveled Rim -->
+      <use href="#f062-plastronShape" transform="translate(2.4, 3)" fill="url(#f062-boneFrontRim)"/>
+      <!-- Polished Front Bone Surface -->
+      <use href="#f062-plastronShape" fill="url(#f062-boneFrontSurf)" stroke="#A68A5E" stroke-width="1.3"/>
+      <!-- Soft Specular Highlight along Upper-Left Polish -->
+      <path d="M -26,-82 C -8,-87 10,-86 24,-80 C 12,-76 -8,-76 -26,-82 Z" fill="#FFFFFF" fill-opacity="0.45"/>
+      <!-- Subtle Aged Bone Patina -->
+      <ellipse cx="-26" cy="54" rx="14" ry="8" fill="#B59360" fill-opacity="0.13"/>
+      <ellipse cx="32" cy="-12" rx="14" ry="12" fill="#FFF8E8" fill-opacity="0.22"/>
+
+      <!-- Delicate Front Plate Sutures -->
+      <g stroke="#B09367" stroke-width="0.9" stroke-opacity="0.55" fill="none">
+        <path d="M 0,-90 Q -1.2,-60 0.8,-30 Q -1,10 0.6,45 Q -0.5,65 0,83"/>
+        <path d="M -42,-46 Q -20,-42 0,-45 Q 20,-42 42,-46"/>
+        <path d="M -72,-3 Q -34,3 0,-2 Q 34,3 72,-3"/>
+        <path d="M -44,44 Q -20,40 0,43 Q 20,40 44,44"/>
+      </g>
+
+      <!-- Secondary Faint Neighboring T-Cracks (Museum Authenticity) -->
+      <g stroke="#5C442E" stroke-width="1.1" stroke-linecap="round" opacity="0.52" fill="none">
+        <path d="M -32,-38 L -32,-16 M -32,-27 L -23,-29"/>
+        <path d="M -16,-24 L -15,10 M -15.5,-7 L -6,-10"/>
+        <path d="M -14,-66 L -14,-48 M -14,-57 L -6,-59"/>
+      </g>
+
+      <!-- PRIMARY HIGHLIGHTED T-SHAPED CRACK ("bu") at (-33, +6) — exact left-right mirror of Panel A's (+33, +6) heated hollow -->
+      <g>
+        <path d="M -33,-8 L -32,20 M -32.5,6 L -20,3" stroke="#A63D2F" stroke-width="5.5" stroke-linecap="round" opacity="0.18" fill="none"/>
+        <path d="M -33,-8 L -32.2,4 L -33.2,10 L -32,20" stroke="#2B180E" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+        <path d="M -32.5,6 L -26,4.5 L -20,2.5" stroke="#2B180E" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+      </g>
+
+      <!-- FOUR COLOR-CODED CARVED INSCRIPTION ZONES (Vertical Columns of Shang Script) -->
+      <!-- Zone 1: Top-Right (Date & Specialist — Water Blue #2D7DA3) -->
+      <rect x="11" y="-76" width="22" height="32" rx="3" fill="#2D7DA3" fill-opacity="0.14" stroke="#2D7DA3" stroke-width="1"/>
+      <g stroke="#1D516B" stroke-width="1.25" stroke-linecap="round" fill="none">
+        <!-- Carved Shang-style vertical glyphs (jiashen / bu / Que / zhen) -->
+        <path d="M 18,-72 L 26,-72 M 22,-74 L 22,-65 M 18,-68 L 26,-68"/>
+        <path d="M 21,-61 L 21,-53 M 21,-57 L 26,-59"/>
+        <path d="M 18,-49 L 26,-49 M 19,-49 L 19,-46 L 25,-46 L 25,-49"/>
+      </g>
+
+      <!-- Zone 2: Mid-Right (Question — Grain Gold #C68B2C) -->
+      <rect x="28" y="-36" width="32" height="32" rx="3" fill="#D9A34A" fill-opacity="0.18" stroke="#C68B2C" stroke-width="1"/>
+      <g stroke="#6E4C14" stroke-width="1.25" stroke-linecap="round" fill="none">
+        <!-- Carved Shang-style glyphs (Fu Hao / childbirth / good) -->
+        <path d="M 48,-32 L 54,-32 M 51,-32 L 49,-23 L 55,-23 M 47,-27 L 55,-27"/>
+        <path d="M 48,-19 L 54,-19 L 51,-12 Z M 51,-12 L 51,-8"/>
+        <path d="M 35,-30 L 41,-30 M 38,-33 L 38,-22 M 34,-24 L 42,-24"/>
+        <path d="M 35,-17 Q 38,-13 41,-17 M 38,-17 L 38,-9"/>
+      </g>
+
+      <!-- Zone 3: Lower-Right (King's Forecast — Terracotta #B85D3B) -->
+      <rect x="14" y="4" width="44" height="34" rx="3" fill="#B85D3B" fill-opacity="0.14" stroke="#B85D3B" stroke-width="1"/>
+      <g stroke="#7A351D" stroke-width="1.25" stroke-linecap="round" fill="none">
+        <!-- King (Wang) + read + ding / geng days -->
+        <path d="M 45,9 L 53,9 M 46,13 L 52,13 M 44,18 L 54,18 M 49,9 L 49,18"/>
+        <path d="M 45,23 L 53,23 L 53,31 L 45,31 Z M 45,27 L 53,27"/>
+        <path d="M 31,10 L 38,10 L 38,16 L 31,16 Z"/>
+        <path d="M 31,22 L 38,22 M 34.5,20 L 34.5,32 M 30,27 L 39,27"/>
+        <path d="M 19,12 L 25,12 M 22,12 L 22,22 M 19,26 L 25,26 L 22,33"/>
+      </g>
+
+      <!-- Zone 4: Bottom-Right (31-Day Outcome — Crimson #A63D2F) -->
+      <rect x="8" y="46" width="32" height="32" rx="3" fill="#A63D2F" fill-opacity="0.14" stroke="#A63D2F" stroke-width="1"/>
+      <g stroke="#782319" stroke-width="1.25" stroke-linecap="round" fill="none">
+        <!-- 30 + 1 days / gave birth / not good / girl -->
+        <path d="M 28,51 L 36,51 M 29,51 L 29,58 M 32,51 L 32,58 M 35,51 L 35,58"/>
+        <path d="M 29,63 L 35,63 M 32,63 L 32,73 M 28,70 L 36,70"/>
+        <path d="M 14,52 L 22,52 M 18,52 L 15,60 M 18,52 L 21,60"/>
+        <path d="M 15,65 L 21,65 L 17,74 M 14,70 L 22,70"/>
+      </g>
+    </g>
+
+    <!-- Label Tag for T-Crack Positioned Cleanly in Upper-Left Stage Corner (Zero Shell Overlap) -->
+    <g>
+      <rect x="370" y="112" width="56" height="22" rx="4" fill="#FFFFFF" fill-opacity="0.96" stroke="#A63D2F" stroke-width="1.1"/>
+      <text x="398" y="127" class="microNote" text-anchor="middle" style="fill:#A63D2F;">T-crack</text>
+      <polyline points="398,134 398,215 429,215" fill="none" stroke="#A63D2F" stroke-width="1.3"/>
+      <circle cx="429" cy="215" r="2.8" fill="#A63D2F" stroke="#FFFFFF" stroke-width="0.9"/>
+    </g>
+
+    <!-- Warm Callout Note under Front Shell -->
+    <rect x="364" y="338" width="186" height="46" rx="6" fill="#FBF3E4" stroke="#E0C3A4" stroke-width="1"/>
+    <text x="374" y="356" class="stepTitle">King Wu Ding read the crack.</text>
+    <text x="374" y="372" class="stepBody">Scribes kept missed forecasts too.</text>
+
+    <!-- =================================================================== -->
+    <!-- 4 CLEAN ORTHOGONAL COLOR-CODED LEADER LINES (x=495..582)            -->
+    <!-- =================================================================== -->
+    <!-- Leader 1 (Blue): Zone 1 (495, 154) -> Card 1 left edge (582, 136) -->
+    <polyline points="495,154 558,154 558,136 582,136" fill="none" stroke="#2D7DA3" stroke-width="1.5"/>
+    <circle cx="495" cy="154" r="3.2" fill="#2D7DA3" stroke="#FFFFFF" stroke-width="1"/>
+
+    <!-- Leader 2 (Gold): Zone 2 (522, 194) -> Card 2 left edge (582, 208) -->
+    <polyline points="522,194 566,194 566,208 582,208" fill="none" stroke="#C68B2C" stroke-width="1.5"/>
+    <circle cx="522" cy="194" r="3.2" fill="#C68B2C" stroke="#FFFFFF" stroke-width="1"/>
+
+    <!-- Leader 3 (Terracotta): Zone 3 (520, 235) -> Card 3 left edge (582, 280) -->
+    <polyline points="520,235 566,235 566,280 582,280" fill="none" stroke="#B85D3B" stroke-width="1.5"/>
+    <circle cx="520" cy="235" r="3.2" fill="#B85D3B" stroke="#FFFFFF" stroke-width="1"/>
+
+    <!-- Leader 4 (Crimson): Zone 4 (502, 276) -> Card 4 left edge (582, 352) -->
+    <polyline points="502,276 558,276 558,352 582,352" fill="none" stroke="#A63D2F" stroke-width="1.5"/>
+    <circle cx="502" cy="276" r="3.2" fill="#A63D2F" stroke="#FFFFFF" stroke-width="1"/>
+
+    <!-- =================================================================== -->
+    <!-- 4 COLOR-CODED INSCRIPTION CALLOUT CARDS (x=582..928)                -->
+    <!-- =================================================================== -->
+    <!-- Card 1: Date & Specialist -->
+    <g transform="translate(582, 106)">
+      <rect x="0" y="0" width="346" height="62" rx="6" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1.1"/>
+      <path d="M 0,6 Q 0,0 6,0 L 7,0 L 7,62 L 6,62 Q 0,62 0,56 Z" fill="#2D7DA3"/>
+      <circle cx="24" cy="20" r="9.5" fill="#2D7DA3"/>
+      <text x="24" y="24" class="badgeText">1</text>
+      <text x="41" y="23" class="cardLabel" style="fill:#2D7DA3;">DATE &amp; SPECIALIST</text>
+      <text x="18" y="42" class="cardQuote">Day 21 of the 60-day cycle · Que tested the bone</text>
+      <text x="18" y="55" class="cardMeta">Logged the exact named calendar day and court diviner.</text>
+    </g>
+
+    <!-- Card 2: Question -->
+    <g transform="translate(582, 178)">
+      <rect x="0" y="0" width="346" height="62" rx="6" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1.1"/>
+      <path d="M 0,6 Q 0,0 6,0 L 7,0 L 7,62 L 6,62 Q 0,62 0,56 Z" fill="#D9A34A"/>
+      <circle cx="24" cy="20" r="9.5" fill="#C68B2C"/>
+      <text x="24" y="24" class="badgeText">2</text>
+      <text x="41" y="23" class="cardLabel" style="fill:#9A6919;">QUESTION</text>
+      <text x="18" y="42" class="cardQuote">"Will Lady Fu Hao's childbirth be good?"</text>
+      <text x="18" y="55" class="cardMeta">Specialists often tested both "yes" and "no" versions.</text>
+    </g>
+
+    <!-- Card 3: King's Forecast -->
+    <g transform="translate(582, 250)">
+      <rect x="0" y="0" width="346" height="62" rx="6" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1.1"/>
+      <path d="M 0,6 Q 0,0 6,0 L 7,0 L 7,62 L 6,62 Q 0,62 0,56 Z" fill="#B85D3B"/>
+      <circle cx="24" cy="20" r="9.5" fill="#B85D3B"/>
+      <text x="24" y="24" class="badgeText">3</text>
+      <text x="41" y="23" class="cardLabel" style="fill:#B85D3B;">KING'S FORECAST</text>
+      <text x="18" y="42" class="cardQuote">"Good luck on certain lucky days of the calendar."</text>
+      <text x="18" y="55" class="cardMeta">Only the king read the cracks to announce the forecast.</text>
+    </g>
+
+    <!-- Card 4: 31-Day Outcome -->
+    <g transform="translate(582, 322)">
+      <rect x="0" y="0" width="346" height="62" rx="6" fill="#FBF3E4" stroke="#DFB8A8" stroke-width="1.1"/>
+      <path d="M 0,6 Q 0,0 6,0 L 7,0 L 7,62 L 6,62 Q 0,62 0,56 Z" fill="#A63D2F"/>
+      <circle cx="24" cy="20" r="9.5" fill="#A63D2F"/>
+      <text x="24" y="24" class="badgeText">4</text>
+      <text x="41" y="23" class="cardLabel" style="fill:#A63D2F;">31-DAY OUTCOME</text>
+      <text x="18" y="42" class="cardQuote">"She gave birth. It was not good; it was a girl."</text>
+      <text x="18" y="55" class="cardMeta">Added later—proving archives kept honest results.</text>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM STRIP: TWO VERIFIED CLUES IN SHANG SCRIPT                      -->
+  <!-- ===================================================================== -->
+  <g id="f062-bottomStrip">
+    <text x="24" y="415" class="eyebrow">TWO VERIFIED CLUES IN SHANG SCRIPT</text>
+    <line x1="274" y1="411" x2="940" y2="411" stroke="#D8CFC2" stroke-width="1"/>
+
+    <!-- CARD A: 卜 (bu) — "To Ask the Spirits" -->
+    <g transform="translate(20, 422)">
+      <rect x="0" y="0" width="452" height="104" rx="8" fill="url(#f062-cardGrad)" stroke="#D8CFC2" stroke-width="1.2" filter="url(#f062-cardShadow)"/>
+      <!-- Specimen Tile -->
+      <rect x="10" y="10" width="118" height="84" rx="6" fill="url(#f062-stageGrad)" stroke="#E2D6C2" stroke-width="1"/>
+      <!-- Mini Bone Shard with Natural Edge & Sharp T-Crack -->
+      <path d="M 21,25 Q 37,20 53,23 Q 58,49 56,74 Q 40,79 23,77 Q 19,52 21,25 Z" fill="url(#f062-boneFrontSurf)" stroke="#A68A5E" stroke-width="1"/>
+      <path d="M 35,31 L 36,68 M 36,49 L 49,44" stroke="#241D18" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Arrow from Crack to Carved Sign -->
+      <line x1="63" y1="51" x2="77" y2="51" stroke="#B85D3B" stroke-width="1.6" marker-end="url(#f062-arrowTerra)"/>
+      <!-- Crisp Drawn Shang/Chinese Glyph 卜 -->
+      <g transform="translate(88, 25)">
+        <path d="M 9,3 L 9,49 M 9,23 L 26,33" stroke="#A63D2F" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+      </g>
+      <text x="69" y="88" class="microNote" text-anchor="middle" style="fill:#5E5248;">crack → sign</text>
+
+      <!-- Text Column -->
+      <text x="142" y="30" class="clueTitle">卜 (bu) — "To Ask the Spirits"</text>
+      <text x="142" y="51" class="clueBody">Heat cracked the bone in a sharp T-shape with a "bu" pop.</text>
+      <text x="142" y="68" class="clueBody">That crack shape became the Chinese sign for divining.</text>
+      <text x="142" y="88" class="clueMuted">Found across ~150,000 Anyang bone &amp; shell fragments.</text>
+    </g>
+
+    <!-- CARD B: 冊 (ce) — "Bound Bamboo Books" -->
+    <g transform="translate(488, 422)">
+      <rect x="0" y="0" width="452" height="104" rx="8" fill="url(#f062-cardGrad)" stroke="#D8CFC2" stroke-width="1.2" filter="url(#f062-cardShadow)"/>
+      <!-- Specimen Tile -->
+      <rect x="10" y="10" width="118" height="84" rx="6" fill="url(#f062-stageGrad)" stroke="#E2D6C2" stroke-width="1"/>
+      <!-- Authentic Shang Oracle-Bone Glyph 冊 (Bound Bamboo Strips) -->
+      <g transform="translate(26, 17)">
+        <!-- 5 Subtle Shaded Bamboo Strips behind the carved glyph lines -->
+        <rect x="6" y="7" width="9" height="46" rx="2" fill="url(#f062-bambooGrad)" stroke="#8F6E3E" stroke-width="0.9"/>
+        <rect x="21" y="3" width="9" height="53" rx="2" fill="url(#f062-bambooGrad)" stroke="#8F6E3E" stroke-width="0.9"/>
+        <rect x="36" y="6" width="9" height="48" rx="2" fill="url(#f062-bambooGrad)" stroke="#8F6E3E" stroke-width="0.9"/>
+        <rect x="51" y="4" width="9" height="52" rx="2" fill="url(#f062-bambooGrad)" stroke="#8F6E3E" stroke-width="0.9"/>
+        <rect x="66" y="8" width="9" height="45" rx="2" fill="url(#f062-bambooGrad)" stroke="#8F6E3E" stroke-width="0.9"/>
+        <!-- Subtle Brush-Ink Writing Marks on Bamboo Slips -->
+        <g stroke="#5E4A34" stroke-width="0.9" stroke-linecap="round" opacity="0.55">
+          <line x1="9" y1="13" x2="12" y2="13"/><line x1="10.5" y1="16" x2="10.5" y2="20"/><line x1="9" y1="45" x2="12" y2="45"/>
+          <line x1="24" y1="9" x2="27" y2="9"/><line x1="25.5" y1="12" x2="25.5" y2="17"/><line x1="24" y1="46" x2="27" y2="46"/>
+          <line x1="39" y1="12" x2="42" y2="12"/><line x1="40.5" y1="15" x2="40.5" y2="19"/><line x1="39" y1="45" x2="42" y2="45"/>
+          <line x1="54" y1="10" x2="57" y2="10"/><line x1="55.5" y1="13" x2="55.5" y2="18"/><line x1="54" y1="46" x2="57" y2="46"/>
+          <line x1="69" y1="14" x2="72" y2="14"/><line x1="70.5" y1="17" x2="70.5" y2="21"/><line x1="69" y1="44" x2="72" y2="44"/>
+        </g>
+        <!-- Authentic Shang Horizontal Looping Binding Cords (Twin Woven Cord Loop) -->
+        <path d="M 2,26 C 14,19 28,19 41,25 C 54,31 68,31 79,24" fill="none" stroke="#1E6A52" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 2,38 C 14,44 28,44 41,38 C 54,32 68,32 79,39" fill="none" stroke="#1E6A52" stroke-width="2.8" stroke-linecap="round"/>
+        <!-- Cord End Tie Loops -->
+        <path d="M 2,26 Q -2,32 2,38" fill="none" stroke="#1E6A52" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M 79,24 Q 83,31.5 79,39" fill="none" stroke="#1E6A52" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+      <text x="69" y="88" class="microNote" text-anchor="middle" style="fill:#1E6A52;">tied bamboo slips</text>
+
+      <!-- Text Column -->
+      <text x="142" y="30" class="clueTitle">冊 (ce) — "Bound Bamboo Books"</text>
+      <text x="142" y="51" class="clueBody">Pictures narrow bamboo or wooden strips tied with string.</text>
+      <text x="142" y="68" class="clueBody">Ink books rotted in damp soil; bone &amp; bronze lasted.</text>
+      <text x="142" y="88" class="clueMuted">Shows Shang scribes wrote far more than oracle bones.</text>
+    </g>
+  </g>
+</svg>

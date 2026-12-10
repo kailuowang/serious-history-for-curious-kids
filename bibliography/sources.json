@@ -34,6 +34,27 @@
       ]
     },
     {
+      "id": "bagley-1999",
+      "type": "chapter",
+      "authors": [
+        "Robert Bagley"
+      ],
+      "editors": [
+        "Michael Loewe",
+        "Edward L. Shaughnessy"
+      ],
+      "year": 1999,
+      "title": "Shang Archaeology",
+      "container_title": "The Cambridge History of Ancient China: From the Origins of Civilization to 221 B.C.",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "pages": "124-231",
+      "isbn": "978-0-521-47030-8",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
       "id": "barjamovic-2011",
       "type": "book",
       "authors": [
@@ -192,6 +213,51 @@
       ]
     },
     {
+      "id": "campbell-2014",
+      "type": "book",
+      "authors": [
+        "Roderick B. Campbell"
+      ],
+      "year": 2014,
+      "title": "Archaeology of the Chinese Bronze Age: From Erlitou to Anyang",
+      "publisher": "Cotsen Institute of Archaeology Press",
+      "place": "Los Angeles",
+      "isbn": "978-1-931745-98-7",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
+      "id": "campbell-2018",
+      "type": "book",
+      "authors": [
+        "Roderick Campbell"
+      ],
+      "year": 2018,
+      "title": "Violence, Kinship and the Early Chinese State: The Shang and Their World",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "978-1-107-19761-9",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
+      "id": "cass-1980",
+      "type": "book",
+      "authors": [
+        "Institute of Archaeology, Chinese Academy of Social Sciences (CASS)"
+      ],
+      "year": 1980,
+      "title": "Yinxu Fu Hao mu (Tomb of Lady Hao at Yinxu in Anyang)",
+      "publisher": "Wenwu Chubanshe",
+      "place": "Beijing",
+      "notes": "Primary excavation report for Tomb M5 at Anyang, directed by Zheng Zhenxiang.",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
       "id": "chadwick-2014",
       "type": "book",
       "authors": [
@@ -205,6 +271,21 @@
       "isbn": "978-1-107-69176-6",
       "chapters_used": [
         "ch08"
+      ]
+    },
+    {
+      "id": "chang-1980",
+      "type": "book",
+      "authors": [
+        "Kwang-chih Chang"
+      ],
+      "year": 1980,
+      "title": "Shang Civilization",
+      "publisher": "Yale University Press",
+      "place": "New Haven",
+      "isbn": "978-0-300-02428-9",
+      "chapters_used": [
+        "ch06"
       ]
     },
     {
@@ -700,6 +781,73 @@
       ]
     },
     {
+      "id": "keightley-1978",
+      "type": "book",
+      "authors": [
+        "David N. Keightley"
+      ],
+      "year": 1978,
+      "title": "Sources of Shang History: The Oracle-Bone Inscriptions of Bronze Age China",
+      "publisher": "University of California Press",
+      "place": "Berkeley",
+      "isbn": "978-0-520-02969-9",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
+      "id": "keightley-1999",
+      "type": "chapter",
+      "authors": [
+        "David N. Keightley"
+      ],
+      "editors": [
+        "Michael Loewe",
+        "Edward L. Shaughnessy"
+      ],
+      "year": 1999,
+      "title": "The Shang: China's First Historical Dynasty",
+      "container_title": "The Cambridge History of Ancient China: From the Origins of Civilization to 221 B.C.",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "pages": "232-291",
+      "isbn": "978-0-521-47030-8",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
+      "id": "keightley-2000",
+      "type": "book",
+      "authors": [
+        "David N. Keightley"
+      ],
+      "year": 2000,
+      "title": "The Ancestral Landscape: Time, Space, and Community in Late Shang China (ca. 1200–1045 B.C.)",
+      "publisher": "Institute of East Asian Studies, University of California",
+      "place": "Berkeley",
+      "isbn": "978-1-55729-070-0",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
+      "id": "keightley-2012",
+      "type": "book",
+      "authors": [
+        "David N. Keightley"
+      ],
+      "year": 2012,
+      "title": "Working for His Majesty: Research Notes on Labor Mobilization in Late Shang China (ca. 1200–1045 B.C.)",
+      "publisher": "Institute of East Asian Studies, University of California",
+      "place": "Berkeley",
+      "isbn": "978-1-55729-102-8",
+      "notes": "China Research Monograph 67.",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
       "id": "kemp-2018",
       "type": "book",
       "authors": [
@@ -878,6 +1026,53 @@
       ]
     },
     {
+      "id": "li-chi-1977",
+      "type": "book",
+      "authors": [
+        "Li Chi"
+      ],
+      "year": 1977,
+      "title": "Anyang",
+      "publisher": "University of Washington Press",
+      "place": "Seattle",
+      "isbn": "978-0-295-95490-5",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
+      "id": "li-feng-2013",
+      "type": "book",
+      "authors": [
+        "Li Feng"
+      ],
+      "year": 2013,
+      "title": "Early China: A Social and Cultural History",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "978-0-521-89552-1",
+      "notes": "New Approaches to Asian History series.",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
+      "id": "li-yung-ti-2022",
+      "type": "book",
+      "authors": [
+        "Yung-ti Li"
+      ],
+      "year": 2022,
+      "title": "Kingly Crafts: The Archaeology of Production in Late Shang China",
+      "publisher": "Columbia University Press",
+      "place": "New York",
+      "isbn": "978-0-231-19204-0",
+      "notes": "Tang Center Series in Early China.",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
       "id": "lichtheim-1973",
       "type": "book",
       "authors": [
@@ -891,6 +1086,38 @@
       "notes": "Includes scholarly English translation of the Westcar Papyrus (Papyrus Berlin 3033, pp. 215–222).",
       "chapters_used": [
         "ch02"
+      ]
+    },
+    {
+      "id": "linduff-sun-2004",
+      "type": "book",
+      "editors": [
+        "Katheryn M. Linduff",
+        "Yan Sun"
+      ],
+      "year": 2004,
+      "title": "Gender and Chinese Archaeology",
+      "publisher": "AltaMira Press",
+      "place": "Walnut Creek, CA",
+      "isbn": "978-0-7591-0409-9",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
+      "id": "liu-chen-2012",
+      "type": "book",
+      "authors": [
+        "Li Liu",
+        "Xingcan Chen"
+      ],
+      "year": 2012,
+      "title": "The Archaeology of China: From the Late Paleolithic to the Early Bronze Age",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "978-0-521-64310-8",
+      "chapters_used": [
+        "ch06"
       ]
     },
     {
@@ -1383,6 +1610,42 @@
       ]
     },
     {
+      "id": "shaughnessy-1991",
+      "type": "book",
+      "authors": [
+        "Edward L. Shaughnessy"
+      ],
+      "year": 1991,
+      "title": "Sources of Western Zhou History: Inscribed Bronze Vessels",
+      "publisher": "University of California Press",
+      "place": "Berkeley",
+      "isbn": "978-0-520-07028-8",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
+      "id": "shaughnessy-1999",
+      "type": "chapter",
+      "authors": [
+        "Edward L. Shaughnessy"
+      ],
+      "editors": [
+        "Michael Loewe",
+        "Edward L. Shaughnessy"
+      ],
+      "year": 1999,
+      "title": "Western Zhou History",
+      "container_title": "The Cambridge History of Ancient China: From the Origins of Civilization to 221 B.C.",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "pages": "292-351",
+      "isbn": "978-0-521-47030-8",
+      "chapters_used": [
+        "ch06"
+      ]
+    },
+    {
       "id": "shaw-2000",
       "type": "book",
       "editors": [
@@ -1410,6 +1673,25 @@
       "isbn": "978-0-521-89127-1",
       "chapters_used": [
         "ch08"
+      ]
+    },
+    {
+      "id": "sima-qian-1994",
+      "type": "primary_text",
+      "authors": [
+        "Sima Qian"
+      ],
+      "editors": [
+        "William H. Nienhauser Jr."
+      ],
+      "year": 1994,
+      "title": "The Grand Scribe's Records, Volume I: The Basic Annals of Pre-Han China",
+      "publisher": "Indiana University Press",
+      "place": "Bloomington and Indianapolis",
+      "isbn": "978-0-253-34021-4",
+      "notes": "Contains the 'Yin Basic Annals' (Yin benji) listing 30 Shang kings and the Dark Bird origin account.",
+      "chapters_used": [
+        "ch06"
       ]
     },
     {
@@ -1495,6 +1777,21 @@
       "isbn": "978-0-500-05211-2",
       "chapters_used": [
         "ch02"
+      ]
+    },
+    {
+      "id": "thorp-2005",
+      "type": "book",
+      "authors": [
+        "Robert L. Thorp"
+      ],
+      "year": 2005,
+      "title": "China in the Early Bronze Age: Shang Civilization",
+      "publisher": "University of Pennsylvania Press",
+      "place": "Philadelphia",
+      "isbn": "978-0-8122-3910-2",
+      "chapters_used": [
+        "ch06"
       ]
     },
     {
@@ -1632,6 +1929,25 @@
       "isbn": "978-0-8021-1703-8",
       "chapters_used": [
         "ch02"
+      ]
+    },
+    {
+      "id": "waley-allen-1996",
+      "type": "primary_text",
+      "authors": [
+        "Arthur Waley"
+      ],
+      "editors": [
+        "Joseph Roe Allen"
+      ],
+      "year": 1996,
+      "title": "The Book of Songs",
+      "publisher": "Grove Press",
+      "place": "New York",
+      "isbn": "978-0-8021-3477-6",
+      "notes": "Translation of the Shijing, including Ode 303 ('Dark Bird' / Xuanniao).",
+      "chapters_used": [
+        "ch06"
       ]
     },
     {

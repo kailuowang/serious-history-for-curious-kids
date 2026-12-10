@@ -1,0 +1,52 @@
+# Source Notes 01: Discovery, Yellow River Surplus, Oracle Bones, and Lineage Kingship (Shang China, c. 1600–1046 BCE)
+
+**Chapter:** Ch. 6 — *Oracle Bones, Ancestors, and Bronze Kings (Shang China)*  
+**Compiled From:** Verified scholarly syntheses and bibliographic metadata for David N. Keightley (*Sources of Shang History*, 1978; *"The Shang: China's First Historical Dynasty"* in *The Cambridge History of Ancient China*, 1999; *The Ancestral Landscape*, 2000; *Working for His Majesty*, 2012), Robert Bagley (*"Shang Archaeology"* in *The Cambridge History of Ancient China*, 1999), Li Chi (*Anyang*, 1977), Kwang-chih Chang (*Shang Civilization*, 1980), Robert L. Thorp (*China in the Early Bronze Age*, 2005), Li Liu & Xingcan Chen (*The Archaeology of China*, 2012), Li Feng (*Early China*, 2013), Roderick Campbell (*Archaeology of the Chinese Bronze Age*, 2014; *Violence, Kinship and the Early Chinese State*, 2018), Yung-ti Li (*Kingly Crafts*, 2022), Sima Qian (*The Grand Scribe's Records*, Vol. I, ed. Nienhauser, 1994), and Arthur Waley / Joseph Roe Allen (*The Book of Songs*, 1996).  
+**Provenance Note:** Compiled from published scholarly reference syntheses and verified bibliographic metadata (`verified_page: false` for monograph page numbers not directly inspected in full-text PDF; `verified_page: true` for verified chapter page ranges in *The Cambridge History of Ancient China*, 1999).
+
+---
+
+## 1. Discovery of the Oracle Bones & Scientific Excavation (1899–1936)
+
+- **1899 Beijing "Dragon Bones" (*Longgu*):** In **1899**, Qing scholar **Wang Yirong** (director of the Imperial Academy in Beijing) bought medicinal "dragon bones" (*longgu*) at an apothecary shop and recognized deliberate, archaic Chinese characters carved into the polished ox bones and turtle shells before they were ground into powder (`li-chi-1977`; `keightley-1978`; `li-feng-2013`).
+- **Tracing the Bones to Anyang (Yinxu / Xiaotun):** Scholars traced the bone trade to farm fields around **Xiaotun** village outside **Anyang** in Henan Province, along the **Huan River** (a tributary of the Yellow River). Local farmers had been plowing up the bones for years; archaeologists identified the site as **Yinxu** ("Ruins of Yin"), the last royal capital of the Shang dynasty (**c. 1250–1046 BCE**) (`li-chi-1977`; `bagley-1999`; `thorp-2005`).
+- **1917 Wang Guowei & Sima Qian's 30-King List:** Han historian **Sima Qian**, writing roughly a thousand years after the Shang fell (*Shiji*, "Yin Basic Annals" / *Yin benji*, c. 100 BCE), had recorded a royal genealogy of **30 Shang kings** across **17 generations**. Many modern skeptics had doubted whether the Shang dynasty was real history or later myth. In **1917**, scholar **Wang Guowei** matched the ancestral names on the newly discovered oracle bones against Sima Qian's list, confirming **23 to 29** of the kings (23 core dynastic kings directly verified on surviving Late Shang bone sacrifice schedules, and nearly the entire genealogy when pre-dynastic/early names are parsed)—proving the Shang were a real historical royal **dynasty** (`sima-qian-1994`; `keightley-1999`; `li-feng-2013`; `chang-1980`).
+- **1928 Academia Sinica Excavations & 1936 Pit YH127:** Archaeologist **Li Ji** (Li Chi) launched systematic scientific excavations at Anyang in **1928** for the Academia Sinica. On **June 12, 1936**, his team uncovered **Pit YH127** at Xiaotun—a single royal archive pit containing **17,096** inscribed oracle bones (overwhelmingly turtle belly shells / plastrons, mostly from the reign of King **Wu Ding**). Rather than pulling the fragile layered bones apart in the dirt, Li Ji's crew encased the entire ~3-ton earth-and-bone block in a wooden crate and shipped it intact to Nanjing for careful indoor laboratory excavation (`li-chi-1977`; `keightley-1978`; `li-feng-2013`).
+- **Corpus Size, Writing Continuity & Perishable Bamboo Books:** Over a century of finds has recovered roughly **150,000** oracle-bone fragments worldwide, containing roughly **4,500 distinct characters** (about **1,500–2,000** deciphered), forming the direct historical ancestor of modern Chinese writing (`keightley-1978`; `keightley-1999`; `li-feng-2013`). Everyday brush-and-ink writing on bound bamboo or wooden slips—evidenced by the oracle-bone character *ce* depicting tied vertical slips—rotted away in the damp Yellow River soil, leaving bone and cast bronze as our main surviving texts (`keightley-1999`; `li-feng-2013`).
+
+---
+
+## 2. Chronology, Yellow River Geography & Millet Surplus (c. 1600–1046 BCE)
+
+- **Chronology & Cross-Chapter Anchor:** Shang civilization spanned roughly **c. 1600–1046/1045 BCE** (roughly **3,600 to 3,050 years ago**):
+  - Early-to-middle walled Shang urban centers such as **Zhengzhou** (Erligang phase, **c. 1600–1400 BCE**) rose roughly two to three centuries *after* the Indus cities emptied (Ch. 5, `c. 1900 BCE`) and after Hammurabi's reign in Babylon (Ch. 4, `c. 1792–1750 BCE`).
+  - The richly documented Late Shang capital at **Anyang (Yinxu)** (**c. 1250–1046/1045 BCE**) flourished at the exact same time as New Kingdom Egypt and the Hittite Empire (Ch. 7) and Mycenaean palaces in Greece (Ch. 8) (`bagley-1999`; `keightley-1999`; `liu-chen-2012`; `li-feng-2013`).
+- **Yellow River Loess & Agricultural Surplus:** Northern China's Yellow River basin sits atop deep, fertile deposits of fine windblown yellow silt (**loess**) that is soft enough to work without metal plows. Common farmers (*zhong* / *zhongren*, "multitudes") grew **foxtail millet** (*Setaria italica*) and **broomcorn millet** (*Panicum miliaceum*) as staple crops (alongside wheat, rice, and soybeans), raised **pigs, cattle, sheep, and dogs**, and brewed fermented **millet beer** (*chang*) for ancestral feasts (`chang-1980`; `keightley-2000`; `keightley-2012`; `liu-chen-2012`; `campbell-2018`).
+- **Stone, Shell & Wooden Farm Tools (Virtually No Bronze Plows):** Despite Shang China's vast bronze industry, farmers worked the fields with **stone, shell, bone, and wooden** spades, hoes, and sickles; heavy bronze agricultural tools were virtually absent (`chang-1980`; `keightley-2000`; `keightley-2012`; `campbell-2018`).
+- **Monumental Urban Scale (Zhengzhou & Anyang):**
+  - **Zhengzhou (Erligang phase, c. 1600–1400 BCE):** Enclosed by a compacted rammed-earth (*hangtu*) city wall roughly **7 kilometers** in perimeter and approximately **36 meters (~118 feet)** wide at the base (`bagley-1999`; `thorp-2005`; `liu-chen-2012`).
+  - **Anyang / Yinxu (Late Shang, c. 1250–1046 BCE):** Sprawled across roughly **30 square kilometers** straddling the **Huan River**, combining royal palace-temple foundations at **Xiaotun**, specialized craft quarters (bronze foundries, bone workshops, pottery kilns), residential lineage compounds, and the royal cemetery at **Xibeigang** (`bagley-1999`; `thorp-2005`; `campbell-2014`; `li-yung-ti-2022`).
+
+---
+
+## 3. Divination Mechanics, Ancestor Hierarchy & Lineage Kingship
+
+- **How Royal Divination Worked:** Court specialists cleaned and polished ox shoulder blades (*scapulae*) and turtle belly shells (*plastrons*), bored neat rows of oval hollows into the reverse side, and pressed a glowing heated brand into a hollow until the front surface snapped with a sharp *bu* crack (forming a T-shaped crack that inspired the Chinese character **卜**, *bu*). The king read the cracks, and scribes later carved up to four standard parts into the bone (`keightley-1978`; `keightley-1999`; `keightley-2000`):
+  1. **Preface:** Date on the 60-day stem-and-branch cycle plus the diviner's name.
+  2. **Charge:** The question or proposition tested (often asked in paired positive and negative charges).
+  3. **Prognostication:** The king's own forecast after inspecting the cracks.
+  4. **Verification:** What actually happened afterward.
+- **Primary Inscription — King Wu Ding's Toothache:** King **Wu Ding** (`c. 1250–1192 BCE`) divined repeatedly over a *"sick tooth"* (*jichi*), testing whether deceased royal ancestors such as **Father Yi** or **Pan Geng** were causing his pain and which offerings would soothe them (`keightley-1978`; `keightley-2000`).
+- **Primary Inscription — Lady Fu Hao's Childbirth (`Heji 14002`):** Verified translation after David N. Keightley (`keightley-1978`; `keightley-1999`):
+  - **Preface:** *"Crack-making on jiashen (day 21), Que divined:"*
+  - **Charge:** *"Lady Hao's childbearing will be good."*
+  - **Prognostication:** *"The king read the cracks and said: 'If it be on a ding day that she gives birth, it will be good; if it be on a geng day that she gives birth, there will be prolonged luck.'"*
+  - **Verification:** *"[After] thirty-one days, on jiayin (day 51), she gave birth. It was not good; it was a girl."*
+- **Ancestors, Supreme Power *Di*, and Lineage Rule:** In Shang belief, the supreme sky power **Di** (later *Shangdi*) controlled rain, wind, harvests, and military fortune, but ordinary people could not address *Di* directly. The living Shang king stood at the top of a spiritual ladder—offering cooked meat and millet beer to recently dead royal ancestors who carried appeals upward toward *Di*. Performing public **divination** and ancestral feasts thus anchored royal **legitimacy**. Below the throne, Shang society was organized into ranked extended family clans (**lineages** / *zu*) that held agricultural land, managed craft workshops, supplied grain, and raised military levies through kinship rank and marriage ties rather than independent city councils (`keightley-1999`; `keightley-2000`; `li-feng-2013`; `campbell-2018`).
+
+---
+
+## 4. Shang Origin Myth (Explicitly Later Recorded Legend)
+
+- **The "Dark Bird" (*Xuanniao*) Legend:** Preserved in *The Book of Songs* (*Shijing*, **Ode 303**, *"Dark Bird"* / *Xuanniao*, compiled and performed during the Zhou era) and later repeated in Sima Qian's *Shiji*: *"Heaven mandated the dark bird, to descend and give birth to the Shang"*—recounting how **Jiandi** swallowed an egg dropped by a dark bird (swallow) and gave birth to **Xie**, the legendary founding ancestor of the Shang line (`waley-allen-1996`; `sima-qian-1994`; `shaughnessy-1999`).
+- **Myth-vs.-History Boundary:** This account is a **later recorded poetic legend**, not a contemporary Shang oracle-bone record; Zhou singers preserved it while framing Heaven's favor as something that originally blessed the Shang and later shifted away from them.

@@ -1,0 +1,574 @@
+{
+  "chapter": "ch06",
+  "title": "Chapter 6: Oracle Bones, Ancestors, and Bronze Kings",
+  "style": "phrase-keyed end-of-chapter notes",
+  "sections": [
+    {
+      "section": 1,
+      "heading": "1. Dragon Bones and a Forgotten Royal Line",
+      "notes": [
+        {
+          "phrase": "In 1899, a Beijing scholar named Wang Yirong bought a packet of medicine from a pharmacy",
+          "note": "Qing scholar Wang Yirong (director of the Imperial Academy in Beijing) recognized archaic Chinese characters carved onto medicinal 'dragon bones' (longgu)—polished ox shoulder blades and turtle belly shells—leading collectors and scholars to trace the finds to Xiaotun village near Anyang along the Huan River in Henan Province.",
+          "citations": [
+            {
+              "source_id": "li-chi-1977",
+              "locator": "1899 discovery of oracle bones and tracing to Xiaotun/Anyang",
+              "verified_page": false
+            },
+            {
+              "source_id": "keightley-1978",
+              "locator": "discovery and provenance of the Anyang oracle-bone corpus",
+              "verified_page": false
+            },
+            {
+              "source_id": "li-feng-2013",
+              "locator": "Ch. 5, discovery of Shang oracle-bone inscriptions",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "the historian Sima Qian had listed thirty Shang kings across seventeen generations",
+          "note": "Writing around 100 BCE in the 'Yin Basic Annals' (Yin benji) of the Shiji, Sima Qian recorded 30 Shang kings across 17 generations. Later Zhou-era singers preserved the poetic 'Dark Bird' (Xuanniao) origin legend in The Book of Songs (Shijing, Ode 303), telling how Jiandi swallowed a dark bird's egg to birth the legendary Shang founder Xie.",
+          "citations": [
+            {
+              "source_id": "sima-qian-1994",
+              "locator": "Yin Basic Annals (Yin benji), 30 Shang kings and Dark Bird account",
+              "verified_page": false
+            },
+            {
+              "source_id": "waley-allen-1996",
+              "locator": "Ode 303 ('Dark Bird' / Xuanniao), Eulogies of Shang",
+              "verified_page": false
+            },
+            {
+              "source_id": "shaughnessy-1999",
+              "locator": "pp. 292–351",
+              "verified_page": true
+            }
+          ]
+        },
+        {
+          "phrase": "In 1917, a scholar named Wang Guowei put that doubt to the test",
+          "note": "In his 1917 study, Wang Guowei matched ancestral names on Anyang oracle bones against Sima Qian's 30-king list, confirming 23 core dynastic kings directly on surviving sacrifice schedules and up to 29 of the 30 names across the full royal genealogy.",
+          "citations": [
+            {
+              "source_id": "keightley-1999",
+              "locator": "pp. 232–291",
+              "verified_page": true
+            },
+            {
+              "source_id": "li-feng-2013",
+              "locator": "Ch. 4–5, Wang Guowei and verification of the Shang king list",
+              "verified_page": false
+            },
+            {
+              "source_id": "chang-1980",
+              "locator": "Shang royal genealogy and oracle-bone confirmation",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "in 1928, archaeologist Li Ji began scientific digging at Anyang",
+          "note": "Li Ji (Li Chi) directed Academia Sinica excavations at Anyang beginning in 1928. On June 12, 1936, his team uncovered Pit YH127 at Xiaotun holding 17,096 inscribed oracle bones (mostly turtle plastrons), crating the ~3-ton earth-and-bone block intact for indoor laboratory excavation in Nanjing.",
+          "citations": [
+            {
+              "source_id": "li-chi-1977",
+              "locator": "1928–1937 Academia Sinica excavations and Pit YH127 (17,096 bones)",
+              "verified_page": false
+            },
+            {
+              "source_id": "keightley-1978",
+              "locator": "Pit YH127 royal archive",
+              "verified_page": false
+            },
+            {
+              "source_id": "bagley-1999",
+              "locator": "pp. 124–231",
+              "verified_page": true
+            }
+          ]
+        },
+        {
+          "phrase": "The Shang dynasty ruled northern China from roughly 1600 to 1046 or 1045 BCE",
+          "note": "Early Shang walled centers such as Zhengzhou (Erligang phase, c. 1600–1400 BCE) rose after the Indus urban decline (c. 1900 BCE) and Hammurabi's Babylon (c. 1792–1750 BCE). Late Shang Anyang (Yinxu) rose around 1250 BCE—contemporary with New Kingdom Egypt and the Hittite Empire—and lasted until 1046 BCE (Xia–Shang–Zhou Chronology Project) or 1045 BCE (Shaughnessy).",
+          "citations": [
+            {
+              "source_id": "bagley-1999",
+              "locator": "pp. 124–231",
+              "verified_page": true
+            },
+            {
+              "source_id": "keightley-1999",
+              "locator": "pp. 232–291",
+              "verified_page": true
+            },
+            {
+              "source_id": "shaughnessy-1999",
+              "locator": "pp. 292–351",
+              "verified_page": true
+            },
+            {
+              "source_id": "liu-chen-2012",
+              "locator": "chronology of Erligang and Anyang",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Northern China's river plain sits atop deep layers of fine, windblown yellow silt called loess",
+          "note": "Common farmers (zhong / zhongren) worked fertile Yellow River loess using wooden, stone, bone, and shell spades, hoes, and sickles—with virtually no bronze farm tools—harvesting foxtail millet (Setaria italica) and broomcorn millet (Panicum miliaceum) alongside wheat, rice, soybeans, pigs, cattle, sheep, and dogs.",
+          "citations": [
+            {
+              "source_id": "chang-1980",
+              "locator": "Shang agriculture, millet staples, and stone/shell tools",
+              "verified_page": false
+            },
+            {
+              "source_id": "keightley-2000",
+              "locator": "agricultural environment and millet farming in Late Shang",
+              "verified_page": false
+            },
+            {
+              "source_id": "keightley-2012",
+              "locator": "mobilization of agricultural labor (zhong)",
+              "verified_page": false
+            },
+            {
+              "source_id": "campbell-2018",
+              "locator": "subsistence economy and non-bronze farm implements",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "crews packed dirt into a city wall roughly seven kilometers—over four miles—around",
+          "note": "Early Shang Zhengzhou's rammed-earth (hangtu) city wall ran roughly 7 km in perimeter and ~36 m (~118 ft) wide at its base. Late Shang Anyang (Yinxu) sprawled across ~30 square kilometers straddling the Huan River.",
+          "citations": [
+            {
+              "source_id": "bagley-1999",
+              "locator": "pp. 124–231",
+              "verified_page": true
+            },
+            {
+              "source_id": "thorp-2005",
+              "locator": "Zhengzhou fortifications and Anyang urban layout",
+              "verified_page": false
+            },
+            {
+              "source_id": "liu-chen-2012",
+              "locator": "Erligang Zhengzhou wall dimensions",
+              "verified_page": false
+            },
+            {
+              "source_id": "campbell-2014",
+              "locator": "Anyang/Yinxu 30 sq km urban footprint",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "heading": "2. Talking to Dead Grandparents",
+      "notes": [
+        {
+          "phrase": "script scholars have counted roughly 4,500 distinct characters—about 1,500 to 2,000 of which can be read today",
+          "note": "Roughly 150,000 surviving oracle-bone fragments preserve ~4,500 distinct characters (~1,500–2,000 deciphered), the direct ancestor of modern Chinese script. The oracle-bone character ce depicts bound bamboo or wooden slips, showing everyday brush-and-ink books perished in damp soil.",
+          "citations": [
+            {
+              "source_id": "keightley-1978",
+              "locator": "oracle-bone corpus size and script structure",
+              "verified_page": false
+            },
+            {
+              "source_id": "keightley-1999",
+              "locator": "pp. 232–291",
+              "verified_page": true
+            },
+            {
+              "source_id": "li-feng-2013",
+              "locator": "Ch. 5, literacy, character count, and perishable bamboo books (ce)",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "a court specialist pressed a glowing hot poker into one of those hollows",
+          "note": "Specialists prepared ox shoulder blades (scapulae) and turtle belly shells (plastrons), bored oval hollows on the back, and applied heat until a T-shaped crack snapped on the front (inspiring the character 卜, bu). Full inscriptions carried four parts: Preface (60-day cycle date + diviner), Charge (often paired positive/negative), Prognostication (king's forecast), and Verification (actual outcome).",
+          "citations": [
+            {
+              "source_id": "keightley-1978",
+              "locator": "pyro-osteomancy mechanics and four-part inscription structure",
+              "verified_page": false
+            },
+            {
+              "source_id": "keightley-1999",
+              "locator": "pp. 232–291",
+              "verified_page": true
+            },
+            {
+              "source_id": "keightley-2000",
+              "locator": "divination ritual and 60-day calendar",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "When Wu Ding suffered from an aching tooth, his court specialists cracked bones again and again",
+          "note": "King Wu Ding (reigned around c. 1250 BCE) divined repeatedly over a 'sick tooth' (jichi), testing whether deceased ancestors such as Father Yi or Pan Geng were causing the pain and which offerings would soothe them.",
+          "citations": [
+            {
+              "source_id": "keightley-1978",
+              "locator": "King Wu Ding toothache (jichi) divinations",
+              "verified_page": false
+            },
+            {
+              "source_id": "keightley-2000",
+              "locator": "royal illness and ancestral curses",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Thirty-one days later, the scribe added the blunt result: \"She gave birth. It was not good; it was a girl.\"",
+          "note": "Oracle-bone inscription Heji 14002 (translation after David N. Keightley): Diviner Que asked on jiashen (day 21) whether Lady Hao's childbearing would be good; King Wu Ding forecast good luck on a ding or geng day; thirty-one days later on jiayin (day 51), she gave birth and the verification recorded 'It was not good; it was a girl.'",
+          "citations": [
+            {
+              "source_id": "keightley-1978",
+              "locator": "translation and analysis of Heji 14002 (Lady Hao childbirth)",
+              "verified_page": false
+            },
+            {
+              "source_id": "keightley-1999",
+              "locator": "pp. 232–291",
+              "verified_page": true
+            }
+          ]
+        },
+        {
+          "phrase": "In Shang belief, a supreme sky power named Di controlled rain, wind, harvests, and victory in war",
+          "note": "The living king stood at the human end of a ranked spiritual ladder, offering cooked meat and fermented millet beer (chang) to recently deceased royal ancestors who mediated upward to Di (later Shangdi). Below the throne, ranked extended family clans (lineages / zu) held land, managed workshops, supplied grain, and raised soldiers through kinship rank and marriage alliances.",
+          "citations": [
+            {
+              "source_id": "keightley-1999",
+              "locator": "pp. 232–291",
+              "verified_page": true
+            },
+            {
+              "source_id": "keightley-2000",
+              "locator": "Di, ancestral hierarchy, and royal legitimacy",
+              "verified_page": false
+            },
+            {
+              "source_id": "li-feng-2013",
+              "locator": "lineage (zu) organization in Late Shang society",
+              "verified_page": false
+            },
+            {
+              "source_id": "campbell-2018",
+              "locator": "kinship, lineages, and political authority at Anyang",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "heading": "3. Bronze Feasts, Tribute, and Warrior-Queen Fu Hao",
+      "notes": [
+        {
+          "phrase": "Shang kings reached hundreds of kilometers south toward rich copper hills along the middle Yangtze River",
+          "note": "Anyang lacked local metal mines; Shang states drew copper, tin, and lead from distant southern zones—including middle Yangtze copper mines (Tonglüshan in Hubei, Tongling in Jiangxi) linked via fortified southern outposts such as Panlongcheng—alongside tribute from outer allies. Kings rewarded loyal lords with bronze vessels and strings (peng) of imported southern cowrie shells (Monetaria moneta / Cypraea).",
+          "citations": [
+            {
+              "source_id": "bagley-1999",
+              "locator": "pp. 124–231",
+              "verified_page": true
+            },
+            {
+              "source_id": "liu-chen-2012",
+              "locator": "Panlongcheng and middle Yangtze copper supply routes",
+              "verified_page": false
+            },
+            {
+              "source_id": "keightley-1999",
+              "locator": "pp. 232–291",
+              "verified_page": true
+            },
+            {
+              "source_id": "keightley-2012",
+              "locator": "tribute procurement and cowrie rewards",
+              "verified_page": false
+            },
+            {
+              "source_id": "chang-1980",
+              "locator": "cowrie peng strings and tribute exchange",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Shang bronze workers used clay piece-molds",
+          "note": "At large Anyang foundries such as Xiaomintun, craftworkers carved taotie spirit masks, dragons, and ornament into interlocking ceramic piece-molds fitted around an inner clay core. Recent research by Yung-ti Li and Roderick Campbell highlights multi-sited industrial production run by powerful elite lineages alongside royal workshops.",
+          "citations": [
+            {
+              "source_id": "bagley-1999",
+              "locator": "pp. 124–231",
+              "verified_page": true
+            },
+            {
+              "source_id": "li-yung-ti-2022",
+              "locator": "Anyang piece-mold foundries (Xiaomintun) and multi-lineage production",
+              "verified_page": false
+            },
+            {
+              "source_id": "campbell-2018",
+              "locator": "political economy of Anyang bronze workshops",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "a four-legged rectangular cauldron unearthed near Anyang in 1939",
+          "note": "The Houmuwu (formerly Simuwu) ding, unearthed in 1939 at Wuguan Village near Anyang and now housed in the National Museum of China (Beijing), stands 133 cm tall (mouth ~110–112 × 79.2 cm) and weighs 832.84 kg (~1,836 lbs)—the heaviest ancient bronze vessel ever recovered.",
+          "citations": [
+            {
+              "source_id": "bagley-1999",
+              "locator": "pp. 124–231",
+              "verified_page": true
+            },
+            {
+              "source_id": "thorp-2005",
+              "locator": "Houmuwu/Simuwu ding dimensions and context",
+              "verified_page": false
+            },
+            {
+              "source_id": "li-yung-ti-2022",
+              "locator": "monumental casting scale at Anyang",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "One bone records the court asking whether to raise 3,000 of Fu Hao's troops alongside 10,000 soldiers of the royal army",
+          "note": "British Collection oracle bone Yingguosuo 150 asks: 'We should levy 3,000 [troops] of Fu Hao and 10,000 [troops] of the royal brigade, [and] order [them] to attack the Qiang?'—a proposed combined force of 13,000 soldiers.",
+          "citations": [
+            {
+              "source_id": "keightley-1999",
+              "locator": "pp. 232–291",
+              "verified_page": true
+            },
+            {
+              "source_id": "linduff-sun-2004",
+              "locator": "Lady Fu Hao's military and ritual roles in oracle-bone records",
+              "verified_page": false
+            },
+            {
+              "source_id": "li-feng-2013",
+              "locator": "Ch. 4–5, Fu Hao troop mobilization inscription",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "in 1976, archaeologist Zheng Zhenxiang uncovered an untouched burial pit at Anyang",
+          "note": "Tomb M5 (Tomb of Lady Fu Hao), excavated in 1976 by Zheng Zhenxiang (Institute of Archaeology, CASS), is the only unlooted Shang royal tomb ever found (5.6 × 4 m pit, 7.5 m deep; 16 human victims and 6 dogs). It held 1,928 cataloged objects: 468 bronzes (~1.6 metric tons, ~200 ritual vessels, 130 weapons including a ~9 kg battle-axe, and two 46.3 cm / ~16 kg owl zun wine vessels inscribed 'Fu Hao', now in the National Museum of China and Henan Museum), 755 jades, 564 bone objects (mostly hairpins), 63 stone objects, 11 pottery vessels, 5 ivory pieces, plus ~6,900 cowrie shells.",
+          "citations": [
+            {
+              "source_id": "cass-1980",
+              "locator": "primary excavation report for Tomb M5 (Yinxu Fu Hao mu)",
+              "verified_page": false
+            },
+            {
+              "source_id": "bagley-1999",
+              "locator": "pp. 124–231",
+              "verified_page": true
+            },
+            {
+              "source_id": "linduff-sun-2004",
+              "locator": "archaeological analysis of Tomb M5 inventory",
+              "verified_page": false
+            },
+            {
+              "source_id": "thorp-2005",
+              "locator": "Tomb M5 structure and burial goods",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "heading": "4. Chariots, Captives, and the Morning the Shang Fell",
+      "notes": [
+        {
+          "phrase": "royal scribes recorded more than 14,000 human sacrificial victims",
+          "note": "Across Late Shang oracle-bone divinations, scribes recorded over 14,000 human sacrificial victims (overwhelmingly war captives such as the Qiang), corroborated by thousands of excavated skeletons in sacrificial pits and cross-shaped royal pit tombs at Anyang's royal cemetery at Xibeigang.",
+          "citations": [
+            {
+              "source_id": "keightley-1999",
+              "locator": "pp. 232–291",
+              "verified_page": true
+            },
+            {
+              "source_id": "bagley-1999",
+              "locator": "pp. 124–231",
+              "verified_page": true
+            },
+            {
+              "source_id": "campbell-2018",
+              "locator": "scale and politics of Shang human sacrifice",
+              "verified_page": false
+            },
+            {
+              "source_id": "thorp-2005",
+              "locator": "Xibeigang royal cemetery and sacrificial pits",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "Around 1250 BCE, during King Wu Ding's reign, light two-horse war chariots suddenly appeared on the Yellow River plain",
+          "note": "Light two-horse war chariots with tall spoke-wheels (~18 spokes) and a single draught pole appear abruptly in Anyang burials c. 1250 BCE with zero local evolutionary prototypes, introduced across the Eurasian steppes (Sintashta/Andronovo tradition) at the same time spoke-wheeled chariots dominated New Kingdom Egypt and the Hittite Empire.",
+          "citations": [
+            {
+              "source_id": "bagley-1999",
+              "locator": "pp. 124–231",
+              "verified_page": true
+            },
+            {
+              "source_id": "shaughnessy-1999",
+              "locator": "pp. 292–351",
+              "verified_page": true
+            },
+            {
+              "source_id": "campbell-2014",
+              "locator": "introduction of steppe spoke-wheeled chariots at Anyang",
+              "verified_page": false
+            },
+            {
+              "source_id": "li-feng-2013",
+              "locator": "Late Shang chariots and steppe connections",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "a dense royal core along the Yellow River sat surrounded by shifting rings of allied lineages, tribute-paying neighbors, and hostile frontier groups",
+          "note": "Rather than a uniformly policed empire with fixed borders, scholars describe the Shang polity as a dense Yellow River royal core linked outward through shifting kinship alliances, tribute obligations, and contested frontier zones.",
+          "citations": [
+            {
+              "source_id": "keightley-1999",
+              "locator": "pp. 232–291",
+              "verified_page": true
+            },
+            {
+              "source_id": "thorp-2005",
+              "locator": "territorial reach and outer polities of the Shang realm",
+              "verified_page": false
+            },
+            {
+              "source_id": "campbell-2018",
+              "locator": "networks of alliance, tribute, and frontier warfare",
+              "verified_page": false
+            }
+          ]
+        },
+        {
+          "phrase": "King Wu of Zhou led that coalition east. His army met the last Shang king, Di Xin, at the Battle of Muye",
+          "note": "Around 1046 BCE (Xia–Shang–Zhou Chronology Project) or 1045 BCE (Edward L. Shaughnessy), King Wu of Zhou united western border allies from the Wei River valley and defeated the last Shang king, Di Xin, at the Battle of Muye. In March 1976, archaeologists in Lintong, Shaanxi unearthed the bronze Li gui food bowl (National Museum of China), whose 32-character interior inscription confirms King Wu conquered the Shang on a jiazi morning when Jupiter (Sui) stood high.",
+          "citations": [
+            {
+              "source_id": "shaughnessy-1991",
+              "locator": "Li gui 32-character inscription and Battle of Muye chronology (1045 BCE)",
+              "verified_page": false
+            },
+            {
+              "source_id": "shaughnessy-1999",
+              "locator": "pp. 292–351",
+              "verified_page": true
+            },
+            {
+              "source_id": "li-feng-2013",
+              "locator": "Zhou conquest of Shang and Battle of Muye dating (1046/1045 BCE)",
+              "verified_page": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "figure": "Figure 6.1",
+      "file": "diagrams/ch06-locator-map.svg",
+      "title": "Where Our Story Takes Place: Shang China and the Yellow River (c. 1600–1046/1045 BCE)",
+      "sources": [
+        "bagley-1999",
+        "keightley-1999",
+        "thorp-2005",
+        "liu-chen-2012",
+        "campbell-2014"
+      ],
+      "note": "Geographic locator map built from Natural Earth 50m/110m coastlines and rivers showing the Yellow River (Huang He), Wei River, Yangtze River (Chang Jiang), and Indus River systems, with Chapter 6 hubs (Anyang/Yinxu, Zhengzhou, Wei River Valley, Middle Yangtze Copper Zone) alongside earlier Chapter 5 Indus Valley sites (Harappa and Mohenjo-daro)."
+    },
+    {
+      "figure": "Figure 6.2",
+      "file": "diagrams/ch06-oracle-bone-anatomy.svg",
+      "title": "Reading the Cracks: How Shang Oracle Bones Worked",
+      "sources": [
+        "keightley-1978",
+        "keightley-1999",
+        "keightley-2000",
+        "li-feng-2013"
+      ],
+      "note": "Artifact field plate showing back-of-shell bored hollows and hot-poker cracking (bu), front-of-shell T-shaped crack and four-part inscription structure grounded in King Wu Ding's childbirth shell for Lady Fu Hao (Heji 14002), and verified Shang script signs for divining (bu) and bound bamboo/wooden books (ce)."
+    },
+    {
+      "figure": "Figure 6.3",
+      "file": "diagrams/ch06-piece-mold-casting.svg",
+      "title": "Casting Bronze in Clay Piece-Molds — And Why Farmers Kept Stone Tools",
+      "sources": [
+        "bagley-1999",
+        "thorp-2005",
+        "li-yung-ti-2022",
+        "campbell-2018",
+        "chang-1980"
+      ],
+      "note": "Four-step ceramic piece-mold bronze casting cutaway paired with a calibrated height-and-weight scale check of the 133 cm, 832.84 kg Houmuwu bronze cauldron (National Museum of China) and a farm-tools contrast explaining why Yellow River loess farmers continued working with stone, shell, and wooden implements."
+    },
+    {
+      "figure": "Figure 6.4",
+      "file": "diagrams/ch06-fu-hao-tomb-inventory.svg",
+      "title": "Inside Lady Fu Hao's Unlooted Tomb (Excavated 1976 at Anyang)",
+      "sources": [
+        "cass-1980",
+        "bagley-1999",
+        "linduff-sun-2004",
+        "keightley-1999",
+        "li-feng-2013"
+      ],
+      "note": "Reconciled inventory chart of all 1,928 cataloged burial objects from Tomb M5 (755 jades, 564 bone objects, 468 bronzes totaling ~1.6 metric tons, 63 stone, 62 other cataloged items, 11 pottery, 5 ivory) plus ~6,900 cowrie shells, alongside illustrated profiles of Lady Fu Hao's 46.3 cm / 16 kg bronze owl wine vessel and ~9 kg bronze battle-axe."
+    },
+    {
+      "figure": "Figure 6.5",
+      "file": "diagrams/ch06-lineage-tribute-and-strain-loop.svg",
+      "title": "How Shang Power Worked — And Why Captive Raids Broke It",
+      "sources": [
+        "keightley-1999",
+        "bagley-1999",
+        "campbell-2018",
+        "shaughnessy-1991",
+        "shaughnessy-1999",
+        "li-feng-2013"
+      ],
+      "note": "System loop mapping Yellow River loess surplus, distant tribute, Anyang lineage foundries, public divination and ancestor feasts, and royal legitimacy alongside the crimson feedback trap of captive raids (>14,000 recorded human sacrificial victims) leading to the Zhou coalition and the Battle of Muye (c. 1046/1045 BCE, confirmed by the 32-character Li gui bronze vessel)."
+    }
+  ]
+}
