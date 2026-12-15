@@ -1,0 +1,581 @@
+<svg id="fig07-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640">
+  <defs>
+    <!-- Canvas & Card Gradients -->
+    <linearGradient id="f075-canvas" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F5EFE4"/>
+    </linearGradient>
+    <linearGradient id="f075-egypt-hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FBF3E4"/>
+      <stop offset="100%" stop-color="#F6E8CC"/>
+    </linearGradient>
+    <linearGradient id="f075-hittite-hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAF0EA"/>
+      <stop offset="100%" stop-color="#F4DFD3"/>
+    </linearGradient>
+    <!-- Material Gradients -->
+    <linearGradient id="f075-wood-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFB26A"/>
+      <stop offset="55%" stop-color="#C68E45"/>
+      <stop offset="100%" stop-color="#9A682B"/>
+    </linearGradient>
+    <linearGradient id="f075-wood-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A86943"/>
+      <stop offset="55%" stop-color="#844B2B"/>
+      <stop offset="100%" stop-color="#5E331B"/>
+    </linearGradient>
+    <linearGradient id="f075-rawhide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3DEC0"/>
+      <stop offset="100%" stop-color="#D4B07A"/>
+    </linearGradient>
+    <linearGradient id="f075-bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7BA73"/>
+      <stop offset="50%" stop-color="#B87D3B"/>
+      <stop offset="100%" stop-color="#7B4E1E"/>
+    </linearGradient>
+    <linearGradient id="f075-skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D79B6E"/>
+      <stop offset="100%" stop-color="#B7784C"/>
+    </linearGradient>
+    <linearGradient id="f075-linen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E6DCCB"/>
+    </linearGradient>
+    <linearGradient id="f075-tunic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D6A684"/>
+      <stop offset="100%" stop-color="#A8724F"/>
+    </linearGradient>
+    <linearGradient id="f075-shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6C9A2"/>
+      <stop offset="60%" stop-color="#C49A68"/>
+      <stop offset="100%" stop-color="#8C643B"/>
+    </linearGradient>
+    <!-- Map Gradients -->
+    <linearGradient id="f075-map-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F9F4E9"/>
+      <stop offset="100%" stop-color="#EFE6D5"/>
+    </linearGradient>
+    <linearGradient id="f075-river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D7DA3"/>
+      <stop offset="100%" stop-color="#226688"/>
+    </linearGradient>
+    <!-- Soft Card Shadow -->
+    <filter id="f075-shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#241D18" flood-opacity="0.08"/>
+    </filter>
+    <!-- Map Clip -->
+    <clipPath id="f075-map-clip">
+      <rect x="36" y="378" width="490" height="238" rx="7"/>
+    </clipPath>
+    <!-- Arrowhead Markers -->
+    <marker id="f075-arrow-gold" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#C2882A"/>
+    </marker>
+    <marker id="f075-arrow-crimson" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#A63D2F"/>
+    </marker>
+    <marker id="f075-arrow-green" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#1E6A52"/>
+    </marker>
+  </defs>
+
+  <style>
+    #fig07-5 text { font-family: "Georgia", "Times New Roman", serif; fill: #241D18; }
+    #fig07-5 .title { font-size: 17px; font-weight: 700; fill: #241D18; }
+    #fig07-5 .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 11.5px; font-weight: 400; fill: #5E5248; }
+    #fig07-5 .card-title { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.4px; fill: #241D18; }
+    #fig07-5 .pill-txt { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #241D18; }
+    #fig07-5 .callout-b { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 10.8px; font-weight: 700; fill: #241D18; }
+    #fig07-5 .callout-s { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 10.5px; font-weight: 400; fill: #5E5248; }
+    #fig07-5 .axle-lbl { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #A63D2F; }
+    #fig07-5 .prov { font-family: "Georgia", serif; font-size: 10.5px; font-style: italic; font-weight: 400; fill: #5E5248; }
+    #fig07-5 .map-lbl { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #241D18; }
+    #fig07-5 .map-sub { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 10.5px; font-weight: 400; fill: #5E5248; }
+    #fig07-5 .river-lbl { font-family: "Georgia", serif; font-size: 11px; font-style: italic; font-weight: 700; fill: #1D5F7D; paint-order: stroke; stroke: #F5EFE2; stroke-width: 3.2px; stroke-linejoin: round; }
+    #fig07-5 .step-b { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 10.6px; font-weight: 700; fill: #241D18; }
+    #fig07-5 .step-t { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 10.5px; font-weight: 400; fill: #3A312A; }
+    #fig07-5 .badge-num { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; dominant-baseline: central; }
+    #fig07-5 .leader { stroke: #5E5248; stroke-width: 1.1; fill: none; }
+    #fig07-5 .axle-guide { stroke: #A63D2F; stroke-width: 1.2; stroke-dasharray: 2.5 2; fill: none; }
+  </style>
+
+  <!-- Background Parchment Canvas -->
+  <rect x="0" y="0" width="960" height="640" fill="url(#f075-canvas)"/>
+
+  <!-- Header -->
+  <text x="24" y="29" class="title">Figure 7.5 · Two War Chariots and the Ambush at Kadesh (c. 1274 BCE)</text>
+  <text x="24" y="47" class="subtitle">Side-by-side chariot engineering (top) and the four-stage clash on the Orontes River (bottom)</text>
+  <line x1="24" y1="56" x2="936" y2="56" stroke="#D8CFC2" stroke-width="1"/>
+
+  <!-- ===================================================================== -->
+  <!-- TOP HALF: SIDE-BY-SIDE DIMENSIONAL CHARIOT COMPARISON                 -->
+  <!-- ===================================================================== -->
+
+  <!-- LEFT CARD: EGYPTIAN LIGHT 2-MAN CHARIOT -->
+  <g filter="url(#f075-shadow)">
+    <rect x="24" y="66" width="448" height="264" rx="10" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1.2"/>
+  </g>
+  <!-- Card Header -->
+  <path d="M 34 66 L 462 66 Q 472 66 472 76 L 472 98 L 24 98 L 24 76 Q 24 66 34 66 Z" fill="url(#f075-egypt-hdr)"/>
+  <line x1="24" y1="98" x2="472" y2="98" stroke="#E2D5BE" stroke-width="1"/>
+  <rect x="34" y="74" width="5" height="16" rx="2" fill="#D9A34A"/>
+  <text x="46" y="86.5" class="card-title">EGYPTIAN LIGHT 2-MAN CHARIOT</text>
+  <!-- Weight Badge -->
+  <rect x="352" y="72" width="110" height="20" rx="10" fill="#FFFFFF" stroke="#D9A34A" stroke-width="1.2"/>
+  <text x="407" y="85.5" text-anchor="middle" class="pill-txt">~30 kg (~65 lb)</text>
+
+  <!-- Illustration Stage: Egyptian Chariot (Facing Right) -->
+  <g id="f075-egypt-chariot">
+    <!-- Ground line & soft shadow (spans cleanly beneath chariot only) -->
+    <ellipse cx="238" cy="260" rx="88" ry="5.5" fill="#E9DFCE"/>
+    <line x1="154" y1="260" x2="314" y2="260" stroke="#D8CFC2" stroke-width="1"/>
+
+    <!-- Far Wheel (3/4 depth peek behind cab) -->
+    <g opacity="0.52">
+      <circle cx="221" cy="216" r="34" fill="none" stroke="#8C6232" stroke-width="4.5"/>
+      <circle cx="221" cy="216" r="5" fill="#6E4A22"/>
+      <line x1="221" y1="182" x2="221" y2="250" stroke="#8C6232" stroke-width="2"/>
+      <line x1="191.5" y1="199" x2="250.5" y2="233" stroke="#8C6232" stroke-width="2"/>
+      <line x1="250.5" y1="199" x2="191.5" y2="233" stroke="#8C6232" stroke-width="2"/>
+    </g>
+
+    <!-- Draft Pole extending forward-right to yoke stub -->
+    <path d="M 204 229 L 266 233 Q 305 234 342 210 L 372 197" fill="none" stroke="#9A682B" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M 204 228 L 266 232 Q 305 233 342 209 L 372 196" fill="none" stroke="#DFB26A" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Rawhide lashing bands on pole -->
+    <line x1="274" y1="230" x2="274" y2="237" stroke="#5E3E1C" stroke-width="2.5"/>
+    <line x1="280" y1="230" x2="280" y2="237" stroke="#5E3E1C" stroke-width="2.5"/>
+    <!-- Yoke stub at front tip -->
+    <path d="M 366 190 Q 373 197 376 206" fill="none" stroke="#7A4F22" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="371" cy="197" r="3.5" fill="#D9A34A" stroke="#5E3E1C" stroke-width="1"/>
+
+    <!-- Woven Leather Floor Deck (3/4 perspective) -->
+    <polygon points="196,230 266,230 276,221 208,221" fill="#C49A62" stroke="#7A4F22" stroke-width="1.3"/>
+    <line x1="210" y1="230" x2="220" y2="221" stroke="#8C6232" stroke-width="0.9"/>
+    <line x1="226" y1="230" x2="236" y2="221" stroke="#8C6232" stroke-width="0.9"/>
+    <line x1="242" y1="230" x2="252" y2="221" stroke="#8C6232" stroke-width="0.9"/>
+    <line x1="256" y1="230" x2="266" y2="221" stroke="#8C6232" stroke-width="0.9"/>
+
+    <!-- 2-MAN CREW (Standing inside cab, drawn behind near cab rail) -->
+    <!-- Driver (front-right inside cab) -->
+    <g id="f075-egypt-driver">
+      <path d="M 244 199 L 242 226 M 252 199 L 256 226" stroke="#B7784C" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 239 182 L 257 182 L 260 206 L 238 206 Z" fill="url(#f075-linen)" stroke="#8E7F6B" stroke-width="1.1"/>
+      <path d="M 241 156 L 257 156 L 256 183 L 240 183 Z" fill="url(#f075-skin)" stroke="#7A4F22" stroke-width="1"/>
+      <path d="M 241 157 Q 249 164 257 157" fill="#D9A34A" stroke="#7A4F22" stroke-width="0.8"/>
+      <circle cx="250" cy="145" r="8.2" fill="url(#f075-skin)" stroke="#7A4F22" stroke-width="1"/>
+      <path d="M 241 145 Q 241 135 251 136 Q 257 136 257 142 L 252 142 Q 247 143 245 152 L 240 151 Z" fill="#241D18"/>
+      <path d="M 254 161 L 274 170 L 285 168" fill="none" stroke="#B7784C" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 285 168 Q 325 180 368 190" fill="none" stroke="#5E3E1C" stroke-width="1.2"/>
+      <path d="M 285 170 Q 325 184 367 195" fill="none" stroke="#5E3E1C" stroke-width="1.1"/>
+    </g>
+
+    <!-- Archer (rear-left inside cab, drawing composite bow clear of driver's face) -->
+    <g id="f075-egypt-archer">
+      <path d="M 213 199 L 210 226 M 222 199 L 225 226" stroke="#B7784C" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 209 181 L 227 181 L 229 205 L 207 205 Z" fill="url(#f075-linen)" stroke="#8E7F6B" stroke-width="1.1"/>
+      <path d="M 210 154 L 227 154 L 226 182 L 209 182 Z" fill="url(#f075-skin)" stroke="#7A4F22" stroke-width="1"/>
+      <path d="M 211 156 L 225 180" stroke="#D9A34A" stroke-width="3.2"/>
+      <circle cx="219" cy="143" r="8.2" fill="url(#f075-skin)" stroke="#7A4F22" stroke-width="1"/>
+      <path d="M 210 143 Q 210 133 220 134 Q 226 134 226 140 L 220 140 Q 216 141 214 150 L 209 149 Z" fill="#241D18"/>
+      <line x1="211" y1="139" x2="227" y2="139" stroke="#D9A34A" stroke-width="1.8"/>
+      <!-- Bow arm raised slightly higher so recurved bow sits cleanly forward-right -->
+      <path d="M 225 160 L 265 151" fill="none" stroke="#B7784C" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 215 160 L 206 158 L 222 153" fill="none" stroke="#C78A5D" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Recurved Composite Bow -->
+      <path d="M 258 120 Q 276 128 271 150 Q 276 168 258 179" fill="none" stroke="#6E441E" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M 258 120 Q 275 128 270 150 Q 275 168 258 179" fill="none" stroke="#D9A34A" stroke-width="1.1"/>
+      <polyline points="258,120 223,152 258,179" fill="none" stroke="#5E5248" stroke-width="0.9"/>
+      <line x1="223" y1="152" x2="288" y2="149" stroke="#241D18" stroke-width="1.4"/>
+      <polygon points="288,149 281,146.2 281,151.8" fill="#B85D3B"/>
+    </g>
+
+    <!-- Bentwood Cab Frame -->
+    <path d="M 208 221 L 208 178 Q 208 170 238 170 Q 272 170 274 190 L 274 221" fill="none" stroke="#8C6232" stroke-width="3"/>
+    <path d="M 196 230 L 196 190 Q 198 177 226 177 L 266 177 Q 272 177 272 192 L 266 230 Z" fill="url(#f075-rawhide)" fill-opacity="0.88" stroke="#7A4F22" stroke-width="2.4"/>
+    <path d="M 205 210 L 205 190 Q 206 185 220 185 L 236 185 L 236 210 Z" fill="#FBF8F3" fill-opacity="0.65" stroke="#9A682B" stroke-width="1.4"/>
+    <path d="M 196 230 L 196 188 Q 198 175 228 175 L 266 175 Q 273 175 273 192 L 266 230" fill="none" stroke="url(#f075-wood-light)" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Rawhide lashing bindings -->
+    <g stroke="#5E3E1C" stroke-width="1.5">
+      <line x1="193" y1="196" x2="199" y2="199"/>
+      <line x1="193" y1="200" x2="199" y2="203"/>
+      <line x1="267" y1="190" x2="275" y2="193"/>
+      <line x1="267" y1="194" x2="275" y2="197"/>
+      <line x1="193" y1="223" x2="200" y2="227"/>
+    </g>
+    <!-- Slanted Bowcase / Quiver -->
+    <g transform="rotate(28 250 202)">
+      <rect x="242" y="179" width="14" height="46" rx="4" fill="#B85D3B" stroke="#6E331D" stroke-width="1.2"/>
+      <line x1="242" y1="190" x2="256" y2="190" stroke="#D9A34A" stroke-width="2"/>
+      <line x1="242" y1="214" x2="256" y2="214" stroke="#D9A34A" stroke-width="2"/>
+      <line x1="246" y1="179" x2="245" y2="171" stroke="#241D18" stroke-width="1.2"/>
+      <line x1="250" y1="179" x2="250" y2="170" stroke="#241D18" stroke-width="1.2"/>
+      <line x1="253" y1="179" x2="255" y2="172" stroke="#241D18" stroke-width="1.2"/>
+    </g>
+
+    <!-- Near 6-Spoked Wheel (REAR-MOUNTED at cx=205, cy=220) -->
+    <g id="f075-egypt-wheel">
+      <circle cx="205" cy="220" r="38" fill="none" stroke="#5E3E1C" stroke-width="6.5"/>
+      <circle cx="205" cy="220" r="38" fill="none" stroke="url(#f075-wood-light)" stroke-width="3.6"/>
+      <line x1="205" y1="185" x2="205" y2="255" stroke="#9A682B" stroke-width="2.6"/>
+      <line x1="174.7" y1="202.5" x2="235.3" y2="237.5" stroke="#9A682B" stroke-width="2.6"/>
+      <line x1="235.3" y1="202.5" x2="174.7" y2="237.5" stroke="#9A682B" stroke-width="2.6"/>
+      <line x1="205" y1="185" x2="205" y2="255" stroke="#DFB26A" stroke-width="0.9"/>
+      <line x1="174.7" y1="202.5" x2="235.3" y2="237.5" stroke="#DFB26A" stroke-width="0.9"/>
+      <line x1="235.3" y1="202.5" x2="174.7" y2="237.5" stroke="#DFB26A" stroke-width="0.9"/>
+      <circle cx="205" cy="220" r="7.5" fill="url(#f075-bronze)" stroke="#4A2E14" stroke-width="1.4"/>
+      <circle cx="205" cy="220" r="2.8" fill="#FBF3E4" stroke="#4A2E14" stroke-width="1"/>
+    </g>
+
+    <!-- Architectural Axle-Position Bracket below ground line (cab span vs rear axle) -->
+    <g transform="translate(0, 0)">
+      <line x1="196" y1="266" x2="196" y2="275" stroke="#8E7F6B" stroke-width="1.2"/>
+      <line x1="270" y1="266" x2="270" y2="275" stroke="#8E7F6B" stroke-width="1.2"/>
+      <line x1="196" y1="272" x2="270" y2="272" stroke="#8E7F6B" stroke-width="1.2"/>
+      <line x1="205" y1="259" x2="205" y2="276" class="axle-guide"/>
+      <circle cx="205" cy="272" r="3.2" fill="#A63D2F"/>
+      <text x="233" y="287" text-anchor="middle" class="axle-lbl">Axle at rear of cab</text>
+    </g>
+
+    <!-- Egyptian Callouts (zero overlap, >=10.5px) -->
+    <text x="36" y="119" class="callout-b">2-man crew</text>
+    <text x="36" y="133" class="callout-s">Driver + archer</text>
+    <polyline points="118,123 180,123 204,140" class="leader"/>
+    <circle cx="204" cy="140" r="2.3" fill="#5E5248"/>
+
+    <text x="326" y="119" class="callout-b">Composite bow</text>
+    <text x="326" y="133" class="callout-s">Fast mobile firing</text>
+    <text x="326" y="146" class="callout-s">platform</text>
+    <polyline points="320,123 288,123 274,134" class="leader"/>
+    <circle cx="274" cy="134" r="2.3" fill="#5E5248"/>
+
+    <text x="36" y="179" class="callout-b">Bentwood cab</text>
+    <text x="36" y="193" class="callout-s">Lashed with rawhide</text>
+    <line x1="142" y1="185" x2="194" y2="189" class="leader"/>
+    <circle cx="194" cy="189" r="2.3" fill="#5E5248"/>
+
+    <text x="36" y="236" class="callout-b">Rear-mounted axle</text>
+    <text x="36" y="250" class="callout-s">Tight, stable turns</text>
+    <polyline points="145,239 162,239 196,223" class="leader"/>
+    <circle cx="196" cy="223" r="2.5" fill="#A63D2F"/>
+
+    <text x="326" y="242" class="callout-b">6-spoked wheel</text>
+    <text x="326" y="256" class="callout-s">Whole cart light enough</text>
+    <text x="326" y="269" class="callout-s">for one soldier to hoist</text>
+    <polyline points="320,246 254,246 239,238" class="leader"/>
+    <circle cx="239" cy="238" r="2.3" fill="#5E5248"/>
+  </g>
+
+  <!-- Provenance Footer Bar (Left Card) -->
+  <rect x="34" y="298" width="428" height="24" rx="5" fill="#FBF8F3" stroke="#E6DDD0" stroke-width="1"/>
+  <text x="248" y="313.5" text-anchor="middle" class="prov">Evidence source: Based on surviving Egyptian tombs</text>
+
+
+  <!-- RIGHT CARD: HITTITE HEAVIER 3-MAN CHARIOT -->
+  <g filter="url(#f075-shadow)">
+    <rect x="488" y="66" width="448" height="264" rx="10" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1.2"/>
+  </g>
+  <!-- Card Header -->
+  <path d="M 498 66 L 926 66 Q 936 66 936 76 L 936 98 L 488 98 L 488 76 Q 488 66 498 66 Z" fill="url(#f075-hittite-hdr)"/>
+  <line x1="488" y1="98" x2="936" y2="98" stroke="#E5D0C3" stroke-width="1"/>
+  <rect x="498" y="74" width="5" height="16" rx="2" fill="#B85D3B"/>
+  <text x="510" y="86.5" class="card-title">HITTITE HEAVIER 3-MAN CHARIOT</text>
+  <!-- Role Badge -->
+  <rect x="794" y="72" width="132" height="20" rx="10" fill="#FFFFFF" stroke="#B85D3B" stroke-width="1.2"/>
+  <text x="860" y="85.5" text-anchor="middle" class="pill-txt">Close-quarters shock</text>
+
+  <!-- Illustration Stage: Hittite Chariot (Facing Left) -->
+  <g id="f075-hittite-chariot">
+    <!-- Ground line & soft shadow (spans cleanly beneath chariot only) -->
+    <ellipse cx="706" cy="260" rx="88" ry="5.5" fill="#E9DFCE"/>
+    <line x1="624" y1="260" x2="786" y2="260" stroke="#D8CFC2" stroke-width="1"/>
+
+    <!-- Far Wheel (3/4 depth peek behind cab) -->
+    <g opacity="0.52">
+      <circle cx="696" cy="216" r="34" fill="none" stroke="#6E3B20" stroke-width="5"/>
+      <circle cx="696" cy="216" r="5.5" fill="#4E2915"/>
+      <line x1="696" y1="182" x2="696" y2="250" stroke="#6E3B20" stroke-width="2.4"/>
+      <line x1="666.5" y1="199" x2="725.5" y2="233" stroke="#6E3B20" stroke-width="2.4"/>
+      <line x1="725.5" y1="199" x2="666.5" y2="233" stroke="#6E3B20" stroke-width="2.4"/>
+    </g>
+
+    <!-- Heavy Draft Pole extending forward-left -->
+    <path d="M 712 229 L 656 233 Q 620 234 584 212 L 552 198" fill="none" stroke="#5E331B" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M 712 228 L 656 232 Q 620 233 584 211 L 552 197" fill="none" stroke="#A86943" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 558 191 Q 551 198 548 207" fill="none" stroke="#5E331B" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="553" cy="198" r="3.8" fill="#B85D3B" stroke="#4A2512" stroke-width="1"/>
+
+    <!-- Heavy Timber Floor Deck (wider cab: x=658 to x=764) -->
+    <polygon points="658,230 764,230 752,220 648,220" fill="#9A6842" stroke="#5E331B" stroke-width="1.4"/>
+
+    <!-- 3-MAN CREW (Driver, Shield-bearer, Spearman) -->
+    <!-- Driver (front-left) -->
+    <g id="f075-hittite-driver">
+      <rect x="668" y="158" width="16" height="44" rx="3" fill="url(#f075-tunic)" stroke="#5E331B" stroke-width="1"/>
+      <circle cx="676" cy="146" r="8" fill="url(#f075-skin)" stroke="#5E331B" stroke-width="1"/>
+      <path d="M 667 145 Q 670 132 677 131 Q 684 133 685 145 Z" fill="url(#f075-bronze)" stroke="#4A2E14" stroke-width="1"/>
+      <path d="M 671 163 L 652 172 L 640 170" fill="none" stroke="#B7784C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 640 170 Q 600 180 556 191" fill="none" stroke="#4A2512" stroke-width="1.2"/>
+      <path d="M 640 172 Q 600 184 557 196" fill="none" stroke="#4A2512" stroke-width="1.1"/>
+    </g>
+
+    <!-- Spearman (rear-right) -->
+    <g id="f075-hittite-spearman">
+      <rect x="734" y="157" width="17" height="46" rx="3" fill="#B87654" stroke="#5E331B" stroke-width="1"/>
+      <circle cx="742" cy="145" r="8" fill="url(#f075-skin)" stroke="#5E331B" stroke-width="1"/>
+      <path d="M 733 144 Q 736 131 743 130 Q 750 132 751 144 Z" fill="url(#f075-bronze)" stroke="#4A2E14" stroke-width="1"/>
+      <line x1="766" y1="178" x2="626" y2="126" stroke="#4A2E14" stroke-width="2.6" stroke-linecap="round"/>
+      <polygon points="626,126 639,126.5 636,133.5" fill="#B87D3B" stroke="#4A2E14" stroke-width="0.9"/>
+      <path d="M 737 163 L 722 161 L 716 158" fill="none" stroke="#B7784C" stroke-width="3.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Shield-bearer (center, holding waisted hide shield) -->
+    <g id="f075-hittite-shield">
+      <rect x="701" y="157" width="17" height="46" rx="3" fill="url(#f075-tunic)" stroke="#5E331B" stroke-width="1"/>
+      <circle cx="710" cy="145" r="8" fill="url(#f075-skin)" stroke="#5E331B" stroke-width="1"/>
+      <path d="M 701 144 Q 704 131 711 130 Q 718 132 719 144 Z" fill="url(#f075-bronze)" stroke="#4A2E14" stroke-width="1"/>
+      <path d="M 684 148 Q 698 143 712 148 Q 707 168 712 188 Q 698 193 684 188 Q 689 168 684 148 Z" fill="url(#f075-shield)" stroke="#5E331B" stroke-width="1.6"/>
+      <circle cx="698" cy="168" r="4.2" fill="#B87D3B" stroke="#5E331B" stroke-width="1"/>
+    </g>
+
+    <!-- Wider, Heavier Solid Wooden Cab (x=658 to x=764) -->
+    <path d="M 658 230 L 658 180 Q 658 173 667 173 L 756 173 Q 764 173 764 180 L 764 230 Z" fill="url(#f075-wood-dark)" stroke="#4A2512" stroke-width="2.4"/>
+    <line x1="658" y1="192" x2="764" y2="192" stroke="#4A2512" stroke-width="2.2"/>
+    <line x1="658" y1="211" x2="764" y2="211" stroke="#4A2512" stroke-width="2.2"/>
+    <line x1="686" y1="173" x2="686" y2="230" stroke="#5E331B" stroke-width="2"/>
+    <line x1="736" y1="173" x2="736" y2="230" stroke="#5E331B" stroke-width="2"/>
+    <line x1="662" y1="175.5" x2="760" y2="175.5" stroke="#C98A60" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="665" cy="182" r="2" fill="#E7BA73"/>
+    <circle cx="757" cy="182" r="2" fill="#E7BA73"/>
+    <circle cx="665" cy="221" r="2" fill="#E7BA73"/>
+    <circle cx="757" cy="221" r="2" fill="#E7BA73"/>
+
+    <!-- Near Heavy 6-Spoked Wheel (MID-MOUNTED at cx=711, cy=220) -->
+    <g id="f075-hittite-wheel">
+      <circle cx="711" cy="220" r="38" fill="none" stroke="#4A2512" stroke-width="7.5"/>
+      <circle cx="711" cy="220" r="38" fill="none" stroke="#A86943" stroke-width="4"/>
+      <line x1="711" y1="185" x2="711" y2="255" stroke="#6E3B20" stroke-width="3.2"/>
+      <line x1="680.7" y1="202.5" x2="741.3" y2="237.5" stroke="#6E3B20" stroke-width="3.2"/>
+      <line x1="741.3" y1="202.5" x2="680.7" y2="237.5" stroke="#6E3B20" stroke-width="3.2"/>
+      <line x1="711" y1="185" x2="711" y2="255" stroke="#C98A60" stroke-width="1"/>
+      <line x1="680.7" y1="202.5" x2="741.3" y2="237.5" stroke="#C98A60" stroke-width="1"/>
+      <line x1="741.3" y1="202.5" x2="680.7" y2="237.5" stroke="#C98A60" stroke-width="1"/>
+      <circle cx="711" cy="220" r="8.5" fill="url(#f075-bronze)" stroke="#4A2512" stroke-width="1.5"/>
+      <circle cx="711" cy="220" r="3.2" fill="#FBF3E4" stroke="#4A2512" stroke-width="1"/>
+    </g>
+
+    <!-- Architectural Axle-Position Bracket below ground line (cab span vs mid axle) -->
+    <g transform="translate(0, 0)">
+      <line x1="658" y1="266" x2="658" y2="275" stroke="#8E7F6B" stroke-width="1.2"/>
+      <line x1="764" y1="266" x2="764" y2="275" stroke="#8E7F6B" stroke-width="1.2"/>
+      <line x1="658" y1="272" x2="764" y2="272" stroke="#8E7F6B" stroke-width="1.2"/>
+      <line x1="711" y1="259" x2="711" y2="276" class="axle-guide"/>
+      <circle cx="711" cy="272" r="3.2" fill="#A63D2F"/>
+      <text x="711" y="287" text-anchor="middle" class="axle-lbl">Axle at center of cab</text>
+    </g>
+
+    <!-- Hittite Callouts (zero overlap, >=10.5px, strictly grounded) -->
+    <text x="502" y="119" class="callout-b">Long spear</text>
+    <text x="502" y="133" class="callout-s">Built for close-range</text>
+    <text x="502" y="146" class="callout-s">shock impact</text>
+    <polyline points="576,122 612,122 624,126" class="leader"/>
+    <circle cx="624" cy="126" r="2.3" fill="#5E5248"/>
+
+    <text x="794" y="119" class="callout-b">3-man crew</text>
+    <text x="794" y="133" class="callout-s">Driver, shield-bearer,</text>
+    <text x="794" y="146" class="callout-s">&amp; spearman</text>
+    <polyline points="788,123 768,123 753,138" class="leader"/>
+    <circle cx="753" cy="138" r="2.3" fill="#5E5248"/>
+
+    <text x="794" y="185" class="callout-b">Wider, heavier</text>
+    <text x="794" y="199" class="callout-s">wooden cab</text>
+    <line x1="788" y1="190" x2="766" y2="190" class="leader"/>
+    <circle cx="766" cy="190" r="2.3" fill="#5E5248"/>
+
+    <text x="794" y="234" class="callout-b">Mid-mounted axle</text>
+    <text x="794" y="248" class="callout-s">Centered beneath cab</text>
+    <text x="794" y="261" class="callout-s">for heavy impact</text>
+    <polyline points="788,238 762,238 720,225" class="leader"/>
+    <circle cx="720" cy="225" r="2.5" fill="#A63D2F"/>
+
+    <text x="502" y="242" class="callout-b">Heavy timber frame</text>
+    <text x="502" y="256" class="callout-s">Built to smash enemy</text>
+    <text x="502" y="269" class="callout-s">lines at close range</text>
+    <polyline points="614,246 654,246 660,228" class="leader"/>
+    <circle cx="660" cy="228" r="2.3" fill="#5E5248"/>
+  </g>
+
+  <!-- Provenance Footer Bar (Right Card) -->
+  <rect x="498" y="298" width="428" height="24" rx="5" fill="#FBF8F3" stroke="#E6DDD0" stroke-width="1"/>
+  <text x="712" y="313.5" text-anchor="middle" class="prov">Evidence source: As depicted on Egyptian Kadesh wall carvings</text>
+
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM HALF: TACTICAL SCHEMATIC OF KADESH ON THE ORONTES RIVER        -->
+  <!-- ===================================================================== -->
+  <g filter="url(#f075-shadow)">
+    <rect x="24" y="342" width="912" height="284" rx="10" fill="#FFFFFF" stroke="#D8CFC2" stroke-width="1.2"/>
+  </g>
+  <!-- Bottom Card Header -->
+  <path d="M 34 342 L 926 342 Q 936 342 936 352 L 936 372 L 24 372 L 24 352 Q 24 342 34 342 Z" fill="#FBF8F3"/>
+  <line x1="24" y1="372" x2="936" y2="372" stroke="#E2D9CB" stroke-width="1"/>
+  <text x="36" y="361" class="card-title">BATTLE OF KADESH TACTICAL SCHEMATIC (ON THE ORONTES RIVER)</text>
+
+  <!-- Inline Legend on Header Right -->
+  <g transform="translate(566, 351)">
+    <rect x="0" y="2" width="12" height="8" rx="2" fill="#D9A34A"/>
+    <text x="16" y="10" class="callout-s">Egyptian divisions</text>
+    <rect x="118" y="2" width="12" height="8" rx="2" fill="#A63D2F"/>
+    <text x="134" y="10" class="callout-s">Hittite ambush</text>
+    <rect x="220" y="2" width="12" height="8" rx="2" fill="#1E6A52"/>
+    <text x="236" y="10" class="callout-s">Ne'arin rescue</text>
+  </g>
+
+  <!-- LEFT: TACTICAL MAP PANEL -->
+  <rect x="36" y="378" width="490" height="238" rx="7" fill="url(#f075-map-bg)" stroke="#D8CFC2" stroke-width="1"/>
+  <g clip-path="url(#f075-map-clip)">
+    <!-- Subtle Topographic Contour Ridges -->
+    <path d="M 36 420 Q 110 402 170 432 T 290 412 T 410 385" fill="none" stroke="#E7DCC7" stroke-width="1.2"/>
+    <path d="M 410 465 Q 455 478 495 520 T 530 570" fill="none" stroke="#E7DCC7" stroke-width="1.2"/>
+    <path d="M 440 440 Q 485 452 528 495" fill="none" stroke="#E7DCC7" stroke-width="1.2"/>
+    <ellipse cx="470" cy="545" rx="72" ry="42" fill="#E9DFCB" opacity="0.55"/>
+
+    <!-- Meandering Teal Orontes River (Kadesh sits on its western bend) -->
+    <path d="M 275 622 C 288 590, 344 576, 355 544 C 366 512, 376 492, 346 472 C 316 452, 338 424, 372 406 C 398 392, 412 384, 424 374" fill="none" stroke="#C8DCE4" stroke-width="24" stroke-linecap="round"/>
+    <path d="M 275 622 C 288 590, 344 576, 355 544 C 366 512, 376 492, 346 472 C 316 452, 338 424, 372 406 C 398 392, 412 384, 424 374" fill="none" stroke="url(#f075-river)" stroke-width="15" stroke-linecap="round"/>
+    <path d="M 275 622 C 288 590, 344 576, 355 544 C 366 512, 376 492, 346 472 C 316 452, 338 424, 372 406 C 398 392, 412 384, 424 374" fill="none" stroke="#7CC0DC" stroke-width="2.2" stroke-dasharray="14 10" opacity="0.7"/>
+    <!-- River Ford Markers south of Kadesh -->
+    <line x1="333" y1="556" x2="352" y2="564" stroke="#FBF8F3" stroke-width="1.6" stroke-dasharray="2.5 2"/>
+    <line x1="337" y1="549" x2="356" y2="557" stroke="#FBF8F3" stroke-width="1.6" stroke-dasharray="2.5 2"/>
+
+    <!-- River Label placed cleanly on the parchment bank parallel to channel -->
+    <text x="380" y="432" class="river-lbl" transform="rotate(-26 380 432)">Orontes River</text>
+
+    <!-- Walled Fortress of Kadesh (on the western bend of the Orontes) -->
+    <g id="f075-kadesh-fort" transform="translate(298, 488)">
+      <ellipse cx="26" cy="20" rx="34" ry="22" fill="#DFD3BC"/>
+      <polygon points="8,10 42,6 52,20 40,34 8,30 2,20" fill="#D5B992" stroke="#5E3E1C" stroke-width="1.8"/>
+      <rect x="17" y="13" width="18" height="13" rx="1.5" fill="#B85D3B" stroke="#4A2512" stroke-width="1.2"/>
+      <rect x="5" y="7" width="6" height="6" fill="#8C6232" stroke="#4A2512" stroke-width="0.9"/>
+      <rect x="39" y="4" width="6" height="6" fill="#8C6232" stroke="#4A2512" stroke-width="0.9"/>
+      <rect x="48" y="17" width="6" height="6" fill="#8C6232" stroke="#4A2512" stroke-width="0.9"/>
+      <rect x="37" y="30" width="6" height="6" fill="#8C6232" stroke="#4A2512" stroke-width="0.9"/>
+      <rect x="5" y="27" width="6" height="6" fill="#8C6232" stroke="#4A2512" stroke-width="0.9"/>
+    </g>
+    <text x="324" y="484" text-anchor="middle" class="map-lbl">KADESH</text>
+
+    <!-- Egyptian March Route from South -->
+    <path d="M 96 608 C 145 588, 198 566, 212 532 C 224 504, 214 478, 198 456" fill="none" stroke="#C2882A" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#f075-arrow-gold)"/>
+
+    <!-- Trailing Divisions: Ptah & Seth -->
+    <rect x="64" y="592" width="84" height="19" rx="4" fill="#FBF3E4" stroke="#D9A34A" stroke-width="1.2"/>
+    <text x="106" y="605" text-anchor="middle" class="map-lbl">Ptah &amp; Seth</text>
+
+    <!-- Marching Re Division -->
+    <rect x="184" y="534" width="54" height="19" rx="4" fill="#FBF3E4" stroke="#D9A34A" stroke-width="1.3"/>
+    <text x="211" y="547" text-anchor="middle" class="map-lbl">Re div.</text>
+
+    <!-- Ramesses II's Camp (Amun Division, NW of Kadesh) — generously padded -->
+    <g id="f075-amun-camp">
+      <rect x="145" y="399" width="82" height="51" rx="5" fill="#FBF3E4" stroke="#C2882A" stroke-width="2" stroke-dasharray="5 2.5"/>
+      <polygon points="186,406 196,417 176,417" fill="#D9A34A" stroke="#7A4F22" stroke-width="1"/>
+      <text x="186" y="431" text-anchor="middle" class="map-lbl">Amun camp</text>
+      <text x="186" y="444" text-anchor="middle" class="map-sub">(Ramesses II)</text>
+    </g>
+
+    <!-- Hidden Hittite Army Staging East/Behind Kadesh -->
+    <g id="f075-hittite-staging">
+      <rect x="386" y="492" width="126" height="34" rx="5" fill="#FAF0EA" stroke="#B85D3B" stroke-width="1.4"/>
+      <text x="449" y="506" text-anchor="middle" class="map-lbl" style="fill:#8A3324;">Hittite chariot force</text>
+      <text x="449" y="519" text-anchor="middle" class="map-sub">(hidden behind Kadesh)</text>
+    </g>
+
+    <!-- STEP 2: Hittite Surprise Ambush Arrow -->
+    <path d="M 412 527 C 392 558, 355 568, 304 562 C 276 558, 258 552, 245 546" fill="none" stroke="#A63D2F" stroke-width="3.6" marker-end="url(#f075-arrow-crimson)"/>
+    <path d="M 224 532 C 234 504, 240 478, 226 454" fill="none" stroke="#A63D2F" stroke-width="3.4" marker-end="url(#f075-arrow-crimson)"/>
+    <polygon points="241,543 245,537 248,543 254,544 249,548 251,554 245,551 239,555 241,548 236,544" fill="#A63D2F" stroke="#FFFFFF" stroke-width="0.8"/>
+
+    <!-- STEP 3: Ne'arin Coastal Rescue from West -->
+    <path d="M 48 430 C 78 430, 110 432, 139 430" fill="none" stroke="#1E6A52" stroke-width="3.6" marker-end="url(#f075-arrow-green)"/>
+    <text x="92" y="413" text-anchor="middle" class="map-lbl" style="fill:#1E6A52;">Ne'arin</text>
+    <text x="92" y="425" text-anchor="middle" class="map-sub" style="fill:#1E6A52;">(from west)</text>
+
+    <!-- Push-back arrow driving Hittites back east across river -->
+    <path d="M 233 431 C 274 425, 310 431, 342 448" fill="none" stroke="#1E6A52" stroke-width="2.4" stroke-dasharray="5 3" marker-end="url(#f075-arrow-green)"/>
+
+    <!-- Stalemate label beside Badge 4 -->
+    <text x="278" y="414" text-anchor="middle" class="map-sub" style="font-weight:700; fill:#5E5248;">Stalemate</text>
+
+    <!-- Decoy Shasu Scout Callout on Map -->
+    <text x="116" y="520" text-anchor="middle" class="map-sub">Decoy Shasu</text>
+    <text x="116" y="532" text-anchor="middle" class="map-sub">scouts mislead</text>
+    <line x1="154" y1="528" x2="188" y2="538" stroke="#5E5248" stroke-width="1" stroke-dasharray="2 2"/>
+
+    <!-- Numbered Step Badges on Map (1, 2, 3, 4) -->
+    <circle cx="152" cy="566" r="10.5" fill="#D9A34A" stroke="#FFFFFF" stroke-width="1.6"/>
+    <text x="152" y="566" class="badge-num">1</text>
+
+    <circle cx="326" cy="563" r="10.5" fill="#A63D2F" stroke="#FFFFFF" stroke-width="1.6"/>
+    <text x="326" y="563" class="badge-num">2</text>
+
+    <circle cx="114" cy="447" r="10.5" fill="#1E6A52" stroke="#FFFFFF" stroke-width="1.6"/>
+    <text x="114" y="447" class="badge-num">3</text>
+
+    <circle cx="298" cy="444" r="10.5" fill="#5E5248" stroke="#FFFFFF" stroke-width="1.6"/>
+    <text x="298" y="444" class="badge-num">4</text>
+
+    <!-- Compass Rose (Top-Right of Map, N clearly above ring) -->
+    <g transform="translate(498, 412)">
+      <text x="0" y="-17.5" text-anchor="middle" class="map-lbl">N</text>
+      <circle cx="0" cy="0" r="13.5" fill="#FFFFFF" fill-opacity="0.9" stroke="#D8CFC2" stroke-width="1"/>
+      <polygon points="0,-10 3.2,-1.5 0,-3.2 -3.2,-1.5" fill="#241D18"/>
+      <polygon points="0,10 3.2,1.5 0,3.2 -3.2,1.5" fill="#B8A99A"/>
+      <line x1="-6.5" y1="0" x2="6.5" y2="0" stroke="#B8A99A" stroke-width="0.9"/>
+    </g>
+  </g>
+
+  <!-- RIGHT: 4-STEP CAUSAL SEQUENCE PANEL -->
+  <!-- Step 1 -->
+  <g transform="translate(538, 378)">
+    <rect x="0" y="0" width="386" height="50" rx="6" fill="#FBF8F3" stroke="#E2D9CB" stroke-width="1"/>
+    <rect x="0" y="0" width="4.5" height="50" rx="2" fill="#D9A34A"/>
+    <circle cx="20" cy="25" r="10" fill="#D9A34A"/>
+    <text x="20" y="25" class="badge-num">1</text>
+    <text x="37" y="17.5" class="step-t"><tspan class="step-b">Decoy Shasu scouts</tspan> mislead Ramesses II:</text>
+    <text x="37" y="31.5" class="step-t"><tspan class="step-b">Amun</tspan> camps NW of Kadesh while <tspan class="step-b">Re</tspan>, <tspan class="step-b">Ptah</tspan>, and</text>
+    <text x="37" y="44.5" class="step-t"><tspan class="step-b">Seth</tspan> divisions trail kilometers behind.</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(538, 433)">
+    <rect x="0" y="0" width="386" height="56" rx="6" fill="#FBF8F3" stroke="#E2D9CB" stroke-width="1"/>
+    <rect x="0" y="0" width="4.5" height="56" rx="2" fill="#A63D2F"/>
+    <circle cx="20" cy="28" r="10" fill="#A63D2F"/>
+    <text x="20" y="28" class="badge-num">2</text>
+    <text x="37" y="18" class="step-t"><tspan class="step-b">Surprise Ambush:</tspan> Hidden behind Kadesh, Hittite</text>
+    <text x="37" y="32" class="step-t">3-man chariots cross the Orontes, smash the</text>
+    <text x="37" y="46" class="step-t">marching <tspan class="step-b">Re</tspan> division, and break into Ramesses's camp.</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(538, 494)">
+    <rect x="0" y="0" width="386" height="46" rx="6" fill="#FBF8F3" stroke="#E2D9CB" stroke-width="1"/>
+    <rect x="0" y="0" width="4.5" height="46" rx="2" fill="#1E6A52"/>
+    <circle cx="20" cy="23" r="10" fill="#1E6A52"/>
+    <text x="20" y="23" class="badge-num">3</text>
+    <text x="37" y="18.5" class="step-t"><tspan class="step-b">Coastal Rescue:</tspan> Elite <tspan class="step-b">Ne'arin</tspan> reinforcements arrive</text>
+    <text x="37" y="33.5" class="step-t">from the west, pushing Hittite chariots back across the river.</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g transform="translate(538, 545)">
+    <rect x="0" y="0" width="386" height="71" rx="6" fill="#FBF3E4" stroke="#DCCDB6" stroke-width="1"/>
+    <rect x="0" y="0" width="4.5" height="71" rx="2" fill="#5E5248"/>
+    <circle cx="20" cy="35" r="10" fill="#5E5248"/>
+    <text x="20" y="35" class="badge-num">4</text>
+    <text x="37" y="17.5" class="step-t"><tspan class="step-b">Stalemate:</tspan> Neither side breaks the other. Kadesh &amp;</text>
+    <text x="37" y="31.5" class="step-t">Amurru stay Hittite. Egypt: ~20,000 soldiers (~2,000</text>
+    <text x="37" y="45.5" class="step-t">chariots). Egyptian texts claim 37,000+ Hittite infantry</text>
+    <text x="37" y="59.5" class="step-t">&amp; 2,500–3,500 chariots (likely inflated).</text>
+  </g>
+</svg>

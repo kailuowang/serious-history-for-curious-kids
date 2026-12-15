@@ -1,0 +1,499 @@
+<svg id="fig07-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Figure 7.6: From Stalemate to Silver Peace: How the 1259 BCE Treaty Worked">
+  <defs>
+    <!-- Canvas & Top Spectrum Bar -->
+    <linearGradient id="f076-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="55%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#F4EDE0"/>
+    </linearGradient>
+    <linearGradient id="f076-top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A63D2F"/>
+      <stop offset="28%" stop-color="#B85D3B"/>
+      <stop offset="56%" stop-color="#2D7DA3"/>
+      <stop offset="80%" stop-color="#1E6A52"/>
+      <stop offset="100%" stop-color="#D9A34A"/>
+    </linearGradient>
+
+    <!-- Card & Panel Gradients -->
+    <linearGradient id="f076-card-crimson" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FDF3F0"/>
+    </linearGradient>
+    <linearGradient id="f076-card-terra" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FBF3EC"/>
+    </linearGradient>
+    <linearGradient id="f076-card-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EFF6FA"/>
+    </linearGradient>
+    <linearGradient id="f076-panel-rules" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F8F6"/>
+    </linearGradient>
+    <linearGradient id="f076-card-clay" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAF2E7"/>
+    </linearGradient>
+    <linearGradient id="f076-card-stone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F0F6F9"/>
+    </linearGradient>
+
+    <!-- Metallic Silver, Clay & Sandstone Material Gradients -->
+    <linearGradient id="f076-silver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4F6F8"/>
+      <stop offset="32%" stop-color="#D5DFE6"/>
+      <stop offset="56%" stop-color="#F0F4F7"/>
+      <stop offset="100%" stop-color="#B5C1CB"/>
+    </linearGradient>
+    <linearGradient id="f076-silver-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="f076-clay-tab" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2BD94"/>
+      <stop offset="55%" stop-color="#CA996B"/>
+      <stop offset="100%" stop-color="#A8744B"/>
+    </linearGradient>
+    <linearGradient id="f076-sandstone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1E6D2"/>
+      <stop offset="55%" stop-color="#E0D0B0"/>
+      <stop offset="100%" stop-color="#C6B18C"/>
+    </linearGradient>
+
+    <!-- Icon Medallion Radial Gradients -->
+    <radialGradient id="f076-med-crimson" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#C75544"/>
+      <stop offset="100%" stop-color="#7E2A1F"/>
+    </radialGradient>
+    <radialGradient id="f076-med-terra" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D47852"/>
+      <stop offset="100%" stop-color="#8C4022"/>
+    </radialGradient>
+    <radialGradient id="f076-med-blue" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#459BC2"/>
+      <stop offset="100%" stop-color="#1D5A78"/>
+    </radialGradient>
+    <radialGradient id="f076-med-green" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#2A8A6C"/>
+      <stop offset="100%" stop-color="#134C3A"/>
+    </radialGradient>
+
+    <!-- Soft Drop Shadows -->
+    <filter id="f076-shadow" x="-5%" y="-8%" width="110%" height="122%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.4" flood-color="#241D18" flood-opacity="0.09"/>
+    </filter>
+    <filter id="f076-shadow-sm" x="-8%" y="-10%" width="116%" height="126%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#241D18" flood-opacity="0.12"/>
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="f076-arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#5E5248"/>
+    </marker>
+    <marker id="f076-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2D7DA3"/>
+    </marker>
+    <marker id="f076-arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1E6A52"/>
+    </marker>
+
+    <!-- Clip Paths for Card Accent Bars -->
+    <clipPath id="f076-clip-stage">
+      <rect x="0" y="0" width="268" height="120" rx="11"/>
+    </clipPath>
+    <clipPath id="f076-clip-rules">
+      <rect x="0" y="0" width="912" height="146" rx="11"/>
+    </clipPath>
+    <clipPath id="f076-clip-evid">
+      <rect x="0" y="0" width="392" height="114" rx="11"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    #fig07-6 text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      fill: #241D18;
+    }
+    #fig07-6 .title {
+      font-size: 17.5px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+    }
+    #fig07-6 .subtitle {
+      font-size: 11.5px;
+      fill: #5E5248;
+    }
+    #fig07-6 .section-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      fill: #5E5248;
+    }
+    #fig07-6 .stage-num {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+    #fig07-6 .card-head {
+      font-size: 12.5px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig07-6 .card-body {
+      font-size: 11px;
+      fill: #3E342D;
+    }
+    #fig07-6 .bold-ink {
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig07-6 .arrow-lbl {
+      font-size: 10.5px;
+      font-weight: 700;
+      fill: #5E5248;
+    }
+    #fig07-6 .pill-head {
+      font-size: 11px;
+      font-weight: 700;
+    }
+    #fig07-6 .pill-body {
+      font-size: 10.5px;
+      fill: #3E342D;
+    }
+    #fig07-6 .evid-sub {
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    #fig07-6 .silver-lbl {
+      font-size: 10.5px;
+      font-weight: 700;
+      fill: #241D18;
+    }
+    #fig07-6 .badge-light {
+      font-size: 10.5px;
+      font-weight: 700;
+      fill: #FBF8F3;
+    }
+    #fig07-6 .takeaway {
+      font-size: 11px;
+      fill: #241D18;
+    }
+    /* Semantic Color Utilities (override base #fig07-6 text fill cleanly) */
+    #fig07-6 .c-crimson { fill: #A63D2F; }
+    #fig07-6 .c-terra   { fill: #A64D2C; }
+    #fig07-6 .c-blue    { fill: #1D5A78; }
+    #fig07-6 .c-green   { fill: #1E6A52; }
+    #fig07-6 .c-gold    { fill: #8C5D14; }
+  </style>
+
+  <!-- Parchment Background & Frame -->
+  <rect x="0" y="0" width="960" height="580" fill="url(#f076-bg)"/>
+  <rect x="0" y="0" width="960" height="6" fill="url(#f076-top-bar)"/>
+  <rect x="0.5" y="0.5" width="959" height="579" fill="none" stroke="#D8CFC2" stroke-width="1"/>
+
+  <!-- Header Block -->
+  <text x="24" y="31" class="title">Figure 7.6 · From Stalemate to Silver Peace: How the 1259 BCE Treaty Worked</text>
+  <text x="24" y="49" class="subtitle">How a bloody chariot draw, rising Assyria, and two royal seals turned rival empires into sworn allies</text>
+  <line x1="24" y1="59" x2="936" y2="59" stroke="#D8CFC2" stroke-width="1"/>
+
+  <!-- ====================================================================== -->
+  <!-- TOP HALF: 4-STAGE CAUSAL FLOW LOOP                                     -->
+  <!-- ====================================================================== -->
+
+  <!-- STAGE 1 CARD (x=24..292, y=70..190) -->
+  <g transform="translate(24, 70)" filter="url(#f076-shadow)">
+    <rect x="0" y="0" width="268" height="120" rx="11" fill="url(#f076-card-crimson)" stroke="#D9B7B0" stroke-width="1.2"/>
+    <g clip-path="url(#f076-clip-stage)">
+      <rect x="0" y="0" width="268" height="5" fill="#A63D2F"/>
+    </g>
+
+    <!-- Custom Icon Medallion 1: Chariot Wheel Stalemate & Carved Stone -->
+    <g transform="translate(30, 32)">
+      <circle cx="0" cy="0" r="18.5" fill="url(#f076-med-crimson)" stroke="#FBF8F3" stroke-width="2" filter="url(#f076-shadow-sm)"/>
+      <!-- 6-spoked chariot wheel -->
+      <circle cx="-3" cy="1" r="9" fill="none" stroke="#FDF3F0" stroke-width="1.7"/>
+      <circle cx="-3" cy="1" r="2.1" fill="#FDF3F0"/>
+      <line x1="-3" y1="-8" x2="-3" y2="10" stroke="#FDF3F0" stroke-width="1.2"/>
+      <line x1="-10.8" y1="-3.5" x2="4.8" y2="5.5" stroke="#FDF3F0" stroke-width="1.2"/>
+      <line x1="-10.8" y1="5.5" x2="4.8" y2="-3.5" stroke="#FDF3F0" stroke-width="1.2"/>
+      <!-- Carved propaganda stele/obelisk -->
+      <path d="M 6 9.5 L 7.5 -6.5 L 10 -10 L 12.5 -6.5 L 14 9.5 Z" fill="#F5D6B8" stroke="#7E2A1F" stroke-width="0.9"/>
+      <line x1="8.8" y1="-3" x2="11.2" y2="-3" stroke="#7E2A1F" stroke-width="0.9"/>
+      <line x1="8.5" y1="1" x2="11.5" y2="1" stroke="#7E2A1F" stroke-width="0.9"/>
+      <line x1="8.3" y1="5" x2="11.7" y2="5" stroke="#7E2A1F" stroke-width="0.9"/>
+    </g>
+
+    <text x="57" y="24" class="stage-num c-crimson">STAGE 1 · 1274 BCE</text>
+    <text x="57" y="41" class="card-head">1. Costly Deadlock</text>
+    <line x1="14" y1="55" x2="254" y2="55" stroke="#EADAD5" stroke-width="1"/>
+    <text x="14" y="72" class="card-body">Kadesh proves neither empire can wipe</text>
+    <text x="14" y="88" class="card-body">the other out; stone <tspan class="bold-ink">propaganda</tspan> on</text>
+    <text x="14" y="104" class="card-body">Egyptian temples hides the draw at home.</text>
+  </g>
+
+  <!-- ARROW 1 -> 2 (gap x=292..346, width 54px) -->
+  <g>
+    <line x1="295" y1="136" x2="340" y2="136" stroke="#5E5248" stroke-width="2.2" marker-end="url(#f076-arr-ink)"/>
+    <rect x="298" y="108" width="42" height="19" rx="9.5" fill="#FBF3E4" stroke="#D8CFC2" stroke-width="1"/>
+    <text x="319" y="121" text-anchor="middle" class="arrow-lbl">15 yrs</text>
+  </g>
+
+  <!-- STAGE 2 CARD (x=346..614, y=70..190) -->
+  <g transform="translate(346, 70)" filter="url(#f076-shadow)">
+    <rect x="0" y="0" width="268" height="120" rx="11" fill="url(#f076-card-terra)" stroke="#DFC5B4" stroke-width="1.2"/>
+    <g clip-path="url(#f076-clip-stage)">
+      <rect x="0" y="0" width="268" height="5" fill="#B85D3B"/>
+    </g>
+
+    <!-- Custom Icon Medallion 2: Eastern Frontier Pressure & Euphrates -->
+    <g transform="translate(30, 32)">
+      <circle cx="0" cy="0" r="18.5" fill="url(#f076-med-terra)" stroke="#FBF8F3" stroke-width="2" filter="url(#f076-shadow-sm)"/>
+      <!-- Euphrates river wave -->
+      <path d="M -9 9 Q -4 5 0 9 T 9 9" fill="none" stroke="#FBF3E4" stroke-width="1.6" stroke-linecap="round"/>
+      <!-- Pressing arrows from east -->
+      <path d="M 11 -6 L -1 -2" stroke="#FFF6EA" stroke-width="2" stroke-linecap="round"/>
+      <polygon points="-3,-1.5 2,-5.5 3,0" fill="#FFF6EA"/>
+      <path d="M 11 1 L 0 4" stroke="#FFF6EA" stroke-width="2" stroke-linecap="round"/>
+      <polygon points="-2,4.5 3,0.5 4,6" fill="#FFF6EA"/>
+      <!-- Fortress tower -->
+      <path d="M -11 5 L -11 -7 L -8 -7 L -8 -4.5 L -6 -4.5 L -6 -7 L -3 -7 L -3 5 Z" fill="#F5D9BC"/>
+    </g>
+
+    <text x="57" y="24" class="stage-num c-terra">STAGE 2 · 1274–1259 BCE</text>
+    <text x="57" y="41" class="card-head">2. New Threats Close In</text>
+    <line x1="14" y1="55" x2="254" y2="55" stroke="#ECDCD1" stroke-width="1"/>
+    <text x="14" y="72" class="card-body">Rising <tspan class="bold-ink">Assyria</tspan> reaches the Euphrates</text>
+    <text x="14" y="88" class="card-body">on Hatti's eastern border; deposed</text>
+    <text x="14" y="104" class="card-body">nephew <tspan class="bold-ink">Urhi-Teshub</tspan> shelters in Egypt.</text>
+  </g>
+
+  <!-- ARROW 2 -> 3 (gap x=614..668, width 54px) -->
+  <g>
+    <line x1="617" y1="136" x2="662" y2="136" stroke="#2D7DA3" stroke-width="2.2" marker-end="url(#f076-arr-blue)"/>
+    <rect x="618" y="108" width="46" height="19" rx="9.5" fill="#EFF6FA" stroke="#B7D4E3" stroke-width="1"/>
+    <text x="641" y="121" text-anchor="middle" class="arrow-lbl c-blue">Envoys</text>
+  </g>
+
+  <!-- STAGE 3 CARD (x=668..936, y=70..190) -->
+  <g transform="translate(668, 70)" filter="url(#f076-shadow)">
+    <rect x="0" y="0" width="268" height="120" rx="11" fill="url(#f076-card-blue)" stroke="#B7D2E0" stroke-width="1.2"/>
+    <g clip-path="url(#f076-clip-stage)">
+      <rect x="0" y="0" width="268" height="5" fill="#2D7DA3"/>
+    </g>
+
+    <!-- Custom Icon Medallion 3: Engraved Silver Tablet -->
+    <g transform="translate(30, 32)">
+      <circle cx="0" cy="0" r="18.5" fill="url(#f076-med-blue)" stroke="#FBF8F3" stroke-width="2" filter="url(#f076-shadow-sm)"/>
+      <!-- Gleaming silver tablet -->
+      <rect x="-9" y="-10.5" width="18" height="21" rx="2.5" fill="url(#f076-silver)" stroke="#FFFFFF" stroke-width="1"/>
+      <line x1="-5.5" y1="-6" x2="5.5" y2="-6" stroke="#4D6170" stroke-width="1.2"/>
+      <line x1="-5.5" y1="-2.5" x2="5.5" y2="-2.5" stroke="#4D6170" stroke-width="1.2"/>
+      <line x1="-5.5" y1="1" x2="4" y2="1" stroke="#4D6170" stroke-width="1.2"/>
+      <!-- Twin gold royal seals -->
+      <circle cx="-3.4" cy="6" r="2.5" fill="#D9A34A" stroke="#7A5618" stroke-width="0.7"/>
+      <circle cx="3.4" cy="6" r="2.5" fill="#D9A34A" stroke="#7A5618" stroke-width="0.7"/>
+    </g>
+
+    <text x="57" y="24" class="stage-num c-blue">STAGE 3 · 1259 BCE</text>
+    <text x="57" y="41" class="card-head">3. Silver Treaty &amp; Alliance</text>
+    <line x1="14" y1="55" x2="254" y2="55" stroke="#D3E4ED" stroke-width="1"/>
+    <text x="14" y="72" class="card-body">Ramesses II and Hattusili III scale up</text>
+    <text x="14" y="88" class="card-body">Ch. 3's trade treaty into an equal peace</text>
+    <text x="14" y="104" class="card-body"><tspan class="bold-ink">alliance</tspan> engraved on silver tablets.</text>
+  </g>
+
+  <!-- TRANSITION & FEEDBACK LOOP BETWEEN STAGE 3 AND STAGE 4 (y=190..226) -->
+  <g>
+    <!-- Downward arrow from Stage 3 into Stage 4 -->
+    <path d="M 754 191 L 754 221" fill="none" stroke="#2D7DA3" stroke-width="2.2" marker-end="url(#f076-arr-blue)"/>
+    <rect x="570" y="198" width="174" height="20" rx="10" fill="#EFF6FA" stroke="#B7D4E3" stroke-width="1"/>
+    <text x="657" y="211.5" text-anchor="middle" class="arrow-lbl c-blue">Locked in by 4 binding rules</text>
+
+    <!-- Upward stabilizing feedback arrow from Stage 4 back to Stage 3 -->
+    <path d="M 850 225 L 850 196" fill="none" stroke="#1E6A52" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#f076-arr-green)"/>
+    <rect x="859" y="198" width="77" height="20" rx="10" fill="#EDF6F2" stroke="#A9D2C2" stroke-width="1"/>
+    <text x="897.5" y="211.5" text-anchor="middle" class="arrow-lbl c-green">Holds peace</text>
+  </g>
+
+  <!-- STAGE 4 PANEL: 4. FOUR RULES & ROYAL SEALS (x=24..936, y=226..372) -->
+  <g transform="translate(24, 226)" filter="url(#f076-shadow)">
+    <rect x="0" y="0" width="912" height="146" rx="11" fill="url(#f076-panel-rules)" stroke="#B7D2C6" stroke-width="1.3"/>
+    <g clip-path="url(#f076-clip-rules)">
+      <rect x="0" y="0" width="912" height="5" fill="#1E6A52"/>
+    </g>
+
+    <!-- Stage 4 Header + Custom Dual Royal Seal Medallion -->
+    <g transform="translate(30, 26)">
+      <circle cx="0" cy="0" r="15.5" fill="url(#f076-med-green)" stroke="#FBF8F3" stroke-width="1.8" filter="url(#f076-shadow-sm)"/>
+      <!-- Interlocking royal seals (King + Queen) -->
+      <circle cx="-4.2" cy="0" r="5.8" fill="none" stroke="#F6D78F" stroke-width="1.8"/>
+      <circle cx="4.2" cy="0" r="5.8" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+      <circle cx="-4.2" cy="0" r="1.7" fill="#F6D78F"/>
+      <circle cx="4.2" cy="0" r="1.7" fill="#FFFFFF"/>
+    </g>
+    <text x="56" y="30" class="card-head">4. Four Rules &amp; Royal Seals</text>
+    <text x="234" y="30" class="subtitle">How both courts enforced brotherhood, defense, humane returns, and shared oaths</text>
+
+    <!-- 4-PILL BREAKDOWN (y=47..134, height=87px, w=212px each) -->
+    <!-- Pill 1: Eternal Non-Aggression -->
+    <g transform="translate(14, 47)">
+      <rect x="0" y="0" width="212" height="87" rx="9" fill="#FFFFFF" stroke="#B7D2E0" stroke-width="1.2"/>
+      <rect x="0" y="0" width="212" height="24" rx="9" fill="#E8F3F9"/>
+      <rect x="0" y="14" width="212" height="10" fill="#E8F3F9"/>
+      <line x1="0" y1="24" x2="212" y2="24" stroke="#CBE1EC" stroke-width="1"/>
+      <text x="10" y="16" class="pill-head c-blue">1 · Eternal Non-Aggression</text>
+      <text x="10" y="42" class="pill-body">Equal "Brothers" swear</text>
+      <text x="10" y="58" class="pill-body">lasting peace and promise</text>
+      <text x="10" y="74" class="pill-body">never to invade each other.</text>
+    </g>
+
+    <!-- Pill 2: Mutual Defense Alliance -->
+    <g transform="translate(238, 47)">
+      <rect x="0" y="0" width="212" height="87" rx="9" fill="#FFFFFF" stroke="#B4D3C6" stroke-width="1.2"/>
+      <rect x="0" y="0" width="212" height="24" rx="9" fill="#E6F4EE"/>
+      <rect x="0" y="14" width="212" height="10" fill="#E6F4EE"/>
+      <line x1="0" y1="24" x2="212" y2="24" stroke="#C5DFD4" stroke-width="1"/>
+      <text x="10" y="16" class="pill-head c-green">2 · Mutual Defense Alliance</text>
+      <text x="10" y="42" class="pill-body">Send soldiers to help if a</text>
+      <text x="10" y="58" class="pill-body">third rival attacks or if a</text>
+      <text x="10" y="74" class="pill-body">border vassal rebels.</text>
+    </g>
+
+    <!-- Pill 3: Humane Fugitive Rules -->
+    <g transform="translate(462, 47)">
+      <rect x="0" y="0" width="212" height="87" rx="9" fill="#FFFFFF" stroke="#E0C3B4" stroke-width="1.2"/>
+      <rect x="0" y="0" width="212" height="24" rx="9" fill="#F9EEE8"/>
+      <rect x="0" y="14" width="212" height="10" fill="#F9EEE8"/>
+      <line x1="0" y1="24" x2="212" y2="24" stroke="#E8CFC2" stroke-width="1"/>
+      <text x="10" y="16" class="pill-head c-terra">3 · Humane Fugitive Rules</text>
+      <text x="10" y="42" class="pill-body">Return runaways with no</text>
+      <text x="10" y="58" class="pill-body">mutilation of eyes, tongue,</text>
+      <text x="10" y="74" class="pill-body">ears, or feet; families spared.</text>
+    </g>
+
+    <!-- Pill 4: 1,000 Divine Witnesses + Queens' Seals -->
+    <g transform="translate(686, 47)">
+      <rect x="0" y="0" width="212" height="87" rx="9" fill="#FFFFFF" stroke="#E2CFA8" stroke-width="1.2"/>
+      <rect x="0" y="0" width="212" height="24" rx="9" fill="#FBF2E1"/>
+      <rect x="0" y="14" width="212" height="10" fill="#FBF2E1"/>
+      <line x1="0" y1="24" x2="212" y2="24" stroke="#E8D7B5" stroke-width="1"/>
+      <text x="10" y="16" class="pill-head c-gold">4 · 1,000 Gods + Queens' Seals</text>
+      <text x="10" y="42" class="pill-body">1,000 divine witnesses;</text>
+      <text x="10" y="58" class="pill-body">Queen Puduhepa co-seals &amp;</text>
+      <text x="10" y="74" class="pill-body">writes "My Sister" to Nefertari.</text>
+    </g>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- BOTTOM HALF: DUAL SURVIVING EVIDENCE COMPARISON BAR                    -->
+  <!-- ====================================================================== -->
+
+  <!-- Section Divider Banner -->
+  <g>
+    <line x1="24" y1="392" x2="936" y2="392" stroke="#D8CFC2" stroke-width="1"/>
+    <rect x="275" y="381" width="410" height="22" rx="11" fill="#FBF8F3" stroke="#D8CFC2" stroke-width="1"/>
+    <text x="480" y="395.5" text-anchor="middle" class="section-kicker">DUAL SURVIVING EVIDENCE · WHY HISTORIANS TRUST THE STORY</text>
+  </g>
+
+  <!-- LEFT EVIDENCE CARD: HATTUSA CLAY ARCHIVE (x=24..416, y=410..524) -->
+  <g transform="translate(24, 410)" filter="url(#f076-shadow)">
+    <rect x="0" y="0" width="392" height="114" rx="11" fill="url(#f076-card-clay)" stroke="#DFC5AD" stroke-width="1.2"/>
+    <g clip-path="url(#f076-clip-evid)">
+      <rect x="0" y="0" width="6" height="114" fill="#B85D3B"/>
+    </g>
+
+    <!-- Tactile Clay Cuneiform Tablet Illustration -->
+    <g transform="translate(18, 17)">
+      <rect x="2" y="3" width="62" height="78" rx="9" fill="#241D18" opacity="0.12"/>
+      <rect x="0" y="0" width="62" height="78" rx="9" fill="url(#f076-clay-tab)" stroke="#8F5E38" stroke-width="1.2"/>
+      <!-- Cuneiform wedge rows -->
+      <path d="M 8 12 L 54 12 M 8 19 L 50 19 M 8 26 L 54 26 M 8 33 L 46 33" stroke="#6E4425" stroke-width="1.4" stroke-dasharray="5 2 3 2"/>
+      <line x1="8" y1="40" x2="54" y2="40" stroke="#7A4C2B" stroke-width="1"/>
+      <path d="M 8 47 L 52 47 M 8 54 L 46 54 M 8 61 L 31 61 M 8 68 L 28 68" stroke="#6E4425" stroke-width="1.4" stroke-dasharray="4 2 5 2"/>
+      <!-- Crisp UN copper-replica badge -->
+      <rect x="33" y="56" width="26" height="17" rx="4" fill="#1D5A78" stroke="#FBF8F3" stroke-width="1"/>
+      <text x="46" y="68" text-anchor="middle" class="badge-light">UN</text>
+    </g>
+
+    <text x="94" y="26" class="card-head">Hattusa Clay Archive (1906)</text>
+    <text x="94" y="42" class="evid-sub c-terra">Anatolia · Akkadian Cuneiform Copies</text>
+    <text x="94" y="62" class="card-body">Akkadian clay copies unearthed in Anatolia's</text>
+    <text x="94" y="78" class="card-body">royal archive. A copper replica hangs at</text>
+    <text x="94" y="94" class="card-body">United Nations Headquarters in New York.</text>
+  </g>
+
+  <!-- CENTER SILVER TABLET MATCHING BRIDGE (x=416..544, y=410..524) -->
+  <g>
+    <!-- Left and right matching connectors -->
+    <line x1="421" y1="467" x2="436" y2="467" stroke="#5E5248" stroke-width="2"/>
+    <line x1="524" y1="467" x2="539" y2="467" stroke="#5E5248" stroke-width="2"/>
+    <polygon points="419,467 426,463 426,471" fill="#5E5248"/>
+    <polygon points="541,467 534,463 534,471" fill="#5E5248"/>
+
+    <!-- Silver Tablet Bridge Card -->
+    <g transform="translate(436, 424)" filter="url(#f076-shadow-sm)">
+      <rect x="0" y="0" width="88" height="86" rx="10" fill="url(#f076-silver)" stroke="#8B98A3" stroke-width="1.4"/>
+      <rect x="0" y="0" width="88" height="86" rx="10" fill="url(#f076-silver-sheen)"/>
+      <rect x="4" y="4" width="80" height="78" rx="7" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.8"/>
+      <!-- Twin gold royal seals with inner ring detail -->
+      <circle cx="34" cy="17" r="6" fill="#D9A34A" stroke="#8C5D14" stroke-width="1"/>
+      <circle cx="34" cy="17" r="2.5" fill="none" stroke="#FFF4D8" stroke-width="0.9"/>
+      <circle cx="54" cy="17" r="6" fill="#D9A34A" stroke="#8C5D14" stroke-width="1"/>
+      <circle cx="54" cy="17" r="2.5" fill="none" stroke="#FFF4D8" stroke-width="0.9"/>
+      <text x="44" y="38" text-anchor="middle" class="silver-lbl">BOTH MATCH</text>
+      <text x="44" y="54" text-anchor="middle" class="silver-lbl">LOST SILVER</text>
+      <text x="44" y="70" text-anchor="middle" class="silver-lbl">ORIGINAL</text>
+    </g>
+  </g>
+
+  <!-- RIGHT EVIDENCE CARD: KARNAK TEMPLE WALL (x=544..936, y=410..524) -->
+  <g transform="translate(544, 410)" filter="url(#f076-shadow)">
+    <rect x="0" y="0" width="392" height="114" rx="11" fill="url(#f076-card-stone)" stroke="#B7D2E0" stroke-width="1.2"/>
+    <g clip-path="url(#f076-clip-evid)">
+      <rect x="386" y="0" width="6" height="114" fill="#2D7DA3"/>
+    </g>
+
+    <!-- Tactile Carved Sandstone Hieroglyphic Wall Illustration -->
+    <g transform="translate(18, 17)">
+      <rect x="2" y="3" width="62" height="78" rx="5" fill="#241D18" opacity="0.12"/>
+      <rect x="0" y="0" width="62" height="78" rx="5" fill="url(#f076-sandstone)" stroke="#9C8763" stroke-width="1.2"/>
+      <!-- Masonry stone joints -->
+      <line x1="0" y1="26" x2="62" y2="26" stroke="#B59F79" stroke-width="0.9"/>
+      <line x1="0" y1="52" x2="62" y2="52" stroke="#B59F79" stroke-width="0.9"/>
+      <line x1="31" y1="0" x2="31" y2="26" stroke="#B59F79" stroke-width="0.9"/>
+      <line x1="20" y1="26" x2="20" y2="52" stroke="#B59F79" stroke-width="0.9"/>
+      <line x1="42" y1="52" x2="42" y2="78" stroke="#B59F79" stroke-width="0.9"/>
+      <!-- Vertical hieroglyphic column dividers -->
+      <line x1="12" y1="8" x2="12" y2="70" stroke="#7A6546" stroke-width="0.9"/>
+      <line x1="25" y1="8" x2="25" y2="70" stroke="#7A6546" stroke-width="0.9"/>
+      <line x1="38" y1="8" x2="38" y2="70" stroke="#7A6546" stroke-width="0.9"/>
+      <line x1="51" y1="8" x2="51" y2="70" stroke="#7A6546" stroke-width="0.9"/>
+      <!-- Stylized royal cartouche in center -->
+      <rect x="28" y="15" width="7" height="23" rx="3.5" fill="#FBF8F3" stroke="#2D7DA3" stroke-width="1.2"/>
+      <circle cx="31.5" cy="21" r="1.4" fill="#D9A34A"/>
+      <line x1="29.8" y1="26" x2="33.2" y2="26" stroke="#2D7DA3" stroke-width="1"/>
+      <line x1="29.8" y1="30" x2="33.2" y2="30" stroke="#2D7DA3" stroke-width="1"/>
+      <line x1="26" y1="39.5" x2="37" y2="39.5" stroke="#2D7DA3" stroke-width="1.2"/>
+      <!-- Stylized carved hieroglyphs -->
+      <circle cx="18.5" cy="14" r="1.6" fill="none" stroke="#6E5A3E" stroke-width="1.1"/>
+      <path d="M 16 21 h 5 M 16 29 q 2.5 -2 5 0 M 16 38 h 4 M 18.5 44 v 6 M 16 58 h 5 M 42 15 h 5 M 44.5 22 v 5 M 42 32 q 2.5 -2 5 0 M 42 44 h 5 M 42 58 h 4 M 29 50 h 5 M 29 58 h 4" stroke="#6E5A3E" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+    </g>
+
+    <text x="92" y="26" class="card-head">Karnak Temple Wall (Egypt)</text>
+    <text x="92" y="42" class="evid-sub c-blue">Thebes · Hieroglyphic Stone Translation</text>
+    <text x="92" y="62" class="card-body">Hieroglyphic stone translation carved on</text>
+    <text x="92" y="78" class="card-body">temple walls in Egypt—both empires' copies</text>
+    <text x="92" y="94" class="card-body">match the lost 1259 BCE silver original.</text>
+  </g>
+
+  <!-- BOTTOM TAKEAWAY BAR (y=536..568, generous 12px margin above & below) -->
+  <g transform="translate(24, 536)">
+    <rect x="0" y="0" width="912" height="32" rx="8" fill="#FBF3E4" stroke="#D8CFC2" stroke-width="1.1"/>
+    <text x="456" y="20" text-anchor="middle" class="takeaway">
+      <tspan class="bold-ink">Why It Matters:</tspan> Unlike one-sided Kadesh battle boasts, matching clay and stone archives prove history's earliest equal great-power peace treaty.
+    </text>
+  </g>
+</svg>

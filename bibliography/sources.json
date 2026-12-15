@@ -55,6 +55,22 @@
       ]
     },
     {
+      "id": "bard-fattovich-2018",
+      "type": "book",
+      "authors": [
+        "Kathryn A. Bard",
+        "Rodolfo Fattovich"
+      ],
+      "year": 2018,
+      "title": "Seafaring Expeditions to Punt in the Middle Kingdom: Excavations at Mersa/Wadi Gawasis, Egypt",
+      "publisher": "Brill",
+      "place": "Leiden",
+      "isbn": "978-90-04-37960-2",
+      "chapters_used": [
+        "ch07"
+      ]
+    },
+    {
       "id": "barjamovic-2011",
       "type": "book",
       "authors": [
@@ -86,6 +102,25 @@
       "notes": "PIHANS, Vol. 120.",
       "chapters_used": [
         "ch03"
+      ]
+    },
+    {
+      "id": "beckman-1999",
+      "type": "book",
+      "authors": [
+        "Gary M. Beckman"
+      ],
+      "editors": [
+        "Harry A. Hoffner Jr."
+      ],
+      "year": 1999,
+      "edition": "2nd ed.",
+      "title": "Hittite Diplomatic Texts",
+      "publisher": "Scholars Press",
+      "place": "Atlanta",
+      "isbn": "978-0-7885-0551-5",
+      "chapters_used": [
+        "ch07"
       ]
     },
     {
@@ -180,6 +215,37 @@
       "isbn": "978-0-19-999978-1",
       "chapters_used": [
         "ch08"
+      ]
+    },
+    {
+      "id": "bryce-2003",
+      "type": "book",
+      "authors": [
+        "Trevor Bryce"
+      ],
+      "year": 2003,
+      "title": "Letters of the Great Kings of the Ancient Near East: The Royal Correspondence of the Late Bronze Age",
+      "publisher": "Routledge",
+      "place": "London and New York",
+      "isbn": "978-0-415-25857-9",
+      "chapters_used": [
+        "ch07"
+      ]
+    },
+    {
+      "id": "bryce-2005",
+      "type": "book",
+      "authors": [
+        "Trevor Bryce"
+      ],
+      "year": 2005,
+      "edition": "New ed.",
+      "title": "The Kingdom of the Hittites",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-927908-1",
+      "chapters_used": [
+        "ch07"
       ]
     },
     {
@@ -350,7 +416,39 @@
       "place": "Princeton",
       "isbn": "978-0-691-20801-5",
       "chapters_used": [
+        "ch07",
         "ch08"
+      ]
+    },
+    {
+      "id": "cohen-westbrook-2000",
+      "type": "book",
+      "editors": [
+        "Raymond Cohen",
+        "Raymond Westbrook"
+      ],
+      "year": 2000,
+      "title": "Amarna Diplomacy: The Beginnings of International Relations",
+      "publisher": "Johns Hopkins University Press",
+      "place": "Baltimore",
+      "isbn": "978-0-8018-6199-6",
+      "chapters_used": [
+        "ch07"
+      ]
+    },
+    {
+      "id": "cooney-2014",
+      "type": "book",
+      "authors": [
+        "Kara Cooney"
+      ],
+      "year": 2014,
+      "title": "The Woman Who Would Be King: Hatshepsut's Rise to Power in Ancient Egypt",
+      "publisher": "Crown Publishers",
+      "place": "New York",
+      "isbn": "978-0-307-95676-7",
+      "chapters_used": [
+        "ch07"
       ]
     },
     {
@@ -418,6 +516,28 @@
       "doi": "10.1130/G35236.1",
       "chapters_used": [
         "ch05"
+      ]
+    },
+    {
+      "id": "dominy-et-al-2020",
+      "type": "article",
+      "authors": [
+        "Nathaniel J. Dominy",
+        "Salima Ikram",
+        "Gillian L. Moritz",
+        "Patrick V. Wheatley",
+        "John N. Christensen",
+        "Jonathan W. Chipman",
+        "Paul L. Koch"
+      ],
+      "year": 2020,
+      "title": "Mummified Baboons Reveal the Far Reach of Early Egyptian Mariners",
+      "container_title": "eLife",
+      "volume": "9",
+      "pages": "e60860",
+      "doi": "10.7554/eLife.60860",
+      "chapters_used": [
+        "ch07"
       ]
     },
     {
@@ -624,6 +744,24 @@
       "notes": "PIHANS, Vol. 36.",
       "chapters_used": [
         "ch04"
+      ]
+    },
+    {
+      "id": "hoffner-2009",
+      "type": "book",
+      "authors": [
+        "Harry A. Hoffner Jr."
+      ],
+      "editors": [
+        "Gary M. Beckman"
+      ],
+      "year": 2009,
+      "title": "Letters from the Hittite Kingdom",
+      "publisher": "Society of Biblical Literature",
+      "place": "Atlanta",
+      "isbn": "978-1-58983-212-1",
+      "chapters_used": [
+        "ch07"
       ]
     },
     {
@@ -860,7 +998,8 @@
       "place": "Abingdon and New York",
       "isbn": "978-0-415-82726-3",
       "chapters_used": [
-        "ch02"
+        "ch02",
+        "ch07"
       ]
     },
     {
@@ -891,6 +1030,21 @@
       "notes": "3 vols. (1898–1900); Vol. 3 contains English translations including LIH 11 (BM 12829). Note that King's 1900 dating reflects pre-Middle Chronology scholarship.",
       "chapters_used": [
         "ch04"
+      ]
+    },
+    {
+      "id": "kitchen-1982",
+      "type": "book",
+      "authors": [
+        "Kenneth A. Kitchen"
+      ],
+      "year": 1982,
+      "title": "Pharaoh Triumphant: The Life and Times of Ramesses II, King of Egypt",
+      "publisher": "Aris & Phillips",
+      "place": "Warminster",
+      "isbn": "978-0-85668-215-5",
+      "chapters_used": [
+        "ch07"
       ]
     },
     {
@@ -1089,6 +1243,21 @@
       ]
     },
     {
+      "id": "lichtheim-1976",
+      "type": "book",
+      "authors": [
+        "Miriam Lichtheim"
+      ],
+      "year": 1976,
+      "title": "Ancient Egyptian Literature: Volume II: The New Kingdom",
+      "publisher": "University of California Press",
+      "place": "Berkeley",
+      "isbn": "978-0-520-03615-4",
+      "chapters_used": [
+        "ch07"
+      ]
+    },
+    {
       "id": "linduff-sun-2004",
       "type": "book",
       "editors": [
@@ -1102,6 +1271,22 @@
       "isbn": "978-0-7591-0409-9",
       "chapters_used": [
         "ch06"
+      ]
+    },
+    {
+      "id": "littauer-crouwel-1979",
+      "type": "book",
+      "authors": [
+        "Mary Aiken Littauer",
+        "Joost H. Crouwel"
+      ],
+      "year": 1979,
+      "title": "Wheeled Vehicles and Ridden Animals in the Ancient Near East",
+      "publisher": "E. J. Brill",
+      "place": "Leiden",
+      "isbn": "978-90-04-05953-5",
+      "chapters_used": [
+        "ch07"
       ]
     },
     {
@@ -1219,6 +1404,24 @@
       "notes": "Writings from the Ancient World, Vol. 42.",
       "chapters_used": [
         "ch03"
+      ]
+    },
+    {
+      "id": "moran-1992",
+      "type": "book",
+      "editors": [
+        "William L. Moran"
+      ],
+      "translators": [
+        "William L. Moran"
+      ],
+      "year": 1992,
+      "title": "The Amarna Letters",
+      "publisher": "Johns Hopkins University Press",
+      "place": "Baltimore",
+      "isbn": "978-0-8018-4251-1",
+      "chapters_used": [
+        "ch07"
       ]
     },
     {
@@ -1360,6 +1563,21 @@
       "doi": "10.1086/690112",
       "chapters_used": [
         "ch05"
+      ]
+    },
+    {
+      "id": "podany-2010",
+      "type": "book",
+      "authors": [
+        "Amanda H. Podany"
+      ],
+      "year": 2010,
+      "title": "Brotherhood of Kings: How International Relations Shaped the Ancient Near East",
+      "publisher": "Oxford University Press",
+      "place": "Oxford and New York",
+      "isbn": "978-0-19-531398-7",
+      "chapters_used": [
+        "ch07"
       ]
     },
     {
@@ -1657,7 +1875,8 @@
       "place": "Oxford",
       "isbn": "978-0-19-815034-3",
       "chapters_used": [
-        "ch02"
+        "ch02",
+        "ch07"
       ]
     },
     {
@@ -1692,6 +1911,21 @@
       "notes": "Contains the 'Yin Basic Annals' (Yin benji) listing 30 Shang kings and the Dark Bird origin account.",
       "chapters_used": [
         "ch06"
+      ]
+    },
+    {
+      "id": "spalinger-2005",
+      "type": "book",
+      "authors": [
+        "Anthony J. Spalinger"
+      ],
+      "year": 2005,
+      "title": "War in Ancient Egypt: The New Kingdom",
+      "publisher": "Blackwell Publishing",
+      "place": "Malden, MA",
+      "isbn": "978-1-4051-1372-4",
+      "chapters_used": [
+        "ch07"
       ]
     },
     {
@@ -1795,6 +2029,21 @@
       ]
     },
     {
+      "id": "tyldesley-1996",
+      "type": "book",
+      "authors": [
+        "Joyce Tyldesley"
+      ],
+      "year": 1996,
+      "title": "Hatchepsut: The Female Pharaoh",
+      "publisher": "Viking",
+      "place": "London",
+      "isbn": "978-0-670-85976-4",
+      "chapters_used": [
+        "ch07"
+      ]
+    },
+    {
       "id": "van-de-mieroop-2005",
       "type": "book",
       "authors": [
@@ -1808,6 +2057,21 @@
       "notes": "Blackwell Ancient Lives, Vol. 20.",
       "chapters_used": [
         "ch04"
+      ]
+    },
+    {
+      "id": "van-de-mieroop-2007",
+      "type": "book",
+      "authors": [
+        "Marc Van De Mieroop"
+      ],
+      "year": 2007,
+      "title": "The Eastern Mediterranean in the Age of Ramesses II",
+      "publisher": "Blackwell Publishing",
+      "place": "Malden, MA",
+      "isbn": "978-1-4051-6069-8",
+      "chapters_used": [
+        "ch07"
       ]
     },
     {
@@ -2014,7 +2278,8 @@
       "place": "London",
       "isbn": "978-0-7475-9949-4",
       "chapters_used": [
-        "ch02"
+        "ch02",
+        "ch07"
       ]
     },
     {

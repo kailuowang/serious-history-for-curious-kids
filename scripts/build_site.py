@@ -45,6 +45,7 @@ CURATED_CHAPTER_MEDIA: dict[str, tuple[str, str]] = {
     "ch04": ("diagrams/ch04-stele-anatomy-and-scale.svg", "photos/ch04-hammurabi-shamash-relief.jpg"),
     "ch05": ("diagrams/ch05-city-grid-and-drainage.svg", "photos/ch05-great-bath-mohenjo-daro.jpg"),
     "ch06": ("diagrams/ch06-oracle-bone-anatomy.svg", "photos/ch06-houmuwu-ding.jpg"),
+    "ch07": ("diagrams/ch07-chariot-and-kadesh-plate.svg", "photos/ch07-kadesh-peace-treaty.jpg"),
     "ch08": ("diagrams/ch08-knossos-cutaway.svg", "photos/ch08-mycenae-lion-gate.jpg"),
 }
 
@@ -72,6 +73,10 @@ CURATED_BIG_MYSTERIES: dict[str, str] = {
     "ch06": (
         "How did Shang kings hold a Yellow River realm together through cracked oracle bones, ancestor feasts, "
         "and noble lineages—while farmers still cut millet with stone and shell sickles?"
+    ),
+    "ch07": (
+        "What happens when two rival chariot empires collide and neither side can wipe the other out—and how did "
+        "clay letters, royal queens, and a silver tablet turn deadlock into history's earliest surviving peace treaty?"
     ),
     "ch08": (
         "How did rocky Aegean islands build sea-trading palaces and clay-tablet bureaucracies with no great river valley—and "
