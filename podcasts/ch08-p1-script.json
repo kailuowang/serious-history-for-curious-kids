@@ -1,0 +1,575 @@
+{
+  "chapter_id": "ch08-p1",
+  "episode_title": "Episode 8, Part 1: No Minotaur in the Maze, Codebreakers, and Clay-Tablet Kings",
+  "pronunciations": {
+    "Uruk's": "OO-rooks",
+    "Uruk": "OO-rook",
+    "lugal": "LOO-gal",
+    "še-ba": "SHAY-bah",
+    "Kushim": "KOO-sheem",
+    "sila": "SEE-lah",
+    "bullae": "BOO-lay",
+    "Euphrates": "yoo-FRAY-teez",
+    "Tigris": "TY-gris",
+    "dusu": "doo-soo",
+    "Amanus": "uh-MAY-nuhs",
+    "Magan": "MAH-gahn",
+    "bitumen": "buh-TOO-men",
+    "Nissen": "NISS-en",
+    "proto-cuneiform": "PROH-toh kyoo-NEE-uh-form",
+    "lapis lazuli": "LAP-iss LAZ-yoo-lee",
+    "Khufu's": "KOO-fooz",
+    "Khufu": "KOO-foo",
+    "Khafre": "KAHF-ray",
+    "Menkaure's": "men-KOW-rayz",
+    "Menkaure": "men-KOW-ray",
+    "Sneferu's": "SNEH-fuh-rooz",
+    "Sneferu": "SNEH-fuh-roo",
+    "Djoser's": "JOH-serz",
+    "Djoser": "JOH-ser",
+    "Imhotep's": "im-HOH-teps",
+    "Imhotep": "im-HOH-tep",
+    "Djedi's": "JEH-deez",
+    "Djedi": "JEH-dee",
+    "Saqqara": "suh-KAH-ruh",
+    "Dahshur": "dah-SHOOR",
+    "Hierakonpolis": "Hee-eh-rah-KON-poh-lis",
+    "Ma'at": "Mah-aht",
+    "Akhet-Khufu": "AH-ket KOO-foo",
+    "Akhet": "AH-ket",
+    "Peret": "PEH-ret",
+    "Shemu": "SHEH-moo",
+    "Heit el-Ghurab": "HYT el goo-RAHB",
+    "bedja": "BEH-juh",
+    "Kom el-Hisn": "Kohm el-Hissin",
+    "Idu": "EE-doo",
+    "Wadi al-Jarf": "WAH-dee al JARF",
+    "Ankhhaf": "ahnk-HAHF",
+    "Tura": "TOO-ruh",
+    "Aswan": "ahs-WAHN",
+    "Merer's": "MEH-rerz",
+    "Merer": "MEH-rer",
+    "mastabas": "MAH-stuh-buhz",
+    "mastaba": "MAH-stuh-buh",
+    "dolerite": "DOH-luh-ryt",
+    "Djehutihotep's": "jeh-HOO-tee-HOH-teps",
+    "Djehutihotep": "jeh-HOO-tee-HOH-tep",
+    "nomarchs": "NOH-marks",
+    "nomarch": "NOH-mark",
+    "Assur's": "AH-shoorz",
+    "Assur": "AH-shoor",
+    "Kanesh's": "kah-NESH-iz",
+    "Kanesh": "kah-NESH",
+    "Kültepe": "KOOL-teh-peh",
+    "Kestel": "KES-tel",
+    "kutānum": "koo-TAH-noom",
+    "Lamassī": "lah-MAH-see",
+    "Tarām-Kūbi's": "Tuh-ROM KOO-beez",
+    "Tarām-Kūbi": "Ta-RAHM KOO-bee",
+    "shekels": "SHEH-kulz",
+    "shekel": "SHEH-kul",
+    "minas": "MEE-nuhz",
+    "mina": "MEE-nuh",
+    "naruqqu": "nah-ROOK-koo",
+    "Amur-Ištar's": "AH-moor ISH-tarz",
+    "Amur-Ištar": "AH-moor ISH-tar",
+    "Erišum": "eh-REE-shoom",
+    "Kārum": "KAH-room",
+    "kārum": "KAH-room",
+    "Hahhum": "HAH-hoom",
+    "pazzurtum": "pah-ZOOR-toom",
+    "Pūšu-kēn's": "POO-shoo KAYNZ",
+    "Pūšu-kēn": "POO-shoo KAYN",
+    "Innaya": "ee-NAH-yuh",
+    "Imdī-ilum's": "im-DEE EE-loomz",
+    "Imdī-ilum": "im-DEE EE-loom",
+    "Hammurabi's": "hah-moo-RAH-beez",
+    "Hammurabi": "hah-moo-RAH-bee",
+    "Oannes": "oh-AHN-eez",
+    "Ur-Nammu's": "OOR NAH-mooz",
+    "Ur-Nammu": "OOR NAH-moo",
+    "Larsa's": "LAHR-suhz",
+    "Larsa": "LAHR-suh",
+    "Eshnunna's": "esh-NOO-nuhz",
+    "Eshnunna": "esh-NOO-nuh",
+    "Mari's": "MAH-reez",
+    "Mari": "MAH-ree",
+    "Shamash's": "SHAH-mahsh-iz",
+    "Shamash": "SHAH-mahsh",
+    "Sippar's": "SIP-ahrz",
+    "Sippar": "SIP-ahr",
+    "Nippur's": "nih-POORZ",
+    "Nippur": "nih-POOR",
+    "Sin-iddinam": "SEEN ih-DEE-nahm",
+    "cuneiform": "kyoo-NEE-uh-form",
+    "nadītu": "nuh-DEET-oo",
+    "mīšarum": "MEE-shah-room",
+    "Ammi-saduqa's": "Ah-mee sah-DOO-kuhz",
+    "Ammi-saduqa": "Ah-mee sah-DOO-kuh",
+    "Shutruk-Nahhunte's": "SHOO-trook nah-HOON-tehz",
+    "Shutruk-Nahhunte": "SHOO-trook nah-HOON-teh",
+    "Susa": "SOO-suh",
+    "sar": "sahr",
+    "Elamite": "EE-luh-myt",
+    "Indus": "IN-dus",
+    "Harappa's": "huh-RAH-puhz",
+    "Harappa": "huh-RAH-puh",
+    "Mohenjo-daro's": "moh-HEN-joh DAH-rohz",
+    "Mohenjo-daro": "moh-HEN-joh DAH-roh",
+    "Punjab": "pun-JAHB",
+    "Ravi": "RAH-vee",
+    "Ghaggar-Hakra": "GUG-ur HAH-kruh",
+    "Gujarat": "goo-juh-RAHT",
+    "Dholavira's": "doh-luh-VEE-ruhz",
+    "Dholavira": "doh-luh-VEE-ruh",
+    "Daya Ram Sahni": "DAH-yuh RAHM SAH-nee",
+    "Rakhaldas Banerji": "rah-KAHL-dahs bah-NER-jee",
+    "zebu": "ZEE-boo",
+    "steatite": "STEE-uh-tyt",
+    "Rohri": "ROH-ree",
+    "Shortughai": "shor-too-GY",
+    "carnelian": "kahr-NEE-lee-un",
+    "Rajasthan": "RAH-juh-stahn",
+    "Oman": "oh-MAHN",
+    "Lothal's": "LOH-thuhlz",
+    "Lothal": "LOH-thuhl",
+    "Bahrain": "bah-RAYN",
+    "Sargon's": "SAHR-gonz",
+    "Sargon": "SAHR-gon",
+    "Akkad": "AH-kahd",
+    "Meluhhan": "meh-LOO-hun",
+    "Meluhha's": "meh-LOO-huhz",
+    "Meluhha": "meh-LOO-huh",
+    "Shu-ilishu's": "Shoo ih-LEE-shooz",
+    "Shu-ilishu": "Shoo ih-LEE-shoo",
+    "Dravidian": "druh-VID-ee-un",
+    "Ganges": "GAN-jeez",
+    "Shang's": "shahngz",
+    "Shang": "shahng",
+    "Wang Yirong": "Wahng ee-ROHNG",
+    "Anyang's": "ahn-YAHNGZ",
+    "Anyang": "ahn-YAHNG",
+    "Huan": "hwahn",
+    "Sima Qian's": "suh-MAH chyenz",
+    "Sima Qian": "suh-MAH chyen",
+    "Zhou's": "Joez",
+    "Zhou": "Joe",
+    "Jiandi": "jyen-DEE",
+    "Xie": "shyeh",
+    "Wang Guowei": "Wahng gwoh-WAY",
+    "Li Ji's": "Lee JEEZ",
+    "Li Ji": "Lee Jee",
+    "loess": "luss",
+    "Zhengzhou's": "jung-JOHZ",
+    "Zhengzhou": "jung-JOH",
+    "Nanjing": "nahn-JING",
+    "bu": "boo",
+    "Wu Ding's": "Woo DINGZ",
+    "Wu Ding": "Woo DING",
+    "Fu Hao's": "Foo HOWZ",
+    "Fu Hao": "Foo HOW",
+    "Que": "chweh",
+    "Di": "dee",
+    "Hittite": "HIT-yt",
+    "Yangtze": "yahng-TSUH",
+    "cowrie": "KOW-ree",
+    "Qiang": "chyahng",
+    "Zheng Zhenxiang": "Jeng jen-SHYAHNG",
+    "Zheng's": "Jengz",
+    "Xibeigang": "shee-bay-GAHNG",
+    "Wei": "way",
+    "King Wu's": "King Wooz",
+    "King Wu": "King Woo",
+    "Di Xin": "Dee Shin",
+    "Muye": "moo-YEH",
+    "Li gui": "Lee GWAY",
+    "jiazi": "jyah-DZUH",
+    "storeroom": "store room",
+    "Hyksos": "HIK-sohs",
+    "Thebes": "theebz",
+    "Ahmose": "AH-mohs",
+    "Nubian": "NOO-bee-un",
+    "Nubia": "NOO-bee-uh",
+    "Canaanite": "KAY-nuh-nyt",
+    "Canaan": "KAY-nun",
+    "Hatshepsut's": "hat-SHEP-soots",
+    "Hatshepsut": "hat-SHEP-soot",
+    "Senenmut": "SEN-en-moot",
+    "Punt's": "poonts",
+    "Punt": "poont",
+    "myrrh": "mur",
+    "Parehu": "pah-REH-hoo",
+    "Ati": "AH-tee",
+    "Tell el-Amarna": "tel el ah-MAHR-nuh",
+    "Amarna": "ah-MAHR-nuh",
+    "Akkadian": "uh-KAY-dee-un",
+    "Hatti's": "HAH-teez",
+    "Hatti": "HAH-tee",
+    "Hattusa's": "hah-TOO-suhz",
+    "Hattusa": "hah-TOO-suh",
+    "Hittite's": "HIT-yts",
+    "Hittites": "HIT-yts",
+    "Mitanni's": "mih-TAH-neez",
+    "Mitanni": "mih-TAH-nee",
+    "Tushratta": "toosh-RAH-tuh",
+    "Teye": "TAY-uh",
+    "Burna-Buriash": "BOOR-nuh BOO-ree-ahsh",
+    "Amurru's": "ah-MOO-rooz",
+    "Amurru": "ah-MOO-roo",
+    "Kadesh": "KAH-desh",
+    "Orontes": "oh-RON-teez",
+    "Anatolia's": "an-uh-TOH-lee-uhz",
+    "Anatolian": "an-uh-TOH-lee-un",
+    "Anatolia": "an-uh-TOH-lee-uh",
+    "Ramesses": "RAM-uh-seez",
+    "Amun": "AH-moon",
+    "Re": "Ray",
+    "Ptah": "puh-TAH",
+    "Muwatalli's": "moo-wah-TAH-leez",
+    "Muwatalli": "moo-wah-TAH-lee",
+    "Shasu": "SHAH-soo",
+    "Ne'arin": "nay-ah-REEN",
+    "Karnak": "KAHR-nak",
+    "Abu Simbel": "AH-boo SIM-bel",
+    "Hugo Winckler": "HYOO-goh VINK-ler",
+    "Hattusili's": "hah-too-SEE-leez",
+    "Hattusili": "hah-too-SEE-lee",
+    "Urhi-Teshub": "OOR-hee TEH-shoob",
+    "Puduhepa's": "poo-doo-HEH-puhz",
+    "Puduhepa": "poo-doo-HEH-puh",
+    "Nefertari's": "neh-fer-TAH-reez",
+    "Nefertari": "neh-fer-TAH-ree",
+    "Aegean": "ih-JEE-un",
+    "Knossos": "NOSS-oss",
+    "Minos": "MY-noss",
+    "Minoans": "mih-NOH-unz",
+    "Minoan": "mih-NOH-un",
+    "Daedalus": "DED-uh-lus",
+    "Minotaur": "MIN-uh-tor",
+    "pithoi": "PITH-oy",
+    "Keftiu": "KEF-tyoo",
+    "Thera": "THAIR-uh",
+    "Akrotiri": "ah-kroh-TEER-ee",
+    "Pylos": "PY-loss",
+    "Carl Blegen": "Karl BLAY-gun",
+    "Alice Kober": "AL-iss KOH-ber",
+    "Kober's": "KOH-berz",
+    "Kober": "KOH-ber",
+    "Michael Ventris": "MY-kul VEN-tris",
+    "Ventris": "VEN-tris",
+    "ti-ri-po-de": "tee-ree-POH-day",
+    "Mycenaeans": "my-suh-NEE-unz",
+    "Mycenaean": "my-suh-NEE-un",
+    "Mycenae's": "my-SEE-neez",
+    "Mycenae": "my-SEE-nee",
+    "Tiryns": "TEER-inz",
+    "Cyclopean": "sy-kloh-PEE-un",
+    "wanax": "WAH-naks"
+  },
+  "acts": [
+    {
+      "act_index": 0,
+      "title": "Act 0: Cold Open — Breaking the River-Valley Rule",
+      "play_chime_before": false,
+      "scene_context": "Cozy podcast studio. Amy and Sam are recording 'Act 0: Cold Open — Breaking the River-Valley Rule' in a relaxed, curious, conversational back-and-forth with crisp timing.",
+      "turns": [
+        {
+          "speaker": "Amy",
+          "text": "Hello, and welcome back to Serious History for Curious Kids. I'm Amy."
+        },
+        {
+          "speaker": "Sam",
+          "text": "[warmly] And I'm Sam. Last time Egypt and the Hittites sealed a silver peace across the eastern Mediterranean. Now we're sailing northwest into the Aegean Sea."
+        },
+        {
+          "speaker": "Amy",
+          "text": "Step back around four thousand years ago, and picture where early cities grew. Almost every big early society we've visited so far grew beside a wide, flat river valley. Sumer, Egypt, Indus towns, and Shang China all had broad floodplains, while the Hittites held a big highland plateau."
+        },
+        {
+          "speaker": "Sam",
+          "text": "And once you sail into the Aegean Sea, that whole pattern breaks?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Completely. Greece and the islands around it have no broad river floodplain at all. You get steep limestone ridges, narrow valleys, and hundreds of rocky islands scattered across blue water. Try hauling heavy grain sacks over steep mountain passes by donkey or cart. It's slow and expensive."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So moving goods overland was a huge headache."
+        },
+        {
+          "speaker": "Amy",
+          "text": "A wooden ship with wind and oars, though, could sail right from island to island. In the Aegean, the sea became the road. And one dusty hill on the island of Crete later sparked a famous legend about a monster in a maze."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So that's our puzzle today. How did rocky islands build rich kingdoms without a great river valley? And what was really buried under that dusty hill on Crete?"
+        }
+      ]
+    },
+    {
+      "act_index": 1,
+      "title": "Act 1: Knossos, the Missing Minotaur, and the Palace Economy",
+      "play_chime_before": false,
+      "scene_context": "Cozy podcast studio. Amy and Sam are recording 'Act 1: Knossos, the Missing Minotaur, and the Palace Economy' in a relaxed, curious, conversational back-and-forth with crisp timing.",
+      "turns": [
+        {
+          "speaker": "Sam",
+          "text": "Let's start with that rocky island of Crete. Without a giant flooded river plain, how did farmers on Crete even grow enough food to build cities?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "They learned to match each crop to the right hillside. On narrow valley floors, farmers planted barley and wheat. On dry, stony slopes where grain struggled, they grew olive trees for cooking oil, lamp fuel, and scented perfume, along with grapevines for wine. Higher up the ridges, herders grazed flocks of sheep and goats for wool and hides."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So no single village had everything, but working together across valleys and ridges gave them a steady food surplus."
+        },
+        {
+          "speaker": "Amy",
+          "text": "Right. Around four thousand years ago, builders on Crete began raising sprawling palaces around open courtyards to gather that island surplus. The grandest stood at Knossos, near the northern coast. In nineteen hundred, British archaeologist Sir Arthur Evans began digging into that dusty hill. His crews uncovered a multi-story stone palace covering about twenty thousand square meters, nearly five acres. Picture three soccer fields packed with twisting hallways, open courtyards, upper rooms, and workshops."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Twisting hallways under one giant roof. Is that where the monster legend came from?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Centuries after Crete's palaces fell into ruin, later Greek storytellers remembered Knossos in myth. They told of King Minos and a master craftsman named Daedalus, who built a twisting maze called the Labyrinth. In that story, a half-man, half-bull monster called the Minotaur lived trapped inside. Evans loved that legend so much that he named the whole civilization Minoan. His shovels, though, turned up zero dungeons and zero monsters."
+        },
+        {
+          "speaker": "Sam",
+          "text": "If there wasn't a monster dungeon inside Knossos, what was actually filling all those twisting rooms?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Storage. On the west side of the palace, a stone-paved hallway stretched fifty-three meters long, about half a soccer field. Eighteen long, narrow storerooms lined that corridor, covering roughly thirteen hundred square meters. They were packed with giant clay storage jars called pithoi, big enough to hold hundreds of liters of olive oil, wine, or grain. Builders also hid ninety-three rectangular stone boxes underneath the floor slabs to guard extra goods."
+        },
+        {
+          "speaker": "Sam",
+          "text": "[soft laugh] Wait, eighteen massive storerooms and ninety-three hidden floor boxes? That sounds way more like a giant island supply warehouse than a spooky maze."
+        },
+        {
+          "speaker": "Amy",
+          "text": "That's exactly how Knossos worked. Unlike Anatolia's private merchant houses, Crete's rulers gathered crops, oil, wine, and wool from nearby villages into one central warehouse. From those storerooms, palace managers fed full-time potters, weavers, and craftworkers, then loaded wooden ships to trade extra goods overseas. That central storehouse system builds on the older idea of redistribution. It's what a palace economy looks like."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So Crete's giant palace was really an island-wide supply hub and trading engine. Did other kingdoms across the Mediterranean know about Crete's ships?"
+        }
+      ]
+    },
+    {
+      "act_index": 2,
+      "title": "Act 2: Keftiu Ships, Volcanoes, and the Mystery Script Switch",
+      "play_chime_before": false,
+      "scene_context": "Cozy podcast studio. Amy and Sam are recording 'Act 2: Keftiu Ships, Volcanoes, and the Mystery Script Switch' in a relaxed, curious, conversational back-and-forth with crisp timing.",
+      "turns": [
+        {
+          "speaker": "Amy",
+          "text": "Egypt sure did. Centuries after Crete's palaces first went up, artists painted envoys from Crete inside an Egyptian official's tomb in southern Egypt. They painted that scene around three thousand four hundred years ago. Egyptians called those island visitors the Keftiu, carrying fine Aegean vessels and copper bars called ingots traded across the Mediterranean."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So Cretan ships were hauling fine vessels and copper all the way to Egypt. With that kind of wealth piling up back at Knossos, I'd expect giant stone fortress walls around the palace. Did Evans find big walls?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "No tall fortress walls at all. Because of that, early archaeologists imagined the Minoans as a completely peaceful island people. Later digs changed that rosy picture. Archaeologists uncovered bronze swords, daggers, and watchtowers on Crete. Minoan rulers didn't skip defense. They relied on island geography and sea power instead of giant stone ramparts. Think of it like guarding your house with a wide moat and fast patrol boats instead of a brick wall."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Smart way to use an island. So if ships and open water kept invaders away from Knossos, what could actually threaten a palace like that?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Nature could. Even earlier, a century or two before those Egyptian tomb paintings, nature hit Crete hard. About one hundred ten kilometers north of Crete, nearly seventy miles across the water, the volcanic island of Thera erupted violently. Ash buried the seaside town of Akrotiri meters deep, and giant waves slammed into Crete's northern shore."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Did that volcanic blast wipe out Minoan Crete?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Scientists still debate the exact date. Tree-ring and carbon-dating tests point to roughly three thousand six hundred to three thousand five hundred sixty years ago. Links to Egyptian records suggest closer to three thousand five hundred to three thousand four hundred eighty years ago. Either way, Minoan Crete didn't vanish overnight. Knossos rebuilt and kept trading for generations."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So Crete survived a giant volcano, and Knossos kept running for generations. If nature didn't finish it off, what finally changed Knossos?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Around three thousand four hundred fifty years ago, violent destruction struck Crete's other palaces. Only Knossos stayed standing. Inside its palace offices, something strange happened. For centuries, Cretan scribes had pressed an island script called Linear A into wet clay, and scholars still can't read it today."
+        },
+        {
+          "speaker": "Sam",
+          "text": "[thoughtfully] Wait, we still can't read Linear A? So what changed inside those palace offices at Knossos?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "After that upheaval, a brand-new script called Linear B replaced Linear A on the palace tablets. For more than fifty years after Evans dug them up, nobody could read a single word."
+        },
+        {
+          "speaker": "Sam",
+          "text": "A whole new script suddenly appears inside Knossos, and nobody can read it for half a century? How did anyone crack it?"
+        }
+      ]
+    },
+    {
+      "act_index": 3,
+      "title": "Act 3: Cigarette Cartons and Cracking Linear B",
+      "play_chime_before": false,
+      "scene_context": "Cozy podcast studio. Amy and Sam are recording 'Act 3: Cigarette Cartons and Cracking Linear B' in a relaxed, curious, conversational back-and-forth with crisp timing.",
+      "turns": [
+        {
+          "speaker": "Amy",
+          "text": "First, the riddle jumped across the sea to the Greek mainland. In April nineteen thirty-nine, American archaeologist Carl Blegen started digging at a palace called Pylos. On his very first day, his crew uncovered more than six hundred clay tablets written in the exact same Linear B script from Knossos. Later digs pushed the total past eleven hundred."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Eleven hundred tablets is a huge pile of clues. Did they find a two-language cheat sheet like Egypt's Rosetta Stone?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Nothing like that. Cracking Linear B took pure pattern-hunting instead of guesswork. Sign-hunters sorted the script into about eighty-nine syllable signs, plus simple picture signs for goods and base-ten numbers. Then a Brooklyn College classics professor named Alice Kober turned the unread tablets into a giant logic puzzle."
+        },
+        {
+          "speaker": "Sam",
+          "text": "How do you solve a language puzzle when you don't know a single sound?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "With tens of thousands of tiny paper index cards cut by hand and filed inside empty cigarette cartons. Even without knowing one sound, Kober spotted groups of three matching words that kept the same opening signs while swapping only their endings. Imagine spotting three mystery words that match like \"walk, walks, walked\" purely by their shapes. Those patterns, nicknamed Kober's Triplets, proved the language changed word endings for grammar."
+        },
+        {
+          "speaker": "Sam",
+          "text": "[soft laugh] Hand-cut index cards stuffed into old cigarette cartons, and she still mapped the whole grammar skeleton before anyone knew what language it even was. Who took her clues across the finish line?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "A young English architect named Michael Ventris. He built on Kober's pattern grid and stunned himself in June nineteen fifty-two. Linear B wasn't a lost island language at all. It was an early form of Greek, written centuries before later Greek poems. Ventris teamed up with Greek-language scholar John Chadwick to sharpen the system."
+        },
+        {
+          "speaker": "Sam",
+          "text": "I bet plenty of experts didn't believe an architect had cracked an ancient script. How did they prove it?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "In nineteen fifty-three, Carl Blegen cleaned a brand-new Pylos tablet that Ventris had never seen. When scholars plugged his sound values into the signs, it spelled ti-ri-po-de, Greek for \"two tripods.\" Right beside those signs, the scribe had drawn a three-legged vessel and the number two. Every vessel drawing on the tablet matched the spelled-out Greek word."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Matching brand-new drawings to spelled-out Greek words settles it completely. So that finally answered what happened at Knossos, right?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "It did. Around three thousand four hundred fifty years ago, Greek-speaking rulers from the mainland took over Knossos. They're called Mycenaeans, after their fortress of Mycenae. They adapted Crete's script to write Greek. Now that scholars could actually read those tablets, though, they were in for a real surprise."
+        }
+      ]
+    },
+    {
+      "act_index": 4,
+      "title": "Act 4: Cyclopean Walls and the Fire-Baked Accounting Kings",
+      "play_chime_before": false,
+      "scene_context": "Cozy podcast studio. Amy and Sam are recording 'Act 4: Cyclopean Walls and the Fire-Baked Accounting Kings' in a relaxed, curious, conversational back-and-forth with crisp timing.",
+      "turns": [
+        {
+          "speaker": "Sam",
+          "text": "What kind of surprise? If these mainland Mycenaean kings took over Crete, I'd picture epic war stories or royal boasts on those tablets."
+        },
+        {
+          "speaker": "Amy",
+          "text": "You'd definitely expect that from the outside of their palaces. Unlike Crete's unwalled palaces, mainland centers like Mycenae, Tiryns, Pylos, and Thebes looked built for war. They sat behind thick walls stacked from giant boulders. Later Greeks called them Cyclopean walls, imagining one-eyed giants had lifted the stones. A couple of centuries later, around three thousand two hundred fifty years ago, Mycenae's Lion Gate went up. Builders hoisted a single doorway beam weighing eighteen to twenty tons right under two carved lionesses. Picture balancing three full-grown elephants on two stone doorposts."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Walls built for giants and a twenty-ton doorway stone. So what did the clay tablets inside actually say?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Zero heroic tales, zero royal boasts, and zero law codes. Almost every tablet was a temporary yearly ledger pressed into wet clay and meant to be recycled the next year. Those temporary ledgers only survived because fierce palace fires later accidentally baked the clay hard as brick."
+        },
+        {
+          "speaker": "Sam",
+          "text": "[soft laugh] Wait, their entire clay library was just yearly accounting sheets? What were those kings even tracking?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Everything. A king called the wanax sat at the top. Right under him, a second-in-command war leader, district governors, and dozens of trained scribes kept the palace running. Scribes used base-ten numbers to track taxes, land, rations, and strict work targets called quotas. Managers weighed out raw bronze to smiths or raw wool to weavers. Workers then had to return an exact number of finished weapons, vessels, or lengths of cloth."
+        },
+        {
+          "speaker": "Sam",
+          "text": "How big was that counting operation?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Startlingly huge. At Knossos, Linear B flock tablets count eighty thousand to one hundred thousand sheep grazing across Crete to feed palace wool workshops. At Pylos, ration lists track hundreds of female textile workers and their children, many from distant Aegean coasts and islands. Every month, managers paid them measured rations of grain and figs for spinning and weaving."
+        },
+        {
+          "speaker": "Sam",
+          "text": "That sounds like a giant school district running buses, lunches, and supply closets off clipboards and job charts. Nothing relies on just one principal's memory."
+        },
+        {
+          "speaker": "Amy",
+          "text": "That's exactly what a bureaucracy is. It's a ranked ladder of officials and scribes running taxes, workshops, and rations by written rules instead of one ruler's memory."
+        },
+        {
+          "speaker": "Sam",
+          "text": "[thoughtfully] Behind those giant boulder walls, Mycenaean kings were mega-accountants tracking every single sheep, weaver, and spearhead."
+        },
+        {
+          "speaker": "Amy",
+          "text": "They could count every last spearhead inside their walls. Their whole military and workshop system, though, had one giant blind spot."
+        }
+      ]
+    },
+    {
+      "act_index": 5,
+      "title": "Act 5: The Bronze Blind Spot",
+      "play_chime_before": false,
+      "scene_context": "Cozy podcast studio. Amy and Sam are recording 'Act 5: The Bronze Blind Spot' in a relaxed, curious, conversational back-and-forth with crisp timing.",
+      "turns": [
+        {
+          "speaker": "Sam",
+          "text": "Hold on, what kind of blind spot could a fortress palace with boulder walls and dozens of scribes possibly have?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Metal. Making bronze takes two separate metals melted together, about nine parts copper and one part tin. Mainland Greece had almost none of either one."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Wait a second. You mean these giant war palaces couldn't even mine the metal for their own bronze weapons?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Not on their own. Remember back when Assyrian merchants hauled tin by donkey across the mountains to keep workshops running? Mycenaean strongholds faced an even tighter pinch. Every bronze spearhead, sword, and tool depended on long-distance sea trade stretching across the eastern Mediterranean."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So if anything snapped those sea routes, a palace full of accountants couldn't forge new bronze at all."
+        },
+        {
+          "speaker": "Amy",
+          "text": "Exactly. [short pause] Which raises two huge questions for Part Two. First, where did those metal-poor Greek palaces get tons of copper and tin? Second, around three thousand two hundred years ago, palace fires finally baked those clay ledgers solid, and writing vanished across Greece. Once those scribes were gone, how did memories of that bronze world survive for more than four centuries?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Missing metal, fire-baked tablets, and over four silent centuries. Sounds like a mystery built for Part Two."
+        },
+        {
+          "speaker": "Amy",
+          "text": "Wait until you hear what divers pulled up from the seabed off southern Turkey. We'll also trace how Homer's songs carried pieces of that bronze world forward."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Thanks for listening to Serious History for Curious Kids."
+        },
+        {
+          "speaker": "Amy",
+          "text": "[warmly] See you under the waves in Part Two."
+        }
+      ]
+    }
+  ]
+}

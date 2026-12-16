@@ -1,0 +1,624 @@
+{
+  "chapter_id": "ch08-p2",
+  "episode_title": "Episode 8, Part 2: Sunken Bronze, Homer's Two Songs, and the Real Troy",
+  "pronunciations": {
+    "Uruk's": "OO-rooks",
+    "Uruk": "OO-rook",
+    "lugal": "LOO-gal",
+    "še-ba": "SHAY-bah",
+    "Kushim": "KOO-sheem",
+    "sila": "SEE-lah",
+    "bullae": "BOO-lay",
+    "Euphrates": "yoo-FRAY-teez",
+    "Tigris": "TY-gris",
+    "dusu": "doo-soo",
+    "Amanus": "uh-MAY-nuhs",
+    "Magan": "MAH-gahn",
+    "bitumen": "buh-TOO-men",
+    "Nissen": "NISS-en",
+    "proto-cuneiform": "PROH-toh kyoo-NEE-uh-form",
+    "lapis lazuli": "LAP-iss LAZ-yoo-lee",
+    "Khufu's": "KOO-fooz",
+    "Khufu": "KOO-foo",
+    "Khafre": "KAHF-ray",
+    "Menkaure's": "men-KOW-rayz",
+    "Menkaure": "men-KOW-ray",
+    "Sneferu's": "SNEH-fuh-rooz",
+    "Sneferu": "SNEH-fuh-roo",
+    "Djoser's": "JOH-serz",
+    "Djoser": "JOH-ser",
+    "Imhotep's": "im-HOH-teps",
+    "Imhotep": "im-HOH-tep",
+    "Djedi's": "JEH-deez",
+    "Djedi": "JEH-dee",
+    "Saqqara": "suh-KAH-ruh",
+    "Dahshur": "dah-SHOOR",
+    "Hierakonpolis": "Hee-eh-rah-KON-poh-lis",
+    "Ma'at": "Mah-aht",
+    "Akhet-Khufu": "AH-ket KOO-foo",
+    "Akhet": "AH-ket",
+    "Peret": "PEH-ret",
+    "Shemu": "SHEH-moo",
+    "Heit el-Ghurab": "HYT el goo-RAHB",
+    "bedja": "BEH-juh",
+    "Kom el-Hisn": "Kohm el-Hissin",
+    "Idu": "EE-doo",
+    "Wadi al-Jarf": "WAH-dee al JARF",
+    "Ankhhaf": "ahnk-HAHF",
+    "Tura": "TOO-ruh",
+    "Aswan": "ahs-WAHN",
+    "Merer's": "MEH-rerz",
+    "Merer": "MEH-rer",
+    "mastabas": "MAH-stuh-buhz",
+    "mastaba": "MAH-stuh-buh",
+    "dolerite": "DOH-luh-ryt",
+    "Djehutihotep's": "jeh-HOO-tee-HOH-teps",
+    "Djehutihotep": "jeh-HOO-tee-HOH-tep",
+    "nomarchs": "NOH-marks",
+    "nomarch": "NOH-mark",
+    "Assur's": "AH-shoorz",
+    "Assur": "AH-shoor",
+    "Kanesh's": "kah-NESH-iz",
+    "Kanesh": "kah-NESH",
+    "Kültepe": "KOOL-teh-peh",
+    "Kestel": "KES-tel",
+    "kutānum": "koo-TAH-noom",
+    "Lamassī": "lah-MAH-see",
+    "Tarām-Kūbi's": "Tuh-ROM KOO-beez",
+    "Tarām-Kūbi": "Ta-RAHM KOO-bee",
+    "shekels": "SHEH-kulz",
+    "shekel": "SHEH-kul",
+    "minas": "MEE-nuhz",
+    "mina": "MEE-nuh",
+    "naruqqu": "nah-ROOK-koo",
+    "Amur-Ištar's": "AH-moor ISH-tarz",
+    "Amur-Ištar": "AH-moor ISH-tar",
+    "Erišum": "eh-REE-shoom",
+    "Kārum": "KAH-room",
+    "kārum": "KAH-room",
+    "Hahhum": "HAH-hoom",
+    "pazzurtum": "pah-ZOOR-toom",
+    "Pūšu-kēn's": "POO-shoo KAYNZ",
+    "Pūšu-kēn": "POO-shoo KAYN",
+    "Innaya": "ee-NAH-yuh",
+    "Imdī-ilum's": "im-DEE EE-loomz",
+    "Imdī-ilum": "im-DEE EE-loom",
+    "Hammurabi's": "hah-moo-RAH-beez",
+    "Hammurabi": "hah-moo-RAH-bee",
+    "Oannes": "oh-AHN-eez",
+    "Ur-Nammu's": "OOR NAH-mooz",
+    "Ur-Nammu": "OOR NAH-moo",
+    "Larsa's": "LAHR-suhz",
+    "Larsa": "LAHR-suh",
+    "Eshnunna's": "esh-NOO-nuhz",
+    "Eshnunna": "esh-NOO-nuh",
+    "Mari's": "MAH-reez",
+    "Mari": "MAH-ree",
+    "Shamash's": "SHAH-mahsh-iz",
+    "Shamash": "SHAH-mahsh",
+    "Sippar's": "SIP-ahrz",
+    "Sippar": "SIP-ahr",
+    "Nippur's": "nih-POORZ",
+    "Nippur": "nih-POOR",
+    "Sin-iddinam": "SEEN ih-DEE-nahm",
+    "cuneiform": "kyoo-NEE-uh-form",
+    "nadītu": "nuh-DEET-oo",
+    "mīšarum": "MEE-shah-room",
+    "Ammi-saduqa's": "Ah-mee sah-DOO-kuhz",
+    "Ammi-saduqa": "Ah-mee sah-DOO-kuh",
+    "Shutruk-Nahhunte's": "SHOO-trook nah-HOON-tehz",
+    "Shutruk-Nahhunte": "SHOO-trook nah-HOON-teh",
+    "Susa": "SOO-suh",
+    "sar": "sahr",
+    "Elamite": "EE-luh-myt",
+    "Indus": "IN-dus",
+    "Harappa's": "huh-RAH-puhz",
+    "Harappa": "huh-RAH-puh",
+    "Mohenjo-daro's": "moh-HEN-joh DAH-rohz",
+    "Mohenjo-daro": "moh-HEN-joh DAH-roh",
+    "Punjab": "pun-JAHB",
+    "Ravi": "RAH-vee",
+    "Ghaggar-Hakra": "GUG-ur HAH-kruh",
+    "Gujarat": "goo-juh-RAHT",
+    "Dholavira's": "doh-luh-VEE-ruhz",
+    "Dholavira": "doh-luh-VEE-ruh",
+    "Daya Ram Sahni": "DAH-yuh RAHM SAH-nee",
+    "Rakhaldas Banerji": "rah-KAHL-dahs bah-NER-jee",
+    "zebu": "ZEE-boo",
+    "steatite": "STEE-uh-tyt",
+    "Rohri": "ROH-ree",
+    "Shortughai": "shor-too-GY",
+    "carnelian": "kahr-NEE-lee-un",
+    "Rajasthan": "RAH-juh-stahn",
+    "Oman": "oh-MAHN",
+    "Lothal's": "LOH-thuhlz",
+    "Lothal": "LOH-thuhl",
+    "Bahrain": "bah-RAYN",
+    "Sargon's": "SAHR-gonz",
+    "Sargon": "SAHR-gon",
+    "Akkad": "AH-kahd",
+    "Meluhhan": "meh-LOO-hun",
+    "Meluhha's": "meh-LOO-huhz",
+    "Meluhha": "meh-LOO-huh",
+    "Shu-ilishu's": "Shoo ih-LEE-shooz",
+    "Shu-ilishu": "Shoo ih-LEE-shoo",
+    "Dravidian": "druh-VID-ee-un",
+    "Ganges": "GAN-jeez",
+    "Shang's": "shahngz",
+    "Shang": "shahng",
+    "Wang Yirong": "Wahng ee-ROHNG",
+    "Anyang's": "ahn-YAHNGZ",
+    "Anyang": "ahn-YAHNG",
+    "Huan": "hwahn",
+    "Sima Qian's": "suh-MAH chyenz",
+    "Sima Qian": "suh-MAH chyen",
+    "Zhou's": "Joez",
+    "Zhou": "Joe",
+    "Jiandi": "jyen-DEE",
+    "Xie": "shyeh",
+    "Wang Guowei": "Wahng gwoh-WAY",
+    "Li Ji's": "Lee JEEZ",
+    "Li Ji": "Lee Jee",
+    "loess": "luss",
+    "Zhengzhou's": "jung-JOHZ",
+    "Zhengzhou": "jung-JOH",
+    "Nanjing": "nahn-JING",
+    "bu": "boo",
+    "Wu Ding's": "Woo DINGZ",
+    "Wu Ding": "Woo DING",
+    "Fu Hao's": "Foo HOWZ",
+    "Fu Hao": "Foo HOW",
+    "Que": "chweh",
+    "Di": "dee",
+    "Hittite": "HIT-yt",
+    "Yangtze": "yahng-TSUH",
+    "cowrie": "KOW-ree",
+    "Qiang": "chyahng",
+    "Zheng Zhenxiang": "Jeng jen-SHYAHNG",
+    "Zheng's": "Jengz",
+    "Xibeigang": "shee-bay-GAHNG",
+    "Wei": "way",
+    "King Wu's": "King Wooz",
+    "King Wu": "King Woo",
+    "Di Xin": "Dee Shin",
+    "Muye": "moo-YEH",
+    "Li gui": "Lee GWAY",
+    "jiazi": "jyah-DZUH",
+    "storeroom": "store room",
+    "Hyksos": "HIK-sohs",
+    "Thebes": "theebz",
+    "Ahmose": "AH-mohs",
+    "Nubian": "NOO-bee-un",
+    "Nubia": "NOO-bee-uh",
+    "Canaanite": "KAY-nuh-nyt",
+    "Canaan": "KAY-nun",
+    "Hatshepsut's": "hat-SHEP-soots",
+    "Hatshepsut": "hat-SHEP-soot",
+    "Senenmut": "SEN-en-moot",
+    "Punt's": "poonts",
+    "Punt": "poont",
+    "myrrh": "mur",
+    "Parehu": "pah-REH-hoo",
+    "Ati": "AH-tee",
+    "Tell el-Amarna": "tel el ah-MAHR-nuh",
+    "Amarna": "ah-MAHR-nuh",
+    "Akkadian": "uh-KAY-dee-un",
+    "Hatti's": "HAH-teez",
+    "Hatti": "HAH-tee",
+    "Hattusa's": "hah-TOO-suhz",
+    "Hattusa": "hah-TOO-suh",
+    "Hittite's": "HIT-yts",
+    "Hittites": "HIT-yts",
+    "Mitanni's": "mih-TAH-neez",
+    "Mitanni": "mih-TAH-nee",
+    "Tushratta": "toosh-RAH-tuh",
+    "Teye": "TAY-uh",
+    "Burna-Buriash": "BOOR-nuh BOO-ree-ahsh",
+    "Amurru's": "ah-MOO-rooz",
+    "Amurru": "ah-MOO-roo",
+    "Kadesh": "KAH-desh",
+    "Orontes": "oh-RON-teez",
+    "Anatolia's": "an-uh-TOH-lee-uhz",
+    "Anatolian": "an-uh-TOH-lee-un",
+    "Anatolia": "an-uh-TOH-lee-uh",
+    "Ramesses": "RAM-uh-seez",
+    "Amun": "AH-moon",
+    "Re": "Ray",
+    "Ptah": "puh-TAH",
+    "Muwatalli's": "moo-wah-TAH-leez",
+    "Muwatalli": "moo-wah-TAH-lee",
+    "Shasu": "SHAH-soo",
+    "Ne'arin": "nay-ah-REEN",
+    "Karnak": "KAHR-nak",
+    "Abu Simbel": "AH-boo SIM-bel",
+    "Hugo Winckler": "HYOO-goh VINK-ler",
+    "Hattusili's": "hah-too-SEE-leez",
+    "Hattusili": "hah-too-SEE-lee",
+    "Urhi-Teshub": "OOR-hee TEH-shoob",
+    "Puduhepa's": "poo-doo-HEH-puhz",
+    "Puduhepa": "poo-doo-HEH-puh",
+    "Nefertari's": "neh-fer-TAH-reez",
+    "Nefertari": "neh-fer-TAH-ree",
+    "Aegean": "ih-JEE-un",
+    "Knossos": "NOSS-oss",
+    "Minos": "MY-noss",
+    "Minoans": "mih-NOH-unz",
+    "Minoan": "mih-NOH-un",
+    "Daedalus": "DED-uh-lus",
+    "Minotaur": "MIN-uh-tor",
+    "pithoi": "PITH-oy",
+    "Keftiu": "KEF-tyoo",
+    "Thera": "THAIR-uh",
+    "Akrotiri": "ah-kroh-TEER-ee",
+    "Pylos": "PY-loss",
+    "Carl Blegen": "Karl BLAY-gun",
+    "Alice Kober": "AL-iss KOH-ber",
+    "Kober's": "KOH-berz",
+    "Kober": "KOH-ber",
+    "Michael Ventris": "MY-kul VEN-tris",
+    "Ventris": "VEN-tris",
+    "ti-ri-po-de": "tee-ree-POH-day",
+    "Mycenaeans": "my-suh-NEE-unz",
+    "Mycenaean": "my-suh-NEE-un",
+    "Mycenae's": "my-SEE-neez",
+    "Mycenae": "my-SEE-nee",
+    "Tiryns": "TEER-inz",
+    "Cyclopean": "sy-kloh-PEE-un",
+    "wanax": "WAH-naks",
+    "Uluburun": "oo-loo-boo-ROON",
+    "Nefertiti's": "neh-fer-TEE-teez",
+    "Nefertiti": "neh-fer-TEE-tee",
+    "Phoenician": "fuh-NEE-shun",
+    "Iliad": "IL-ee-ud",
+    "Odyssey": "OD-uh-see",
+    "Agamemnon": "ag-uh-MEM-non",
+    "Achilles": "uh-KIL-eez",
+    "Patroclus": "puh-TROH-klus",
+    "Priam's": "PRY-umz",
+    "Priam": "PRY-um",
+    "Odysseus": "oh-DISS-ee-us",
+    "Ithaca": "ITH-uh-kuh",
+    "Polyphemus": "pol-ee-FEE-mus",
+    "Cyclops": "SY-klops",
+    "Sirens": "SY-runz",
+    "Penelope's": "puh-NEL-uh-peez",
+    "Penelope": "puh-NEL-uh-pee",
+    "xenia": "zeh-NEE-uh",
+    "Zeus": "zoos",
+    "Hisarlık": "hih-SAHR-lik",
+    "Heinrich Schliemann": "HYN-rik SHLEE-mahn",
+    "Schliemann's": "SHLEE-mahnz",
+    "Schliemann": "SHLEE-mahn",
+    "Wilusa's": "wee-LOO-suhz",
+    "Wilusa": "wee-LOO-suh",
+    "Ilios": "IL-ee-oss",
+    "Ahhiyawa": "ah-hee-YAH-wah",
+    "Achaeans": "uh-KEE-unz"
+  },
+  "acts": [
+    {
+      "act_index": 0,
+      "title": "Act 0: Cold Open — Diving for Greece's Missing Metal",
+      "play_chime_before": false,
+      "scene_context": "Cozy podcast studio. Amy and Sam are recording 'Act 0: Cold Open — Diving for Greece's Missing Metal' in a relaxed, curious, conversational back-and-forth with crisp timing.",
+      "turns": [
+        {
+          "speaker": "Amy",
+          "text": "Hello, and welcome back to Serious History for Curious Kids. I'm Amy."
+        },
+        {
+          "speaker": "Sam",
+          "text": "[warmly] And I'm Sam. Last time we visited Crete's giant storehouses and cracked the clay-tablet accounting of mainland Mycenaean kings. They tracked every sheep and spearhead, but mainland Greece had almost no copper or tin."
+        },
+        {
+          "speaker": "Amy",
+          "text": "Right. To see how those metal-poor Greek palaces fed their bronze forges, we have to dive off southern Turkey. Specifically, forty-four to sixty-one meters down. That's about one hundred forty-five to two hundred feet underwater."
+        },
+        {
+          "speaker": "Sam",
+          "text": "That's deep ocean diving. What turned up down there?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "In nineteen eighty-two, a diver spotted a wrecked ship resting on the rocky seabed near Uluburun. It sank around three thousand three hundred years ago. Underwater archaeologists spent eleven seasons lifting its cargo to the surface. What they pulled up solves Greece's bronze riddle right away."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Okay, so that's our first mystery. What else are we chasing today?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Next, we'll trace what happened when fire swept those Mycenaean palaces around three thousand two hundred years ago. Writing vanished for more than four centuries, but memories of that world still survived."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Let's start at the shipwreck."
+        }
+      ]
+    },
+    {
+      "act_index": 1,
+      "title": "Act 1: The Uluburun Shipwreck and Pylos's Last Clay Tablets",
+      "play_chime_before": false,
+      "scene_context": "Cozy podcast studio. Amy and Sam are recording 'Act 1: The Uluburun Shipwreck and Pylos's Last Clay Tablets' in a relaxed, curious, conversational back-and-forth with crisp timing.",
+      "turns": [
+        {
+          "speaker": "Amy",
+          "text": "That sunken ship was built from Lebanese cedar planks, about fifteen meters, roughly forty-nine feet, long. Its hull held over twenty tons of goods from at least seven cultures. The heaviest load explains Greece's bronze supply right away."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Let me guess. Copper and tin?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Exactly. Divers lifted three hundred fifty-four copper ingots from Cyprus, weighing about ten tons in a stretched oxhide shape. Right beside them, divers found about one ton of tin ingots. Picture a floating hardware barge carrying the exact baking recipe for a kingdom's forges, nine-tenths copper to one-tenth tin."
+        },
+        {
+          "speaker": "Sam",
+          "text": "A ten-to-one bronze starter kit on one ship. Where did both metals come from?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Cyprus had rich copper mines nearby. Tin had to travel overland from Anatolia's mountains, or thousands of kilometers from Central Asia, before reaching eastern ports."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Huge supply chain just for metal. What else filled that hold?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "It looked like a packed palace warehouse. Divers lifted about one hundred fifty Canaanite resin jars and about one hundred seventy-five disks of raw colored glass in cobalt blue, turquoise, and lavender. They also found Baltic amber, African blackwood, ivory, ostrich eggshells, and a gold scarab seal carved with Egyptian Queen Nefertiti's name. Two Mycenaean swords and drinking cups turned up too, hinting Greek envoys rode aboard an eastern merchant ship headed west."
+        },
+        {
+          "speaker": "Sam",
+          "text": "One ship linking Cyprus, Egypt, northern Europe, and Central Asia. That web looks rich, and super fragile if anything snaps those sea lanes."
+        },
+        {
+          "speaker": "Amy",
+          "text": "That's the catch. About a century after Uluburun sank, that whole connected web hit real danger. That was around three thousand two hundred years ago. We get a chilling snapshot at the mainland palace of Pylos. Because scribes recycled wet clay tablets every year, the fire that destroyed Pylos baked its final weeks into permanent brick."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Like a snapshot of the palace right before it burned. What did those final tablets say?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "One ledger opens, \"Thus the watchers are guarding the coast,\" posting over eight hundred men along the shore. Another orders officials to collect \"temple bronze\" from shrines for spear and javelin points."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Eight hundred coastal watchers and melting shrine bronze for spears. Were they bracing for an attack?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Historians warn against reading pure panic into every line. Some patrols and bronze levies may have been seasonal readiness. Still, soon after scribes pressed those orders into clay, fire roared through Pylos and other Mycenaean strongholds. Linear B died out, and writing vanished for over four centuries."
+        },
+        {
+          "speaker": "Sam",
+          "text": "[thoughtfully] Over four silent centuries with no writing. How could later Greeks still remember that vanished bronze world?"
+        }
+      ]
+    },
+    {
+      "act_index": 2,
+      "title": "Act 2: Oral Tradition and the Surprise Inside The Iliad",
+      "play_chime_before": false,
+      "scene_context": "Cozy podcast studio. Amy and Sam are recording 'Act 2: Oral Tradition and the Surprise Inside The Iliad' in a relaxed, curious, conversational back-and-forth with crisp timing.",
+      "turns": [
+        {
+          "speaker": "Amy",
+          "text": "Writing returned around two thousand seven hundred fifty to two thousand seven hundred years ago, when Greeks adapted a Phoenician alphabet. Around that era, two huge epics linked to Homer took shape. The Iliad ran to fifteen thousand six hundred ninety-three lines. The Odyssey reached twelve thousand one hundred ten. Later editors arranged each into twenty-four books."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Fifteen thousand lines without books before that? Who even was Homer?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Historians still debate that. One poet may have shaped both epics, or two different poets, or one name stuck to centuries of traveling singers. Modern scholars studied twentieth-century oral singers performing long epics by voice alone. They found storytellers don't memorize thousands of lines word for word."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Then how do you perform a fifteen-thousand-line story live without freezing up?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "You rebuild it live. Singers weave rhythmic building blocks, familiar scene patterns, and repeating stock phrases like \"rosy-fingered Dawn\" or \"swift-footed Achilles.\" Think of jazz musicians or master Lego builders snapping practiced patterns together live on stage. That's what an oral tradition is. People pass histories, legends, and songs down by voice across generations instead of relying on books."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So singers weren't reciting one frozen script. They snapped familiar musical pieces together live, carrying memories of that lost era across four bookless centuries. When they poured that world into The Iliad, what story did it actually tell?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "It surprises most people. Greek legends told of a ten-year war over Queen Helen at walled Troy, ended by warriors inside a hollow wooden horse. The Iliad skips all ten years and doesn't even show the Wooden Horse. It zooms into a few bitter weeks in the war's final year."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Just a few weeks out of ten years, and no Wooden Horse? What happens?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Greek commander King Agamemnon and greatest warrior Achilles quarrel over honor. Wounded pride drives Achilles out of battle. When the Greeks lose ground, his close friend Patroclus fights in the hero's armor and is killed by Troy's bravest defender, Prince Hector. Achilles is torn apart by grief, so he returns and kills Hector outside Troy's walls."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Sounds like a classic revenge story. Why did people keep retelling it for nearly three thousand years?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Its ending. In the final book, old King Priam of Troy sneaks across enemy lines to plead for his son's body. Instead of gloating, Achilles shares Priam's grief and agrees to a truce for Hector's funeral. The song forced listeners to face pride, anger, loss, and mercy on both sides."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Two bitter enemies pausing a war to share their grief is a surprisingly human ending. What about Homer's second song, The Odyssey?"
+        }
+      ]
+    },
+    {
+      "act_index": 3,
+      "title": "Act 3: The Odyssey — Wits, Looms, and Sacred Hospitality",
+      "play_chime_before": false,
+      "scene_context": "Cozy podcast studio. Amy and Sam are recording 'Act 3: The Odyssey — Wits, Looms, and Sacred Hospitality' in a relaxed, curious, conversational back-and-forth with crisp timing.",
+      "turns": [
+        {
+          "speaker": "Amy",
+          "text": "The Odyssey tests brains, patience, and loyalty. Clever Greek king Odysseus spends ten years sailing home to rocky Ithaca after Troy falls, twenty years after leaving. And it's inside The Odyssey, not The Iliad, that survivors and a blind court singer recall his Wooden Horse trick."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So that's where the Wooden Horse shows up. What trouble does Odysseus hit?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Traps where only wits work. A one-eyed Cyclops named Polyphemus traps him in a cave, so Odysseus calls himself \"Nobody.\" He blinds the giant's eye with a heated stake. When other giants hear Polyphemus shouting \"Nobody\" hurt him, nobody helps, and Odysseus slips away."
+        },
+        {
+          "speaker": "Sam",
+          "text": "[soft laugh] Outsmarting a giant with a pun is classic. What else?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "He sails past the deadly Sirens, whose song lures sailors ashore to their deaths. Odysseus plugs his crew's ears with wax and ties himself to the mast so he can listen safely. Back on Ithaca, his wife Penelope matches his cleverness."
+        },
+        {
+          "speaker": "Sam",
+          "text": "What's happening back on Ithaca while he's gone twenty years?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Over a hundred greedy suitors have moved into Penelope's house, pushing her to marry one of them. For three years, she stalls them with a loom, promising to choose once she weaves a burial shroud for her husband's elderly father. Every night, she secretly unravels it."
+        },
+        {
+          "speaker": "Sam",
+          "text": "[soft laugh] Stalling over a hundred pushy houseguests for three years by undoing your own weaving? That's brilliant. They sound like the worst guests imaginable."
+        },
+        {
+          "speaker": "Amy",
+          "text": "To ancient Greeks, they broke way more than manners. The Odyssey hinged on xenia, or sacred hospitality, guarded by Zeus. Xenia required hosts to welcome strangers with food and shelter before asking their names. Picture rude visitors marching into your home and eating your pantry empty. By devouring Penelope's household, the suitors shattered that trust."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So between both songs, Greeks across hundreds of rocky islands shared one huge stock of stories. They passed down lessons about courage, wits, hospitality, and the real cost of war."
+        },
+        {
+          "speaker": "Amy",
+          "text": "They did, and people have kept them alive for nearly three thousand years. Before modern archaeologists turned a shovel, though, readers argued over one burning question. Was Homer's Troy pure imagination, or did a real city from that era lie buried under the dirt?"
+        }
+      ]
+    },
+    {
+      "act_index": 4,
+      "title": "Act 4: Digging for Troy and Hittite Clay Proof",
+      "play_chime_before": false,
+      "scene_context": "Cozy podcast studio. Amy and Sam are recording 'Act 4: Digging for Troy and Hittite Clay Proof' in a relaxed, curious, conversational back-and-forth with crisp timing.",
+      "turns": [
+        {
+          "speaker": "Sam",
+          "text": "Alright, let's put Homer's songs to the dirt test. Where did archaeologists even look for Troy?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Northeast across the Aegean Sea, toward the narrow water passage leading into the Black Sea. A steep hill mound in northwestern Turkey called Hisarlık watched right over ships sailing through that strait. Before famous treasure hunters showed up, an amateur archaeologist named Frank Calvert studied Hisarlık and correctly identified the mound as Troy."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Wait, an amateur got it right first? Then who did the famous digging?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Heinrich Schliemann. In eighteen seventy-one, he cut wide trenches straight through the hill, hunting for Homer's heroes. Two years later, in eighteen seventy-three, he unearthed gold and boasted he'd found \"Priam's Treasure.\" Experts proved him wrong. That layer was roughly four thousand four hundred to four thousand three hundred years old. That made it over a thousand years too old for the era around three thousand two hundred years ago. And that wasn't his only famous mix-up."
+        },
+        {
+          "speaker": "Sam",
+          "text": "[soft laugh] Off by a thousand years, and he did it again? Where did he jump the gun next?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "In eighteen seventy-six, at Mycenae on the Greek mainland. He named a beaten-gold burial mask the \"Mask of Agamemnon.\" It was roughly three thousand five hundred fifty to three thousand five hundred years old, three hundred to three hundred fifty years too old for that era."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Okay, so Schliemann dug too fast and mislabeled his gold. Once later experts sorted out the layers, did they actually find a real city from around three thousand two hundred years ago?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "They did. At Hisarlık, sloping limestone walls ringed a hilltop fortress above a lower town of houses. Around three thousand two hundred to three thousand one hundred eighty years ago, one city layer burned down. It left grim clues. Diggers uncovered fire-blackened stones, scattered arrowheads, and cramped storage jars sunk right into house floors, as if residents had braced for a siege."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Burnt stones, arrowheads, and emergency floor jars definitely sound like a real siege. Was there any written proof naming Troy?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Remember the Hittite capital of Hattusa we visited last chapter? Hundreds of kilometers inland in central Turkey, clay royal letters and treaties from Hattusa name a real northwestern kingdom called Wilusa. That matches Ilios, the early Greek name for Troy, the same name that gave The Iliad its title. Those same archives also name a powerful western sea kingdom called Ahhiyawa, matching Achaeans, Homer's name for the Mycenaean Greeks."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Wait, Hattusa's clay archive names both Troy and the Mycenaean Greeks? Did it say they fought?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "One Hittite treaty binds Wilusa's ruler to the Hittite king. Another royal letter from Hattusa to the king of Ahhiyawa notes plainly that the two powers had fought over Wilusa in the past."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So the burnt fortress and the Hittite clay tablets actually line up. Real conflict happened around Troy, even if the gods and the Wooden Horse belong to song."
+        },
+        {
+          "speaker": "Amy",
+          "text": "Exactly. And archaeologists found one more surprise when they checked tiny details inside Homer's lines. Mycenaean tombs held a real physical fossil straight out of The Iliad."
+        }
+      ]
+    },
+    {
+      "act_index": 5,
+      "title": "Act 5: Boar's-Tusk Fossils and the Cliffhanger to Chapter 9",
+      "play_chime_before": false,
+      "scene_context": "Cozy podcast studio. Amy and Sam are recording 'Act 5: Boar's-Tusk Fossils and the Cliffhanger to Chapter 9' in a relaxed, curious, conversational back-and-forth with crisp timing.",
+      "turns": [
+        {
+          "speaker": "Sam",
+          "text": "What kind of fossil could survive inside both an epic song and a Mycenaean tomb?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "A helmet made of wild boar tusks. In The Iliad, a warrior lends Odysseus a leather cap lined with felt. Its outside is stitched with gleaming white rows of wild boar's tusks. By Homer's day, around two thousand seven hundred fifty years ago, solid bronze helmets had replaced that gear centuries earlier. Still, archaeologists digging inside Mycenaean tombs uncovered real helmets built from the tusks of forty to fifty wild boars. They match Homer's verse detail for detail."
+        },
+        {
+          "speaker": "Sam",
+          "text": "[thoughtfully] Forty to fifty wild boars for one helmet, remembered in song centuries after anyone wore them. Does that mean Homer's poems are straight history?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Not like a photograph. Alongside real memories like boar's-tusk helmets and bronze weapons, Homer mixed in customs from his own later world. For example, his poems describe iron tools and funeral pyres instead of royal tombs. Neither burnt stones nor Hittite letters prove a kidnapped Queen Helen or a giant wooden horse. Historians still debate whether Homer's ten-year war grew from one real siege or several raids blended into one epic."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Still, archaeology shows Troy was a real fortified city, and Mycenaean Greeks really clashed over it."
+        },
+        {
+          "speaker": "Amy",
+          "text": "Right. For eight centuries, rocky Aegean islands and mountain strongholds built an extraordinary world without a single great river valley. Neither Crete's palace economy nor Mycenaean bureaucracy made those palaces invincible, though. Every palace relied on fragile sea lanes for Cypriot copper and eastern tin. [short pause] Around three thousand two hundred years ago, Pylos didn't burn alone. Strongholds went up in flames from mainland Greece across the sea to Troy within a single era."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Pylos had more than eight hundred coastal watchers and bronze in the forge. What shock was big enough to snap the whole palace web?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "That's the collapse mystery waiting for us next time."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Thanks for listening to Serious History for Curious Kids."
+        },
+        {
+          "speaker": "Amy",
+          "text": "[warmly] See you next time."
+        }
+      ]
+    }
+  ]
+}
